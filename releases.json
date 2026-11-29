@@ -1,18 +1,18 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2026-11-28T05:46:07Z",
+  "generated": "2026-11-29T00:26:36Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
       "id": "formai",
       "name": "FormPortal",
       "kind": "portal",
-      "summary": "One place to install, open and update every Form app.",
+      "summary": "One place to install, open and update every FormAI app.",
       "identifier": "studio.formai.portal",
       "repository": "https://github.com/nodemode-dev/formportal",
       "licence": "GPL-3.0-only",
-      "state": "public",
+      "state": "live",
       "agents": {
         "mcp": true,
         "skills": true
@@ -1869,13 +1869,13 @@
     },
     {
       "id": "format",
-      "name": "Format",
+      "name": "FormAT",
       "kind": "chat",
       "summary": "A chat and agent workspace for the Claude API, with a terminal, artifacts and documents.",
       "identifier": "ai.nodemode.format",
       "repository": "https://github.com/nodemode-dev/format",
       "licence": "Apache-2.0",
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": true,
         "skills": true
@@ -2283,7 +2283,7 @@
       "project_extensions": [
         ".fcad"
       ],
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": true,
         "skills": true
@@ -2583,7 +2583,7 @@
       "project_extensions": [
         ".fcel"
       ],
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": true,
         "skills": true
@@ -2923,19 +2923,113 @@
       "id": "formcraft",
       "name": "FormCraft",
       "kind": "generation",
-      "summary": "Images, video, audio, 3D and worlds from models you choose, on your own keys and your own computer.",
+      "summary": "The generation studio: AI images, video, audio, 3D and worlds in canvases, scenes and a timeline, on your own keys.",
       "identifier": "ai.nodemode.formcraft",
       "repository": "https://github.com/nodemode-dev/formcraft",
       "licence": "Apache-2.0",
       "project_extensions": [
         ".fcrft"
       ],
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": true,
         "skills": true
       },
-      "channels": {}
+      "channels": {
+        "stable": {
+          "version": "0.9.4",
+          "published": "2026-11-29T00:13:39Z",
+          "notes": "https://github.com/nodemode-dev/formcraft/releases/tag/v0.9.4",
+          "origin": "store",
+          "artifacts": [
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "kind": "appimage",
+              "file": "formcraft-0.9.4-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formcraft/0.9.4/formcraft-0.9.4-linux-x64.AppImage",
+              "bytes": 138201592,
+              "sha256": "da11b779a4f50cdadd9fca0b8f2766ed41d09665f3e3c28792333d8d4b8b4d56",
+              "minimum_os": ""
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "kind": "deb",
+              "file": "formcraft-0.9.4-linux-x64.deb",
+              "url": "https://dl.formai.studio/formcraft/0.9.4/formcraft-0.9.4-linux-x64.deb",
+              "bytes": 59902608,
+              "sha256": "ce66624f6ab2b61dcd4cb78d5aa5a1d16cf599ff2b49de637a1fd1ab5f55cffe",
+              "minimum_os": ""
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "kind": "rpm",
+              "file": "formcraft-0.9.4-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formcraft/0.9.4/formcraft-0.9.4-linux-x64.rpm",
+              "bytes": 59906941,
+              "sha256": "9fa948beafae9f651f6135195442d72444c73ef093210aa69b20d6e4d69982b6",
+              "minimum_os": ""
+            },
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "kind": "dmg",
+              "file": "formcraft-0.9.4-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formcraft/0.9.4/formcraft-0.9.4-macos-arm64.dmg",
+              "bytes": 42908903,
+              "sha256": "59bb311d7cfdfedb04123e3b41682ef4a6ad819a3768c58b2bb12478b7147299",
+              "minimum_os": "macOS 14"
+            },
+            {
+              "platform": "macos",
+              "arch": "x86_64",
+              "kind": "dmg",
+              "file": "formcraft-0.9.4-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formcraft/0.9.4/formcraft-0.9.4-macos-x64.dmg",
+              "bytes": 45336051,
+              "sha256": "d090e5b51e63be351e2d86af94bc84552d6225a88240917b870c153848ee77d5",
+              "minimum_os": "macOS 14"
+            },
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "kind": "nsis",
+              "file": "formcraft-0.9.4-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formcraft/0.9.4/formcraft-0.9.4-windows-x64-setup.exe",
+              "bytes": 41068008,
+              "sha256": "706effdedb6a16338ecb8d56cb0e30dc885ae588e4a46bb8181ee5689a59eb1a",
+              "minimum_os": ""
+            },
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "kind": "msi",
+              "file": "formcraft-0.9.4-windows-x64.msi",
+              "url": "https://dl.formai.studio/formcraft/0.9.4/formcraft-0.9.4-windows-x64.msi",
+              "bytes": 41799680,
+              "sha256": "bdc3c180b6c349196abb13b5cb8972823402e5b5f9d7696b80683651d5801f59",
+              "minimum_os": ""
+            }
+          ],
+          "commit": "53aa5d89ef8bfcc5f1b8bcad410831f924b5369a",
+          "agents": {
+            "manifest": {
+              "file": "form-app.json",
+              "url": "https://dl.formai.studio/formcraft/0.9.4/form-app.json",
+              "bytes": 1901,
+              "sha256": "eec1e000f42bf6a4f679ac68a639469146a60a3eeb72f6d7df154e569855c0aa"
+            },
+            "skills": {
+              "file": "formcraft-skills-v0.9.4.zip",
+              "url": "https://dl.formai.studio/formcraft/0.9.4/formcraft-skills-v0.9.4.zip",
+              "bytes": 34414,
+              "sha256": "73609045b140e19892ece339c91fe301ce3aba71b8bca209b9316f7c0ac9f106"
+            }
+          }
+        }
+      }
     },
     {
       "id": "formcut",
@@ -4516,7 +4610,7 @@
       "project_extensions": [
         ".fequeue"
       ],
-      "state": "public",
+      "state": "live",
       "agents": {
         "mcp": true,
         "skills": true
@@ -6097,7 +6191,7 @@
       "project_extensions": [
         ".ffbrc"
       ],
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": true,
         "skills": true
@@ -7153,13 +7247,13 @@
     },
     {
       "id": "formmcp",
-      "name": "formMCP",
+      "name": "FormMCP",
       "kind": "connect",
-      "summary": "One MCP connection from Claude Code, Codex and Cursor to every Form app.",
+      "summary": "One MCP connection from Claude Code, Codex and Cursor to every FormAI app.",
       "identifier": "ai.nodemode.formmcp",
       "repository": "https://github.com/nodemode-dev/formMCP",
       "licence": "GPL-3.0-only",
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": true,
         "skills": true
@@ -7917,7 +8011,7 @@
       "id": "formmd",
       "name": "Form.md",
       "kind": "notes",
-      "summary": "Notes, docs and databases built on plain Markdown files.",
+      "summary": "Documents and databases in one Go binary with one SQLite file, self-hosted.",
       "identifier": "ai.nodemode.formmd",
       "repository": "https://github.com/nodemode-dev/form.md",
       "licence": "Apache-2.0",
@@ -8926,99 +9020,186 @@
       "project_extensions": [
         ".fmo"
       ],
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
-        "mcp": false,
+        "mcp": true,
         "skills": false
       },
       "channels": {
         "stable": {
-          "version": "0.36.0",
-          "published": "2026-11-28T05:35:49Z",
-          "notes": "https://github.com/nodemode-dev/formmorpheus/releases/tag/v0.36.0",
+          "version": "0.38.0",
+          "published": "2026-11-29T00:13:41Z",
+          "notes": "https://github.com/nodemode-dev/formmorpheus/releases/tag/v0.38.0",
           "origin": "store",
           "artifacts": [
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formmorpheus-0.36.0-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formmorpheus/0.36.0/formmorpheus-0.36.0-linux-x64.AppImage",
-              "bytes": 223099384,
-              "sha256": "ffa179d0b95b1b00bc16423db9cba3407c42f1bffc9f3cb3c80372bbb8d185ab",
+              "file": "formmorpheus-0.38.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formmorpheus/0.38.0/formmorpheus-0.38.0-linux-x64.AppImage",
+              "bytes": 227662328,
+              "sha256": "b9237a91cccbd5e6804949ebf5ecee49e2cc561db234584cd0bee7d516720272",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formmorpheus-0.36.0-linux-x64.deb",
-              "url": "https://dl.formai.studio/formmorpheus/0.36.0/formmorpheus-0.36.0-linux-x64.deb",
-              "bytes": 134683008,
-              "sha256": "c25afb548cf40460556ecc2335ed0adfdfdd0edad4718eb6226252ec4c497dd8",
+              "file": "formmorpheus-0.38.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formmorpheus/0.38.0/formmorpheus-0.38.0-linux-x64.deb",
+              "bytes": 139254132,
+              "sha256": "c6df2a5506cc530db5d0af00a54bc6ca547de8b36109669780b59a2c46233c36",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formmorpheus-0.36.0-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formmorpheus/0.36.0/formmorpheus-0.36.0-linux-x64.rpm",
-              "bytes": 142351693,
-              "sha256": "24c3d0eb34a14ee9a93d797e79eda2455a8f3600b15e784dbdcaf2c64a50a7e7",
+              "file": "formmorpheus-0.38.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formmorpheus/0.38.0/formmorpheus-0.38.0-linux-x64.rpm",
+              "bytes": 146934853,
+              "sha256": "07cc4e00cc0cfa3d718dc6411d69230146bef9a54f25dbb6df515378d51e5fcd",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formmorpheus-0.36.0-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formmorpheus/0.36.0/formmorpheus-0.36.0-macos-arm64.dmg",
-              "bytes": 112281693,
-              "sha256": "3226a5e52769ac3ebe911852787656d9cebf3aa76dbfd14d756cd9835aed0508",
+              "file": "formmorpheus-0.38.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formmorpheus/0.38.0/formmorpheus-0.38.0-macos-arm64.dmg",
+              "bytes": 116855957,
+              "sha256": "2b9113b32a1799476453354322dc940ed3f54ce6858a9e18aef5b84b764121c5",
               "minimum_os": "macOS 11"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formmorpheus-0.36.0-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formmorpheus/0.36.0/formmorpheus-0.36.0-macos-x64.dmg",
-              "bytes": 113721275,
-              "sha256": "ca154ffbfeace1420156559c938c20b865f015c217538b8ba61bd7f1116aea99",
+              "file": "formmorpheus-0.38.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formmorpheus/0.38.0/formmorpheus-0.38.0-macos-x64.dmg",
+              "bytes": 118303890,
+              "sha256": "a9c281a0907a1e89da981250c1012e493f8b08f9995944a4e500c972aa38de97",
               "minimum_os": "macOS 11"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formmorpheus-0.36.0-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formmorpheus/0.36.0/formmorpheus-0.36.0-windows-x64-setup.exe",
-              "bytes": 105064920,
-              "sha256": "dd466b73253e30a80712cafa16777af2bbdeae9886f4151013bed0e334588adb",
+              "file": "formmorpheus-0.38.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formmorpheus/0.38.0/formmorpheus-0.38.0-windows-x64-setup.exe",
+              "bytes": 109555360,
+              "sha256": "694bc78efb3c1aec65200c76ab1f2c8c9c5ab7b247952c42702582119f138005",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formmorpheus-0.36.0-windows-x64.msi",
-              "url": "https://dl.formai.studio/formmorpheus/0.36.0/formmorpheus-0.36.0-windows-x64.msi",
-              "bytes": 112914432,
-              "sha256": "a9cbc89770b07f3d824019b4bc30600d0030e155116ea5a658e16680c521a47e",
+              "file": "formmorpheus-0.38.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/formmorpheus/0.38.0/formmorpheus-0.38.0-windows-x64.msi",
+              "bytes": 117518336,
+              "sha256": "8f291e7cc39213c430a54a81acc3f527684877ccbd5adbacff9ab959ef40e8f2",
               "minimum_os": ""
             }
           ],
-          "commit": "f891d0939d744c07d6de6d74bb7e19c473229b28",
+          "commit": "bdf61bf7d40884ca17b23a0f5c797284bfc3e4db",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formmorpheus/0.36.0/form-app.json",
+              "url": "https://dl.formai.studio/formmorpheus/0.38.0/form-app.json",
               "bytes": 332,
-              "sha256": "2611f6a56759df910c29c49651503eb07063c4f6e951595e06b05303246dc548"
+              "sha256": "ab7b39ec632af612b1582022829410d96234750ed36f34b8aff021f0ca2340f8"
             }
           },
           "history": [
+            {
+              "version": "0.36.0",
+              "published": "2026-11-28T05:35:49Z",
+              "notes": "https://github.com/nodemode-dev/formmorpheus/releases/tag/v0.36.0",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formmorpheus-0.36.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formmorpheus/0.36.0/formmorpheus-0.36.0-linux-x64.AppImage",
+                  "bytes": 223099384,
+                  "sha256": "ffa179d0b95b1b00bc16423db9cba3407c42f1bffc9f3cb3c80372bbb8d185ab",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formmorpheus-0.36.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formmorpheus/0.36.0/formmorpheus-0.36.0-linux-x64.deb",
+                  "bytes": 134683008,
+                  "sha256": "c25afb548cf40460556ecc2335ed0adfdfdd0edad4718eb6226252ec4c497dd8",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formmorpheus-0.36.0-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formmorpheus/0.36.0/formmorpheus-0.36.0-linux-x64.rpm",
+                  "bytes": 142351693,
+                  "sha256": "24c3d0eb34a14ee9a93d797e79eda2455a8f3600b15e784dbdcaf2c64a50a7e7",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formmorpheus-0.36.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formmorpheus/0.36.0/formmorpheus-0.36.0-macos-arm64.dmg",
+                  "bytes": 112281693,
+                  "sha256": "3226a5e52769ac3ebe911852787656d9cebf3aa76dbfd14d756cd9835aed0508",
+                  "minimum_os": "macOS 11"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formmorpheus-0.36.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formmorpheus/0.36.0/formmorpheus-0.36.0-macos-x64.dmg",
+                  "bytes": 113721275,
+                  "sha256": "ca154ffbfeace1420156559c938c20b865f015c217538b8ba61bd7f1116aea99",
+                  "minimum_os": "macOS 11"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formmorpheus-0.36.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formmorpheus/0.36.0/formmorpheus-0.36.0-windows-x64-setup.exe",
+                  "bytes": 105064920,
+                  "sha256": "dd466b73253e30a80712cafa16777af2bbdeae9886f4151013bed0e334588adb",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formmorpheus-0.36.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formmorpheus/0.36.0/formmorpheus-0.36.0-windows-x64.msi",
+                  "bytes": 112914432,
+                  "sha256": "a9cbc89770b07f3d824019b4bc30600d0030e155116ea5a658e16680c521a47e",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "f891d0939d744c07d6de6d74bb7e19c473229b28",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formmorpheus/0.36.0/form-app.json",
+                  "bytes": 332,
+                  "sha256": "2611f6a56759df910c29c49651503eb07063c4f6e951595e06b05303246dc548"
+                }
+              }
+            },
             {
               "version": "0.31.0",
               "published": "2026-11-25T21:09:56Z",
@@ -9292,7 +9473,7 @@
       "identifier": "ai.nodemode.formnet",
       "repository": "https://github.com/nodemode-dev/formNET",
       "licence": "Apache-2.0",
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": true,
         "skills": true
@@ -10010,7 +10191,7 @@
       "identifier": "ai.nodemode.formpdf",
       "repository": "https://github.com/nodemode-dev/formpdf",
       "licence": "Apache-2.0",
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": true,
         "skills": true
@@ -10635,19 +10816,113 @@
       "id": "formpromo",
       "name": "FormPromo",
       "kind": "promo",
-      "summary": "Promo films from your own media, style and sourced claims.",
+      "summary": "Promo films from your own media, style and sourced claims: render a film or hand off an editable project.",
       "identifier": "ai.nodemode.formpromo",
       "repository": "https://github.com/nodemode-dev/formpromo",
       "licence": "GPL-3.0-only",
       "project_extensions": [
         ".fptemplate"
       ],
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": true,
         "skills": true
       },
-      "channels": {}
+      "channels": {
+        "stable": {
+          "version": "2.10.4",
+          "published": "2026-11-29T00:13:38Z",
+          "notes": "https://github.com/nodemode-dev/formpromo/releases/tag/v2.10.4",
+          "origin": "store",
+          "artifacts": [
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "kind": "appimage",
+              "file": "formpromo-2.10.4-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formpromo/2.10.4/formpromo-2.10.4-linux-x64.AppImage",
+              "bytes": 229513720,
+              "sha256": "74d8fcb18d579398632100768629f753108ee05efb8f4be5817d94f7b106cd49",
+              "minimum_os": ""
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "kind": "deb",
+              "file": "formpromo-2.10.4-linux-x64.deb",
+              "url": "https://dl.formai.studio/formpromo/2.10.4/formpromo-2.10.4-linux-x64.deb",
+              "bytes": 140433240,
+              "sha256": "9f2af1c633b57897a6bfd72f050b3d1454bc45410da8106e53af8f71d105ef12",
+              "minimum_os": ""
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "kind": "rpm",
+              "file": "formpromo-2.10.4-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formpromo/2.10.4/formpromo-2.10.4-linux-x64.rpm",
+              "bytes": 140432494,
+              "sha256": "693676c15e4ea05f77c20fcea26cf2b1664013b8269d50417a223f1982e83334",
+              "minimum_os": ""
+            },
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "kind": "dmg",
+              "file": "formpromo-2.10.4-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formpromo/2.10.4/formpromo-2.10.4-macos-arm64.dmg",
+              "bytes": 106309332,
+              "sha256": "1b5467e1b565eec952829df1dfe09774cac6c837c142e9ccd09ba62eedac6acb",
+              "minimum_os": "macOS 12"
+            },
+            {
+              "platform": "macos",
+              "arch": "x86_64",
+              "kind": "dmg",
+              "file": "formpromo-2.10.4-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formpromo/2.10.4/formpromo-2.10.4-macos-x64.dmg",
+              "bytes": 112291010,
+              "sha256": "c5a6894b19d8429b16cc56c5b709348a9626c42135d6081784304ba7c22383e3",
+              "minimum_os": "macOS 12"
+            },
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "kind": "nsis",
+              "file": "formpromo-2.10.4-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formpromo/2.10.4/formpromo-2.10.4-windows-x64-setup.exe",
+              "bytes": 104814952,
+              "sha256": "d8215072f8b22baa71b2a381f40b1ec0d993352b87ddccae390e9c87e3d851cf",
+              "minimum_os": ""
+            },
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "kind": "msi",
+              "file": "formpromo-2.10.4-windows-x64.msi",
+              "url": "https://dl.formai.studio/formpromo/2.10.4/formpromo-2.10.4-windows-x64.msi",
+              "bytes": 106881024,
+              "sha256": "926d6ed0621db82f6dfb3e4832d78974986320c43b5eee8a3bc3fd7562b2946b",
+              "minimum_os": ""
+            }
+          ],
+          "commit": "739116ec9447d8b49bebc88411afbb1a3bab2676",
+          "agents": {
+            "manifest": {
+              "file": "form-app.json",
+              "url": "https://dl.formai.studio/formpromo/2.10.4/form-app.json",
+              "bytes": 5568,
+              "sha256": "1068e0cc8e15e0a689606653412ec1d5ce99f8eef08ac98c8cd6369244d17833"
+            },
+            "skills": {
+              "file": "formpromo-skills-v2.10.4.zip",
+              "url": "https://dl.formai.studio/formpromo/2.10.4/formpromo-skills-v2.10.4.zip",
+              "bytes": 16629807,
+              "sha256": "17987faa91ebaa7e9b693745f3b588fe9c498a9e2bc9a3926d1449091e7f5b54"
+            }
+          }
+        }
+      }
     },
     {
       "id": "formpublisher",
@@ -10657,7 +10932,7 @@
       "identifier": "ai.nodemode.formpublisher",
       "repository": "https://github.com/nodemode-dev/formpublisher",
       "licence": "GPL-3.0-only",
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": true,
         "skills": true
@@ -10876,7 +11151,7 @@
       "identifier": "ai.nodemode.formref",
       "repository": "https://github.com/nodemode-dev/formref",
       "licence": "Apache-2.0",
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": true,
         "skills": true
@@ -11355,7 +11630,7 @@
       "id": "formrig",
       "name": "FormRig",
       "kind": "rigging",
-      "summary": "Character rigging: skeleton, skin, controls, face and retargeting from any mesh.",
+      "summary": "Character rigging: skeleton, skin, controls, face and retargeting from any mesh, on a Rust engine.",
       "identifier": "ai.nodemode.formrig",
       "repository": "https://github.com/nodemode-dev/formrig",
       "licence": "Apache-2.0",
@@ -11363,12 +11638,106 @@
         ".frig",
         ".frgreturn"
       ],
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": true,
         "skills": true
       },
-      "channels": {}
+      "channels": {
+        "stable": {
+          "version": "0.14.4",
+          "published": "2026-11-29T00:13:37Z",
+          "notes": "https://github.com/nodemode-dev/formrig/releases/tag/v0.14.4",
+          "origin": "store",
+          "artifacts": [
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "kind": "appimage",
+              "file": "formrig-0.14.4-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formrig/0.14.4/formrig-0.14.4-linux-x64.AppImage",
+              "bytes": 140634616,
+              "sha256": "f33043651204e3d5b6b89eb2e6b28b4fd517daacd13b79f0c132ec8c9c305cf0",
+              "minimum_os": ""
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "kind": "deb",
+              "file": "formrig-0.14.4-linux-x64.deb",
+              "url": "https://dl.formai.studio/formrig/0.14.4/formrig-0.14.4-linux-x64.deb",
+              "bytes": 62246414,
+              "sha256": "b4dae321dde53606198211fa3b9fffcb32a59fc11dce32cf1b1c4b2161d66de1",
+              "minimum_os": ""
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "kind": "rpm",
+              "file": "formrig-0.14.4-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formrig/0.14.4/formrig-0.14.4-linux-x64.rpm",
+              "bytes": 62250958,
+              "sha256": "e9c1b8c573d344d4af32e6ed66cde42f02ca81f908d60adb99800e17e33456e4",
+              "minimum_os": ""
+            },
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "kind": "dmg",
+              "file": "formrig-0.14.4-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formrig/0.14.4/formrig-0.14.4-macos-arm64.dmg",
+              "bytes": 40582815,
+              "sha256": "082330f4e9cdb7922234218d2c8ca9066671315e9e0e4e74bb807ea87d9d60d8",
+              "minimum_os": "macOS 12"
+            },
+            {
+              "platform": "macos",
+              "arch": "x86_64",
+              "kind": "dmg",
+              "file": "formrig-0.14.4-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formrig/0.14.4/formrig-0.14.4-macos-x64.dmg",
+              "bytes": 41409750,
+              "sha256": "d792c97dbda8ee59a5a44441469fea0e9c3bdc791035ac403d6d06fe9d858dd0",
+              "minimum_os": "macOS 12"
+            },
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "kind": "nsis",
+              "file": "formrig-0.14.4-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formrig/0.14.4/formrig-0.14.4-windows-x64-setup.exe",
+              "bytes": 38100456,
+              "sha256": "27210e752bb07d0d117d19cdb3814f84dccdb2f05d4142661e0c653cf20d9886",
+              "minimum_os": ""
+            },
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "kind": "msi",
+              "file": "formrig-0.14.4-windows-x64.msi",
+              "url": "https://dl.formai.studio/formrig/0.14.4/formrig-0.14.4-windows-x64.msi",
+              "bytes": 38817792,
+              "sha256": "5ceb5cb8cfc8674ba51b9c75e5b2d7c1df0138ee89655fdc475501c8cbb9ae11",
+              "minimum_os": ""
+            }
+          ],
+          "commit": "971ae6af8db1a53b0861aef5d3f7c16e5d064861",
+          "agents": {
+            "manifest": {
+              "file": "form-app.json",
+              "url": "https://dl.formai.studio/formrig/0.14.4/form-app.json",
+              "bytes": 2166,
+              "sha256": "bbd59dd882ea493a38b61a8f4356802c7f49d05279a0c2c55833c7cb763e6a81"
+            },
+            "skills": {
+              "file": "formrig-skills-v0.14.4.zip",
+              "url": "https://dl.formai.studio/formrig/0.14.4/formrig-skills-v0.14.4.zip",
+              "bytes": 6112,
+              "sha256": "4377b9306fc83c7a90c3274fb120dcff852bad49552e9752c4725e40739b11d4"
+            }
+          }
+        }
+      }
     },
     {
       "id": "formsculpt",
@@ -11381,7 +11750,7 @@
       "project_extensions": [
         ".fsc"
       ],
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": true,
         "skills": true
@@ -11858,13 +12227,13 @@
     },
     {
       "id": "formskills",
-      "name": "formskills",
+      "name": "FormSkills",
       "kind": "skill",
-      "summary": "The Form apps' released skills: read them, download them, keep your own edits.",
+      "summary": "The FormAI apps' released skills: read them, download them, keep your own edits.",
       "identifier": "ai.nodemode.formskills",
       "repository": "https://github.com/nodemode-dev/formskills",
       "licence": "GPL-3.0-only",
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": false,
         "skills": false
@@ -13829,7 +14198,7 @@
       "identifier": "ai.nodemode.formslot",
       "repository": "https://github.com/nodemode-dev/formslot",
       "licence": "GPL-3.0-only",
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": true,
         "skills": true
@@ -13963,7 +14332,7 @@
       "identifier": "ai.nodemode.formsubstrate",
       "repository": "https://github.com/nodemode-dev/formsubstrate",
       "licence": "GPL-3.0-only",
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": true,
         "skills": true
@@ -14072,7 +14441,7 @@
       "identifier": "ai.nodemode.formsurface",
       "repository": "https://github.com/nodemode-dev/formsurface",
       "licence": "Apache-2.0",
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": true,
         "skills": true
@@ -14422,7 +14791,7 @@
       "identifier": "ai.nodemode.formtools",
       "repository": "https://github.com/nodemode-dev/formtools",
       "licence": "Apache-2.0",
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": true,
         "skills": true
@@ -14994,11 +15363,11 @@
       "id": "formtray",
       "name": "FormTray",
       "kind": "launcher",
-      "summary": "One dock icon for every Form app: switch, launch and arrange the family.",
+      "summary": "One dock icon for every FormAI app: switch, launch and arrange the family.",
       "identifier": "ai.nodemode.formtray",
       "repository": "https://github.com/nodemode-dev/formtray",
       "licence": "Apache-2.0",
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": false,
         "skills": false
@@ -15712,7 +16081,7 @@
       "identifier": "ai.nodemode.formtxt",
       "repository": "https://github.com/nodemode-dev/formtxt",
       "licence": "Apache-2.0",
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": true,
         "skills": true
@@ -18697,7 +19066,7 @@
       "identifier": "ai.nodemode.formweb",
       "repository": "https://github.com/nodemode-dev/formweb",
       "licence": "Apache-2.0",
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": true,
         "skills": true
