@@ -1,7 +1,7 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2026-11-29T07:03:44Z",
+  "generated": "2026-11-29T21:33:08Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
@@ -8240,128 +8240,251 @@
       },
       "channels": {
         "stable": {
-          "version": "0.61.1",
-          "published": "2026-11-22T23:39:46Z",
-          "notes": "A small release: one fix for the desktop app, and a guide for hosting form.md yourself.\n\nNew\n- Hosting: a step-by-step guide, .docs/SELF_HOSTING.md, for putting your own copy of form.md on your own domain for a small team, with the wiki pages Self-hosting and Auth0.\n- Hosting: scripts in deploy/gcp that create a server in Google Cloud and install form.md on it with automatic HTTPS, encrypted data and a daily snapshot.\n\nImproved\n- Desktop app: when you open http://127.0.0.1:8750 in a browser, the sign-in page now says that the app has no password until you set one, and where to set it.\n- Profile: an account with no password shows \"No password set yet\" instead of asking for a current password, and the button reads Set password.\n\nFixed\n- Desktop app: you can now set a first password in Settings, Profile. Before, the app asked for a current password that had never been set, so no password could be set and a browser could not sign in.\n- Accounts made by single sign-on can set a first password in the same way.",
+          "version": "0.62.0",
+          "published": "2026-11-29T21:21:10Z",
+          "notes": "New\n- Files and media: pick several files at once in the file window, or drop them on the property.\n- Files and media: choose a zip and every PNG, JPEG, GIF and WebP image inside it is added. Other files in the zip are listed as skipped, with the reason.\n- When something fails, the message has a ? beside it. It opens a window that says what went wrong, with a Copy button.\n- Desktop app: warnings and errors are kept in form-md.log in your form.md folder, with the run before it in form-md.log.1.\n\nFixed\n- Windows: uploading a picture or file works again. Before, every upload in the desktop app, including a picture added to a gallery, ended with \"Internal error.\".\n- Workspace fonts you upload are kept. Before, they were removed a day after upload.\n- Windows: restoring a backup works while the app has its data folder open.\n\nChanged\n- Agents and API tokens: window commands for account, admin, terminal, new workspaces, extensions, import and export, and deleting from the trash for good can be run only by the signed-in person.\n- Agents and API tokens: window commands work only in the workspaces that the token or connection may reach.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "linux",
               "arch": "arm64",
               "kind": "appimage",
-              "file": "form.md-0.61.1-linux-arm64.AppImage",
-              "url": "https://dl.formai.studio/form.md/0.61.1/form.md-0.61.1-linux-arm64.AppImage",
-              "bytes": 110938632,
-              "sha256": "f1b293017a641aad92aa95f06e66e7e6d0b7d44f42de8e2cbc5ef0436c12b4e8",
+              "file": "form.md-0.62.0-linux-arm64.AppImage",
+              "url": "https://dl.formai.studio/form.md/0.62.0/form.md-0.62.0-linux-arm64.AppImage",
+              "bytes": 110942728,
+              "sha256": "15afe43dbe1a73b71532ded9e7efa3b8aae9999b52cbe216e56b99a0e4151fdf",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "arm64",
               "kind": "deb",
-              "file": "form.md-0.61.1-linux-arm64.deb",
-              "url": "https://dl.formai.studio/form.md/0.61.1/form.md-0.61.1-linux-arm64.deb",
-              "bytes": 25654214,
-              "sha256": "9b58d006cb3dcd2039202571de5c0ae0096e1d6653b63a84adf7f3aefc222d71",
+              "file": "form.md-0.62.0-linux-arm64.deb",
+              "url": "https://dl.formai.studio/form.md/0.62.0/form.md-0.62.0-linux-arm64.deb",
+              "bytes": 25673510,
+              "sha256": "f29f104243d2604476273f53b08e08d0a541298c2b38829b8794fabe92b41ebe",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "arm64",
               "kind": "rpm",
-              "file": "form.md-0.61.1-linux-arm64.rpm",
-              "url": "https://dl.formai.studio/form.md/0.61.1/form.md-0.61.1-linux-arm64.rpm",
-              "bytes": 25652880,
-              "sha256": "dd53b903517a651bc979d042470d02ebc0f97db05a751d0e68a71de312f231ff",
+              "file": "form.md-0.62.0-linux-arm64.rpm",
+              "url": "https://dl.formai.studio/form.md/0.62.0/form.md-0.62.0-linux-arm64.rpm",
+              "bytes": 25664910,
+              "sha256": "1149466ee99edfeaf6b4719865fee6d33eca46d2f08e232b0c5615240d5566d4",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "form.md-0.61.1-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/form.md/0.61.1/form.md-0.61.1-linux-x64.AppImage",
-              "bytes": 114321912,
-              "sha256": "c5406db9aed8db20bd5988751ac3763eaa8f14aa74e71495f8bb0ada84689a41",
+              "file": "form.md-0.62.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/form.md/0.62.0/form.md-0.62.0-linux-x64.AppImage",
+              "bytes": 114366968,
+              "sha256": "d9a35f797d3f207809227c81db0404b6da44aba138c05c2745da8387516d572f",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "form.md-0.61.1-linux-x64.deb",
-              "url": "https://dl.formai.studio/form.md/0.61.1/form.md-0.61.1-linux-x64.deb",
-              "bytes": 26657114,
-              "sha256": "2ad2384e8d967d442ee7d791a45a3c823fbf6733ae3f045ad6052b17b016435f",
+              "file": "form.md-0.62.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/form.md/0.62.0/form.md-0.62.0-linux-x64.deb",
+              "bytes": 26690316,
+              "sha256": "4d05478bfcd24106bb89247b095590d68dd60ae363952c015c1b5a2d29819c7d",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "form.md-0.61.1-linux-x64.rpm",
-              "url": "https://dl.formai.studio/form.md/0.61.1/form.md-0.61.1-linux-x64.rpm",
-              "bytes": 26662122,
-              "sha256": "055c51fa50ca5e91b238c25e4a4757c8c97826f5d6ecaa540277dceaf40b7ba6",
+              "file": "form.md-0.62.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/form.md/0.62.0/form.md-0.62.0-linux-x64.rpm",
+              "bytes": 26683802,
+              "sha256": "5770f9a826fb5718baaecfd4814ddf8996bf4c1b81657c1d9da4bd3286b53c00",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "form.md-0.61.1-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/form.md/0.61.1/form.md-0.61.1-macos-arm64.dmg",
-              "bytes": 26305906,
-              "sha256": "496709f4e4241ce325fbc81fea87e45525d40942012df7c78df22080aba93150",
+              "file": "form.md-0.62.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/form.md/0.62.0/form.md-0.62.0-macos-arm64.dmg",
+              "bytes": 26333500,
+              "sha256": "bd70e2485b21e1f24cb2dc449c79b260b794400f9962dc26e818e2ecb3c195a2",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "form.md-0.61.1-macos-x64.dmg",
-              "url": "https://dl.formai.studio/form.md/0.61.1/form.md-0.61.1-macos-x64.dmg",
-              "bytes": 27700568,
-              "sha256": "6451481be556b1756ad09523f5090494829ba2c60d36b3b800820670267697ac",
+              "file": "form.md-0.62.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/form.md/0.62.0/form.md-0.62.0-macos-x64.dmg",
+              "bytes": 27736705,
+              "sha256": "22fe8d5a71623ff28ea5d4bfa632505334fcb9ff38bb52c74bd18269d94c9ae0",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "form.md-0.61.1-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/form.md/0.61.1/form.md-0.61.1-windows-x64-setup.exe",
-              "bytes": 18603312,
-              "sha256": "321c048783017e627492a550510a8e4bc4985c23df40816a91e242fec682241b",
+              "file": "form.md-0.62.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/form.md/0.62.0/form.md-0.62.0-windows-x64-setup.exe",
+              "bytes": 18612856,
+              "sha256": "30ede9afb067cc40e4383d39d6493ffb4d01207b75818c99808c1021de0332bd",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "form.md-0.61.1-windows-x64.msi",
-              "url": "https://dl.formai.studio/form.md/0.61.1/form.md-0.61.1-windows-x64.msi",
-              "bytes": 25432064,
-              "sha256": "2a922d2f9d477efc092c5f95ba24270479b293cca23809f801f17424549d3175",
+              "file": "form.md-0.62.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/form.md/0.62.0/form.md-0.62.0-windows-x64.msi",
+              "bytes": 25448448,
+              "sha256": "cf59f46723ef771c30833cc741dee09a20165ec33dbb08ca736f52040d56c841",
               "minimum_os": ""
             }
           ],
-          "commit": "5767ff0af6218ae16b413186f9218c437c96df99",
+          "commit": "ca8e8c20ceeee34a32d183349a73fbef61a00322",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/form.md/0.61.1/form-app.json",
+              "url": "https://dl.formai.studio/form.md/0.62.0/form-app.json",
               "bytes": 1721,
-              "sha256": "474bd91519dfb122ea3e225beaf844c78b63068e48e201be813eb090362d395c"
+              "sha256": "e7942e18113d429141e5cb122e1588ab4ad875c0f1c2bf172e35aeb2894cdd85"
             },
             "skills": {
-              "file": "form.md-skills-v0.61.1.zip",
-              "url": "https://dl.formai.studio/form.md/0.61.1/form.md-skills-v0.61.1.zip",
-              "bytes": 20642,
-              "sha256": "a6bb5d2328fb772e0230c2ee5000c43ba72ff02b9215ca9644e26e1fcc4f47cc"
+              "file": "form.md-skills-v0.62.0.zip",
+              "url": "https://dl.formai.studio/form.md/0.62.0/form.md-skills-v0.62.0.zip",
+              "bytes": 20582,
+              "sha256": "3fbb9c7b546be80f6910013ad5110c5537c461e2b94dd01d11a9329cc23227fa"
             }
           },
           "history": [
+            {
+              "version": "0.61.1",
+              "published": "2026-11-22T23:39:46Z",
+              "notes": "A small release: one fix for the desktop app, and a guide for hosting form.md yourself.\n\nNew\n- Hosting: a step-by-step guide, .docs/SELF_HOSTING.md, for putting your own copy of form.md on your own domain for a small team, with the wiki pages Self-hosting and Auth0.\n- Hosting: scripts in deploy/gcp that create a server in Google Cloud and install form.md on it with automatic HTTPS, encrypted data and a daily snapshot.\n\nImproved\n- Desktop app: when you open http://127.0.0.1:8750 in a browser, the sign-in page now says that the app has no password until you set one, and where to set it.\n- Profile: an account with no password shows \"No password set yet\" instead of asking for a current password, and the button reads Set password.\n\nFixed\n- Desktop app: you can now set a first password in Settings, Profile. Before, the app asked for a current password that had never been set, so no password could be set and a browser could not sign in.\n- Accounts made by single sign-on can set a first password in the same way.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "appimage",
+                  "file": "form.md-0.61.1-linux-arm64.AppImage",
+                  "url": "https://dl.formai.studio/form.md/0.61.1/form.md-0.61.1-linux-arm64.AppImage",
+                  "bytes": 110938632,
+                  "sha256": "f1b293017a641aad92aa95f06e66e7e6d0b7d44f42de8e2cbc5ef0436c12b4e8",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "deb",
+                  "file": "form.md-0.61.1-linux-arm64.deb",
+                  "url": "https://dl.formai.studio/form.md/0.61.1/form.md-0.61.1-linux-arm64.deb",
+                  "bytes": 25654214,
+                  "sha256": "9b58d006cb3dcd2039202571de5c0ae0096e1d6653b63a84adf7f3aefc222d71",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "rpm",
+                  "file": "form.md-0.61.1-linux-arm64.rpm",
+                  "url": "https://dl.formai.studio/form.md/0.61.1/form.md-0.61.1-linux-arm64.rpm",
+                  "bytes": 25652880,
+                  "sha256": "dd53b903517a651bc979d042470d02ebc0f97db05a751d0e68a71de312f231ff",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "form.md-0.61.1-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/form.md/0.61.1/form.md-0.61.1-linux-x64.AppImage",
+                  "bytes": 114321912,
+                  "sha256": "c5406db9aed8db20bd5988751ac3763eaa8f14aa74e71495f8bb0ada84689a41",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "form.md-0.61.1-linux-x64.deb",
+                  "url": "https://dl.formai.studio/form.md/0.61.1/form.md-0.61.1-linux-x64.deb",
+                  "bytes": 26657114,
+                  "sha256": "2ad2384e8d967d442ee7d791a45a3c823fbf6733ae3f045ad6052b17b016435f",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "form.md-0.61.1-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/form.md/0.61.1/form.md-0.61.1-linux-x64.rpm",
+                  "bytes": 26662122,
+                  "sha256": "055c51fa50ca5e91b238c25e4a4757c8c97826f5d6ecaa540277dceaf40b7ba6",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "form.md-0.61.1-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/form.md/0.61.1/form.md-0.61.1-macos-arm64.dmg",
+                  "bytes": 26305906,
+                  "sha256": "496709f4e4241ce325fbc81fea87e45525d40942012df7c78df22080aba93150",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "form.md-0.61.1-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/form.md/0.61.1/form.md-0.61.1-macos-x64.dmg",
+                  "bytes": 27700568,
+                  "sha256": "6451481be556b1756ad09523f5090494829ba2c60d36b3b800820670267697ac",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "form.md-0.61.1-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/form.md/0.61.1/form.md-0.61.1-windows-x64-setup.exe",
+                  "bytes": 18603312,
+                  "sha256": "321c048783017e627492a550510a8e4bc4985c23df40816a91e242fec682241b",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "form.md-0.61.1-windows-x64.msi",
+                  "url": "https://dl.formai.studio/form.md/0.61.1/form.md-0.61.1-windows-x64.msi",
+                  "bytes": 25432064,
+                  "sha256": "2a922d2f9d477efc092c5f95ba24270479b293cca23809f801f17424549d3175",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "5767ff0af6218ae16b413186f9218c437c96df99",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/form.md/0.61.1/form-app.json",
+                  "bytes": 1721,
+                  "sha256": "474bd91519dfb122ea3e225beaf844c78b63068e48e201be813eb090362d395c"
+                },
+                "skills": {
+                  "file": "form.md-skills-v0.61.1.zip",
+                  "url": "https://dl.formai.studio/form.md/0.61.1/form.md-skills-v0.61.1.zip",
+                  "bytes": 20642,
+                  "sha256": "a6bb5d2328fb772e0230c2ee5000c43ba72ff02b9215ca9644e26e1fcc4f47cc"
+                }
+              }
+            },
             {
               "version": "0.61.0",
               "published": "2026-11-21T17:30:21Z",
