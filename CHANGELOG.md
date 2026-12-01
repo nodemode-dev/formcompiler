@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.26.0 · 2026-12-01
+
+- FormLedger is registered: `apps/formledger.json` builds `nodemode-dev/formledger` for Apple silicon and Intel Macs, Linux and Windows, as a draft release, in commands mode. Its own `build_app` (bash) and `build_app.bat` (cmd) compile the Go server (Go 1.26.9) for the runner as the Tauri sidecar, then run `tauri build` with formcompiler's `--config`. The launcher has no `install-desktop`, so contract mode would stop.
+- FormCite is registered: `apps/formcite.json` builds `nodemode-dev/formcite` for the same four platforms, as a draft release, in contract mode: `./formcite install`, `install-desktop` and `desktop build --config`, `formcite.bat` under cmd. The build freezes a Python 3.12 engine with its Rust style module and stops unless the twelve style regression cases pass. Linux adds `file` and the GStreamer plugins for the AppImage.
+- Catalogue entries: `formledger`, ledger, Apache-2.0, macOS 12; `formcite`, citations, GPL-3.0-only, macOS 10.13. Both in prelaunch, with skills; FormCite has an MCP server, FormLedger none. Neither has a Tauri updater.
+- FormREC's display name is FormREC in release titles and the catalogue (`title`, `catalog.name`); the registry name `formrec`, the repository `nodemode-dev/formREC` and every file name are unchanged. Its entry matches FormREC 0.10.0: the GStreamer plugins join `linux_packages`, because the AppImage bundles them, and the notes for the owner are written again from its Linux build.
+- From 28 November, released here: 21 public apps are live in the catalogue, display names and summaries match the site, FormMorpheus has an MCP server, and FormCraft, FormRig and FormPromo are live with FormPromo's updater on.
+- For the owner, once: the read token (`FORMCOMPILER_APP_TOKEN`) and the release App need access to `nodemode-dev/formledger` and `nodemode-dev/formcite` before `formai-build` can build them. Only the Linux builds of FormLedger, FormCite and FormREC have run; the first release runs are the test on macOS and Windows.
+- The README counts 39 registered apps, all enabled, and 520 tests. No test was added.
+
 ## v0.25.1 · 2026-11-26
 
 - formDAM's Linux AppImage is a release file (`apps/formDAM.json`). formDAM 1.32.1 builds it after the deb. If that step cannot make it, formDAM's build says `AppImage: NOT BUILT` and the release carries the deb alone, as before.
