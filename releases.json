@@ -1,7 +1,7 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2026-12-02T00:38:19Z",
+  "generated": "2026-12-02T04:27:37Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
@@ -19,128 +19,251 @@
       },
       "channels": {
         "stable": {
-          "version": "0.73.2",
-          "published": "2026-11-27T04:47:52Z",
-          "notes": "Fixed\n\n- On Linux, an app opened from FormPortal's AppImage now uses your desktop's theme for its title bar and file windows. It was drawn in the AppImage's own light or dark Adwaita.\n- Nothing else that FormPortal's AppImage sets for its own window is passed on to the apps it starts.\n\n0.73.1 already stopped apps from closing; this finishes that fix.",
+          "version": "0.75.0",
+          "published": "2026-12-02T04:11:41Z",
+          "notes": "FormPortal now uses formai.tools, the new home of the Form apps. FormLedger and FormCite arrive, Home shows the dates to 13 December, the Apps page sorts the newer apps properly, and every app has its colour again. This release also carries 0.74.0 and 0.74.1, which were never published on their own.\n\nNew\n- FormLedger (books for a small company) and FormCite (a reference library that cites into the app you write in) are in FormPortal, with their own icons and pages. FormREC is listed as available.\n- Home: the upcoming apps section is called Buffering... and has the new dates: 1 December (FormREC, FormLedger, FormCite), 5 December, 9 December and a sealed 13 December. With a supporter code the names show, among them FormBlocks, FormShot, FormSocial, FormSplat and FormField.io.\n- Home: Leave a Review, beside Request a new Form App, opens the reviews page in your browser.\n- Help is in the top bar, and GitHub is among the links at the foot of the side panel.\n- Preferences, About: Third-party notices, the licence text of every component that ships inside FormPortal.\n\nChanged\n- formai.tools is the Form apps' website now. Every page FormPortal opens (Official Site, Leave a Review, Every release, supporter codes, form.ext's page) opens there. formai.studio is a full copy of the same site, so older links still work.\n- The app list is read from dl.formai.tools. If that cannot be reached, FormPortal reads the same list from dl.formai.studio, and apps install from either address.\n- FormPortal looks for its own updates on dl.formai.tools first, then on dl.formai.studio. Copies of FormPortal you already have keep using dl.formai.studio, which stays.\n- Home: every card in Buffering... is the same height, including Request a new Form App and Leave a Review.\n\nFixed\n- Apps: the newer apps are now in the sections that match what they do, instead of under Tooling & Utilities. FormCraft is under Image Editor Apps, FormLedger and FormCite under Document Editor Apps, FormPromo and FormREC under Video Editor Apps, FormRig under 3D Editor Apps, FormNET under Code Editor Apps and FormSlot under Agentic Apps.\n- Every app has its own colour in the window. Twelve newer apps, FormPromo, FormNET and FormCraft among them, showed a plain cream or grey in their name, version pill, cards and dock tile. Every app now uses the same colour as on the website, also in the demos inside FormPortal.\n- Make one on the Extensions page opens form.ext's page on the website. Before, FormPortal refused to open it.\n- A newer release found on an app's GitHub page is offered only when its checksums are signed by a key the catalogue trusts for that app. Otherwise the app's page lists it under \"Newer on GitHub\" with the reason.\n- Agents: with outside agents set to Ask or Blocked, an agent or the command line can no longer share, publish, add a folder or change extensions; it is told to ask you to do it in the window.\n- A public link is made only for a file inside one of your Files folders.\n- Two FormPortal processes installing at the same time take turns, so one no longer removes a version the other has just put in place.\n\nKnown issues\n- The fallback to dl.formai.studio was not tried against a real outage of dl.formai.tools.\n- The demos inside FormPortal still show the 0.74.0 window, so their links name formai.studio.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "linux",
               "arch": "arm64",
               "kind": "appimage",
-              "file": "formportal-0.73.2-linux-arm64.AppImage",
-              "url": "https://dl.formai.studio/formportal/0.73.2/formportal-0.73.2-linux-arm64.AppImage",
-              "bytes": 108456456,
-              "sha256": "618785d12e9f4d76207d25357971d0e57ea00b852db3603a953630f2fcde8d91",
+              "file": "formportal-0.75.0-linux-arm64.AppImage",
+              "url": "https://dl.formai.studio/formportal/0.75.0/formportal-0.75.0-linux-arm64.AppImage",
+              "bytes": 108739080,
+              "sha256": "d8a5855f563424af7e5f1212995267221f3c83fc49afb582f81e32c4832e43af",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "arm64",
               "kind": "deb",
-              "file": "formportal-0.73.2-linux-arm64.deb",
-              "url": "https://dl.formai.studio/formportal/0.73.2/formportal-0.73.2-linux-arm64.deb",
-              "bytes": 32606510,
-              "sha256": "12d5fde41c75899fa141a91d931098ec06382fb5f39b375ab64761fed7470d73",
+              "file": "formportal-0.75.0-linux-arm64.deb",
+              "url": "https://dl.formai.studio/formportal/0.75.0/formportal-0.75.0-linux-arm64.deb",
+              "bytes": 32888826,
+              "sha256": "5f3dc41e5ca2ef64fd3bfc6164b7e7f05681c07ce9ac52396bfa0c259db119d1",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "arm64",
               "kind": "rpm",
-              "file": "formportal-0.73.2-linux-arm64.rpm",
-              "url": "https://dl.formai.studio/formportal/0.73.2/formportal-0.73.2-linux-arm64.rpm",
-              "bytes": 32608251,
-              "sha256": "19f9e479ce3193af6722b79332349a6d5e5127f2d334b9d60cdbed22f34913fc",
+              "file": "formportal-0.75.0-linux-arm64.rpm",
+              "url": "https://dl.formai.studio/formportal/0.75.0/formportal-0.75.0-linux-arm64.rpm",
+              "bytes": 32893418,
+              "sha256": "0a2c8d6168ea7c5d167e6fc65e39cb8d2ef956e86273f469849f2a7485ffa607",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formportal-0.73.2-linux-x86_64.AppImage",
-              "url": "https://dl.formai.studio/formportal/0.73.2/formportal-0.73.2-linux-x86_64.AppImage",
-              "bytes": 110885368,
-              "sha256": "4b66deab20ac333825bf8edef962e81226105fae130fbf698616d81bce7ab976",
+              "file": "formportal-0.75.0-linux-x86_64.AppImage",
+              "url": "https://dl.formai.studio/formportal/0.75.0/formportal-0.75.0-linux-x86_64.AppImage",
+              "bytes": 111176184,
+              "sha256": "0cfef102a860b148cd331c3d5f28de21b781ea0a0046a2687550d5a8bebfa5bd",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formportal-0.73.2-linux-x86_64.deb",
-              "url": "https://dl.formai.studio/formportal/0.73.2/formportal-0.73.2-linux-x86_64.deb",
-              "bytes": 33143022,
-              "sha256": "196f1e624eb458ec7e96d0f5939feff5f817c8c5bdb855f2e52187acad807e08",
+              "file": "formportal-0.75.0-linux-x86_64.deb",
+              "url": "https://dl.formai.studio/formportal/0.75.0/formportal-0.75.0-linux-x86_64.deb",
+              "bytes": 33442196,
+              "sha256": "3a6bccc68a55a1c284e5f1968801f5e93429cf2980561c19c519d39df9549ed1",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formportal-0.73.2-linux-x86_64.rpm",
-              "url": "https://dl.formai.studio/formportal/0.73.2/formportal-0.73.2-linux-x86_64.rpm",
-              "bytes": 33148636,
-              "sha256": "f151e2388a3da82074d60daf32941465ecfd87f3164616a9cbec74789c556f1a",
+              "file": "formportal-0.75.0-linux-x86_64.rpm",
+              "url": "https://dl.formai.studio/formportal/0.75.0/formportal-0.75.0-linux-x86_64.rpm",
+              "bytes": 33446660,
+              "sha256": "9994abd40caa97b6f5d2eb215efe7f7a1166dd5d001fd2bb0674bbaf9097d169",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formportal-0.73.2-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formportal/0.73.2/formportal-0.73.2-macos-arm64.dmg",
-              "bytes": 32312296,
-              "sha256": "588f13df44a261ab969e10d0fd8ecca5a5c942e45f7741ca8fb3aea73f0fd887",
+              "file": "formportal-0.75.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formportal/0.75.0/formportal-0.75.0-macos-arm64.dmg",
+              "bytes": 32594931,
+              "sha256": "46fcc143b5d0283a0669b33f5c9349f0e047d5c39b5230b6d8ce4f178f364ffa",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formportal-0.73.2-macos-x86_64.dmg",
-              "url": "https://dl.formai.studio/formportal/0.73.2/formportal-0.73.2-macos-x86_64.dmg",
-              "bytes": 33046959,
-              "sha256": "6eec33bde6e2fd85c8fb965b591a06f3b30106f7424683ac75bb8c6cf22f70cf",
+              "file": "formportal-0.75.0-macos-x86_64.dmg",
+              "url": "https://dl.formai.studio/formportal/0.75.0/formportal-0.75.0-macos-x86_64.dmg",
+              "bytes": 33400955,
+              "sha256": "0c01a43e095299045f3b374dbf5ed6458e0d1ae9d64c80aa67a2bb05a3c5bf01",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "windows",
               "arch": "arm64",
               "kind": "nsis",
-              "file": "formportal-0.73.2-windows-arm64-setup.exe",
-              "url": "https://dl.formai.studio/formportal/0.73.2/formportal-0.73.2-windows-arm64-setup.exe",
-              "bytes": 28055552,
-              "sha256": "61064b8a1bf1320075ea088a53005bf6448ddb00244ae57f868b5debc6088fe4",
+              "file": "formportal-0.75.0-windows-arm64-setup.exe",
+              "url": "https://dl.formai.studio/formportal/0.75.0/formportal-0.75.0-windows-arm64-setup.exe",
+              "bytes": 28210080,
+              "sha256": "5444ddbab3c27d0587dfde78386cbee06a297b41a5a8898a3a6f8381d4888914",
               "minimum_os": "Windows 10"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formportal-0.73.2-windows-x86_64-setup.exe",
-              "url": "https://dl.formai.studio/formportal/0.73.2/formportal-0.73.2-windows-x86_64-setup.exe",
-              "bytes": 28672480,
-              "sha256": "9e11735a83240768669c7dbf451507e6fcd92c8771837cb5d91a9b98b828b691",
+              "file": "formportal-0.75.0-windows-x86_64-setup.exe",
+              "url": "https://dl.formai.studio/formportal/0.75.0/formportal-0.75.0-windows-x86_64-setup.exe",
+              "bytes": 28809496,
+              "sha256": "398d91c0467542ce47b2f8a0a4b27eda18c60ecbb9f855d9d3f32925622a8664",
               "minimum_os": "Windows 10"
             }
           ],
-          "commit": "afeb10e42db08106d5f46313fa914fefd92f7ff9",
+          "commit": "62b7a9357a8c824e215c7dededf1fe3071e1faf9",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formportal/0.73.2/form-app.json",
+              "url": "https://dl.formai.studio/formportal/0.75.0/form-app.json",
               "bytes": 2736,
-              "sha256": "f6160e7a5b19017c702cf245b7b57c2ab692598cc7749c0625248a38074ea451"
+              "sha256": "6e9cdbcbfc2f6d9a872d2ba0de9463ef2171b8edc0483ccc3fb47ff77bdf0968"
             },
             "skills": {
-              "file": "formportal-skills-v0.73.2.zip",
-              "url": "https://dl.formai.studio/formportal/0.73.2/formportal-skills-v0.73.2.zip",
-              "bytes": 43515,
-              "sha256": "2503ace864d4b509b22fe58908264af9fdfefa1b30ba2f02a6f0a9a44692846d"
+              "file": "formportal-skills-v0.75.0.zip",
+              "url": "https://dl.formai.studio/formportal/0.75.0/formportal-skills-v0.75.0.zip",
+              "bytes": 44499,
+              "sha256": "bf10973da71a0b99adb478e1bd059f28a590a059ea714147f1b7931b6d245fdf"
             }
           },
           "history": [
+            {
+              "version": "0.73.2",
+              "published": "2026-11-27T04:47:52Z",
+              "notes": "Fixed\n\n- On Linux, an app opened from FormPortal's AppImage now uses your desktop's theme for its title bar and file windows. It was drawn in the AppImage's own light or dark Adwaita.\n- Nothing else that FormPortal's AppImage sets for its own window is passed on to the apps it starts.\n\n0.73.1 already stopped apps from closing; this finishes that fix.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "appimage",
+                  "file": "formportal-0.73.2-linux-arm64.AppImage",
+                  "url": "https://dl.formai.studio/formportal/0.73.2/formportal-0.73.2-linux-arm64.AppImage",
+                  "bytes": 108456456,
+                  "sha256": "618785d12e9f4d76207d25357971d0e57ea00b852db3603a953630f2fcde8d91",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "deb",
+                  "file": "formportal-0.73.2-linux-arm64.deb",
+                  "url": "https://dl.formai.studio/formportal/0.73.2/formportal-0.73.2-linux-arm64.deb",
+                  "bytes": 32606510,
+                  "sha256": "12d5fde41c75899fa141a91d931098ec06382fb5f39b375ab64761fed7470d73",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "rpm",
+                  "file": "formportal-0.73.2-linux-arm64.rpm",
+                  "url": "https://dl.formai.studio/formportal/0.73.2/formportal-0.73.2-linux-arm64.rpm",
+                  "bytes": 32608251,
+                  "sha256": "19f9e479ce3193af6722b79332349a6d5e5127f2d334b9d60cdbed22f34913fc",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formportal-0.73.2-linux-x86_64.AppImage",
+                  "url": "https://dl.formai.studio/formportal/0.73.2/formportal-0.73.2-linux-x86_64.AppImage",
+                  "bytes": 110885368,
+                  "sha256": "4b66deab20ac333825bf8edef962e81226105fae130fbf698616d81bce7ab976",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formportal-0.73.2-linux-x86_64.deb",
+                  "url": "https://dl.formai.studio/formportal/0.73.2/formportal-0.73.2-linux-x86_64.deb",
+                  "bytes": 33143022,
+                  "sha256": "196f1e624eb458ec7e96d0f5939feff5f817c8c5bdb855f2e52187acad807e08",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formportal-0.73.2-linux-x86_64.rpm",
+                  "url": "https://dl.formai.studio/formportal/0.73.2/formportal-0.73.2-linux-x86_64.rpm",
+                  "bytes": 33148636,
+                  "sha256": "f151e2388a3da82074d60daf32941465ecfd87f3164616a9cbec74789c556f1a",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formportal-0.73.2-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formportal/0.73.2/formportal-0.73.2-macos-arm64.dmg",
+                  "bytes": 32312296,
+                  "sha256": "588f13df44a261ab969e10d0fd8ecca5a5c942e45f7741ca8fb3aea73f0fd887",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formportal-0.73.2-macos-x86_64.dmg",
+                  "url": "https://dl.formai.studio/formportal/0.73.2/formportal-0.73.2-macos-x86_64.dmg",
+                  "bytes": 33046959,
+                  "sha256": "6eec33bde6e2fd85c8fb965b591a06f3b30106f7424683ac75bb8c6cf22f70cf",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "arm64",
+                  "kind": "nsis",
+                  "file": "formportal-0.73.2-windows-arm64-setup.exe",
+                  "url": "https://dl.formai.studio/formportal/0.73.2/formportal-0.73.2-windows-arm64-setup.exe",
+                  "bytes": 28055552,
+                  "sha256": "61064b8a1bf1320075ea088a53005bf6448ddb00244ae57f868b5debc6088fe4",
+                  "minimum_os": "Windows 10"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formportal-0.73.2-windows-x86_64-setup.exe",
+                  "url": "https://dl.formai.studio/formportal/0.73.2/formportal-0.73.2-windows-x86_64-setup.exe",
+                  "bytes": 28672480,
+                  "sha256": "9e11735a83240768669c7dbf451507e6fcd92c8771837cb5d91a9b98b828b691",
+                  "minimum_os": "Windows 10"
+                }
+              ],
+              "commit": "afeb10e42db08106d5f46313fa914fefd92f7ff9",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formportal/0.73.2/form-app.json",
+                  "bytes": 2736,
+                  "sha256": "f6160e7a5b19017c702cf245b7b57c2ab692598cc7749c0625248a38074ea451"
+                },
+                "skills": {
+                  "file": "formportal-skills-v0.73.2.zip",
+                  "url": "https://dl.formai.studio/formportal/0.73.2/formportal-skills-v0.73.2.zip",
+                  "bytes": 43515,
+                  "sha256": "2503ace864d4b509b22fe58908264af9fdfefa1b30ba2f02a6f0a9a44692846d"
+                }
+              }
+            },
             {
               "version": "0.73.1",
               "published": "2026-11-27T00:19:10Z",
@@ -628,129 +751,6 @@
                 "skills": {
                   "file": "formportal-skills-v0.71.8.zip",
                   "url": "https://dl.formai.studio/formportal/0.71.8/formportal-skills-v0.71.8.zip",
-                  "bytes": 43358,
-                  "sha256": "70d0a85519cb653195f497d2d8371632c1c5061478b9f8f6a9ee2d637454df4a"
-                }
-              }
-            },
-            {
-              "version": "0.71.7",
-              "published": "2026-11-25T21:09:52Z",
-              "notes": "This release carries 0.71.5 and 0.71.6 as well, which were never published on their own.\n\nChanged\n\n- Preferences is a third button in the top right corner, after Ask your agent and the notifications bell. It opens the same Preferences window as before, and its entry has left the side panel and the collapsed rail.\n- On the way follows the new dates: FormNET, FormSlot and FormSubstrate on 25 November, and FormPromo, FormRig and FormCraft on 28 November. An app still appears only once it is in the signed catalogue.\n\nFixed\n\n- FormPublisher's page shows FormPublisher's preview stage, with a sample site, its routes and the inspector. Before, it showed the app's Home screen.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "appimage",
-                  "file": "formportal-0.71.7-linux-arm64.AppImage",
-                  "url": "https://dl.formai.studio/formportal/0.71.7/formportal-0.71.7-linux-arm64.AppImage",
-                  "bytes": 108419592,
-                  "sha256": "20188159f2818dbc14473141d19b46effd1573c740738d756ffee94b7aa41d62",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "deb",
-                  "file": "formportal-0.71.7-linux-arm64.deb",
-                  "url": "https://dl.formai.studio/formportal/0.71.7/formportal-0.71.7-linux-arm64.deb",
-                  "bytes": 32556060,
-                  "sha256": "e28d7c07e0831d10e1a1b67d7380e34c092f56e8b22634869b70d6a0067703e4",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "rpm",
-                  "file": "formportal-0.71.7-linux-arm64.rpm",
-                  "url": "https://dl.formai.studio/formportal/0.71.7/formportal-0.71.7-linux-arm64.rpm",
-                  "bytes": 32561916,
-                  "sha256": "a045336a10c6ccf976e7f89aa062a60b71073721b6d2d096fe2923cda318801f",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formportal-0.71.7-linux-x86_64.AppImage",
-                  "url": "https://dl.formai.studio/formportal/0.71.7/formportal-0.71.7-linux-x86_64.AppImage",
-                  "bytes": 110860792,
-                  "sha256": "3945db345aeff031941158d13642132506d9986862e807c7bf74d487b7feba26",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formportal-0.71.7-linux-x86_64.deb",
-                  "url": "https://dl.formai.studio/formportal/0.71.7/formportal-0.71.7-linux-x86_64.deb",
-                  "bytes": 33096286,
-                  "sha256": "7366227d38b0dc54b6bdfff2f28a8b4b80a7e34bf959f6c32369ab676fd99c89",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formportal-0.71.7-linux-x86_64.rpm",
-                  "url": "https://dl.formai.studio/formportal/0.71.7/formportal-0.71.7-linux-x86_64.rpm",
-                  "bytes": 33100872,
-                  "sha256": "6db0d56aa1cef96eee2705ac74fb21a5b70895023bc85563f343a4285a46f852",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formportal-0.71.7-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formportal/0.71.7/formportal-0.71.7-macos-arm64.dmg",
-                  "bytes": 32281234,
-                  "sha256": "8c94fd8e90d42764cb94a389008e79b83e0a13363fca1a0c7c025f4ea4239a87",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formportal-0.71.7-macos-x86_64.dmg",
-                  "url": "https://dl.formai.studio/formportal/0.71.7/formportal-0.71.7-macos-x86_64.dmg",
-                  "bytes": 33063260,
-                  "sha256": "5485a42c692380e5add452ea989304934afe8d32aa8ca1e702937290bbafafd6",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "arm64",
-                  "kind": "nsis",
-                  "file": "formportal-0.71.7-windows-arm64-setup.exe",
-                  "url": "https://dl.formai.studio/formportal/0.71.7/formportal-0.71.7-windows-arm64-setup.exe",
-                  "bytes": 28123736,
-                  "sha256": "82a0344c69e7b7ec6675ab7f5b04d96ed920e26b8e1313b294197ae77cc7929e",
-                  "minimum_os": "Windows 10"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formportal-0.71.7-windows-x86_64-setup.exe",
-                  "url": "https://dl.formai.studio/formportal/0.71.7/formportal-0.71.7-windows-x86_64-setup.exe",
-                  "bytes": 28732432,
-                  "sha256": "3d3035defb428ea8a8ab67600eb66abaaf9fee03f0aad9703dcbec668a078afd",
-                  "minimum_os": "Windows 10"
-                }
-              ],
-              "commit": "b96bf48e91fd69e470d9199dfc97601ab9189b4d",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formportal/0.71.7/form-app.json",
-                  "bytes": 2736,
-                  "sha256": "eec14e308238bd30888eb193c5095535687f4233165abf74faa282bb288f9acf"
-                },
-                "skills": {
-                  "file": "formportal-skills-v0.71.7.zip",
-                  "url": "https://dl.formai.studio/formportal/0.71.7/formportal-skills-v0.71.7.zip",
                   "bytes": 43358,
                   "sha256": "70d0a85519cb653195f497d2d8371632c1c5061478b9f8f6a9ee2d637454df4a"
                 }
@@ -3201,7 +3201,101 @@
         "mcp": true,
         "skills": true
       },
-      "channels": {}
+      "channels": {
+        "stable": {
+          "version": "0.15.2",
+          "published": "2026-12-02T04:11:40Z",
+          "notes": "This is the first FormCite release you can download as an app. It carries every version from 0.1.0 to 0.15.1 as well, which were never published on their own.\n\nNew\n- A library on your own computer: references, collections and subcollections, tags, notes, attached files, full-text search and a trash. The list stays smooth with thousands of items, and a library is a folder you can copy.\n- Adding: paste a DOI, an arXiv id, an ISBN or a PubMed ID in any common form and press Enter, or drop a PDF on the window, which finds the identifier in it and attaches the file. arXiv:2402.06196, 2402.06196v2, hep-th/9901001, an arxiv.org abstract or PDF link, doi: and doi.org links, ISBNs with hyphens and PMID: 123 all work, and the Add dialog says which kind it found as you type. Only the identifier is sent to the service that knows it, and Preferences has a switch for the whole network and for each service.\n- Import and export of BibTeX, RIS and CSL-JSON, with duplicates caught on the way in and a Duplicates view to merge them.\n- Citations and bibliographies in the styles the engine bundles, or in your own style file.\n- Other apps and agents: a cite service and an MCP server, both closed until you approve a token under Connections. From a source checkout, ./formcite agents install registers the MCP server with Claude Code, Codex, Cursor and Antigravity.\n- The paper itself: adding an arXiv paper also downloads its open-access PDF from arxiv.org and attaches it. Selecting an item shows its details in a compact inspector (Info, Abstract, Tags, Files, Notes) with Open PDF and Open on arXiv, and Get PDF for an arXiv item without one. The download has its own switch in Preferences, Network, stops at 100 MB or two minutes, and leaves the item added if it fails.\n- A menu bar: the system menu on macOS only, with FormCite, File, Edit, View, Library, Window and Help, and drawn in the window on Windows and Linux. View, Menus in Window puts it in the window on a Mac too.\n- The agent button and the gear at the top right, beside Add, as in FormPortal.\n- A right-click menu on an item: Open Attachment, Copy Citation, Copy Bibliography Entry and Move to Trash.\n- Home, a start screen with Add by identifier, Import a file and Choose a PDF, your item counts and your newest collections. Show Home at launch turns it off.\n- Preferences as a dialog over the window, like the other Form apps: a list of sections at the side joined to the open section by a line, General, Appearance, Network, Libraries, Menus and Agents, one at a time. The gear, the side panel, Cmd or Ctrl plus comma and the app menu open it.\n- An agent dock: the agent button at the top right, View, Agent Dock, or Cmd or Ctrl plus J opens it, and Preferences, Agents, Show the agent dock keeps it open. It has shell tabs on your computer and a tab for Claude Code, Codex, Cursor or Antigravity when that program is installed. Only the FormCite window can open one.\n- Three demo libraries, a thesis on urban heat, a history reading list and a cell biology lab's methods, each with collections, tags and notes and also as BibTeX. The references in them are invented.\n- Templates: 41 citation styles to use as your own style file, 40 of them unmodified from the Citation Style Language project under CC BY-SA 3.0 with credits in the download, and 10 library starters with collections and tags in place.\n\nImproved\n- Light and dark themes in the Form family's look, with glass on the menus. Your theme, accent and the Home, menu and dock choices are kept with your library and are in place from the first frame.\n- Preferences, Network, Recent calls shows the whole answer or error of each call.\n- Every view fits a MacBook screen without long scrolling, and an empty list or pane shows its main actions. In the side panel the views stay in place, and Collections and Tags fold and scroll on their own, with tags as chips.\n\nFixed\n- Clicking an item in Items showed \"No item selected\". It now selects the item and shows its details.\n...",
+          "origin": "store",
+          "artifacts": [
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "kind": "appimage",
+              "file": "formcite-0.15.2-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formcite/0.15.2/formcite-0.15.2-linux-x64.AppImage",
+              "bytes": 134400504,
+              "sha256": "7e411d90ee1a041013e37a9e66a809837422f6007bee384586e036b6e2c194aa",
+              "minimum_os": "glibc 2.35"
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "kind": "deb",
+              "file": "formcite-0.15.2-linux-x64.deb",
+              "url": "https://dl.formai.studio/formcite/0.15.2/formcite-0.15.2-linux-x64.deb",
+              "bytes": 45161262,
+              "sha256": "dd2de9db57505862a0b657bdb968f95e7e52f73d83b320c81950fc4a7471adaf",
+              "minimum_os": "glibc 2.35"
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "kind": "rpm",
+              "file": "formcite-0.15.2-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formcite/0.15.2/formcite-0.15.2-linux-x64.rpm",
+              "bytes": 45163298,
+              "sha256": "ba74e6b12a62f675bd36e4ae5dace64f535bd55b44309702207d81fd77410fbf",
+              "minimum_os": "glibc 2.35"
+            },
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "kind": "dmg",
+              "file": "formcite-0.15.2-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formcite/0.15.2/formcite-0.15.2-macos-arm64.dmg",
+              "bytes": 26704828,
+              "sha256": "1a3aabf90f0e47ed2a98759b5a993da5ca0572302d3951410afeb970395ddc5d",
+              "minimum_os": "macOS 10.13"
+            },
+            {
+              "platform": "macos",
+              "arch": "x86_64",
+              "kind": "dmg",
+              "file": "formcite-0.15.2-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formcite/0.15.2/formcite-0.15.2-macos-x64.dmg",
+              "bytes": 28026155,
+              "sha256": "5cf3493fa3d28e5880502d19228d884f8fb338575d3f3c39260aef7433a86b36",
+              "minimum_os": "macOS 10.13"
+            },
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "kind": "nsis",
+              "file": "formcite-0.15.2-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formcite/0.15.2/formcite-0.15.2-windows-x64-setup.exe",
+              "bytes": 25812480,
+              "sha256": "dc541a1f87a5d92e6ca2a1d69cdefaa5d7940dbac60984f8299493d2f638a836",
+              "minimum_os": "Windows 10"
+            },
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "kind": "msi",
+              "file": "formcite-0.15.2-windows-x64.msi",
+              "url": "https://dl.formai.studio/formcite/0.15.2/formcite-0.15.2-windows-x64.msi",
+              "bytes": 26492928,
+              "sha256": "9adc8aa0fabcf15fdf30ec200096715b67780efbdf7e196ef39b99ebdc624922",
+              "minimum_os": "Windows 10"
+            }
+          ],
+          "commit": "64d589eb95030ddb30ed811aea241aec4178496d",
+          "agents": {
+            "manifest": {
+              "file": "form-app.json",
+              "url": "https://dl.formai.studio/formcite/0.15.2/form-app.json",
+              "bytes": 2544,
+              "sha256": "869a3de916b62a5a530e1f01c0b2606b27c81081cb6b08f649288741a7571a6f"
+            },
+            "skills": {
+              "file": "formcite-skills-v0.15.2.zip",
+              "url": "https://dl.formai.studio/formcite/0.15.2/formcite-skills-v0.15.2.zip",
+              "bytes": 10516,
+              "sha256": "cf6c79cf8ed7a24f869ff5df8b7e3e49a067be647f069f946affd3fdf6048343"
+            }
+          }
+        }
+      }
     },
     {
       "id": "formcraft",
@@ -3523,7 +3617,7 @@
         "stable": {
           "version": "2.22.0",
           "published": "2026-12-01T17:49:53Z",
-          "notes": "https://github.com/nodemode-dev/formcut/releases/tag/v2.22.0",
+          "notes": "New\n- Local speech: a new engine, Voice app on this computer, speaks with any app on this computer that offers the OpenAI-compatible speech API, such as qwentts.cpp, AudioCpp Desktop or VoiceStudio. Use it to narrate with a voice you cloned in one of those apps.\n- Local speech: give the app's address (http://127.0.0.1:8080 unless you changed it in the app) and its key if it asks for one, then press Check to list its models and voices.\n- Local speech: pick a model and a voice, type the words and press Generate. The sound lands on the Timeline at the Playhead, as it does with the other engines.\n- An app that lists no models or voices still works, with its own default model and voice.\n- Only an address on this computer is accepted (127.0.0.1, localhost or [::1]), so the words you type are not sent anywhere else through this engine.\n- The key stays on this computer and is not shown again once it is saved.",
           "origin": "store",
           "artifacts": [
             {
@@ -3616,7 +3710,7 @@
             {
               "version": "2.21.1",
               "published": "2026-12-01T05:47:53Z",
-              "notes": "You can now choose where FormCut keeps its AI models.\n\nNew\n- Home, Storage: the models folder is shown with the free space on its drive, and three buttons let you choose another folder, go back to the default folder, or copy the models you already downloaded into the new folder, with progress. Copying removes nothing from the old folder.\n- A chosen models folder applies from the next start, and Storage says so. Speech voices and a new speech runtime are downloaded there too, while a speech runtime already installed keeps working where it is.\n- If the chosen folder cannot be reached when FormCut starts, for example an unplugged drive, the default folder is used for that session.\n\nFixed\n- Windows: models no longer have to live on the system drive. Before, the installed app kept every model in its data folder there.\n\nUnder the hood\n- The Storage screen's new words are in Arabic, Persian, Hebrew and Croatian as well.",
+              "notes": "New\n- Storage, on the home screen: choose the folder models are kept in, for example on another drive, so large models no longer fill the system drive. Choose models folder opens your system's folder dialog.\n- Storage: Copy downloaded models copies the models you already have into the new folder, with progress. Nothing is deleted; remove the old folder yourself once FormCut has restarted and your models show as installed.\n- Storage: Use the default folder goes back to where models were kept before.\nChanged\n- A new models folder is used after FormCut restarts, and the Storage view says so until then.\n- The Pocket TTS and Chatterbox voice downloads, and the speech runtime the next time it is set up, go to the chosen folder too.\n- A folder that already holds other files gets a formcut-models folder inside it, so models never mix with your own files.\n- If the chosen folder cannot be reached when FormCut starts, for example a drive that is not plugged in, the default folder is used for that run.\n- FORMCUT_MODELS_DIR still decides the folder when it is set, and the Storage buttons are then off.",
               "origin": "store",
               "artifacts": [
                 {
@@ -7603,7 +7697,101 @@
         "mcp": false,
         "skills": true
       },
-      "channels": {}
+      "channels": {
+        "stable": {
+          "version": "0.15.1",
+          "published": "2026-12-02T04:11:38Z",
+          "notes": "This is the first FormLedger release you can download. It carries every version from 0.1.0 to 0.15.0 as well, which were never published on their own.\n\nNew\n- The books: a chart of accounts, fiscal years and period locks, and journal entries that post and cancel by reversal. A trial balance, general ledger, profit and loss and balance sheet read from them.\n- Selling: customers, items and tax rates, then a quote, an order, an invoice that posts to the ledger and payments with part payment, with receivables aging and customer statements.\n- Buying and stock: suppliers, purchase orders, goods receipts into a warehouse, purchase invoices, payments made and payables aging. A stock ledger valued at moving average cost, and delivery notes that take stock out and post its cost.\n- People, audit and encryption: six roles, invitations by the owner, and an audit trail the database will not let anyone edit. The database is encrypted when you give the server a key; the desktop app makes its own key the first time it starts and tells the owner to back it up, because losing the key loses the books.\n- Taking figures out: CSV of every list and report, PDF of quotes, orders, invoices, purchase documents and customer statements, and a read-only SQLite snapshot of the books. formledger cli drives the same books with an app token and prints JSON or a table.\n- A menu bar: the system menu on macOS, with every menu including Go and Account, and drawn in the window on Windows and Linux. View, Menus in Window puts it in the window on a Mac as well.\n- A Home start screen with cards for the first things to do.\n- Preferences as a dialog over the window, like the other Form apps: a list of sections at the side joined to the open section by a line, one section at a time, for theme, accent, the agent dock and the app lock. It opens from the gear at the top right, Cmd or Ctrl plus comma, and the app menu, and every on and off setting is a switch. Theme and accent are in place from the first frame.\n- The agent button and the gear at the top right of the window, as in FormPortal.\n- An agent dock (the agent button, View, Agent Dock, or Cmd or Ctrl plus J): a terminal panel with a shell and tabs for Claude Code, Codex, Cursor and Antigravity when they are installed. Only the owner can open it, and only from this computer.\n- Three demo companies and 48 document templates in the source: Larkspur Lane Cafe, Halftone Field Design Studio and Ironbark Hardware and Supply, each with three months of posted work, and invoices by trade, quotes, sales orders, purchase orders and supplier bills for the Templates screen. Every company, person and address in the demos is invented.\n\nImproved\n- Light and dark themes in the Form family's colours, with glass on the menus and the command palette. Debit, credit and chart colours are unchanged.\n- macOS: the window has the Form apps' thin title bar, with the FormLedger name clear of the close, minimise and zoom buttons, and you can drag the window from its top rows.\n- Sales and purchase documents fit narrow windows: the dates show whole and the buttons along the foot stay on one row down to a window 1000 pixels wide, with their names as hover titles where only an icon fits.\n- With the agent dock open, the sidebar list scrolls above the dock, so every link stays reachable. A line with no item shows its description in full.\n\nKnown issues\n- The Mac and Windows versions are built by formcompiler's release run. The 0.15.1 window changes were checked in a browser set up to act as the Mac app, not on a Mac.\n- Windows: the dock cannot open a terminal yet, and says so.\n- Home has no Open or recent ledgers, because FormLedger keeps one company in its data folder.\n- Preferences does not show the company settings yet.\n- A desktop ledger with no chart of accounts does not point you to Setup from Home, and an empty ledger shows 0.00 with no currency code.",
+          "origin": "store",
+          "artifacts": [
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "kind": "appimage",
+              "file": "formledger-0.15.1-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formledger/0.15.1/formledger-0.15.1-linux-x64.AppImage",
+              "bytes": 88381944,
+              "sha256": "03636bd631ba83d68c844cd71d5550e7079dfc7c0b81341ee248474198bacaba",
+              "minimum_os": "glibc 2.35"
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "kind": "deb",
+              "file": "formledger-0.15.1-linux-x64.deb",
+              "url": "https://dl.formai.studio/formledger/0.15.1/formledger-0.15.1-linux-x64.deb",
+              "bytes": 10694224,
+              "sha256": "dd887f6e06cc43d41429f6e95983472031b48657bb2d8c8b5a2aef0cf935fb2f",
+              "minimum_os": "glibc 2.35"
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "kind": "rpm",
+              "file": "formledger-0.15.1-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formledger/0.15.1/formledger-0.15.1-linux-x64.rpm",
+              "bytes": 10695964,
+              "sha256": "c4acedd41c74928bdea907d83702ba42e91291c565413b75f20fdf4288f1bfbf",
+              "minimum_os": "glibc 2.35"
+            },
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "kind": "dmg",
+              "file": "formledger-0.15.1-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formledger/0.15.1/formledger-0.15.1-macos-arm64.dmg",
+              "bytes": 11293354,
+              "sha256": "c844374d30b7a815f3fae3aa33f79d6e5e9bac6f4f38470ac06d51fd08836bd1",
+              "minimum_os": "macOS 12"
+            },
+            {
+              "platform": "macos",
+              "arch": "x86_64",
+              "kind": "dmg",
+              "file": "formledger-0.15.1-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formledger/0.15.1/formledger-0.15.1-macos-x64.dmg",
+              "bytes": 12112109,
+              "sha256": "b4c7db987d41353c3e0d6bed3be6c4d1beb8d9ce7b165bc9762c1f7dc9b722f3",
+              "minimum_os": "macOS 12"
+            },
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "kind": "nsis",
+              "file": "formledger-0.15.1-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formledger/0.15.1/formledger-0.15.1-windows-x64-setup.exe",
+              "bytes": 7195632,
+              "sha256": "b4c0c676efe355b2c64e9b5fbdfab3f93246232a9e5e8d2dbd02aa5d8243741f",
+              "minimum_os": ""
+            },
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "kind": "msi",
+              "file": "formledger-0.15.1-windows-x64.msi",
+              "url": "https://dl.formai.studio/formledger/0.15.1/formledger-0.15.1-windows-x64.msi",
+              "bytes": 9519104,
+              "sha256": "967179bf09181ca3abf0ae350531cf57e60f879340d683abc26722552d46bb52",
+              "minimum_os": ""
+            }
+          ],
+          "commit": "aa79ca8a51f49d1b03de178e9f5422f9e6da0861",
+          "agents": {
+            "manifest": {
+              "file": "form-app.json",
+              "url": "https://dl.formai.studio/formledger/0.15.1/form-app.json",
+              "bytes": 1591,
+              "sha256": "7bf44c036df1d3839882528143bc9b0d3de479b6ac50af1276b1713b7396931d"
+            },
+            "skills": {
+              "file": "formledger-skills-v0.15.1.zip",
+              "url": "https://dl.formai.studio/formledger/0.15.1/formledger-skills-v0.15.1.zip",
+              "bytes": 7047,
+              "sha256": "de2769b4f8b1fb44a720d449acd057eb6ff235804cd31e50c82651fb5c437fb4"
+            }
+          }
+        }
+      }
     },
     {
       "id": "formlit",
