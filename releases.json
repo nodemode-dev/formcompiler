@@ -1,7 +1,7 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2026-12-01T06:10:04Z",
+  "generated": "2026-12-02T00:38:19Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
@@ -3189,6 +3189,21 @@
       }
     },
     {
+      "id": "formcite",
+      "name": "FormCite",
+      "kind": "citations",
+      "summary": "Reference library and citation formatting: import, organize and cite in any CSL style.",
+      "identifier": "ai.nodemode.formcite",
+      "repository": "https://github.com/nodemode-dev/formcite",
+      "licence": "GPL-3.0-only",
+      "state": "prelaunch",
+      "agents": {
+        "mcp": true,
+        "skills": true
+      },
+      "channels": {}
+    },
+    {
       "id": "formcraft",
       "name": "FormCraft",
       "kind": "generation",
@@ -3506,98 +3521,191 @@
       },
       "channels": {
         "stable": {
-          "version": "2.21.1",
-          "published": "2026-12-01T05:47:53Z",
-          "notes": "You can now choose where FormCut keeps its AI models.\n\nNew\n- Home, Storage: the models folder is shown with the free space on its drive, and three buttons let you choose another folder, go back to the default folder, or copy the models you already downloaded into the new folder, with progress. Copying removes nothing from the old folder.\n- A chosen models folder applies from the next start, and Storage says so. Speech voices and a new speech runtime are downloaded there too, while a speech runtime already installed keeps working where it is.\n- If the chosen folder cannot be reached when FormCut starts, for example an unplugged drive, the default folder is used for that session.\n\nFixed\n- Windows: models no longer have to live on the system drive. Before, the installed app kept every model in its data folder there.\n\nUnder the hood\n- The Storage screen's new words are in Arabic, Persian, Hebrew and Croatian as well.",
+          "version": "2.22.0",
+          "published": "2026-12-01T17:49:53Z",
+          "notes": "https://github.com/nodemode-dev/formcut/releases/tag/v2.22.0",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formcut-2.21.1-android-arm64.apk",
-              "url": "https://dl.formai.studio/formcut/2.21.1/formcut-2.21.1-android-arm64.apk",
-              "bytes": 128827729,
-              "sha256": "aa1134c525fab6d0a1a4572bfe6a714fc1bad88ed7d8cc4aead927b1281017fc",
+              "file": "formcut-2.22.0-android-arm64.apk",
+              "url": "https://dl.formai.studio/formcut/2.22.0/formcut-2.22.0-android-arm64.apk",
+              "bytes": 128827725,
+              "sha256": "2bb5426d2c945d0afc4553060ae5f0d9bf362803c2544bdad6be4450492f50a6",
               "minimum_os": ""
             },
             {
               "platform": "ios",
               "arch": "arm64",
               "kind": "ipa",
-              "file": "formcut-2.21.1-ios-arm64.ipa",
-              "url": "https://dl.formai.studio/formcut/2.21.1/formcut-2.21.1-ios-arm64.ipa",
-              "bytes": 3516453,
-              "sha256": "26ed14006068db84c747454a33b198635759ae1a09cdee418d6a02d31cc21277",
+              "file": "formcut-2.22.0-ios-arm64.ipa",
+              "url": "https://dl.formai.studio/formcut/2.22.0/formcut-2.22.0-ios-arm64.ipa",
+              "bytes": 3516455,
+              "sha256": "8f4dbf85a11f3e4519d8111bc5e1f8c37cc2e2907b501f2e2e654b1c5f2ad6bf",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formcut-2.21.1-linux-x64.zip",
-              "url": "https://dl.formai.studio/formcut/2.21.1/formcut-2.21.1-linux-x64.zip",
-              "bytes": 429765984,
-              "sha256": "d47445d58a380a54d4c501a478108f6a5c5674c8dc31eaaff412c16a1b3ededf",
+              "file": "formcut-2.22.0-linux-x64.zip",
+              "url": "https://dl.formai.studio/formcut/2.22.0/formcut-2.22.0-linux-x64.zip",
+              "bytes": 429786636,
+              "sha256": "98a2e7c77d3e06424b260a0ab93fa0d08197db887b03b15c237a97b1b648e8a8",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "zip",
-              "file": "formcut-2.21.1-macos-arm64.zip",
-              "url": "https://dl.formai.studio/formcut/2.21.1/formcut-2.21.1-macos-arm64.zip",
-              "bytes": 294700895,
-              "sha256": "fbdd9700367334c6495205dfe8d4b2066f1b07ef8bbd3a48bfd0d934a4b240f4",
+              "file": "formcut-2.22.0-macos-arm64.zip",
+              "url": "https://dl.formai.studio/formcut/2.22.0/formcut-2.22.0-macos-arm64.zip",
+              "bytes": 294716773,
+              "sha256": "f5f00ffd56e3504eb648ce30f2a365d6d63c0276225eea39776dbff3771d1112",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formcut-2.21.1-macos-x64.zip",
-              "url": "https://dl.formai.studio/formcut/2.21.1/formcut-2.21.1-macos-x64.zip",
-              "bytes": 307621193,
-              "sha256": "4e5ce39ce70c2ea48c425902ae6b655470bac3d04271740eb1700c2780369a8d",
+              "file": "formcut-2.22.0-macos-x64.zip",
+              "url": "https://dl.formai.studio/formcut/2.22.0/formcut-2.22.0-macos-x64.zip",
+              "bytes": 307636816,
+              "sha256": "a9d2a569a7e09bfd1919b34f1163447376c734c56a50dcf1203146b3de6f6bfa",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formcut-2.21.1-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formcut/2.21.1/formcut-2.21.1-windows-x64-setup.exe",
-              "bytes": 298727216,
-              "sha256": "09ec97033ef87fada4fd16741e84934b9e9c162643cf33f5c69434c2b3a0cbbf",
+              "file": "formcut-2.22.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formcut/2.22.0/formcut-2.22.0-windows-x64-setup.exe",
+              "bytes": 298745856,
+              "sha256": "ffd283cc4ad9acb7fa3e4f97e60123aec307a249038ba6344972bd5213020ca7",
               "minimum_os": "Windows 10"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formcut-2.21.1-windows-x64.zip",
-              "url": "https://dl.formai.studio/formcut/2.21.1/formcut-2.21.1-windows-x64.zip",
-              "bytes": 316687884,
-              "sha256": "108727c9349dd52475d67c36999457b110fb8db880f86944f6ef627623e34b95",
+              "file": "formcut-2.22.0-windows-x64.zip",
+              "url": "https://dl.formai.studio/formcut/2.22.0/formcut-2.22.0-windows-x64.zip",
+              "bytes": 316701880,
+              "sha256": "6d4cb316a6dcb15ef5f4bc4e18ec635e1c9c93f49cefe3d88bafb27b47b7fafa",
               "minimum_os": "Windows 10"
             }
           ],
-          "commit": "5baadf72199b7b1afd48030cc41c4c74734d8fa5",
+          "commit": "7eef3af395bcf44c862736f418e65d3e8a91e0f3",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formcut/2.21.1/form-app.json",
+              "url": "https://dl.formai.studio/formcut/2.22.0/form-app.json",
               "bytes": 2694,
-              "sha256": "45e1ae181c4a31f660ad4eae6d487ef3917d225437acb3917dc2ed42a169a220"
+              "sha256": "e0f003092aee280ddfd0225d45a55a791ac5559d2af31fe68d8c71b799a39eb1"
             },
             "skills": {
-              "file": "formcut-skills-v2.21.1.zip",
-              "url": "https://dl.formai.studio/formcut/2.21.1/formcut-skills-v2.21.1.zip",
-              "bytes": 56175,
-              "sha256": "357d5bde3208c1c792b43c54b639925d8d27a0a9c51876754956dadd9c3bdc4f"
+              "file": "formcut-skills-v2.22.0.zip",
+              "url": "https://dl.formai.studio/formcut/2.22.0/formcut-skills-v2.22.0.zip",
+              "bytes": 56189,
+              "sha256": "d6d11a16656fcc484e0a5a3c8193361d9eac66f5f23bca6a158def742b66dea6"
             }
           },
           "history": [
+            {
+              "version": "2.21.1",
+              "published": "2026-12-01T05:47:53Z",
+              "notes": "You can now choose where FormCut keeps its AI models.\n\nNew\n- Home, Storage: the models folder is shown with the free space on its drive, and three buttons let you choose another folder, go back to the default folder, or copy the models you already downloaded into the new folder, with progress. Copying removes nothing from the old folder.\n- A chosen models folder applies from the next start, and Storage says so. Speech voices and a new speech runtime are downloaded there too, while a speech runtime already installed keeps working where it is.\n- If the chosen folder cannot be reached when FormCut starts, for example an unplugged drive, the default folder is used for that session.\n\nFixed\n- Windows: models no longer have to live on the system drive. Before, the installed app kept every model in its data folder there.\n\nUnder the hood\n- The Storage screen's new words are in Arabic, Persian, Hebrew and Croatian as well.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formcut-2.21.1-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formcut/2.21.1/formcut-2.21.1-android-arm64.apk",
+                  "bytes": 128827729,
+                  "sha256": "aa1134c525fab6d0a1a4572bfe6a714fc1bad88ed7d8cc4aead927b1281017fc",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "ios",
+                  "arch": "arm64",
+                  "kind": "ipa",
+                  "file": "formcut-2.21.1-ios-arm64.ipa",
+                  "url": "https://dl.formai.studio/formcut/2.21.1/formcut-2.21.1-ios-arm64.ipa",
+                  "bytes": 3516453,
+                  "sha256": "26ed14006068db84c747454a33b198635759ae1a09cdee418d6a02d31cc21277",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formcut-2.21.1-linux-x64.zip",
+                  "url": "https://dl.formai.studio/formcut/2.21.1/formcut-2.21.1-linux-x64.zip",
+                  "bytes": 429765984,
+                  "sha256": "d47445d58a380a54d4c501a478108f6a5c5674c8dc31eaaff412c16a1b3ededf",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "zip",
+                  "file": "formcut-2.21.1-macos-arm64.zip",
+                  "url": "https://dl.formai.studio/formcut/2.21.1/formcut-2.21.1-macos-arm64.zip",
+                  "bytes": 294700895,
+                  "sha256": "fbdd9700367334c6495205dfe8d4b2066f1b07ef8bbd3a48bfd0d934a4b240f4",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formcut-2.21.1-macos-x64.zip",
+                  "url": "https://dl.formai.studio/formcut/2.21.1/formcut-2.21.1-macos-x64.zip",
+                  "bytes": 307621193,
+                  "sha256": "4e5ce39ce70c2ea48c425902ae6b655470bac3d04271740eb1700c2780369a8d",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formcut-2.21.1-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formcut/2.21.1/formcut-2.21.1-windows-x64-setup.exe",
+                  "bytes": 298727216,
+                  "sha256": "09ec97033ef87fada4fd16741e84934b9e9c162643cf33f5c69434c2b3a0cbbf",
+                  "minimum_os": "Windows 10"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formcut-2.21.1-windows-x64.zip",
+                  "url": "https://dl.formai.studio/formcut/2.21.1/formcut-2.21.1-windows-x64.zip",
+                  "bytes": 316687884,
+                  "sha256": "108727c9349dd52475d67c36999457b110fb8db880f86944f6ef627623e34b95",
+                  "minimum_os": "Windows 10"
+                }
+              ],
+              "commit": "5baadf72199b7b1afd48030cc41c4c74734d8fa5",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formcut/2.21.1/form-app.json",
+                  "bytes": 2694,
+                  "sha256": "45e1ae181c4a31f660ad4eae6d487ef3917d225437acb3917dc2ed42a169a220"
+                },
+                "skills": {
+                  "file": "formcut-skills-v2.21.1.zip",
+                  "url": "https://dl.formai.studio/formcut/2.21.1/formcut-skills-v2.21.1.zip",
+                  "bytes": 56175,
+                  "sha256": "357d5bde3208c1c792b43c54b639925d8d27a0a9c51876754956dadd9c3bdc4f"
+                }
+              }
+            },
             {
               "version": "2.21.0",
               "published": "2026-12-01T02:15:25Z",
@@ -3965,99 +4073,6 @@
                 "skills": {
                   "file": "formcut-skills-v2.20.0.zip",
                   "url": "https://dl.formai.studio/formcut/2.20.0/formcut-skills-v2.20.0.zip",
-                  "bytes": 56103,
-                  "sha256": "3c67a1b5b53b0f3a448df6e244f1fc2e78165103add029b595db24da9e35c4f6"
-                }
-              }
-            },
-            {
-              "version": "2.18.0",
-              "published": "2026-11-20T09:42:42Z",
-              "notes": "New\n\n- One engine per data folder with a record of who holds it, a leftover engine is replaced, and the engine leaves when its app is gone.\n- The terminal panel is module 2.2.0 and offers Antigravity as a fourth agent tab.\n- The family's finder locates Claude Code, Codex, Cursor and Antigravity however formcut was started.\n- The terminal is the family's panel, at the bottom or the right of the window.\n- The family's terminal panel module 2.1.0 is in the interface source.\n- Terminal tabs by id, agent status and a fuller outside-agent question for the shared dock.\n- Every write needs the window key, and outside agents ask in the window.\n- agents/manifest.json says what the app offers agents.\n- AMOLED Black, a true-black theme for OLED screens.\n\nFixed\n\n- An engine that has ended but was not yet collected counts as gone on macOS.\n- The engine is told which process started it, and a failed start is said before the splash closes.\n- The six findings outside the finder are answered in the code.\n- The engine starts when it has no output streams.\n- A question asked just after a reload is shown, and the chord waits while Studio or Settings is open.\n- Blocked refuses formcut's own agent tabs as well as outside agents.\n- The ffmpeg download moves on to the second address when the first one's bytes do not match the record.\n- Connect Claude Code updates the saved command when the app has moved.\n- The ffmpeg download tries formai-binaries first and formcut-binaries second.\n\nUnder the hood\n\n- The engine map lists startup.py.\n- The Antigravity connect test's made-up home holds on Windows too.\n- And 16 more changes to documents, tests and the build.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "android",
-                  "arch": "arm64",
-                  "kind": "apk",
-                  "file": "formcut-2.18.0-android-arm64.apk",
-                  "url": "https://dl.formai.studio/formcut/2.18.0/formcut-2.18.0-android-arm64.apk",
-                  "bytes": 125428937,
-                  "sha256": "a4a23ee18946e8425deaccb598a07b6ccd32839bc7a2e6a76ca821e229ff8f6d",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "ios",
-                  "arch": "arm64",
-                  "kind": "ipa",
-                  "file": "formcut-2.18.0-ios-arm64.ipa",
-                  "url": "https://dl.formai.studio/formcut/2.18.0/formcut-2.18.0-ios-arm64.ipa",
-                  "bytes": 3478310,
-                  "sha256": "2a82c8d76bb923ddb189a73e7393ed0a6bba85007a52b36e6d76b60b72f78b01",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formcut-2.18.0-linux-x64.zip",
-                  "url": "https://dl.formai.studio/formcut/2.18.0/formcut-2.18.0-linux-x64.zip",
-                  "bytes": 430278655,
-                  "sha256": "747c6ca499305c15fbd8d2c635e55343f4c1afc16debf7871e88d96a3c10908e",
-                  "minimum_os": "glibc 2.35"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "zip",
-                  "file": "formcut-2.18.0-macos-arm64.zip",
-                  "url": "https://dl.formai.studio/formcut/2.18.0/formcut-2.18.0-macos-arm64.zip",
-                  "bytes": 294095146,
-                  "sha256": "30cc72320ab43c391c3a3d0e3516d73edd5a991ee10122743af442e6b78d8b4d",
-                  "minimum_os": "macOS 14"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formcut-2.18.0-macos-x64.zip",
-                  "url": "https://dl.formai.studio/formcut/2.18.0/formcut-2.18.0-macos-x64.zip",
-                  "bytes": 307132653,
-                  "sha256": "24190035f7583b78f418d837c0b0ce8038b64fab21174f419b85d4000fa08c5e",
-                  "minimum_os": "macOS 14"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formcut-2.18.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formcut/2.18.0/formcut-2.18.0-windows-x64-setup.exe",
-                  "bytes": 298318936,
-                  "sha256": "7f9beb42e10f569d5222aa54fd48088877b7adc3f6ae862bfc52148d0a0bfef7",
-                  "minimum_os": "Windows 10"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formcut-2.18.0-windows-x64.zip",
-                  "url": "https://dl.formai.studio/formcut/2.18.0/formcut-2.18.0-windows-x64.zip",
-                  "bytes": 316548507,
-                  "sha256": "3537edaff897487b561f19b63f4ba535fe4ffc843810438517f9bc7efeaae6fa",
-                  "minimum_os": "Windows 10"
-                }
-              ],
-              "commit": "e6667493cb3ef9da3484b97b0c68bec1ba605ea3",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formcut/2.18.0/form-app.json",
-                  "bytes": 2694,
-                  "sha256": "cfa72cfeea4829376e2edef36804da7ca1353cc16afcddba43e67a896270b041"
-                },
-                "skills": {
-                  "file": "formcut-skills-v2.18.0.zip",
-                  "url": "https://dl.formai.studio/formcut/2.18.0/formcut-skills-v2.18.0.zip",
                   "bytes": 56103,
                   "sha256": "3c67a1b5b53b0f3a448df6e244f1fc2e78165103add029b595db24da9e35c4f6"
                 }
@@ -7574,6 +7589,21 @@
           ]
         }
       }
+    },
+    {
+      "id": "formledger",
+      "name": "FormLedger",
+      "kind": "ledger",
+      "summary": "Books for a small company: sales, purchases, payments and stock as numbered documents that post to shared ledgers, local-first.",
+      "identifier": "ai.nodemode.formledger",
+      "repository": "https://github.com/nodemode-dev/formledger",
+      "licence": "Apache-2.0",
+      "state": "prelaunch",
+      "agents": {
+        "mcp": false,
+        "skills": true
+      },
+      "channels": {}
     },
     {
       "id": "formlit",
@@ -12964,7 +12994,7 @@
     },
     {
       "id": "formrec",
-      "name": "FormRec",
+      "name": "FormREC",
       "kind": "recording",
       "summary": "Recording for walkthroughs, podcasts, corporate messages and live feeds, by a person or by an agent.",
       "identifier": "ai.nodemode.formrec",
