@@ -1,7 +1,7 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2026-12-02T04:27:37Z",
+  "generated": "2026-12-02T05:32:52Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
@@ -3196,7 +3196,7 @@
       "identifier": "ai.nodemode.formcite",
       "repository": "https://github.com/nodemode-dev/formcite",
       "licence": "GPL-3.0-only",
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": true,
         "skills": true
@@ -7692,7 +7692,7 @@
       "identifier": "ai.nodemode.formledger",
       "repository": "https://github.com/nodemode-dev/formledger",
       "licence": "Apache-2.0",
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": false,
         "skills": true
@@ -13188,12 +13188,86 @@
       "identifier": "ai.nodemode.formrec",
       "repository": "https://github.com/nodemode-dev/formREC",
       "licence": "Apache-2.0",
-      "state": "prelaunch",
+      "state": "live",
       "agents": {
         "mcp": true,
         "skills": true
       },
-      "channels": {}
+      "channels": {
+        "stable": {
+          "version": "0.11.0",
+          "published": "2026-12-02T05:17:40Z",
+          "notes": "This is the first FormREC release you can download as an app. It carries 0.9.0, 0.10.0 and the changes merged after them as well, which were never published on their own.\n\nNew\n- A natural built-in voice: Kokoro, the same voice FormCut and FormMorpheus use, set up once from Settings, Voice. It runs on your own computer, with 54 voices (af_heart by default) and a speed from 0.5 to 2. The demos, Replace with speech and the avatar now speak with it instead of the old robotic voices.\n- Voice-over: a line for each chapter from its script, from your notes or at a time you choose. Listen to each line, change it, or make it again on its own, with a voice and speed per recording or per line. The recording's own sound drops under each line, and the voice-over goes into every export and share link, with captions made from it. Agents can make one too.\n- A recorder that keeps everything on your own computer: the Studio records screen, camera and microphone each to its own track, uploaded in two-second chunks as it goes, with pause, marks that become chapters, a level meter, and an export to MP4, WebM, GIF, M4A and WAV.\n- Guests on the same Wi-Fi: a phone or laptop opens a link, enters a six-digit code and records its own camera and microphone at full quality. Nothing leaves your network.\n- Agents: over MCP an agent writes a walkthrough of any website and FormREC records it with no person, each chapter linked to the route it shows and the code behind it. Agents connect from Preferences, Agents, or with formrec agents install.\n- Sharing: links on your network, through a relay you run or through a tunnel, with privacy by link, password, people or domain, comments, a viewer page and embeds.\n- A menu bar, Home with New recording, New walkthrough, Go live and Open library, and an agent dock (the agent button at the top right, View, Agent Dock, or Cmd or Ctrl plus J) with terminal tabs for a shell, Claude Code, Codex, Cursor and Antigravity. On macOS the menus are the system menu bar, and the window has the Form apps' thin title bar.\n- Outside agents ask first: when an agent outside FormREC wants to change something, the dock asks you to allow it once, always, or deny it. Preferences, Agents sets this to Ask, Allowed or Blocked.\n- Phone as the take's picture: the Studio lists Android phones and emulators, booted iOS Simulators and the AirPlay mirror window, and on a Mac an iPhone or iPad over USB.\n- Voice master, a microphone preset that writes a lossless 48 kHz 24-bit WAV beside the recording, and Script mode, which shows a script one paragraph at a time and drops a chapter for each. Export with sound joins the camera or screen with the microphone in one MP4.\n- Three demos, a narrated tour of the new Studio, a studio take with a guest and a podcast episode with two speakers, all with natural voices, and 41 templates: 26 scripts for Script mode and 15 walkthroughs of FormREC's own views.\n- Player links: a link an agent gives for a recording opens that recording's player and nothing else. Preferences, Agents, Player links, Rotate stops every link given so far.\n\nImproved\n- The Studio, Screen, Camera and Audio only pages fit a MacBook screen: the preview sits in the middle, the tools are in a side panel with an icon tab for each group, one group at a time, and nothing needs a long scroll. With no source chosen yet, the middle shows what to do next and a large Record button.\n- Audio only opens on its sound settings with the microphone first, and each page shows only the settings that apply to it.\n- The Studio's microphone and camera lists follow the hardware: they refill when a device is plugged in or the window is shown again, and Refresh devices rebuilds them.\n- Windows: connecting an agent runs the program's command without cmd.exe where it can, and refuses an argument cmd.exe would treat specially.\n- Light and dark themes in the Form family's look, with an accent colour to choose and glass on the menus.\n\nChanged\n...",
+          "origin": "store",
+          "artifacts": [
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "kind": "zip",
+              "file": "formrec-0.11.0-linux-x64.zip",
+              "url": "https://dl.formai.studio/formrec/0.11.0/formrec-0.11.0-linux-x64.zip",
+              "bytes": 150011004,
+              "sha256": "bbda1e1550b518be7290ebe301f384a84b481e241885081426ee2491c67101eb",
+              "minimum_os": "glibc 2.35"
+            },
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "kind": "zip",
+              "file": "formrec-0.11.0-macos-arm64.zip",
+              "url": "https://dl.formai.studio/formrec/0.11.0/formrec-0.11.0-macos-arm64.zip",
+              "bytes": 60730090,
+              "sha256": "4ff8a24d903781861a1ccbddee56381709b6e178096c1d7b3cdf790368ecc2d9",
+              "minimum_os": "macOS 14"
+            },
+            {
+              "platform": "macos",
+              "arch": "x86_64",
+              "kind": "zip",
+              "file": "formrec-0.11.0-macos-x64.zip",
+              "url": "https://dl.formai.studio/formrec/0.11.0/formrec-0.11.0-macos-x64.zip",
+              "bytes": 62859198,
+              "sha256": "ba43cd9ee4b4fe663f661df46d7bc09f0ba464e55a5e9108b00b011f9c570981",
+              "minimum_os": "macOS 14"
+            },
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "kind": "nsis",
+              "file": "formrec-0.11.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formrec/0.11.0/formrec-0.11.0-windows-x64-setup.exe",
+              "bytes": 37473440,
+              "sha256": "f85b2c43433e6d27bff381b0974dab70a001452842d954a3f1e46ce648db5e62",
+              "minimum_os": "Windows 10"
+            },
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "kind": "zip",
+              "file": "formrec-0.11.0-windows-x64.zip",
+              "url": "https://dl.formai.studio/formrec/0.11.0/formrec-0.11.0-windows-x64.zip",
+              "bytes": 56258629,
+              "sha256": "12ac5790dba7c24f285159345b93d12fc95ed8b6e66b2ebbaf41e5fdd87289c0",
+              "minimum_os": "Windows 10"
+            }
+          ],
+          "commit": "9fa578ece1b1ebe772251ffd104faa038b271e5e",
+          "agents": {
+            "manifest": {
+              "file": "form-app.json",
+              "url": "https://dl.formai.studio/formrec/0.11.0/form-app.json",
+              "bytes": 2841,
+              "sha256": "c394503b851a45a87e6492aee14c59356d567290ae8b79de11a0d70be78bd62b"
+            },
+            "skills": {
+              "file": "formrec-skills-v0.11.0.zip",
+              "url": "https://dl.formai.studio/formrec/0.11.0/formrec-skills-v0.11.0.zip",
+              "bytes": 59973,
+              "sha256": "220287c026a43f3ff28db53bfca4618a4a4ae045bc3bf4325225baef43913c99"
+            }
+          }
+        }
+      }
     },
     {
       "id": "formref",
