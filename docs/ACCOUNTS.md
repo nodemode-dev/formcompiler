@@ -94,7 +94,7 @@ The workflow's `release credential` job checks this before anything is built: it
 
 ### The adaptor workflow and formadaptor's targets
 
-`adaptor.yml` runs at minute 48 of every hour, 15 minutes after formadaptor publishes the family spec, and on demand for one target. For each enabled target it checks out the target, runs the target's generator against the spec and keeps the result as a plan. For each target whose plan has a change, it pushes a `bot/formadaptor-*` branch to that target and opens a pull request there.
+`adaptor.yml` runs every 12 hours at minute 48 (00:48 and 12:48 UTC), 15 minutes after formadaptor's `spec` run publishes the family spec, and on demand for one target or all of them (Run workflow, or `fadaptor` in formai-github.zsh 1.9.0). For each enabled target it checks out the target, runs the target's generator against the spec and keeps the result as a plan. For each target whose plan has a change, it pushes a `bot/formadaptor-*` branch to that target and opens a pull request there.
 
 For this the release App needs one more repository permission, Pull requests: read and write; the owner accepts the new permission on the organisation's installation (Organisation settings, GitHub Apps, the App, review the request). The App must also be installed on `formMCP`, `formskills`, `form.ext` and `formai-templates` (Configure, Only select repositories). A target it cannot reach is skipped with one line in the run's summary; the others go on.
 
