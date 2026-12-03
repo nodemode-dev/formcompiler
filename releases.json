@@ -1,7 +1,7 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2026-12-03T00:04:13Z",
+  "generated": "2026-12-03T18:13:29Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
@@ -3203,97 +3203,192 @@
       },
       "channels": {
         "stable": {
-          "version": "0.15.2",
-          "published": "2026-12-02T04:11:40Z",
-          "notes": "This is the first FormCite release you can download as an app. It carries every version from 0.1.0 to 0.15.1 as well, which were never published on their own.\n\nNew\n- A library on your own computer: references, collections and subcollections, tags, notes, attached files, full-text search and a trash. The list stays smooth with thousands of items, and a library is a folder you can copy.\n- Adding: paste a DOI, an arXiv id, an ISBN or a PubMed ID in any common form and press Enter, or drop a PDF on the window, which finds the identifier in it and attaches the file. arXiv:2402.06196, 2402.06196v2, hep-th/9901001, an arxiv.org abstract or PDF link, doi: and doi.org links, ISBNs with hyphens and PMID: 123 all work, and the Add dialog says which kind it found as you type. Only the identifier is sent to the service that knows it, and Preferences has a switch for the whole network and for each service.\n- Import and export of BibTeX, RIS and CSL-JSON, with duplicates caught on the way in and a Duplicates view to merge them.\n- Citations and bibliographies in the styles the engine bundles, or in your own style file.\n- Other apps and agents: a cite service and an MCP server, both closed until you approve a token under Connections. From a source checkout, ./formcite agents install registers the MCP server with Claude Code, Codex, Cursor and Antigravity.\n- The paper itself: adding an arXiv paper also downloads its open-access PDF from arxiv.org and attaches it. Selecting an item shows its details in a compact inspector (Info, Abstract, Tags, Files, Notes) with Open PDF and Open on arXiv, and Get PDF for an arXiv item without one. The download has its own switch in Preferences, Network, stops at 100 MB or two minutes, and leaves the item added if it fails.\n- A menu bar: the system menu on macOS only, with FormCite, File, Edit, View, Library, Window and Help, and drawn in the window on Windows and Linux. View, Menus in Window puts it in the window on a Mac too.\n- The agent button and the gear at the top right, beside Add, as in FormPortal.\n- A right-click menu on an item: Open Attachment, Copy Citation, Copy Bibliography Entry and Move to Trash.\n- Home, a start screen with Add by identifier, Import a file and Choose a PDF, your item counts and your newest collections. Show Home at launch turns it off.\n- Preferences as a dialog over the window, like the other Form apps: a list of sections at the side joined to the open section by a line, General, Appearance, Network, Libraries, Menus and Agents, one at a time. The gear, the side panel, Cmd or Ctrl plus comma and the app menu open it.\n- An agent dock: the agent button at the top right, View, Agent Dock, or Cmd or Ctrl plus J opens it, and Preferences, Agents, Show the agent dock keeps it open. It has shell tabs on your computer and a tab for Claude Code, Codex, Cursor or Antigravity when that program is installed. Only the FormCite window can open one.\n- Three demo libraries, a thesis on urban heat, a history reading list and a cell biology lab's methods, each with collections, tags and notes and also as BibTeX. The references in them are invented.\n- Templates: 41 citation styles to use as your own style file, 40 of them unmodified from the Citation Style Language project under CC BY-SA 3.0 with credits in the download, and 10 library starters with collections and tags in place.\n\nImproved\n- Light and dark themes in the Form family's look, with glass on the menus. Your theme, accent and the Home, menu and dock choices are kept with your library and are in place from the first frame.\n- Preferences, Network, Recent calls shows the whole answer or error of each call.\n- Every view fits a MacBook screen without long scrolling, and an empty list or pane shows its main actions. In the side panel the views stay in place, and Collections and Tags fold and scroll on their own, with tags as chips.\n\nFixed\n- Clicking an item in Items showed \"No item selected\". It now selects the item and shows its details.\n...",
+          "version": "0.16.0",
+          "published": "2026-12-03T17:34:49Z",
+          "notes": "https://github.com/nodemode-dev/formcite/releases/tag/v0.16.0",
           "origin": "store",
           "artifacts": [
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formcite-0.15.2-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formcite/0.15.2/formcite-0.15.2-linux-x64.AppImage",
-              "bytes": 134400504,
-              "sha256": "7e411d90ee1a041013e37a9e66a809837422f6007bee384586e036b6e2c194aa",
+              "file": "formcite-0.16.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formcite/0.16.0/formcite-0.16.0-linux-x64.AppImage",
+              "bytes": 140188152,
+              "sha256": "a4f71ecefdd2a53e44e734be58fee0cceb4af4c36836bcc4734c37390470e2be",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formcite-0.15.2-linux-x64.deb",
-              "url": "https://dl.formai.studio/formcite/0.15.2/formcite-0.15.2-linux-x64.deb",
-              "bytes": 45161262,
-              "sha256": "dd2de9db57505862a0b657bdb968f95e7e52f73d83b320c81950fc4a7471adaf",
+              "file": "formcite-0.16.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formcite/0.16.0/formcite-0.16.0-linux-x64.deb",
+              "bytes": 50944788,
+              "sha256": "f017efd3305d4aa97d0b1972b16e6e3b7cb7765f440c0b0a91ae904145d660a7",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formcite-0.15.2-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formcite/0.15.2/formcite-0.15.2-linux-x64.rpm",
-              "bytes": 45163298,
-              "sha256": "ba74e6b12a62f675bd36e4ae5dace64f535bd55b44309702207d81fd77410fbf",
+              "file": "formcite-0.16.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formcite/0.16.0/formcite-0.16.0-linux-x64.rpm",
+              "bytes": 50947610,
+              "sha256": "e7b3f43de55fda3f7c9e910295efc0088e4f3e6083415fc8ab43a91420e53ef1",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formcite-0.15.2-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formcite/0.15.2/formcite-0.15.2-macos-arm64.dmg",
-              "bytes": 26704828,
-              "sha256": "1a3aabf90f0e47ed2a98759b5a993da5ca0572302d3951410afeb970395ddc5d",
+              "file": "formcite-0.16.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formcite/0.16.0/formcite-0.16.0-macos-arm64.dmg",
+              "bytes": 32467210,
+              "sha256": "bf4028fc35765103efb635fcdd7f010c67f7763e6d6e43dcef173c4245152793",
               "minimum_os": "macOS 10.13"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formcite-0.15.2-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formcite/0.15.2/formcite-0.15.2-macos-x64.dmg",
-              "bytes": 28026155,
-              "sha256": "5cf3493fa3d28e5880502d19228d884f8fb338575d3f3c39260aef7433a86b36",
+              "file": "formcite-0.16.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formcite/0.16.0/formcite-0.16.0-macos-x64.dmg",
+              "bytes": 33847415,
+              "sha256": "5e4e4176c93f6c7291272bb9e396f7111a2be7b5bf923ef5803bffb70763313b",
               "minimum_os": "macOS 10.13"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formcite-0.15.2-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formcite/0.15.2/formcite-0.15.2-windows-x64-setup.exe",
-              "bytes": 25812480,
-              "sha256": "dc541a1f87a5d92e6ca2a1d69cdefaa5d7940dbac60984f8299493d2f638a836",
+              "file": "formcite-0.16.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formcite/0.16.0/formcite-0.16.0-windows-x64-setup.exe",
+              "bytes": 31671208,
+              "sha256": "09b7f07cd049c352c8d1fcecb2ac1b869d981460531f8427e67ac4c49247c409",
               "minimum_os": "Windows 10"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formcite-0.15.2-windows-x64.msi",
-              "url": "https://dl.formai.studio/formcite/0.15.2/formcite-0.15.2-windows-x64.msi",
-              "bytes": 26492928,
-              "sha256": "9adc8aa0fabcf15fdf30ec200096715b67780efbdf7e196ef39b99ebdc624922",
+              "file": "formcite-0.16.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/formcite/0.16.0/formcite-0.16.0-windows-x64.msi",
+              "bytes": 32276480,
+              "sha256": "705d55b29ec3cc6cf1472b55ae30f44dfe3cf67dc2c4570367596a1100f7d7cf",
               "minimum_os": "Windows 10"
             }
           ],
-          "commit": "64d589eb95030ddb30ed811aea241aec4178496d",
+          "commit": "3e01c419630b51545c38c19d49ca1f28592c1a8c",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formcite/0.15.2/form-app.json",
+              "url": "https://dl.formai.studio/formcite/0.16.0/form-app.json",
               "bytes": 2544,
-              "sha256": "869a3de916b62a5a530e1f01c0b2606b27c81081cb6b08f649288741a7571a6f"
+              "sha256": "e746fad9909cd77e2f1c951e76496489b3e78fe21b7ecb4ecee81470cdb50b4a"
             },
             "skills": {
-              "file": "formcite-skills-v0.15.2.zip",
-              "url": "https://dl.formai.studio/formcite/0.15.2/formcite-skills-v0.15.2.zip",
-              "bytes": 10516,
-              "sha256": "cf6c79cf8ed7a24f869ff5df8b7e3e49a067be647f069f946affd3fdf6048343"
+              "file": "formcite-skills-v0.16.0.zip",
+              "url": "https://dl.formai.studio/formcite/0.16.0/formcite-skills-v0.16.0.zip",
+              "bytes": 11872,
+              "sha256": "84ec3d4f58ad970c5c7f0500bed40801e39915ba3f91935c935588bd71b80630"
             }
-          }
+          },
+          "history": [
+            {
+              "version": "0.15.2",
+              "published": "2026-12-02T04:11:40Z",
+              "notes": "This is the first FormCite release you can download as an app. It carries every version from 0.1.0 to 0.15.1 as well, which were never published on their own.\n\nNew\n- A library on your own computer: references, collections and subcollections, tags, notes, attached files, full-text search and a trash. The list stays smooth with thousands of items, and a library is a folder you can copy.\n- Adding: paste a DOI, an arXiv id, an ISBN or a PubMed ID in any common form and press Enter, or drop a PDF on the window, which finds the identifier in it and attaches the file. arXiv:2402.06196, 2402.06196v2, hep-th/9901001, an arxiv.org abstract or PDF link, doi: and doi.org links, ISBNs with hyphens and PMID: 123 all work, and the Add dialog says which kind it found as you type. Only the identifier is sent to the service that knows it, and Preferences has a switch for the whole network and for each service.\n- Import and export of BibTeX, RIS and CSL-JSON, with duplicates caught on the way in and a Duplicates view to merge them.\n- Citations and bibliographies in the styles the engine bundles, or in your own style file.\n- Other apps and agents: a cite service and an MCP server, both closed until you approve a token under Connections. From a source checkout, ./formcite agents install registers the MCP server with Claude Code, Codex, Cursor and Antigravity.\n- The paper itself: adding an arXiv paper also downloads its open-access PDF from arxiv.org and attaches it. Selecting an item shows its details in a compact inspector (Info, Abstract, Tags, Files, Notes) with Open PDF and Open on arXiv, and Get PDF for an arXiv item without one. The download has its own switch in Preferences, Network, stops at 100 MB or two minutes, and leaves the item added if it fails.\n- A menu bar: the system menu on macOS only, with FormCite, File, Edit, View, Library, Window and Help, and drawn in the window on Windows and Linux. View, Menus in Window puts it in the window on a Mac too.\n- The agent button and the gear at the top right, beside Add, as in FormPortal.\n- A right-click menu on an item: Open Attachment, Copy Citation, Copy Bibliography Entry and Move to Trash.\n- Home, a start screen with Add by identifier, Import a file and Choose a PDF, your item counts and your newest collections. Show Home at launch turns it off.\n- Preferences as a dialog over the window, like the other Form apps: a list of sections at the side joined to the open section by a line, General, Appearance, Network, Libraries, Menus and Agents, one at a time. The gear, the side panel, Cmd or Ctrl plus comma and the app menu open it.\n- An agent dock: the agent button at the top right, View, Agent Dock, or Cmd or Ctrl plus J opens it, and Preferences, Agents, Show the agent dock keeps it open. It has shell tabs on your computer and a tab for Claude Code, Codex, Cursor or Antigravity when that program is installed. Only the FormCite window can open one.\n- Three demo libraries, a thesis on urban heat, a history reading list and a cell biology lab's methods, each with collections, tags and notes and also as BibTeX. The references in them are invented.\n- Templates: 41 citation styles to use as your own style file, 40 of them unmodified from the Citation Style Language project under CC BY-SA 3.0 with credits in the download, and 10 library starters with collections and tags in place.\n\nImproved\n- Light and dark themes in the Form family's look, with glass on the menus. Your theme, accent and the Home, menu and dock choices are kept with your library and are in place from the first frame.\n- Preferences, Network, Recent calls shows the whole answer or error of each call.\n- Every view fits a MacBook screen without long scrolling, and an empty list or pane shows its main actions. In the side panel the views stay in place, and Collections and Tags fold and scroll on their own, with tags as chips.\n\nFixed\n- Clicking an item in Items showed \"No item selected\". It now selects the item and shows its details.\n...",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formcite-0.15.2-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formcite/0.15.2/formcite-0.15.2-linux-x64.AppImage",
+                  "bytes": 134400504,
+                  "sha256": "7e411d90ee1a041013e37a9e66a809837422f6007bee384586e036b6e2c194aa",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formcite-0.15.2-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formcite/0.15.2/formcite-0.15.2-linux-x64.deb",
+                  "bytes": 45161262,
+                  "sha256": "dd2de9db57505862a0b657bdb968f95e7e52f73d83b320c81950fc4a7471adaf",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formcite-0.15.2-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formcite/0.15.2/formcite-0.15.2-linux-x64.rpm",
+                  "bytes": 45163298,
+                  "sha256": "ba74e6b12a62f675bd36e4ae5dace64f535bd55b44309702207d81fd77410fbf",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formcite-0.15.2-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formcite/0.15.2/formcite-0.15.2-macos-arm64.dmg",
+                  "bytes": 26704828,
+                  "sha256": "1a3aabf90f0e47ed2a98759b5a993da5ca0572302d3951410afeb970395ddc5d",
+                  "minimum_os": "macOS 10.13"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formcite-0.15.2-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formcite/0.15.2/formcite-0.15.2-macos-x64.dmg",
+                  "bytes": 28026155,
+                  "sha256": "5cf3493fa3d28e5880502d19228d884f8fb338575d3f3c39260aef7433a86b36",
+                  "minimum_os": "macOS 10.13"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formcite-0.15.2-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formcite/0.15.2/formcite-0.15.2-windows-x64-setup.exe",
+                  "bytes": 25812480,
+                  "sha256": "dc541a1f87a5d92e6ca2a1d69cdefaa5d7940dbac60984f8299493d2f638a836",
+                  "minimum_os": "Windows 10"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formcite-0.15.2-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formcite/0.15.2/formcite-0.15.2-windows-x64.msi",
+                  "bytes": 26492928,
+                  "sha256": "9adc8aa0fabcf15fdf30ec200096715b67780efbdf7e196ef39b99ebdc624922",
+                  "minimum_os": "Windows 10"
+                }
+              ],
+              "commit": "64d589eb95030ddb30ed811aea241aec4178496d",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formcite/0.15.2/form-app.json",
+                  "bytes": 2544,
+                  "sha256": "869a3de916b62a5a530e1f01c0b2606b27c81081cb6b08f649288741a7571a6f"
+                },
+                "skills": {
+                  "file": "formcite-skills-v0.15.2.zip",
+                  "url": "https://dl.formai.studio/formcite/0.15.2/formcite-skills-v0.15.2.zip",
+                  "bytes": 10516,
+                  "sha256": "cf6c79cf8ed7a24f869ff5df8b7e3e49a067be647f069f946affd3fdf6048343"
+                }
+              }
+            }
+          ]
         }
       }
     },
@@ -13864,98 +13959,191 @@
       },
       "channels": {
         "stable": {
-          "version": "0.15.1",
-          "published": "2026-12-01T05:47:49Z",
-          "notes": "This release carries 0.15.0 and 0.14.5 as well, which were never published on their own, and fixes the Windows build.\n\nNew\n- A menu that is cut off fades out at its bottom and shows a small pill with a down arrow while more rows are below. It goes away at the last row and comes back when you scroll up.\n- Preferences, General, About FormRig shows the full third-party licence texts, and every package carries them in THIRD-PARTY-NOTICES.txt.\n\nFixed\n- Menus from the menu bar open just under the bar and are at most three quarters of the window tall, with the rest scrolling. Before, a long menu such as View in a short window opened at the top of the window and covered the menu bar.\n- Submenus such as Send to stay under the menu bar and take the same height limit.\n- Menus opened at the pointer stay under the menu bar and take the same height limit and hint.\n- Agents on Windows: Claude Code, Codex and the other agent tabs that npm, pnpm or bun install as scripts start their program directly, so prompt text reaches it unchanged. A script that must run through the command interpreter refuses words it would treat as part of the command.\n- Agent link: a linked app without the window token can no longer open a project over one with unsaved changes, so that work is not lost.\n- The MCP server of the installed app lists the bundled motion clips.\n- When the app closes, the engine tidies up before it exits, and a left-over engine file no longer stops Unreal and Unity from starting FormRig.\n- Windows: the app builds again. The step that packs the engine had stopped because the licence notices file and the option after it ran together into one argument.",
+          "version": "0.15.2",
+          "published": "2026-12-03T17:34:50Z",
+          "notes": "https://github.com/nodemode-dev/formrig/releases/tag/v0.15.2",
           "origin": "store",
           "artifacts": [
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formrig-0.15.1-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formrig/0.15.1/formrig-0.15.1-linux-x64.AppImage",
-              "bytes": 140929528,
-              "sha256": "15df9673fc0d33a6a2078f84439efb2a3e093b13be6cb96c37b887ac5071415e",
+              "file": "formrig-0.15.2-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formrig/0.15.2/formrig-0.15.2-linux-x64.AppImage",
+              "bytes": 141109752,
+              "sha256": "bad156549253580bb01cf7d2ffebc8c6959b4d265c31e49d314e430c27704c44",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formrig-0.15.1-linux-x64.deb",
-              "url": "https://dl.formai.studio/formrig/0.15.1/formrig-0.15.1-linux-x64.deb",
-              "bytes": 62568424,
-              "sha256": "ec98999df241d29291445c34505e0e6902ade529beca486de1ba585289db8d40",
+              "file": "formrig-0.15.2-linux-x64.deb",
+              "url": "https://dl.formai.studio/formrig/0.15.2/formrig-0.15.2-linux-x64.deb",
+              "bytes": 62744804,
+              "sha256": "429512ca3b6620c163e4261ab49f9c03b83c726fc2e46d79c1a802d38ebc2610",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formrig-0.15.1-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formrig/0.15.1/formrig-0.15.1-linux-x64.rpm",
-              "bytes": 62574384,
-              "sha256": "fe5b84f108d586aac4b9c52d8ca762a3cc962264617acd88de62bd484b28cfce",
+              "file": "formrig-0.15.2-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formrig/0.15.2/formrig-0.15.2-linux-x64.rpm",
+              "bytes": 62750965,
+              "sha256": "5d830137a5ea2478a575c0ebf221c7ef274ecd55aee85912525995e23e272527",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formrig-0.15.1-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formrig/0.15.1/formrig-0.15.1-macos-arm64.dmg",
-              "bytes": 40928182,
-              "sha256": "e0d34b9606c92995aac6bb0f8eb563277702888c3cc3b8f96d2a54c70c3b8566",
+              "file": "formrig-0.15.2-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formrig/0.15.2/formrig-0.15.2-macos-arm64.dmg",
+              "bytes": 40959215,
+              "sha256": "a1b0060def66380e1e4403eafcd11906a28393c5cd267508393ea76b55e4070e",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formrig-0.15.1-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formrig/0.15.1/formrig-0.15.1-macos-x64.dmg",
-              "bytes": 41818223,
-              "sha256": "8851b69b11cbf1e5ef672b484121dc677c033d2d21d0d15094b5d7fd7d96e732",
+              "file": "formrig-0.15.2-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formrig/0.15.2/formrig-0.15.2-macos-x64.dmg",
+              "bytes": 41811028,
+              "sha256": "1ed1daa1a46a86be9cf44a85be566d925c06c49ab77788811b6bc15aeea49881",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formrig-0.15.1-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formrig/0.15.1/formrig-0.15.1-windows-x64-setup.exe",
-              "bytes": 38323336,
-              "sha256": "dfc4c941001b5dd9bcf5ee5e6aab4d8a64fc153f639474b224c0fae5dbe98689",
+              "file": "formrig-0.15.2-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formrig/0.15.2/formrig-0.15.2-windows-x64-setup.exe",
+              "bytes": 38336920,
+              "sha256": "e7514c426eba8c59171ec4266a0a3835eacaf858137bd80138edac59d89b9239",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formrig-0.15.1-windows-x64.msi",
-              "url": "https://dl.formai.studio/formrig/0.15.1/formrig-0.15.1-windows-x64.msi",
-              "bytes": 39137280,
-              "sha256": "48c6fa8dd64a1da50c78fe24fca772584b7ad28c66549239a30cb02e94fc5f57",
+              "file": "formrig-0.15.2-windows-x64.msi",
+              "url": "https://dl.formai.studio/formrig/0.15.2/formrig-0.15.2-windows-x64.msi",
+              "bytes": 39153664,
+              "sha256": "72d09e4170ff6d80431731171088376fb44fc8abd4106da94fe23acfda39e5e1",
               "minimum_os": ""
             }
           ],
-          "commit": "7302027bb475f206aac432029d2babcc92b249ee",
+          "commit": "d0adef6f075b134c382ac01bd9a948477e52b3b4",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formrig/0.15.1/form-app.json",
+              "url": "https://dl.formai.studio/formrig/0.15.2/form-app.json",
               "bytes": 2166,
-              "sha256": "d4ff556d193c1c90251bb7e9b9493457f18f48277b253d663222c68bf3be6133"
+              "sha256": "385298f48544a8db25a9ad9184d6b29e8eae7d3ab9d8e12eb87f99bac5d80214"
             },
             "skills": {
-              "file": "formrig-skills-v0.15.1.zip",
-              "url": "https://dl.formai.studio/formrig/0.15.1/formrig-skills-v0.15.1.zip",
+              "file": "formrig-skills-v0.15.2.zip",
+              "url": "https://dl.formai.studio/formrig/0.15.2/formrig-skills-v0.15.2.zip",
               "bytes": 6112,
               "sha256": "4377b9306fc83c7a90c3274fb120dcff852bad49552e9752c4725e40739b11d4"
             }
           },
           "history": [
+            {
+              "version": "0.15.1",
+              "published": "2026-12-01T05:47:49Z",
+              "notes": "This release carries 0.15.0 and 0.14.5 as well, which were never published on their own, and fixes the Windows build.\n\nNew\n- A menu that is cut off fades out at its bottom and shows a small pill with a down arrow while more rows are below. It goes away at the last row and comes back when you scroll up.\n- Preferences, General, About FormRig shows the full third-party licence texts, and every package carries them in THIRD-PARTY-NOTICES.txt.\n\nFixed\n- Menus from the menu bar open just under the bar and are at most three quarters of the window tall, with the rest scrolling. Before, a long menu such as View in a short window opened at the top of the window and covered the menu bar.\n- Submenus such as Send to stay under the menu bar and take the same height limit.\n- Menus opened at the pointer stay under the menu bar and take the same height limit and hint.\n- Agents on Windows: Claude Code, Codex and the other agent tabs that npm, pnpm or bun install as scripts start their program directly, so prompt text reaches it unchanged. A script that must run through the command interpreter refuses words it would treat as part of the command.\n- Agent link: a linked app without the window token can no longer open a project over one with unsaved changes, so that work is not lost.\n- The MCP server of the installed app lists the bundled motion clips.\n- When the app closes, the engine tidies up before it exits, and a left-over engine file no longer stops Unreal and Unity from starting FormRig.\n- Windows: the app builds again. The step that packs the engine had stopped because the licence notices file and the option after it ran together into one argument.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formrig-0.15.1-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formrig/0.15.1/formrig-0.15.1-linux-x64.AppImage",
+                  "bytes": 140929528,
+                  "sha256": "15df9673fc0d33a6a2078f84439efb2a3e093b13be6cb96c37b887ac5071415e",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formrig-0.15.1-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formrig/0.15.1/formrig-0.15.1-linux-x64.deb",
+                  "bytes": 62568424,
+                  "sha256": "ec98999df241d29291445c34505e0e6902ade529beca486de1ba585289db8d40",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formrig-0.15.1-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formrig/0.15.1/formrig-0.15.1-linux-x64.rpm",
+                  "bytes": 62574384,
+                  "sha256": "fe5b84f108d586aac4b9c52d8ca762a3cc962264617acd88de62bd484b28cfce",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formrig-0.15.1-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formrig/0.15.1/formrig-0.15.1-macos-arm64.dmg",
+                  "bytes": 40928182,
+                  "sha256": "e0d34b9606c92995aac6bb0f8eb563277702888c3cc3b8f96d2a54c70c3b8566",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formrig-0.15.1-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formrig/0.15.1/formrig-0.15.1-macos-x64.dmg",
+                  "bytes": 41818223,
+                  "sha256": "8851b69b11cbf1e5ef672b484121dc677c033d2d21d0d15094b5d7fd7d96e732",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formrig-0.15.1-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formrig/0.15.1/formrig-0.15.1-windows-x64-setup.exe",
+                  "bytes": 38323336,
+                  "sha256": "dfc4c941001b5dd9bcf5ee5e6aab4d8a64fc153f639474b224c0fae5dbe98689",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formrig-0.15.1-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formrig/0.15.1/formrig-0.15.1-windows-x64.msi",
+                  "bytes": 39137280,
+                  "sha256": "48c6fa8dd64a1da50c78fe24fca772584b7ad28c66549239a30cb02e94fc5f57",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "7302027bb475f206aac432029d2babcc92b249ee",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formrig/0.15.1/form-app.json",
+                  "bytes": 2166,
+                  "sha256": "d4ff556d193c1c90251bb7e9b9493457f18f48277b253d663222c68bf3be6133"
+                },
+                "skills": {
+                  "file": "formrig-skills-v0.15.1.zip",
+                  "url": "https://dl.formai.studio/formrig/0.15.1/formrig-skills-v0.15.1.zip",
+                  "bytes": 6112,
+                  "sha256": "4377b9306fc83c7a90c3274fb120dcff852bad49552e9752c4725e40739b11d4"
+                }
+              }
+            },
             {
               "version": "0.14.4",
               "published": "2026-11-29T00:13:37Z",
@@ -18268,92 +18456,179 @@
       },
       "channels": {
         "stable": {
-          "version": "0.18.0",
-          "published": "2026-11-25T20:06:28Z",
-          "notes": "A release with no change to the app itself: FormTray 0.18.0 works exactly as 0.17.2 does.\n\nUnder the hood\n\n- FormTray has a test suite for its interface and its engine: ./formtray test runs both, and docs/TESTING.md says how to run them and what a test must do.",
+          "version": "0.19.0",
+          "published": "2026-12-03T17:34:52Z",
+          "notes": "https://github.com/nodemode-dev/formtray/releases/tag/v0.19.0",
           "origin": "store",
           "artifacts": [
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formtray-0.18.0-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formtray/0.18.0/formtray-0.18.0-linux-x64.AppImage",
-              "bytes": 85068280,
-              "sha256": "e310a3c414f1ecb95776f07180d22cf3d85a514031f8433d4dccda51375dd846",
+              "file": "formtray-0.19.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formtray/0.19.0/formtray-0.19.0-linux-x64.AppImage",
+              "bytes": 85150200,
+              "sha256": "84822b07fede5dd46f15791794415ea9a86fb8d85daec6598ac5b4f07ca69ecd",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formtray-0.18.0-linux-x64.deb",
-              "url": "https://dl.formai.studio/formtray/0.18.0/formtray-0.18.0-linux-x64.deb",
-              "bytes": 6685702,
-              "sha256": "ea9753960ec76eb778b9c28c91bc8a249deb9f3464f0ce2b510b887fc2d5ae17",
+              "file": "formtray-0.19.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formtray/0.19.0/formtray-0.19.0-linux-x64.deb",
+              "bytes": 6793016,
+              "sha256": "a9408fe48893c05b647795647d0ba7acb1c230d13647b9a1807919a13f34988d",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formtray-0.18.0-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formtray/0.18.0/formtray-0.18.0-linux-x64.rpm",
-              "bytes": 6684948,
-              "sha256": "650463ea901a0668d196bed6b493686760b9741107dfb79c7ac3eca10b7e448d",
+              "file": "formtray-0.19.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formtray/0.19.0/formtray-0.19.0-linux-x64.rpm",
+              "bytes": 6792930,
+              "sha256": "c2dfde9aa2136f49eadba41cd8ea6a6d97feff10b1aed586e8f7d77d00cccbbd",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formtray-0.18.0-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formtray/0.18.0/formtray-0.18.0-macos-arm64.dmg",
-              "bytes": 6374436,
-              "sha256": "2ae52cfa9d1e1fe261615bbe97930dcabf23d8631840bb27b88c5beb569c0896",
+              "file": "formtray-0.19.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formtray/0.19.0/formtray-0.19.0-macos-arm64.dmg",
+              "bytes": 6548124,
+              "sha256": "ffa25af1a4d0166c876baadbb4ff3b47f02d5d9edb5fba56f009dfd1958e9535",
               "minimum_os": "macOS 11"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formtray-0.18.0-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formtray/0.18.0/formtray-0.18.0-macos-x64.dmg",
-              "bytes": 6753750,
-              "sha256": "486017b37294885690ed24207ae1b070fbdcafbbf72f715ef90e91bd0be0cd44",
+              "file": "formtray-0.19.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formtray/0.19.0/formtray-0.19.0-macos-x64.dmg",
+              "bytes": 6931405,
+              "sha256": "a674c71e2ce650b5220b9defddd4766d37688cccdaa0ed2e5c2e8a51dfae1f01",
               "minimum_os": "macOS 11"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formtray-0.18.0-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formtray/0.18.0/formtray-0.18.0-windows-x64-setup.exe",
-              "bytes": 4165512,
-              "sha256": "318bc02463e86b20411a7443207da8a004f7285e2233c68a5d7bcac6f509d21f",
+              "file": "formtray-0.19.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formtray/0.19.0/formtray-0.19.0-windows-x64-setup.exe",
+              "bytes": 4208272,
+              "sha256": "ce3167560f3de2340ca700d52169f5268cd8334cfc74909d603796e734536872",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formtray-0.18.0-windows-x64.msi",
-              "url": "https://dl.formai.studio/formtray/0.18.0/formtray-0.18.0-windows-x64.msi",
-              "bytes": 5386240,
-              "sha256": "6f3795e8e310803d10026cd47cb067568165c28a7bc35ecfd5fc476f1573b7d1",
+              "file": "formtray-0.19.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/formtray/0.19.0/formtray-0.19.0-windows-x64.msi",
+              "bytes": 5488640,
+              "sha256": "6693e94276293d316ea016765f695eebde583069d953c086221fa7d05e8570f3",
               "minimum_os": ""
             }
           ],
-          "commit": "c73e1df90df86ff62c786ebe838d9b7c2ff1efde",
+          "commit": "571f3e95417869cb7d78857847b2eecd491993d8",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formtray/0.18.0/form-app.json",
+              "url": "https://dl.formai.studio/formtray/0.19.0/form-app.json",
               "bytes": 316,
-              "sha256": "1b538374d12a062024c625526f3499b93494678d5ea3e84e85f1afe8465e6974"
+              "sha256": "37cfb7085cae81f913fe51a95eda3e0534cf47a428dd715c6bc8b135d8ea16c3"
             }
           },
           "history": [
+            {
+              "version": "0.18.0",
+              "published": "2026-11-25T20:06:28Z",
+              "notes": "A release with no change to the app itself: FormTray 0.18.0 works exactly as 0.17.2 does.\n\nUnder the hood\n\n- FormTray has a test suite for its interface and its engine: ./formtray test runs both, and docs/TESTING.md says how to run them and what a test must do.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formtray-0.18.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formtray/0.18.0/formtray-0.18.0-linux-x64.AppImage",
+                  "bytes": 85068280,
+                  "sha256": "e310a3c414f1ecb95776f07180d22cf3d85a514031f8433d4dccda51375dd846",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formtray-0.18.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formtray/0.18.0/formtray-0.18.0-linux-x64.deb",
+                  "bytes": 6685702,
+                  "sha256": "ea9753960ec76eb778b9c28c91bc8a249deb9f3464f0ce2b510b887fc2d5ae17",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formtray-0.18.0-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formtray/0.18.0/formtray-0.18.0-linux-x64.rpm",
+                  "bytes": 6684948,
+                  "sha256": "650463ea901a0668d196bed6b493686760b9741107dfb79c7ac3eca10b7e448d",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formtray-0.18.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formtray/0.18.0/formtray-0.18.0-macos-arm64.dmg",
+                  "bytes": 6374436,
+                  "sha256": "2ae52cfa9d1e1fe261615bbe97930dcabf23d8631840bb27b88c5beb569c0896",
+                  "minimum_os": "macOS 11"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formtray-0.18.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formtray/0.18.0/formtray-0.18.0-macos-x64.dmg",
+                  "bytes": 6753750,
+                  "sha256": "486017b37294885690ed24207ae1b070fbdcafbbf72f715ef90e91bd0be0cd44",
+                  "minimum_os": "macOS 11"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formtray-0.18.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formtray/0.18.0/formtray-0.18.0-windows-x64-setup.exe",
+                  "bytes": 4165512,
+                  "sha256": "318bc02463e86b20411a7443207da8a004f7285e2233c68a5d7bcac6f509d21f",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formtray-0.18.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formtray/0.18.0/formtray-0.18.0-windows-x64.msi",
+                  "bytes": 5386240,
+                  "sha256": "6f3795e8e310803d10026cd47cb067568165c28a7bc35ecfd5fc476f1573b7d1",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "c73e1df90df86ff62c786ebe838d9b7c2ff1efde",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formtray/0.18.0/form-app.json",
+                  "bytes": 316,
+                  "sha256": "1b538374d12a062024c625526f3499b93494678d5ea3e84e85f1afe8465e6974"
+                }
+              }
+            },
             {
               "version": "0.17.2",
               "published": "2026-11-22T08:45:17Z",
@@ -18699,93 +18974,6 @@
                   "url": "https://dl.formai.studio/formtray/0.16.2/form-app.json",
                   "bytes": 316,
                   "sha256": "9fc49bf02b64021267c5c2c14b4ade065d488cf118a892358667b7e357754ff7"
-                }
-              }
-            },
-            {
-              "version": "0.16.0",
-              "published": "2026-11-09T09:22:01Z",
-              "notes": "New\n\n- FormTray opens its three demos inside the app.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formtray-0.16.0-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formtray/0.16.0/formtray-0.16.0-linux-x64.AppImage",
-                  "bytes": 85002744,
-                  "sha256": "55992691402e21a68fde185204a8241c86baeff09e6c6abf354af8a91db81d58",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formtray-0.16.0-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formtray/0.16.0/formtray-0.16.0-linux-x64.deb",
-                  "bytes": 6608842,
-                  "sha256": "0ee0424f02bbade5d5b6a25a2a0eec28677e26d4d57793d680d39e4e94a02921",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formtray-0.16.0-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formtray/0.16.0/formtray-0.16.0-linux-x64.rpm",
-                  "bytes": 6610472,
-                  "sha256": "299c1eca2c17a6bf1b76c59a2c1f179b5144ae1413776a9b8ed957866ff19d66",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formtray-0.16.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formtray/0.16.0/formtray-0.16.0-macos-arm64.dmg",
-                  "bytes": 6335927,
-                  "sha256": "39672edb57df24aab9b1fa0c2adc59ff23835be1f588d6c406ae1ee78c2e6ce3",
-                  "minimum_os": "macOS 11"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formtray-0.16.0-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formtray/0.16.0/formtray-0.16.0-macos-x64.dmg",
-                  "bytes": 6705751,
-                  "sha256": "8fc109181f531a9e5f06408db9068c4bbf7dcec4978302f7a28cda890289c83d",
-                  "minimum_os": "macOS 11"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formtray-0.16.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formtray/0.16.0/formtray-0.16.0-windows-x64-setup.exe",
-                  "bytes": 4088464,
-                  "sha256": "bbac83584c3f3862a0f59edf93a2c2dfc9f80f1d5504ccf2e333aa445b3ac7df",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formtray-0.16.0-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formtray/0.16.0/formtray-0.16.0-windows-x64.msi",
-                  "bytes": 5287936,
-                  "sha256": "25357512c14f9e22607c76a958cef5ee01037626d96591fed33f425f50405e56",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "131d8940fa37c0d1d4350f8c95eae7c9832f3716",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formtray/0.16.0/form-app.json",
-                  "bytes": 316,
-                  "sha256": "ea9c4e5d3f921ddc859127432ac38502fc4da718f8b6df2473fcf22019b06456"
                 }
               }
             },
