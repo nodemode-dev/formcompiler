@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.29.0 · 2026-12-05
+
+- FormChem is registered and live: `apps/formchem.json` builds `nodemode-dev/formchem` for Apple silicon and Intel Macs, Linux and Windows, as a draft release, in contract mode: `./formchem install`, `install-desktop` and `desktop build --config`, under cmd on Windows because its `build_app` runs on macOS and Linux only. Its chemistry packages (RDKit, Indigo, numpy) have Python 3.12 wheels for all four platforms, so there is no setup step.
+- FormShot is registered and live: `apps/formshot.json` builds `nodemode-dev/formshot` for the same four platforms, as a draft release, in contract mode in Git Bash on Windows. Its freeze builds the Rust engine's Python module on the pinned Rust 1.99.1, and both Cargo workspaces are cached.
+- Catalogue entries `formchem` (chemistry, `.fchem`) and `formshot` (rendering, `.fshot`), Apache-2.0, macOS 12, glibc 2.35, each with two skill packs and an MCP server; no Tauri updater. Both are `live` from the start: their repositories are public and they launch with FormBlocks in Group 9 on 5 December.
+- For the owner, once: the read token (`FORMCOMPILER_APP_TOKEN`) and the release App need access to `nodemode-dev/formchem` and `nodemode-dev/formshot` before `formai-build` can build them, and formadaptor's `spec/ids.json` must pair both. Neither app has been built by formcompiler; the first release run is the test on every platform.
+- The README counts 43 registered apps, all enabled, and 533 tests. No test was added.
+
 ## v0.28.0 · 2026-12-05
 
 - FormBlocks is registered and live: `apps/formblocks.json` builds `nodemode-dev/formblocks` for Apple silicon and Intel Macs, Linux and Windows, as a draft release, in contract mode: `./formblocks install --lite`, `install-desktop` and `desktop build --config`, in Git Bash on Windows. The frozen Python 3.12 engine is the Tauri resource `engine/`; the rpm is written uncompressed. The LDraw parts library is never in a release: the app fetches it after the person agrees.
