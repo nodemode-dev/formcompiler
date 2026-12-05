@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.28.0 · 2026-12-05
+
+- FormBlocks is registered and live: `apps/formblocks.json` builds `nodemode-dev/formblocks` for Apple silicon and Intel Macs, Linux and Windows, as a draft release, in contract mode: `./formblocks install --lite`, `install-desktop` and `desktop build --config`, in Git Bash on Windows. The frozen Python 3.12 engine is the Tauri resource `engine/`; the rpm is written uncompressed. The LDraw parts library is never in a release: the app fetches it after the person agrees.
+- Catalogue entry `formblocks`, bricks, Apache-2.0, project file `.fblk`, macOS 14, glibc 2.35, with two skill packs and an MCP server; no Tauri updater. Its state is `live` from the start: the repository is public and FormBlocks launches in Group 9 on 5 December. The entry is the app repository's own at 0.7.0 except that one line.
+- For the owner, once: the read token (`FORMCOMPILER_APP_TOKEN`) and the release App need access to `nodemode-dev/formblocks` before `formai-build` can build it, and formadaptor's `spec/ids.json` must pair FormBlocks (and FormDepth, registered in 0.27.0) before its spec run passes again. Only the Linux build has run, in the app repository; the first release run is the test on macOS and Windows.
+- The README counts 41 registered apps, all enabled, and 527 tests. No test was added.
+
 ## v0.27.0 · 2026-12-05
 
 - FormDepth is registered: `apps/formdepth.json` builds `nodemode-dev/formdepth` for Apple silicon and Intel Macs, Linux and Windows, as a draft release, in contract mode: `./formdepth install --lite`, `install-desktop` and `desktop build --config`, in Git Bash on Windows. The frozen Python 3.12 engine carries ONNX Runtime 1.31.0 and the imaging packages; PyTorch is never built in, the person adds it from the app.
