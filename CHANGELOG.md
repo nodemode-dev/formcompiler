@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.27.0 · 2026-12-05
+
+- FormDepth is registered: `apps/formdepth.json` builds `nodemode-dev/formdepth` for Apple silicon and Intel Macs, Linux and Windows, as a draft release, in contract mode: `./formdepth install --lite`, `install-desktop` and `desktop build --config`, in Git Bash on Windows. The frozen Python 3.12 engine carries ONNX Runtime 1.31.0 and the imaging packages; PyTorch is never built in, the person adds it from the app.
+- Its macOS setup is FormVis's: OpenCV built from source without FFmpeg, GStreamer or OpenEXR, with the pip wheel cache, because the release carries OpenCV. The Intel Mac build takes ONNX Runtime from `deps-macos-x64.json`.
+- Catalogue entry `formdepth`, depth, Apache-2.0, macOS 14, glibc 2.35, in prelaunch, with three skill packs and an MCP server; no Tauri updater.
+- For the owner, once: the read token (`FORMCOMPILER_APP_TOKEN`) and the release App need access to `nodemode-dev/formdepth` before `formai-build` can build it. Only the Linux build has run (from a fresh clone, with its AppImage started and used); the first release run is the test on macOS and Windows.
+- The README counts 40 registered apps, all enabled, and 524 tests. No test was added.
+
 ## v0.26.0 · 2026-12-01
 
 - FormLedger is registered: `apps/formledger.json` builds `nodemode-dev/formledger` for Apple silicon and Intel Macs, Linux and Windows, as a draft release, in commands mode. Its own `build_app` (bash) and `build_app.bat` (cmd) compile the Go server (Go 1.26.9) for the runner as the Tauri sidecar, then run `tauri build` with formcompiler's `--config`. The launcher has no `install-desktop`, so contract mode would stop.

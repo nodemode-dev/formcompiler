@@ -2,7 +2,8 @@
 
 Living log of all comment content, explainers, rationale, TODOs and removed code for the pipeline (the scripts, the workflows and the caller template). The source files stay comment-free per dev-rules `sub-skills/hashout-log/SUB-SKILL.md`; everything they would have said lives here, indexed. Read this first, then edit code surgically.
 
-Current build version: v0.26.0
+Current build version: v0.27.0
+Last updated: 2026-12-05 · v0.27.0 releases the entry headed "after v0.26.0" (heading left as written): FormDepth is registered in contract mode for all four platforms, a draft on its private repository (#formdepth)
 Last updated: 2026-12-01 · v0.26.0 releases the three entries headed "after v0.25.1" (headings left as written): FormLedger and FormCite are registered for the Group 8 launch, and FormREC's entry has its display name and its 0.10.0 build (#formledger, #formcite, #formrec-0-10)
 Last updated: 2026-11-26 · formDAM's Linux AppImage is a release file (v0.25.1, #formdam-appimage)
 Last updated: 2026-11-25 · FormSlot's Linux .zip is a release file (#formslot-linux-zip); adaptor.yml keeps a plan's hidden files in the artifact, so form.ext's `.claude/skills/HOSTS.md` reaches the propose job (#adaptor-hidden-files) (v0.25.0)
