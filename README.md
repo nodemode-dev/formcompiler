@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img alt="version v0.26.0" src="https://img.shields.io/badge/version-v0.26.0-eef0f4?style=flat-square">
+  <img alt="version v0.27.0" src="https://img.shields.io/badge/version-v0.27.0-eef0f4?style=flat-square">
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-watch_%C2%B7_release-2088FF?style=flat-square&logo=githubactions&logoColor=white">
   <img alt="Python 3.11+" src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="Builds for macOS, Windows and Linux" src="https://img.shields.io/badge/builds-macOS_%C2%B7_Windows_%C2%B7_Linux-2f7bf5?style=flat-square">
@@ -82,7 +82,7 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h4>39 registered apps, all enabled</h4>
+      <h4>40 registered apps, all enabled</h4>
       One <code>apps/&lt;app&gt;.json</code> each: version source · checks · platforms · toolchain · build commands · extra jobs · assets · update files · catalogue entry
     </td>
     <td width="33%" valign="top">
@@ -106,7 +106,7 @@
 - **Publishing:** the download store, update feeds, catalogue signature and yanks run in a private companion pipeline.
 - **Worker programs:** `binaries.yml`, started by hand, builds FormCAD's kernel and mesher workers on four runners, signs and notarizes them with the same values as the apps, and can open a draft release in `nodemode-dev/formai-binaries`, where the app downloads them from.
 - **Family spec proposals:** `adaptor.yml` runs every 12 hours at minute 48 (00:48 and 12:48 UTC) and by hand, runs formadaptor's generators for its targets without a secret, and opens a pull request with the release credential in each target that has a change.
-- **Tested:** 520 tests in 23 files (registry, versions, watch, triggers, tauri config, signing, notary key, app repository releases, GitHub binaries, workflow guards).
+- **Tested:** 524 tests in 23 files (registry, versions, watch, triggers, tauri config, signing, notary key, app repository releases, GitHub binaries, workflow guards).
 
 ## Where releases come from
 
