@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="https://formcompiler.formai.studio/"><b>FormCompiler on formai.studio</b></a> ·
+  <a href="https://formcompiler.formai.tools/"><b>FormCompiler on formai.tools</b></a> ·
   <a href="CHANGELOG.md">Changelog</a> ·
   <a href="#run-it-from-source">Run it from source</a>
 </p>
@@ -110,7 +110,7 @@
 
 ## Where releases come from
 
-FormCompiler builds and signs every Form app and drafts each release on the app's own repository, tagged `vX.Y.Z` at the gated commit. It is the factory and the gate and keeps no app release itself. Users install them with FormPortal or from each app's page on formai.studio.
+FormCompiler builds and signs every Form app and drafts each release on the app's own repository, tagged `vX.Y.Z` at the gated commit. It is the factory and the gate and keeps no app release itself. Users install them with FormPortal or from each app's page on formai.tools.
 
 ```
 app repo: bump version, push compile_v1.96.5 from main (or tag v1.96.5)
