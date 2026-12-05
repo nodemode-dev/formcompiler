@@ -1,0 +1,70 @@
+{
+  "app": "formshot",
+  "repository": "nodemode-dev/formshot",
+  "title": "FormShot",
+  "enabled": true,
+  "release": "draft",
+  "version": {
+    "file": "src-tauri/tauri.conf.json",
+    "pattern": ""
+  },
+  "checks": ["ci.yml"],
+  "platforms": ["macos-arm64", "macos-x64", "linux-x64", "windows-x64"],
+  "toolchain": {
+    "node": "22",
+    "python": "3.12",
+    "rust": true,
+    "rust_targets": "",
+    "rust_cache": ["src-tauri", "native"],
+    "go": "",
+    "linux_packages": "",
+    "windows_msvc": false
+  },
+  "build": {
+    "mode": "contract",
+    "cli": "formshot",
+    "install": true,
+    "install_args": "",
+    "install_desktop": true,
+    "windows_shell": "bash",
+    "macos": "",
+    "linux": "",
+    "windows": "",
+    "tauri_config": "{\"bundle\":{\"linux\":{\"rpm\":{\"compression\":{\"type\":\"none\"}}}}}"
+  },
+  "setup": {"macos": "", "linux": "", "windows": ""},
+  "post_build": {"macos": "", "linux": "", "windows": ""},
+  "artifacts": [],
+  "extras": [],
+  "assets": "",
+  "notes": "",
+  "updater": {
+    "tauri": false,
+    "tag_json": false,
+    "files": []
+  },
+  "signing": {
+    "macos": "apple",
+    "windows": "certificate"
+  },
+  "agents": {
+    "skills": ".claude/skills",
+    "mcp": true
+  },
+  "catalog": {
+    "id": "formshot",
+    "name": "FormShot",
+    "kind": "rendering",
+    "summary": "3D product rendering: open a model, dress its parts in materials, light it and watch a physically based picture converge.",
+    "identifier": "ai.nodemode.formshot",
+    "licence": "Apache-2.0",
+    "state": "live",
+    "project_extensions": [".fshot"],
+    "minimum_os": {
+      "macos": "macOS 12",
+      "windows": "",
+      "linux": "glibc 2.35"
+    }
+  },
+  "notes_for_owner": "Contract mode: ./formshot install (the backend, the engine toolchain and engine, and the frontend), install-desktop and desktop build --config, in Git Bash on Windows (setup/lib.sh knows MINGW). The desktop build builds the window, then freezes the service, which builds the Rust engine's Python module with maturin when it is missing; Rust is the 1.99.1 that rust-toolchain.toml pins, and both Cargo workspaces are cached. STEP and IGES reading (FormCAD's worker) and the Open Image Denoise denoiser are fetched by the person after install and are not in the build. The rpm is written uncompressed, as for FormBlocks. Nothing has been built by formcompiler yet."
+}

@@ -1,0 +1,70 @@
+{
+  "app": "formchem",
+  "repository": "nodemode-dev/formchem",
+  "title": "FormChem",
+  "enabled": true,
+  "release": "draft",
+  "version": {
+    "file": "src-tauri/tauri.conf.json",
+    "pattern": ""
+  },
+  "checks": ["ci.yml"],
+  "platforms": ["macos-arm64", "macos-x64", "linux-x64", "windows-x64"],
+  "toolchain": {
+    "node": "22",
+    "python": "3.12",
+    "rust": true,
+    "rust_targets": "",
+    "rust_cache": ["src-tauri"],
+    "go": "",
+    "linux_packages": "",
+    "windows_msvc": false
+  },
+  "build": {
+    "mode": "contract",
+    "cli": "formchem",
+    "install": true,
+    "install_args": "",
+    "install_desktop": true,
+    "windows_shell": "cmd",
+    "macos": "",
+    "linux": "",
+    "windows": "",
+    "tauri_config": "{\"bundle\":{\"linux\":{\"rpm\":{\"compression\":{\"type\":\"none\"}}}}}"
+  },
+  "setup": {"macos": "", "linux": "", "windows": ""},
+  "post_build": {"macos": "", "linux": "", "windows": ""},
+  "artifacts": [],
+  "extras": [],
+  "assets": "",
+  "notes": "",
+  "updater": {
+    "tauri": false,
+    "tag_json": false,
+    "files": []
+  },
+  "signing": {
+    "macos": "apple",
+    "windows": "certificate"
+  },
+  "agents": {
+    "skills": ".claude/skills",
+    "mcp": true
+  },
+  "catalog": {
+    "id": "formchem",
+    "name": "FormChem",
+    "kind": "chemistry",
+    "summary": "Structure drawing for molecules and reactions, with an MCP server so an agent draws in the same window you see.",
+    "identifier": "ai.nodemode.formchem",
+    "licence": "Apache-2.0",
+    "state": "live",
+    "project_extensions": [".fchem"],
+    "minimum_os": {
+      "macos": "macOS 12",
+      "windows": "",
+      "linux": "glibc 2.35"
+    }
+  },
+  "notes_for_owner": "Contract mode: ./formchem install (no --lite, which would leave out the engine's optional packages), install-desktop and desktop build --config, which runs build_app. build_app stops on any system but macOS and Linux, so Windows runs formchem.bat under cmd, whose desktop build passes --config on. RDKit 2025.9.3, Indigo 1.49.0 and numpy 2.5.5 have Python 3.12 wheels for Apple silicon and Intel Macs, Linux x64 and Windows x64 on PyPI, so no setup and no Intel Mac wheel is needed. The rpm is written uncompressed, as for FormBlocks. Nothing has been built by formcompiler yet."
+}
