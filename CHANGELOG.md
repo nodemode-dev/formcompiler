@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.30.0 · 2026-12-05
+
+- FormChem also opens its structure database files: `apps/formchem.json` lists `.fcdb` beside `.fchem` in `project_extensions`. FormChem 0.13.0 and later registers `.fcdb` as its own document type with a document icon, so the catalogue offers the app for both. FormChem 0.14.0's Linux deb, rpm and AppImage were built through this entry's contract (`install`, `install-desktop`, `desktop build --config`) in the app repository.
+- The README still counts 43 registered apps, all enabled. No test was added.
+
 ## v0.29.0 · 2026-12-05
 
 - FormChem is registered and live: `apps/formchem.json` builds `nodemode-dev/formchem` for Apple silicon and Intel Macs, Linux and Windows, as a draft release, in contract mode: `./formchem install`, `install-desktop` and `desktop build --config`, under cmd on Windows because its `build_app` runs on macOS and Linux only. Its chemistry packages (RDKit, Indigo, numpy) have Python 3.12 wheels for all four platforms, so there is no setup step.
