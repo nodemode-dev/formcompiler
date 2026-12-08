@@ -20,6 +20,7 @@ ARCH_TOKENS = [
     (re.compile(r"(?<![a-z0-9])(aarch64|arm64)(?![a-z0-9])", re.I), "arm64"),
     (re.compile(r"(?<![a-z0-9])(x86_64|x64|amd64|intel)(?![a-z0-9])", re.I), "x86_64"),
 ]
+PACKAGE_KINDS = ("flatpak",)
 SKIP = re.compile(r"(\.sig|\.tar\.gz|\.zsync|\.json|\.txt|\.md|\.sh|\.service|\.mcpb|\.msix|-with-formportal\.zip)$|SHA256SUMS", re.I)
 
 
@@ -64,6 +65,8 @@ def classify(name):
         return [("linux", a, "deb") for a in arches(name)]
     if lower.endswith(".rpm"):
         return [("linux", a, "rpm") for a in arches(name)]
+    if lower.endswith(".flatpak"):
+        return [("linux", a, "flatpak") for a in arches(name)]
     if lower.endswith(".msi"):
         return [("windows", a, "msi") for a in arches(name)]
     if lower.endswith(".exe") and "setup" in lower:
@@ -171,13 +174,13 @@ def whats_new(body):
 
 def release_entry(release, version, entry, sums, base="", origin=STORE):
     minimum = entry["catalog"].get("minimum_os", {})
-    artifacts = []
+    artifacts, packages = [], []
     for asset in sorted(release.get("assets", []), key=lambda a: a["name"]):
         digest = sums.get(asset["name"])
         if not digest or asset.get("size", 0) < 1:
             continue
         for platform, arch, kind in classify(asset["name"]):
-            artifacts.append({
+            (packages if kind in PACKAGE_KINDS else artifacts).append({
                 "platform": platform, "arch": arch, "kind": kind, "file": asset["name"],
                 "url": asset_url(asset, entry, version, base, origin), "bytes": asset["size"], "sha256": digest,
                 "minimum_os": minimum.get(platform, "") if platform in ("macos", "windows", "linux") else "",
@@ -189,6 +192,8 @@ def release_entry(release, version, entry, sums, base="", origin=STORE):
         "origin": origin if base else GITHUB,
         "artifacts": artifacts,
     }
+    if packages:
+        body["packages"] = packages
     sha = gh.source_of(release)[1]
     if sha:
         body["commit"] = sha

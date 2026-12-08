@@ -26,7 +26,17 @@ TOP = {
     "assets": (STR, False), "notes": (STR, False), "updater": (OBJ, True), "signing": (OBJ, True),
     "catalog": (OBJ, True), "agents": (OBJ, False), "notes_for_owner": (STR, False), "with_portal": (BOOL, False),
     "tag_trigger": (BOOL, False), "file_names": (STR, False), "windows_start_check": (STR, False),
+    "flatpak": (OBJ, False),
 }
+FLATPAK = {"enabled": (BOOL, False), "runtime": (STR, False), "runtime_version": (STR, False), "finish_args": (LIST, False)}
+FLATPAK_RUNTIME = "org.gnome.Platform"
+FLATPAK_RUNTIME_VERSION = "50"
+FLATPAK_FINISH_ARGS = [
+    "--share=ipc", "--share=network", "--socket=fallback-x11", "--socket=wayland", "--socket=pulseaudio", "--device=dri",
+    "--filesystem=home", "--filesystem=/media", "--filesystem=/run/media", "--filesystem=/mnt",
+    "--talk-name=org.freedesktop.Notifications", "--talk-name=org.kde.StatusNotifierWatcher",
+]
+FLATPAK_RUNNERS = {"linux-x64": ("ubuntu-24.04", "x86_64"), "linux-arm64": ("ubuntu-24.04-arm", "aarch64")}
 WINDOWS_START_CHECK = ("report", "gate", "off")
 AGENTS = {"skills": (STR, True), "mcp": (BOOL, True), "mcp_launch": (OBJ, False)}
 MCP_LAUNCH = {"command": (STR, True), "args": (LIST, False)}
@@ -218,6 +228,16 @@ def validate(entry, filename):
                     problems.append("agents.mcp_launch.command must be a path inside the installed app, relative to form-app.json")
                 if not all(isinstance(a, str) for a in launch.get("args", [])):
                     problems.append("agents.mcp_launch.args must be strings")
+    if "flatpak" in entry:
+        flatpak = entry["flatpak"]
+        fields("flatpak", flatpak, FLATPAK, problems)
+        if isinstance(flatpak, dict):
+            if not re.fullmatch(r"[A-Za-z][A-Za-z0-9_]*(\.[A-Za-z0-9_]+)+", str(flatpak.get("runtime", FLATPAK_RUNTIME))):
+                problems.append("flatpak.runtime must be a Flatpak runtime id, such as org.gnome.Platform")
+            if not re.fullmatch(r"[A-Za-z0-9._-]+", str(flatpak.get("runtime_version", FLATPAK_RUNTIME_VERSION))):
+                problems.append("flatpak.runtime_version must be a branch, such as 50")
+            if not all(isinstance(a, str) and re.fullmatch(r"--[a-z-]+(=[A-Za-z0-9._/:~*-]+)?", a) for a in flatpak.get("finish_args", [])):
+                problems.append("flatpak.finish_args must be --options such as --filesystem=host")
     if entry.get("with_portal"):
         if entry["catalog"]["id"] == PORTAL_ID:
             problems.append("with_portal is for the apps FormPortal installs, not FormPortal itself")
@@ -295,7 +315,27 @@ def config(entry):
         "with_portal": bool(entry.get("with_portal", False)),
         "file_names": entry.get("file_names", "formcompiler"),
         "windows_start_check": entry.get("windows_start_check", "report"),
+        "has_flatpak": bool(flatpak_matrix(entry)["include"]),
     }
+
+
+def flatpak_matrix(entry):
+    flatpak = entry.get("flatpak", {})
+    if not flatpak.get("enabled", True):
+        return {"include": []}
+    finish = list(dict.fromkeys(FLATPAK_FINISH_ARGS + list(flatpak.get("finish_args", []))))
+    rows = []
+    for platform in entry["platforms"]:
+        name = str(platform).rstrip("?").partition("=")[0]
+        if name not in FLATPAK_RUNNERS:
+            continue
+        runner, arch = FLATPAK_RUNNERS[name]
+        rows.append({
+            "platform": name, "runner": runner, "arch": arch, "identifier": entry["catalog"]["identifier"],
+            "runtime": flatpak.get("runtime", FLATPAK_RUNTIME), "runtime_version": flatpak.get("runtime_version", FLATPAK_RUNTIME_VERSION),
+            "finish_args": json.dumps(finish, separators=(",", ":")),
+        })
+    return {"include": rows}
 
 
 def extras_matrix(entry):
@@ -361,7 +401,7 @@ def main():
     entry = load(args.app)
     if not entry["enabled"]:
         sys.exit(f"::error::{entry['app']} is disabled in the registry: {entry.get('disabled_reason', '')}")
-    values = {"config": config(entry), "extras": extras_matrix(entry), "image": entry.get("image", {}),
+    values = {"config": config(entry), "extras": extras_matrix(entry), "flatpak": flatpak_matrix(entry), "image": entry.get("image", {}),
               "assets": entry.get("assets", ""), "notes": entry.get("notes", ""), "updater": entry["updater"],
               "notes_for_owner": entry.get("notes_for_owner", "")}
     write_outputs(values)

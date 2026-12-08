@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.31.0 · 2026-12-08
+
+- Every Linux release also ships a Flatpak (formportal#48): after the desktop build, `scripts/flatpak.py` repackages the platform's `.deb` on `org.gnome.Platform//50` as `<app>-<version>-linux-<x64 or arm64>.flatpak`, installable with `flatpak install --bundle` on any distribution, fetching its runtime from Flathub. Its runtime brings a current Mesa, which helps older graphics cards. The AppImage, deb and rpm are unchanged.
+- The registry has an optional `flatpak` object (`enabled`, `runtime`, `runtime_version`, `finish_args`), on by default for Linux platforms. FormPortal's entry adds `--filesystem=host` and the Flatpak portal, so FormPortal inside its Flatpak can install apps in any folder and start them on the host.
+- A failed Flatpak is a warning, never a failed release.
+- The catalogue lists the bundle under a release's `packages`, not `artifacts`, so a FormPortal before 0.78.0 never meets a kind it cannot read. For the owner: formai_dev's `catalog/schema/apps.schema.json` should gain `packages` and the kind `flatpak`.
+- No test was added; 532 pass.
+
 ## v0.30.0 · 2026-12-05
 
 - FormChem also opens its structure database files: `apps/formchem.json` lists `.fcdb` beside `.fchem` in `project_extensions`. FormChem 0.13.0 and later registers `.fcdb` as its own document type with a document icon, so the catalogue offers the app for both. FormChem 0.14.0's Linux deb, rpm and AppImage were built through this entry's contract (`install`, `install-desktop`, `desktop build --config`) in the app repository.

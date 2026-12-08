@@ -43,6 +43,7 @@
   "updater": {"tauri": true, "tag_json": false, "files": []},
   "signing": {"macos": "apple", "windows": "certificate"},
   "agents": {"skills": ".claude/skills", "mcp": true},
+  "flatpak": {"finish_args": ["--filesystem=host", "--talk-name=org.freedesktop.Flatpak"]},
   "catalog": {
     "id": "formai",
     "name": "FormPortal",
