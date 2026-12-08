@@ -2,7 +2,8 @@
 
 Living log of all comment content, explainers, rationale, TODOs and removed code for the pipeline (the scripts, the workflows and the caller template). The source files stay comment-free per dev-rules `sub-skills/hashout-log/SUB-SKILL.md`; everything they would have said lives here, indexed. Read this first, then edit code surgically.
 
-Current build version: v0.30.0
+Current build version: v0.31.0
+Last updated: 2026-12-08 · v0.31.0 releases the entry headed "after v0.30.0" (heading left as written): every Linux release also ships a Flatpak, made from its deb on Flathub's GNOME runtime, listed under the catalogue's `packages` (#flatpak)
 Last updated: 2026-12-05 · v0.30.0 changes only the registry: `apps/formchem.json` lists `.fcdb` beside `.fchem` in `project_extensions`; no pipeline file changed, so no new entry below
 Last updated: 2026-12-05 · v0.29.0 releases the entry headed "after v0.28.0" (heading left as written): FormChem and FormShot are registered in contract mode for all four platforms, live from their first entries, drafts on their public repositories (#formchem-formshot)
 Last updated: 2026-12-05 · v0.28.0 releases the entry headed "after v0.27.0" (heading left as written): FormBlocks is registered in contract mode for all four platforms, live from its first entry, a draft on its public repository (#formblocks)
