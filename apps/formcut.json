@@ -33,7 +33,7 @@
   },
   "setup": {"macos": "", "linux": "", "windows": ""},
   "post_build": {"macos": "", "linux": "", "windows": ""},
-  "artifacts": ["release-dist/*.zip", "release-dist/*-setup.exe"],
+  "artifacts": ["release-dist/*.zip", "release-dist/*-setup.exe", "release-dist/*.deb"],
   "extras": [
     {
       "name": "android",
