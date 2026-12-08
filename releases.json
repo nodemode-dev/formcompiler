@@ -1,7 +1,7 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2026-12-08T07:10:01Z",
+  "generated": "2026-12-08T23:42:57Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
@@ -19,128 +19,251 @@
       },
       "channels": {
         "stable": {
-          "version": "0.76.2",
-          "published": "2026-12-06T04:49:20Z",
-          "notes": "This release carries 0.76.0 and 0.76.1 as well, which were never published on their own.\n\nNew\n- Apps: FormBlocks (brick building on the open LDraw parts library), FormChem (structure drawing for molecules and reactions) and FormShot (3D product rendering) join FormPortal with their own icons, colours and pages. Each shows on Apps and Home as soon as its release is in the catalogue.\n- Apps: FormBlocks and FormShot are listed under 3D Editor Apps, and FormChem under Design Editor Apps.\n- Apps: FormChem and FormShot say which app each stands in for, ChemDraw and KeyShot, on Apps, on Home and on their own pages.\n- Home: the Form family counts 49 apps. Each app not released yet shows as a \"?\" in the family's row of icons, and a \"+\" at the end of the row opens Request a new Form App, like the tile at the foot of Home.\n\nChanged\n- Home: the countdown follows the new schedule. FormBlocks, FormChem and FormShot are out today, FormBench comes on 9 December with two more apps, and 13 December shows one more app beside the sealed day.\n- FormShot has its final icon.\n\nFixed\n- App pages: every app page shows its screenshot. FormBench's screenshot was no longer found under its name, and FormREC, FormLedger, FormCite, FormBlocks, FormChem and FormShot had none, so their pages showed only the icon.\n\nUnder the hood\n- Links to the website in the README, the demos and the agent skill packs point at formai.tools.",
+          "version": "0.78.0",
+          "published": "2026-12-08T23:19:33Z",
+          "notes": "This release carries 0.77.0 as well, which was never published on its own. You choose where your Form apps and their files go, on any drive, older graphics cards are looked after, and Linux gains Flatpak installs.\n\nNew\n- The first time FormPortal opens, it asks where to keep your Form apps: choose a folder, or paste a path in the Windows, Mac or Linux form. Use the default folder keeps today's place.\n- Preferences, Catalogue: Change folder moves every installed app to another folder, on any drive, and later installs and updates go there too. Use the default folder moves them back. FormPortal says which app is still open if one has to be closed first.\n- Preferences, Catalogue: Where things go sets the folder for projects and files, extensions and plugins, stock media and fonts, each on any drive.\n- App pages: Where it goes, on the Versions tab, moves one app to a folder of its own.\n- Preferences, Apps: Graphics. Automatic picks Compatibility for older graphics cards, such as a Radeon HD 7670 or a GeForce GT 730, on Windows and Linux, so the apps FormPortal opens, and FormPortal itself after a restart, avoid the graphics paths those cards lack. Standard and Software can be chosen too.\n- Linux: Flatpak is a package choice. FormPortal installs an app's Flatpak into your own Flatpak installation, can go back a version and remove it, and runs inside a Flatpak itself.\n- Windows: when FormPortal is installed outside your user folder and Program Files, on another drive for example, apps go in an Apps folder next to it.\n\nChanged\n- An app's download now waits next to the app's folder instead of in FormPortal's own folder on the system drive.\n\nFixed\n- Windows: an app's launcher no longer disappears right after FormPortal installs it. Each app keeps its own Start menu entry under Form apps, which follows updates, Go back and folder moves, and goes when the app is removed.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "linux",
               "arch": "arm64",
               "kind": "appimage",
-              "file": "formportal-0.76.2-linux-arm64.AppImage",
-              "url": "https://dl.formai.studio/formportal/0.76.2/formportal-0.76.2-linux-arm64.AppImage",
-              "bytes": 109316616,
-              "sha256": "099b3370ab6d3e93acd8584d4366dd7243855dca4f13540e716ff4ec0ad815ad",
+              "file": "formportal-0.78.0-linux-arm64.AppImage",
+              "url": "https://dl.formai.studio/formportal/0.78.0/formportal-0.78.0-linux-arm64.AppImage",
+              "bytes": 109431304,
+              "sha256": "33e59a9549dd7aa899288edd698a12f16f210195c0170b5612af97745d834c0f",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "arm64",
               "kind": "deb",
-              "file": "formportal-0.76.2-linux-arm64.deb",
-              "url": "https://dl.formai.studio/formportal/0.76.2/formportal-0.76.2-linux-arm64.deb",
-              "bytes": 33479294,
-              "sha256": "4e4a4aba0f87c05fa761d933cfcd0a1e4aba53577aacecdde7e4e817dc573217",
+              "file": "formportal-0.78.0-linux-arm64.deb",
+              "url": "https://dl.formai.studio/formportal/0.78.0/formportal-0.78.0-linux-arm64.deb",
+              "bytes": 33618938,
+              "sha256": "e2da7915cf6e4de531194b9ffe5bbffa2f20e6e109e2002d2efb08c1cdcbfda1",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "arm64",
               "kind": "rpm",
-              "file": "formportal-0.76.2-linux-arm64.rpm",
-              "url": "https://dl.formai.studio/formportal/0.76.2/formportal-0.76.2-linux-arm64.rpm",
-              "bytes": 33484822,
-              "sha256": "3eb1bf7c5d52d49b405f58cb7a7d6a2ab86384eae39d7ba531878568a500a528",
+              "file": "formportal-0.78.0-linux-arm64.rpm",
+              "url": "https://dl.formai.studio/formportal/0.78.0/formportal-0.78.0-linux-arm64.rpm",
+              "bytes": 33621999,
+              "sha256": "945c483c039d8a70cbf4cf20ebf7047a67dc4401159c90578bd18f86b5f3139c",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formportal-0.76.2-linux-x86_64.AppImage",
-              "url": "https://dl.formai.studio/formportal/0.76.2/formportal-0.76.2-linux-x86_64.AppImage",
-              "bytes": 111786488,
-              "sha256": "d93a8dc59d5067facf9a68659e13c6647a70d19d9ddaacc1cb9718ec57e21f78",
+              "file": "formportal-0.78.0-linux-x86_64.AppImage",
+              "url": "https://dl.formai.studio/formportal/0.78.0/formportal-0.78.0-linux-x86_64.AppImage",
+              "bytes": 111897080,
+              "sha256": "e5702ec470932f0128639ffb22a6ea57b59c5e890e65036aa44b966aadf70a4d",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formportal-0.76.2-linux-x86_64.deb",
-              "url": "https://dl.formai.studio/formportal/0.76.2/formportal-0.76.2-linux-x86_64.deb",
-              "bytes": 34029772,
-              "sha256": "deaf8d9b3ff3b2744cb7808cc0d8d53bfdf77d9cf989cb25e371b39c388e9a7e",
+              "file": "formportal-0.78.0-linux-x86_64.deb",
+              "url": "https://dl.formai.studio/formportal/0.78.0/formportal-0.78.0-linux-x86_64.deb",
+              "bytes": 34184010,
+              "sha256": "d47c8ccbf29b19c521918bebc4e4f7b5c311b3397834a7835f6aebeb0f4fa457",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formportal-0.76.2-linux-x86_64.rpm",
-              "url": "https://dl.formai.studio/formportal/0.76.2/formportal-0.76.2-linux-x86_64.rpm",
-              "bytes": 34033902,
-              "sha256": "8b2b8165400dce2b1ffce9a50e6c4bf778074536ee65509ee8d4c00aef3c8ef3",
+              "file": "formportal-0.78.0-linux-x86_64.rpm",
+              "url": "https://dl.formai.studio/formportal/0.78.0/formportal-0.78.0-linux-x86_64.rpm",
+              "bytes": 34188234,
+              "sha256": "5a0f6caa4be5fed120a86984d97f73c4a325a8dedf7a966269f07da981a47c56",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formportal-0.76.2-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formportal/0.76.2/formportal-0.76.2-macos-arm64.dmg",
-              "bytes": 33218152,
-              "sha256": "20796e18073e0181d50b5794167fc1cb0880a5760b8a0cfd2e1607e31b0bb15a",
+              "file": "formportal-0.78.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formportal/0.78.0/formportal-0.78.0-macos-arm64.dmg",
+              "bytes": 33340675,
+              "sha256": "ab9077334f80cec9dd7f444ebe5a0e7f61fce01e308fcda2718c4e6cf7d9dfb3",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formportal-0.76.2-macos-x86_64.dmg",
-              "url": "https://dl.formai.studio/formportal/0.76.2/formportal-0.76.2-macos-x86_64.dmg",
-              "bytes": 33984662,
-              "sha256": "8b441f22bf027c2a1e468122e9cc89b8355afafd6c725548d6d91f80f344c86d",
+              "file": "formportal-0.78.0-macos-x86_64.dmg",
+              "url": "https://dl.formai.studio/formportal/0.78.0/formportal-0.78.0-macos-x86_64.dmg",
+              "bytes": 34122547,
+              "sha256": "f7cbf9dd88f95a1500e150e162c3aa4243f00f09522218de948fb29e026a9453",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "windows",
               "arch": "arm64",
               "kind": "nsis",
-              "file": "formportal-0.76.2-windows-arm64-setup.exe",
-              "url": "https://dl.formai.studio/formportal/0.76.2/formportal-0.76.2-windows-arm64-setup.exe",
-              "bytes": 28858624,
-              "sha256": "4fbc8bf512d668ebcd86f5055fea83d1717a6ecaa21f4c94a56a22b4bb2ef760",
+              "file": "formportal-0.78.0-windows-arm64-setup.exe",
+              "url": "https://dl.formai.studio/formportal/0.78.0/formportal-0.78.0-windows-arm64-setup.exe",
+              "bytes": 28935784,
+              "sha256": "410a7e1589db91d9db2f2f71bdf85707bff82b85d7cfe76dd20ab5d67be24fe8",
               "minimum_os": "Windows 10"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formportal-0.76.2-windows-x86_64-setup.exe",
-              "url": "https://dl.formai.studio/formportal/0.76.2/formportal-0.76.2-windows-x86_64-setup.exe",
-              "bytes": 29462016,
-              "sha256": "73eaa40aa6de453c6e7a14232cbd9ff3a1845eaa977438e6f02e0df67cc7ef04",
+              "file": "formportal-0.78.0-windows-x86_64-setup.exe",
+              "url": "https://dl.formai.studio/formportal/0.78.0/formportal-0.78.0-windows-x86_64-setup.exe",
+              "bytes": 29554112,
+              "sha256": "0458bc967fb8833984ecc314d143b1d8bfd65c2840012c4fee3ed934ffd36fe0",
               "minimum_os": "Windows 10"
             }
           ],
-          "commit": "4d06cc82a88774b9eb2c5bde531ed856206abb31",
+          "commit": "e693f34c3e6853fe1a6c856d2950c80ed4b0b0ab",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formportal/0.76.2/form-app.json",
+              "url": "https://dl.formai.studio/formportal/0.78.0/form-app.json",
               "bytes": 2736,
-              "sha256": "a47a6b4ebbf4e1a0012466b25da17cefb45a31fcaa459f7da7052fb3b8bc74d6"
+              "sha256": "148a6531d60801f2c54966d770b451b7319ba1dc1afc4d2bb15171f4fcde2518"
             },
             "skills": {
-              "file": "formportal-skills-v0.76.2.zip",
-              "url": "https://dl.formai.studio/formportal/0.76.2/formportal-skills-v0.76.2.zip",
-              "bytes": 44496,
-              "sha256": "3928c94d03dff24e3c268e3c8a21b91b3b072fe711805057d33949e8a3bdd595"
+              "file": "formportal-skills-v0.78.0.zip",
+              "url": "https://dl.formai.studio/formportal/0.78.0/formportal-skills-v0.78.0.zip",
+              "bytes": 44839,
+              "sha256": "df71a961495ad55d02ea41503dcbb3d3f10dfc742f08cb97b054ec3c0ea2b088"
             }
           },
           "history": [
+            {
+              "version": "0.76.2",
+              "published": "2026-12-06T04:49:20Z",
+              "notes": "This release carries 0.76.0 and 0.76.1 as well, which were never published on their own.\n\nNew\n- Apps: FormBlocks (brick building on the open LDraw parts library), FormChem (structure drawing for molecules and reactions) and FormShot (3D product rendering) join FormPortal with their own icons, colours and pages. Each shows on Apps and Home as soon as its release is in the catalogue.\n- Apps: FormBlocks and FormShot are listed under 3D Editor Apps, and FormChem under Design Editor Apps.\n- Apps: FormChem and FormShot say which app each stands in for, ChemDraw and KeyShot, on Apps, on Home and on their own pages.\n- Home: the Form family counts 49 apps. Each app not released yet shows as a \"?\" in the family's row of icons, and a \"+\" at the end of the row opens Request a new Form App, like the tile at the foot of Home.\n\nChanged\n- Home: the countdown follows the new schedule. FormBlocks, FormChem and FormShot are out today, FormBench comes on 9 December with two more apps, and 13 December shows one more app beside the sealed day.\n- FormShot has its final icon.\n\nFixed\n- App pages: every app page shows its screenshot. FormBench's screenshot was no longer found under its name, and FormREC, FormLedger, FormCite, FormBlocks, FormChem and FormShot had none, so their pages showed only the icon.\n\nUnder the hood\n- Links to the website in the README, the demos and the agent skill packs point at formai.tools.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "appimage",
+                  "file": "formportal-0.76.2-linux-arm64.AppImage",
+                  "url": "https://dl.formai.studio/formportal/0.76.2/formportal-0.76.2-linux-arm64.AppImage",
+                  "bytes": 109316616,
+                  "sha256": "099b3370ab6d3e93acd8584d4366dd7243855dca4f13540e716ff4ec0ad815ad",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "deb",
+                  "file": "formportal-0.76.2-linux-arm64.deb",
+                  "url": "https://dl.formai.studio/formportal/0.76.2/formportal-0.76.2-linux-arm64.deb",
+                  "bytes": 33479294,
+                  "sha256": "4e4a4aba0f87c05fa761d933cfcd0a1e4aba53577aacecdde7e4e817dc573217",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "rpm",
+                  "file": "formportal-0.76.2-linux-arm64.rpm",
+                  "url": "https://dl.formai.studio/formportal/0.76.2/formportal-0.76.2-linux-arm64.rpm",
+                  "bytes": 33484822,
+                  "sha256": "3eb1bf7c5d52d49b405f58cb7a7d6a2ab86384eae39d7ba531878568a500a528",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formportal-0.76.2-linux-x86_64.AppImage",
+                  "url": "https://dl.formai.studio/formportal/0.76.2/formportal-0.76.2-linux-x86_64.AppImage",
+                  "bytes": 111786488,
+                  "sha256": "d93a8dc59d5067facf9a68659e13c6647a70d19d9ddaacc1cb9718ec57e21f78",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formportal-0.76.2-linux-x86_64.deb",
+                  "url": "https://dl.formai.studio/formportal/0.76.2/formportal-0.76.2-linux-x86_64.deb",
+                  "bytes": 34029772,
+                  "sha256": "deaf8d9b3ff3b2744cb7808cc0d8d53bfdf77d9cf989cb25e371b39c388e9a7e",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formportal-0.76.2-linux-x86_64.rpm",
+                  "url": "https://dl.formai.studio/formportal/0.76.2/formportal-0.76.2-linux-x86_64.rpm",
+                  "bytes": 34033902,
+                  "sha256": "8b2b8165400dce2b1ffce9a50e6c4bf778074536ee65509ee8d4c00aef3c8ef3",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formportal-0.76.2-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formportal/0.76.2/formportal-0.76.2-macos-arm64.dmg",
+                  "bytes": 33218152,
+                  "sha256": "20796e18073e0181d50b5794167fc1cb0880a5760b8a0cfd2e1607e31b0bb15a",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formportal-0.76.2-macos-x86_64.dmg",
+                  "url": "https://dl.formai.studio/formportal/0.76.2/formportal-0.76.2-macos-x86_64.dmg",
+                  "bytes": 33984662,
+                  "sha256": "8b441f22bf027c2a1e468122e9cc89b8355afafd6c725548d6d91f80f344c86d",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "arm64",
+                  "kind": "nsis",
+                  "file": "formportal-0.76.2-windows-arm64-setup.exe",
+                  "url": "https://dl.formai.studio/formportal/0.76.2/formportal-0.76.2-windows-arm64-setup.exe",
+                  "bytes": 28858624,
+                  "sha256": "4fbc8bf512d668ebcd86f5055fea83d1717a6ecaa21f4c94a56a22b4bb2ef760",
+                  "minimum_os": "Windows 10"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formportal-0.76.2-windows-x86_64-setup.exe",
+                  "url": "https://dl.formai.studio/formportal/0.76.2/formportal-0.76.2-windows-x86_64-setup.exe",
+                  "bytes": 29462016,
+                  "sha256": "73eaa40aa6de453c6e7a14232cbd9ff3a1845eaa977438e6f02e0df67cc7ef04",
+                  "minimum_os": "Windows 10"
+                }
+              ],
+              "commit": "4d06cc82a88774b9eb2c5bde531ed856206abb31",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formportal/0.76.2/form-app.json",
+                  "bytes": 2736,
+                  "sha256": "a47a6b4ebbf4e1a0012466b25da17cefb45a31fcaa459f7da7052fb3b8bc74d6"
+                },
+                "skills": {
+                  "file": "formportal-skills-v0.76.2.zip",
+                  "url": "https://dl.formai.studio/formportal/0.76.2/formportal-skills-v0.76.2.zip",
+                  "bytes": 44496,
+                  "sha256": "3928c94d03dff24e3c268e3c8a21b91b3b072fe711805057d33949e8a3bdd595"
+                }
+              }
+            },
             {
               "version": "0.75.0",
               "published": "2026-12-02T04:11:41Z",
@@ -3644,98 +3767,191 @@
       },
       "channels": {
         "stable": {
-          "version": "0.16.0",
-          "published": "2026-12-03T17:34:49Z",
-          "notes": "Read a paper inside FormCite, see agents' changes in the open window as they happen, and let Claude Code and the other agents do everything you can do in the app, collections included.\n\nNew\n- View paper: a paper's PDF opens inside the window, sharp at any zoom, with page thumbnails or the paper's outline, fit width, fit page and percent zoom, find with highlighted matches, selectable text, working citation and web links, a dark-page mode, download and print. It remembers the last page of each paper.\n- View paper is the main action in the details pane, on double-click or Enter on a row, in the row and Library menus, and on Cmd+O (Ctrl+O on Windows and Linux). Open in System Viewer stays on Cmd+Shift+O. A paper whose PDF is not attached yet fetches it first.\n- The window follows every change to the library, whoever makes it: an agent, the command line, an import or another tool. New papers, edits, tags, notes, files, Trash and collections appear within a second, in place, keeping your selection, scroll position and open details. Papers an agent adds glow briefly.\n- Agents: Claude Code and the other agents in the dock reach every window command and 65 library tools, among them collections, editing any field, notes, tags, files, Trash, duplicates and merging, import and export, saved searches and undo.\n- Agents: up to 50 identifiers can be added in one call, straight into a collection and with tags if asked.\n\nChanged\n- Deleting forever, emptying Trash and deleting a collection ask you first when an agent does them. Approving connections and the network switches stay yours alone, and read-only access stays read-only.\n\nFixed\n- Agents could not make a collection. Creating, renaming and filling collections now work from the dock.\n- Adding many arXiv papers timed out. arXiv is now asked once for a whole batch, paced, retried when it asks to slow down, and cached, and a retried add reports the paper it already added instead of adding it twice.\n- Agents' answers were huge: one paper came back as about 70,000 characters. Answers are now short by default, with the full record on request.\n- The window showed nothing an agent added until FormCite was restarted.\n- Quitting with the window open took about 30 seconds; it now takes under a second.\n\nKnown issues\n- A library with fewer than four collections shows a little empty space in the Collections section, so the Tags section does not move when a collection is added.",
+          "version": "0.16.1",
+          "published": "2026-12-08T23:19:36Z",
+          "notes": "A small fix release for Linux outside Debian and Ubuntu: online lookups work again, and the agent dock's terminals run system programs.\n\nFixed\n- Linux: adding a paper by DOI, and every other online lookup, failed on NixOS, Fedora, Arch and openSUSE with \"certificate verify failed\". FormCite looked for trusted certificates only where Debian and Ubuntu keep them. It now uses the certificates of the system it runs on, wherever they are kept, together with a copy of Mozilla's list that it carries itself. If it still finds none, it says so and names SSL_CERT_FILE.\n- Linux: programs started in the agent dock's terminal could stop with \"symbol lookup error\", for example on NixOS, which also broke Claude Code's hooks there. Terminals, the browser, the system viewer and FormPDF now start with your own library path instead of FormCite's.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formcite-0.16.0-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formcite/0.16.0/formcite-0.16.0-linux-x64.AppImage",
-              "bytes": 140188152,
-              "sha256": "a4f71ecefdd2a53e44e734be58fee0cceb4af4c36836bcc4734c37390470e2be",
+              "file": "formcite-0.16.1-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formcite/0.16.1/formcite-0.16.1-linux-x64.AppImage",
+              "bytes": 140327416,
+              "sha256": "d3f144f5e93a7661159ca80bff67d796aa5e02aa4d81e638b77ecd03a0bcf8ee",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formcite-0.16.0-linux-x64.deb",
-              "url": "https://dl.formai.studio/formcite/0.16.0/formcite-0.16.0-linux-x64.deb",
-              "bytes": 50944788,
-              "sha256": "f017efd3305d4aa97d0b1972b16e6e3b7cb7765f440c0b0a91ae904145d660a7",
+              "file": "formcite-0.16.1-linux-x64.deb",
+              "url": "https://dl.formai.studio/formcite/0.16.1/formcite-0.16.1-linux-x64.deb",
+              "bytes": 51083762,
+              "sha256": "8370e871b183129be101a4f41640c1d0790712854b6f940c8530b0790ce08559",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formcite-0.16.0-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formcite/0.16.0/formcite-0.16.0-linux-x64.rpm",
-              "bytes": 50947610,
-              "sha256": "e7b3f43de55fda3f7c9e910295efc0088e4f3e6083415fc8ab43a91420e53ef1",
+              "file": "formcite-0.16.1-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formcite/0.16.1/formcite-0.16.1-linux-x64.rpm",
+              "bytes": 51089131,
+              "sha256": "e756649605809f7a140daff72e41cae476723690cad79152725bcf5942119f74",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formcite-0.16.0-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formcite/0.16.0/formcite-0.16.0-macos-arm64.dmg",
-              "bytes": 32467210,
-              "sha256": "bf4028fc35765103efb635fcdd7f010c67f7763e6d6e43dcef173c4245152793",
+              "file": "formcite-0.16.1-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formcite/0.16.1/formcite-0.16.1-macos-arm64.dmg",
+              "bytes": 32605968,
+              "sha256": "e7fbf3f0264186b42ffbab6f949288a237339d2a1a8f9fc665df6ceadc720b56",
               "minimum_os": "macOS 10.13"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formcite-0.16.0-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formcite/0.16.0/formcite-0.16.0-macos-x64.dmg",
-              "bytes": 33847415,
-              "sha256": "5e4e4176c93f6c7291272bb9e396f7111a2be7b5bf923ef5803bffb70763313b",
+              "file": "formcite-0.16.1-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formcite/0.16.1/formcite-0.16.1-macos-x64.dmg",
+              "bytes": 34020106,
+              "sha256": "43f5e7f5be2d9bfdf4a229053444aeaf0153bd29d6e737c383c94fa944cde0e9",
               "minimum_os": "macOS 10.13"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formcite-0.16.0-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formcite/0.16.0/formcite-0.16.0-windows-x64-setup.exe",
-              "bytes": 31671208,
-              "sha256": "09b7f07cd049c352c8d1fcecb2ac1b869d981460531f8427e67ac4c49247c409",
+              "file": "formcite-0.16.1-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formcite/0.16.1/formcite-0.16.1-windows-x64-setup.exe",
+              "bytes": 31799976,
+              "sha256": "fcfe3d811561ebcf9fcdfe3d3fc46828725563471d70fcf3f7a39001b88c97d8",
               "minimum_os": "Windows 10"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formcite-0.16.0-windows-x64.msi",
-              "url": "https://dl.formai.studio/formcite/0.16.0/formcite-0.16.0-windows-x64.msi",
-              "bytes": 32276480,
-              "sha256": "705d55b29ec3cc6cf1472b55ae30f44dfe3cf67dc2c4570367596a1100f7d7cf",
+              "file": "formcite-0.16.1-windows-x64.msi",
+              "url": "https://dl.formai.studio/formcite/0.16.1/formcite-0.16.1-windows-x64.msi",
+              "bytes": 32403456,
+              "sha256": "5c02515c7c23e37bfea1b042d1e748d3a7f6f7468b432911df005817461486db",
               "minimum_os": "Windows 10"
             }
           ],
-          "commit": "3e01c419630b51545c38c19d49ca1f28592c1a8c",
+          "commit": "cfff6a5b0da8f34ab8198a7b8e8db098daadd22e",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formcite/0.16.0/form-app.json",
+              "url": "https://dl.formai.studio/formcite/0.16.1/form-app.json",
               "bytes": 2544,
-              "sha256": "e746fad9909cd77e2f1c951e76496489b3e78fe21b7ecb4ecee81470cdb50b4a"
+              "sha256": "993583fa15dfe92e9f26a79f7572ebe6b7d01e28c0c24ef1d663fe5254ad4849"
             },
             "skills": {
-              "file": "formcite-skills-v0.16.0.zip",
-              "url": "https://dl.formai.studio/formcite/0.16.0/formcite-skills-v0.16.0.zip",
+              "file": "formcite-skills-v0.16.1.zip",
+              "url": "https://dl.formai.studio/formcite/0.16.1/formcite-skills-v0.16.1.zip",
               "bytes": 11872,
               "sha256": "84ec3d4f58ad970c5c7f0500bed40801e39915ba3f91935c935588bd71b80630"
             }
           },
           "history": [
+            {
+              "version": "0.16.0",
+              "published": "2026-12-03T17:34:49Z",
+              "notes": "Read a paper inside FormCite, see agents' changes in the open window as they happen, and let Claude Code and the other agents do everything you can do in the app, collections included.\n\nNew\n- View paper: a paper's PDF opens inside the window, sharp at any zoom, with page thumbnails or the paper's outline, fit width, fit page and percent zoom, find with highlighted matches, selectable text, working citation and web links, a dark-page mode, download and print. It remembers the last page of each paper.\n- View paper is the main action in the details pane, on double-click or Enter on a row, in the row and Library menus, and on Cmd+O (Ctrl+O on Windows and Linux). Open in System Viewer stays on Cmd+Shift+O. A paper whose PDF is not attached yet fetches it first.\n- The window follows every change to the library, whoever makes it: an agent, the command line, an import or another tool. New papers, edits, tags, notes, files, Trash and collections appear within a second, in place, keeping your selection, scroll position and open details. Papers an agent adds glow briefly.\n- Agents: Claude Code and the other agents in the dock reach every window command and 65 library tools, among them collections, editing any field, notes, tags, files, Trash, duplicates and merging, import and export, saved searches and undo.\n- Agents: up to 50 identifiers can be added in one call, straight into a collection and with tags if asked.\n\nChanged\n- Deleting forever, emptying Trash and deleting a collection ask you first when an agent does them. Approving connections and the network switches stay yours alone, and read-only access stays read-only.\n\nFixed\n- Agents could not make a collection. Creating, renaming and filling collections now work from the dock.\n- Adding many arXiv papers timed out. arXiv is now asked once for a whole batch, paced, retried when it asks to slow down, and cached, and a retried add reports the paper it already added instead of adding it twice.\n- Agents' answers were huge: one paper came back as about 70,000 characters. Answers are now short by default, with the full record on request.\n- The window showed nothing an agent added until FormCite was restarted.\n- Quitting with the window open took about 30 seconds; it now takes under a second.\n\nKnown issues\n- A library with fewer than four collections shows a little empty space in the Collections section, so the Tags section does not move when a collection is added.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formcite-0.16.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formcite/0.16.0/formcite-0.16.0-linux-x64.AppImage",
+                  "bytes": 140188152,
+                  "sha256": "a4f71ecefdd2a53e44e734be58fee0cceb4af4c36836bcc4734c37390470e2be",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formcite-0.16.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formcite/0.16.0/formcite-0.16.0-linux-x64.deb",
+                  "bytes": 50944788,
+                  "sha256": "f017efd3305d4aa97d0b1972b16e6e3b7cb7765f440c0b0a91ae904145d660a7",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formcite-0.16.0-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formcite/0.16.0/formcite-0.16.0-linux-x64.rpm",
+                  "bytes": 50947610,
+                  "sha256": "e7b3f43de55fda3f7c9e910295efc0088e4f3e6083415fc8ab43a91420e53ef1",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formcite-0.16.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formcite/0.16.0/formcite-0.16.0-macos-arm64.dmg",
+                  "bytes": 32467210,
+                  "sha256": "bf4028fc35765103efb635fcdd7f010c67f7763e6d6e43dcef173c4245152793",
+                  "minimum_os": "macOS 10.13"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formcite-0.16.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formcite/0.16.0/formcite-0.16.0-macos-x64.dmg",
+                  "bytes": 33847415,
+                  "sha256": "5e4e4176c93f6c7291272bb9e396f7111a2be7b5bf923ef5803bffb70763313b",
+                  "minimum_os": "macOS 10.13"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formcite-0.16.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formcite/0.16.0/formcite-0.16.0-windows-x64-setup.exe",
+                  "bytes": 31671208,
+                  "sha256": "09b7f07cd049c352c8d1fcecb2ac1b869d981460531f8427e67ac4c49247c409",
+                  "minimum_os": "Windows 10"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formcite-0.16.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formcite/0.16.0/formcite-0.16.0-windows-x64.msi",
+                  "bytes": 32276480,
+                  "sha256": "705d55b29ec3cc6cf1472b55ae30f44dfe3cf67dc2c4570367596a1100f7d7cf",
+                  "minimum_os": "Windows 10"
+                }
+              ],
+              "commit": "3e01c419630b51545c38c19d49ca1f28592c1a8c",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formcite/0.16.0/form-app.json",
+                  "bytes": 2544,
+                  "sha256": "e746fad9909cd77e2f1c951e76496489b3e78fe21b7ecb4ecee81470cdb50b4a"
+                },
+                "skills": {
+                  "file": "formcite-skills-v0.16.0.zip",
+                  "url": "https://dl.formai.studio/formcite/0.16.0/formcite-skills-v0.16.0.zip",
+                  "bytes": 11872,
+                  "sha256": "84ec3d4f58ad970c5c7f0500bed40801e39915ba3f91935c935588bd71b80630"
+                }
+              }
+            },
             {
               "version": "0.15.2",
               "published": "2026-12-02T04:11:40Z",
@@ -4151,98 +4367,191 @@
       },
       "channels": {
         "stable": {
-          "version": "2.33.0",
-          "published": "2026-12-07T18:33:05Z",
-          "notes": "This release carries 2.25.0 to 2.32.0 as well, which were never published on their own. FormCut gains separate picture and sound tracks, nested sequences, a mixer, Essential Graphics and audio and video plug-ins.\n\nNew\n- Timeline: separate V and A tracks in Advanced mode. A clip's picture and its sound stay linked, tracks can be soloed, and Add audio track adds one.\n- Sequences: nest clips into a sequence, double-click into it and back out, duplicate a sequence and sort sequences into folders. A nested sequence shows what is under it wherever it is empty.\n- Editing: three-point edits can send a clip's sound to an audio track you choose with Sound to.\n- Workspace: panels float and dock, workspaces can be saved under a name, and a new Scopes panel is included.\n- Mixer: a strip for each track, buses, a master, sends, effects on each strip, Measure and a live master meter. The Audio workspace opens it, and exports use the same mix you hear.\n- Effects: audio effects with real settings: Parametric EQ, Compressor, Limiter, Gate, Multiband Compressor and Delay. Video gains Drop Shadow, Crop, and Timecode, Clip Name and Text Burn-in.\n- Essential Graphics: graphic clips made of text, shape and image layers, layers that follow other layers, templates with the controls their author chose to show, and Save as template. The Graphics workspace opens the panel.\n- Plug-ins: CLAP, VST3 and LV2 audio effects on clips and mixer strips, AudioUnit effects on macOS, and OFX video effects in the effects browser under Plugins. Each opens its own window, and its settings also show as sliders.\n- Agents: new MCP tools for tracks, sequences, nesting, three-point edits, the mixer, effects, graphics and plug-ins.\n\nImproved\n- Plug-ins run in a program of their own beside the engine, so a plug-in that crashes does not take FormCut with it. A clip whose plug-in is missing or has crashed plays without the effect, and a notice says so.\n- Effects browser: each audio effect's card shows a waveform of a test sound before and after the effect.",
+          "version": "2.34.0",
+          "published": "2026-12-08T23:19:29Z",
+          "notes": "Import, drag and drop and the menus work properly on Linux, plus a round of editing tools: ripple trims, fit to fill, markers, an effects tree and a render queue.\n\nNew\n- Pro tab: Ripple In and Ripple Out beside roll, slip and slide, and a one-sample step for audio clips.\n- Pro tab: Insert and Overwrite place a clip by any three of the source and timeline In and Out marks, and Fit to fill retimes the source's range to fill the timeline's.\n- Editor: a tools column, coloured markers you can move, keyboard shortcuts shown on the menus, the bin as a list, an effects tree, effects dragged onto clips, audio scrubbing and a render queue.\n- Plug-ins: a plug-in folder for each format in Settings, scanned first.\n- Agents: new MCP tools for trims and for exporting and importing a timeline.\n\nFixed\n- Linux: the file dialog opens. Before, it failed and FormCut treated that as a cancel.\n- Linux: Import works, and files dragged from the file manager land in the media pane or straight on a track.\n- Windows and Linux: there is one menu bar, FormCut's own. Before, a second one sat above it.\n- Right-click no longer shows the web view's Back, Forward and Reload.\n- Plug-ins: VST3 and CLAP effects with a sidechain or extra outputs now load. Some, made with JUCE, refused before.\n- Audio: a clip whose source In was only a few samples in now plays and exports. Before, its sound failed to decode.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formcut-2.33.0-android-arm64.apk",
-              "url": "https://dl.formai.studio/formcut/2.33.0/formcut-2.33.0-android-arm64.apk",
-              "bytes": 128893361,
-              "sha256": "daffcbfda9d0dbbb2b8eafcfd658e78e27cef66a041b1769e1bc7b0a7813d5f9",
+              "file": "formcut-2.34.0-android-arm64.apk",
+              "url": "https://dl.formai.studio/formcut/2.34.0/formcut-2.34.0-android-arm64.apk",
+              "bytes": 128713377,
+              "sha256": "5b9edc2d70f5b80babc1d1308d6c55bb800cf8907345becf96bcb74c71fdd8ae",
               "minimum_os": ""
             },
             {
               "platform": "ios",
               "arch": "arm64",
               "kind": "ipa",
-              "file": "formcut-2.33.0-ios-arm64.ipa",
-              "url": "https://dl.formai.studio/formcut/2.33.0/formcut-2.33.0-ios-arm64.ipa",
-              "bytes": 3520940,
-              "sha256": "a3fea763ef5b71062ff49cc545db5bf76d0a4b19b50e92f090bd305e2a08d275",
+              "file": "formcut-2.34.0-ios-arm64.ipa",
+              "url": "https://dl.formai.studio/formcut/2.34.0/formcut-2.34.0-ios-arm64.ipa",
+              "bytes": 3520723,
+              "sha256": "34eeafeba09d4531a9dec3f9d1c2b4c9f6108e5fa61d1bd1e9ea2cb5aa6a5dc7",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formcut-2.33.0-linux-x64.zip",
-              "url": "https://dl.formai.studio/formcut/2.33.0/formcut-2.33.0-linux-x64.zip",
-              "bytes": 432420440,
-              "sha256": "7914e16e4ef2bee60ac148f0fa5b63c3ed1b87c1a8e07493c46c6e9c5ebbb27a",
+              "file": "formcut-2.34.0-linux-x64.zip",
+              "url": "https://dl.formai.studio/formcut/2.34.0/formcut-2.34.0-linux-x64.zip",
+              "bytes": 432487640,
+              "sha256": "f0ab07939c478314ee9ffd18d029453cd4c832c2d32b253c909b82b1d80f151c",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "zip",
-              "file": "formcut-2.33.0-macos-arm64.zip",
-              "url": "https://dl.formai.studio/formcut/2.33.0/formcut-2.33.0-macos-arm64.zip",
-              "bytes": 295830150,
-              "sha256": "feba18d40bbc5526e1d76ffea13fdd43b381a7d70ecd8630834221a518d4c9f2",
+              "file": "formcut-2.34.0-macos-arm64.zip",
+              "url": "https://dl.formai.studio/formcut/2.34.0/formcut-2.34.0-macos-arm64.zip",
+              "bytes": 295880407,
+              "sha256": "bc37056614a44844a0ce6453ddf71b8e00449507ccc16b17bfb7d017128fe17e",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formcut-2.33.0-macos-x64.zip",
-              "url": "https://dl.formai.studio/formcut/2.33.0/formcut-2.33.0-macos-x64.zip",
-              "bytes": 308686047,
-              "sha256": "b609d5131caa9deed3bfddb0193e38740e3125a601e7842cb0f390644776b390",
+              "file": "formcut-2.34.0-macos-x64.zip",
+              "url": "https://dl.formai.studio/formcut/2.34.0/formcut-2.34.0-macos-x64.zip",
+              "bytes": 308740731,
+              "sha256": "09d5faa787c980dda2de51097f92319d308a4d9d16c86a98e32ccc3c8d4353b6",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formcut-2.33.0-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formcut/2.33.0/formcut-2.33.0-windows-x64-setup.exe",
-              "bytes": 299758656,
-              "sha256": "8fa048d7275afd95996745b8a6924c650e74f81d27aff1b4733df26f89887fd4",
+              "file": "formcut-2.34.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formcut/2.34.0/formcut-2.34.0-windows-x64-setup.exe",
+              "bytes": 299821784,
+              "sha256": "35cfd3a3619798ccce4e3b19055e6f4d599869c82eaed641034f9842c2be08a5",
               "minimum_os": "Windows 10"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formcut-2.33.0-windows-x64.zip",
-              "url": "https://dl.formai.studio/formcut/2.33.0/formcut-2.33.0-windows-x64.zip",
-              "bytes": 317711434,
-              "sha256": "d7c39c28b39c03051198363a48ede0cb36006338f98b50c1a9d0e5733336881c",
+              "file": "formcut-2.34.0-windows-x64.zip",
+              "url": "https://dl.formai.studio/formcut/2.34.0/formcut-2.34.0-windows-x64.zip",
+              "bytes": 317761260,
+              "sha256": "1059651040eaa021a34c01b3e6f1a715047c2fe25196ead6a247a98bb3bfdfb8",
               "minimum_os": "Windows 10"
             }
           ],
-          "commit": "663eaa6c1633bd28f6bb063404a828a645637346",
+          "commit": "b952dbffe438cd2d2fe303ad9880f06c04e723b7",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formcut/2.33.0/form-app.json",
+              "url": "https://dl.formai.studio/formcut/2.34.0/form-app.json",
               "bytes": 2738,
-              "sha256": "cbc9d9f72dfbf25a2410ff9de70b1409ae27a36accf980893dac0bfef1ed948f"
+              "sha256": "af2fe2f49984004a6c91e27fd1635c19a684cc1287d5230fe3e590ac9d77b4c5"
             },
             "skills": {
-              "file": "formcut-skills-v2.33.0.zip",
-              "url": "https://dl.formai.studio/formcut/2.33.0/formcut-skills-v2.33.0.zip",
-              "bytes": 61674,
-              "sha256": "1ff01e21eee430c72f0586b6af3d551b0753c8d3c15399833f69ef9b469482aa"
+              "file": "formcut-skills-v2.34.0.zip",
+              "url": "https://dl.formai.studio/formcut/2.34.0/formcut-skills-v2.34.0.zip",
+              "bytes": 62993,
+              "sha256": "525719efc2758070c1475e214b2807f0c0bb5b927c8a8a9165b671facbefc9af"
             }
           },
           "history": [
+            {
+              "version": "2.33.0",
+              "published": "2026-12-07T18:33:05Z",
+              "notes": "This release carries 2.25.0 to 2.32.0 as well, which were never published on their own. FormCut gains separate picture and sound tracks, nested sequences, a mixer, Essential Graphics and audio and video plug-ins.\n\nNew\n- Timeline: separate V and A tracks in Advanced mode. A clip's picture and its sound stay linked, tracks can be soloed, and Add audio track adds one.\n- Sequences: nest clips into a sequence, double-click into it and back out, duplicate a sequence and sort sequences into folders. A nested sequence shows what is under it wherever it is empty.\n- Editing: three-point edits can send a clip's sound to an audio track you choose with Sound to.\n- Workspace: panels float and dock, workspaces can be saved under a name, and a new Scopes panel is included.\n- Mixer: a strip for each track, buses, a master, sends, effects on each strip, Measure and a live master meter. The Audio workspace opens it, and exports use the same mix you hear.\n- Effects: audio effects with real settings: Parametric EQ, Compressor, Limiter, Gate, Multiband Compressor and Delay. Video gains Drop Shadow, Crop, and Timecode, Clip Name and Text Burn-in.\n- Essential Graphics: graphic clips made of text, shape and image layers, layers that follow other layers, templates with the controls their author chose to show, and Save as template. The Graphics workspace opens the panel.\n- Plug-ins: CLAP, VST3 and LV2 audio effects on clips and mixer strips, AudioUnit effects on macOS, and OFX video effects in the effects browser under Plugins. Each opens its own window, and its settings also show as sliders.\n- Agents: new MCP tools for tracks, sequences, nesting, three-point edits, the mixer, effects, graphics and plug-ins.\n\nImproved\n- Plug-ins run in a program of their own beside the engine, so a plug-in that crashes does not take FormCut with it. A clip whose plug-in is missing or has crashed plays without the effect, and a notice says so.\n- Effects browser: each audio effect's card shows a waveform of a test sound before and after the effect.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formcut-2.33.0-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formcut/2.33.0/formcut-2.33.0-android-arm64.apk",
+                  "bytes": 128893361,
+                  "sha256": "daffcbfda9d0dbbb2b8eafcfd658e78e27cef66a041b1769e1bc7b0a7813d5f9",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "ios",
+                  "arch": "arm64",
+                  "kind": "ipa",
+                  "file": "formcut-2.33.0-ios-arm64.ipa",
+                  "url": "https://dl.formai.studio/formcut/2.33.0/formcut-2.33.0-ios-arm64.ipa",
+                  "bytes": 3520940,
+                  "sha256": "a3fea763ef5b71062ff49cc545db5bf76d0a4b19b50e92f090bd305e2a08d275",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formcut-2.33.0-linux-x64.zip",
+                  "url": "https://dl.formai.studio/formcut/2.33.0/formcut-2.33.0-linux-x64.zip",
+                  "bytes": 432420440,
+                  "sha256": "7914e16e4ef2bee60ac148f0fa5b63c3ed1b87c1a8e07493c46c6e9c5ebbb27a",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "zip",
+                  "file": "formcut-2.33.0-macos-arm64.zip",
+                  "url": "https://dl.formai.studio/formcut/2.33.0/formcut-2.33.0-macos-arm64.zip",
+                  "bytes": 295830150,
+                  "sha256": "feba18d40bbc5526e1d76ffea13fdd43b381a7d70ecd8630834221a518d4c9f2",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formcut-2.33.0-macos-x64.zip",
+                  "url": "https://dl.formai.studio/formcut/2.33.0/formcut-2.33.0-macos-x64.zip",
+                  "bytes": 308686047,
+                  "sha256": "b609d5131caa9deed3bfddb0193e38740e3125a601e7842cb0f390644776b390",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formcut-2.33.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formcut/2.33.0/formcut-2.33.0-windows-x64-setup.exe",
+                  "bytes": 299758656,
+                  "sha256": "8fa048d7275afd95996745b8a6924c650e74f81d27aff1b4733df26f89887fd4",
+                  "minimum_os": "Windows 10"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formcut-2.33.0-windows-x64.zip",
+                  "url": "https://dl.formai.studio/formcut/2.33.0/formcut-2.33.0-windows-x64.zip",
+                  "bytes": 317711434,
+                  "sha256": "d7c39c28b39c03051198363a48ede0cb36006338f98b50c1a9d0e5733336881c",
+                  "minimum_os": "Windows 10"
+                }
+              ],
+              "commit": "663eaa6c1633bd28f6bb063404a828a645637346",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formcut/2.33.0/form-app.json",
+                  "bytes": 2738,
+                  "sha256": "cbc9d9f72dfbf25a2410ff9de70b1409ae27a36accf980893dac0bfef1ed948f"
+                },
+                "skills": {
+                  "file": "formcut-skills-v2.33.0.zip",
+                  "url": "https://dl.formai.studio/formcut/2.33.0/formcut-skills-v2.33.0.zip",
+                  "bytes": 61674,
+                  "sha256": "1ff01e21eee430c72f0586b6af3d551b0753c8d3c15399833f69ef9b469482aa"
+                }
+              }
+            },
             {
               "version": "2.24.0",
               "published": "2026-12-04T19:16:13Z",
@@ -4612,99 +4921,6 @@
                   "url": "https://dl.formai.studio/formcut/2.21.1/formcut-skills-v2.21.1.zip",
                   "bytes": 56175,
                   "sha256": "357d5bde3208c1c792b43c54b639925d8d27a0a9c51876754956dadd9c3bdc4f"
-                }
-              }
-            },
-            {
-              "version": "2.21.0",
-              "published": "2026-12-01T02:15:25Z",
-              "notes": "The menus in the title bar now always fit in the window.\n\nNew\n- A menu that is cut off by the window shows a small pill and a fade at its bottom while more items are below. Both go away at the last item.\n\nFixed\n- File, Edit, View, Extensions, Help and Panels open just under the title bar. Before, they opened over its lower edge.\n- In a short window, a long menu is at most three quarters of the window tall and scrolls the rest. Before, it ran off the bottom of the window and its last items could not be reached.\n- The Blend mode menu in the inspector and the Timeline height menu also stay inside the window and scroll. Before, Blend mode could run off the bottom of a short window.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "android",
-                  "arch": "arm64",
-                  "kind": "apk",
-                  "file": "formcut-2.21.0-android-arm64.apk",
-                  "url": "https://dl.formai.studio/formcut/2.21.0/formcut-2.21.0-android-arm64.apk",
-                  "bytes": 128827729,
-                  "sha256": "62229c35ae6c7f85defe9657a3d37ef292bd416eff7bb22c02eda678b4f912d1",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "ios",
-                  "arch": "arm64",
-                  "kind": "ipa",
-                  "file": "formcut-2.21.0-ios-arm64.ipa",
-                  "url": "https://dl.formai.studio/formcut/2.21.0/formcut-2.21.0-ios-arm64.ipa",
-                  "bytes": 3516455,
-                  "sha256": "f81a8554304977b16989fe7c1eb638b5968716c9ad0f8e455b9267b779297b44",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formcut-2.21.0-linux-x64.zip",
-                  "url": "https://dl.formai.studio/formcut/2.21.0/formcut-2.21.0-linux-x64.zip",
-                  "bytes": 429760669,
-                  "sha256": "df320f686c16e239f90cef090f8dfc7cc3e32f86ad9cfb905fe44e07cf592c1a",
-                  "minimum_os": "glibc 2.35"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "zip",
-                  "file": "formcut-2.21.0-macos-arm64.zip",
-                  "url": "https://dl.formai.studio/formcut/2.21.0/formcut-2.21.0-macos-arm64.zip",
-                  "bytes": 294693792,
-                  "sha256": "517d63bd6aa9fe44012a93f40051da2664948eae0019a1fda150d529ac6c0247",
-                  "minimum_os": "macOS 14"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formcut-2.21.0-macos-x64.zip",
-                  "url": "https://dl.formai.studio/formcut/2.21.0/formcut-2.21.0-macos-x64.zip",
-                  "bytes": 307609985,
-                  "sha256": "de352ab61ad8db5d205c9335a75af865f570e603b3cf0be48c8f9da4ac91fa3b",
-                  "minimum_os": "macOS 14"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formcut-2.21.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formcut/2.21.0/formcut-2.21.0-windows-x64-setup.exe",
-                  "bytes": 298720336,
-                  "sha256": "450d94ee51b436b05d2942369c57de62133f7fd18d642fb94d271948f491c028",
-                  "minimum_os": "Windows 10"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formcut-2.21.0-windows-x64.zip",
-                  "url": "https://dl.formai.studio/formcut/2.21.0/formcut-2.21.0-windows-x64.zip",
-                  "bytes": 316680410,
-                  "sha256": "7d3551f471e1d2861520f47f210fc256db53edca2a91d162b7c11f49831b7423",
-                  "minimum_os": "Windows 10"
-                }
-              ],
-              "commit": "4e6089c238ef4537da64fcae6687ef8db17a02fe",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formcut/2.21.0/form-app.json",
-                  "bytes": 2694,
-                  "sha256": "bd1dec3f5b8bd2a48834d3bfb90e407aad210a07e6c9ec706d37dd395be66b31"
-                },
-                "skills": {
-                  "file": "formcut-skills-v2.21.0.zip",
-                  "url": "https://dl.formai.studio/formcut/2.21.0/formcut-skills-v2.21.0.zip",
-                  "bytes": 56174,
-                  "sha256": "83c017dc99c9b7d4c593418ae0f1706e3dc3ccbc01269244ec076bc926c59d76"
                 }
               }
             }
@@ -11232,92 +11448,179 @@
       },
       "channels": {
         "stable": {
-          "version": "0.39.0",
-          "published": "2026-12-01T02:15:14Z",
-          "notes": "This release carries 0.38.1 as well, which was never published on its own.\n\nNew\n- Create: Generate with Comfy... makes video for your movie on a Comfy server, in seven modes: a fluid shot from a Flipbook's keyframes, Animate a drawing, Erase on a video, Add to a video, Relight a video, Matte and Upscale. The result lands on new tracks at the start of the source block, in one undo step. Desktop only; the iPad app does not have it.\n- Generate with Comfy: the card shows your place in the queue, then a progress bar with a preview picture, with Cancel and Retry with another seed. When the server is not ready, it lists in plain words the pack, nodes or models it lacks, with each model's size and folder.\n- Preferences: a Comfy page with the server's address, a Test button and an optional sign-in key kept in this computer's keychain and sent only to that server.\n- Agents: outside agents can check the Comfy server, follow its jobs and, with your approval in the window, make video from the blocks you have selected.\n- A long menu shows a soft fade and a small arrow at its bottom while more items are below. They go once you reach the last item.\n- Third-party notices with the full licence texts of everything the app ships.\n\nImproved\n- A movie file whose note of where a video came from is damaged still opens. The note is dropped and the video stays.\n\nChanged\n- On a computer with no system keyring, such as some Linux setups, outside agents ask every time, Always allow is not offered, and Preferences says why. With a keyring nothing changes.\n\nFixed\n- Windows and Linux: menus from the menu bar, their submenus and right-click menus such as the Stage menu no longer cover the menu bar. They stay at most three quarters of the window tall and scroll; right-click menus still open at the pointer.\n- A save never replaces another movie whose name differs only by letter case, by how an accented letter is written, or by characters the library cleans from names.\n- An import reads only the file you give it, and a file that is a list of other files, such as a playlist, is refused.\n- A setting changed while a library folder is copied, or at the same moment as another setting, is kept.\n- Windows: agent programs installed with npm start directly and get their words exactly as given, also when their path has a space.",
+          "version": "0.40.0",
+          "published": "2026-12-08T23:19:32Z",
+          "notes": "AI Voice no longer leaves you guessing, and you decide where its 500 MB go.\n\nFixed\n- AI Voice: Speak could stay dark with nothing said why. A line under it now says what is missing: a movie to open, the key to save on the Online tab, the setup to finish, a voice app's address, or text to type. The card no longer waits up to a minute before showing anything.\n- AI Voice: the built-in voice's download carries on after a dropped connection. It tries again by itself, picks up where it stopped, and keeps what it has, so the next try does not start over.\n- AI Voice: the setup note said about 400 MB. It is about 500 MB, a 340 MB voice model and its runtime, and now says so.\n\nNew\n- AI Voice: the card shows where the built-in voice is kept, how much room it takes and how much is free on that drive. Show folder opens it, Change folder moves it to a folder of your own on any drive (the listening model for subtitles moves with it), and Use the default folder brings it back.\n- AI Voice: Remove the built-in voice is there whenever it has files, so a setup that broke half way can be cleared for a fresh install.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formmorpheus-0.39.0-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formmorpheus/0.39.0/formmorpheus-0.39.0-linux-x64.AppImage",
-              "bytes": 228104696,
-              "sha256": "31160c830a445f49bb7a400aa0c6b6533c7b770bc14989888e57a583e3926ae9",
+              "file": "formmorpheus-0.40.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formmorpheus/0.40.0/formmorpheus-0.40.0-linux-x64.AppImage",
+              "bytes": 228162040,
+              "sha256": "36b50e77eafda8ff40931e03dfb9880789eb536cff5d85077ec4f40ea76a998d",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formmorpheus-0.39.0-linux-x64.deb",
-              "url": "https://dl.formai.studio/formmorpheus/0.39.0/formmorpheus-0.39.0-linux-x64.deb",
-              "bytes": 139695870,
-              "sha256": "a9e452975a345a34b7ebc8729dcc8323d64ba7a96249804abcd290aa062e6a00",
+              "file": "formmorpheus-0.40.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formmorpheus/0.40.0/formmorpheus-0.40.0-linux-x64.deb",
+              "bytes": 139740132,
+              "sha256": "32683b7bd7723b1b6ea7c5845eee4252322ba9460899a70f9f7cc4998c7238d7",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formmorpheus-0.39.0-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formmorpheus/0.39.0/formmorpheus-0.39.0-linux-x64.rpm",
-              "bytes": 148508549,
-              "sha256": "c184acdcfaa6e62ba7162e28e5d8e0b065ed5a9e2530214aedcca849355383c2",
+              "file": "formmorpheus-0.40.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formmorpheus/0.40.0/formmorpheus-0.40.0-linux-x64.rpm",
+              "bytes": 148554101,
+              "sha256": "b0c27698ffcf05f62fad75d1b761bc8cc444323d2960304e98d294c39edf9248",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formmorpheus-0.39.0-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formmorpheus/0.39.0/formmorpheus-0.39.0-macos-arm64.dmg",
-              "bytes": 117327842,
-              "sha256": "3fa950668f0f8483fd9ed3b3877d2c88a0a133a0f5dac4a35b9227d7ad96f9f5",
+              "file": "formmorpheus-0.40.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formmorpheus/0.40.0/formmorpheus-0.40.0-macos-arm64.dmg",
+              "bytes": 117368363,
+              "sha256": "b2aa2189d5d2f14605e0e74d55e7c91cf73f9f34758fa575a9823623f47d4412",
               "minimum_os": "macOS 11"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formmorpheus-0.39.0-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formmorpheus/0.39.0/formmorpheus-0.39.0-macos-x64.dmg",
-              "bytes": 118765000,
-              "sha256": "b11c5c4e8c8e808b79f4f45ce801506e5c5139b8746743f8e78cd1c5f04ee5b8",
+              "file": "formmorpheus-0.40.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formmorpheus/0.40.0/formmorpheus-0.40.0-macos-x64.dmg",
+              "bytes": 118813029,
+              "sha256": "1aaa13c5900867f3afed83895b19209ffaf54bcc920057083be31fe5569931b8",
               "minimum_os": "macOS 11"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formmorpheus-0.39.0-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formmorpheus/0.39.0/formmorpheus-0.39.0-windows-x64-setup.exe",
-              "bytes": 109648760,
-              "sha256": "d07feadbacdbe1434f476761693c91ef668c712bb8859b2fcb4d803fa4b1fe38",
+              "file": "formmorpheus-0.40.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formmorpheus/0.40.0/formmorpheus-0.40.0-windows-x64-setup.exe",
+              "bytes": 109774760,
+              "sha256": "0c7742e0f81a9fdd48cb182f62d6265da5b4899afffa9c83fe3a8d5285ccbbbd",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formmorpheus-0.39.0-windows-x64.msi",
-              "url": "https://dl.formai.studio/formmorpheus/0.39.0/formmorpheus-0.39.0-windows-x64.msi",
-              "bytes": 117813248,
-              "sha256": "b67051059397be22e700d9be062373bc13f1a33636b11bb7a5f65d9cb40516c6",
+              "file": "formmorpheus-0.40.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/formmorpheus/0.40.0/formmorpheus-0.40.0-windows-x64.msi",
+              "bytes": 117874688,
+              "sha256": "c2a1589bbf2461b4452cde9e85e5243342534f394f20647a6349102a8086126e",
               "minimum_os": ""
             }
           ],
-          "commit": "8471f9c2b7c1e0a4e0c43bee99f8820e232f6a0d",
+          "commit": "9cd8000de30b34c04ed2e1461a56af064429df41",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formmorpheus/0.39.0/form-app.json",
+              "url": "https://dl.formai.studio/formmorpheus/0.40.0/form-app.json",
               "bytes": 331,
-              "sha256": "7e561c5f56ae545fbe1e7c80c285ca2fd0aa638a7ed182c87086cad879bfc1bb"
+              "sha256": "4178990be74968899efcb1f15b1269b5da9ad07471ef6ab230ab61963aaca31a"
             }
           },
           "history": [
+            {
+              "version": "0.39.0",
+              "published": "2026-12-01T02:15:14Z",
+              "notes": "This release carries 0.38.1 as well, which was never published on its own.\n\nNew\n- Create: Generate with Comfy... makes video for your movie on a Comfy server, in seven modes: a fluid shot from a Flipbook's keyframes, Animate a drawing, Erase on a video, Add to a video, Relight a video, Matte and Upscale. The result lands on new tracks at the start of the source block, in one undo step. Desktop only; the iPad app does not have it.\n- Generate with Comfy: the card shows your place in the queue, then a progress bar with a preview picture, with Cancel and Retry with another seed. When the server is not ready, it lists in plain words the pack, nodes or models it lacks, with each model's size and folder.\n- Preferences: a Comfy page with the server's address, a Test button and an optional sign-in key kept in this computer's keychain and sent only to that server.\n- Agents: outside agents can check the Comfy server, follow its jobs and, with your approval in the window, make video from the blocks you have selected.\n- A long menu shows a soft fade and a small arrow at its bottom while more items are below. They go once you reach the last item.\n- Third-party notices with the full licence texts of everything the app ships.\n\nImproved\n- A movie file whose note of where a video came from is damaged still opens. The note is dropped and the video stays.\n\nChanged\n- On a computer with no system keyring, such as some Linux setups, outside agents ask every time, Always allow is not offered, and Preferences says why. With a keyring nothing changes.\n\nFixed\n- Windows and Linux: menus from the menu bar, their submenus and right-click menus such as the Stage menu no longer cover the menu bar. They stay at most three quarters of the window tall and scroll; right-click menus still open at the pointer.\n- A save never replaces another movie whose name differs only by letter case, by how an accented letter is written, or by characters the library cleans from names.\n- An import reads only the file you give it, and a file that is a list of other files, such as a playlist, is refused.\n- A setting changed while a library folder is copied, or at the same moment as another setting, is kept.\n- Windows: agent programs installed with npm start directly and get their words exactly as given, also when their path has a space.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formmorpheus-0.39.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formmorpheus/0.39.0/formmorpheus-0.39.0-linux-x64.AppImage",
+                  "bytes": 228104696,
+                  "sha256": "31160c830a445f49bb7a400aa0c6b6533c7b770bc14989888e57a583e3926ae9",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formmorpheus-0.39.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formmorpheus/0.39.0/formmorpheus-0.39.0-linux-x64.deb",
+                  "bytes": 139695870,
+                  "sha256": "a9e452975a345a34b7ebc8729dcc8323d64ba7a96249804abcd290aa062e6a00",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formmorpheus-0.39.0-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formmorpheus/0.39.0/formmorpheus-0.39.0-linux-x64.rpm",
+                  "bytes": 148508549,
+                  "sha256": "c184acdcfaa6e62ba7162e28e5d8e0b065ed5a9e2530214aedcca849355383c2",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formmorpheus-0.39.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formmorpheus/0.39.0/formmorpheus-0.39.0-macos-arm64.dmg",
+                  "bytes": 117327842,
+                  "sha256": "3fa950668f0f8483fd9ed3b3877d2c88a0a133a0f5dac4a35b9227d7ad96f9f5",
+                  "minimum_os": "macOS 11"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formmorpheus-0.39.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formmorpheus/0.39.0/formmorpheus-0.39.0-macos-x64.dmg",
+                  "bytes": 118765000,
+                  "sha256": "b11c5c4e8c8e808b79f4f45ce801506e5c5139b8746743f8e78cd1c5f04ee5b8",
+                  "minimum_os": "macOS 11"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formmorpheus-0.39.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formmorpheus/0.39.0/formmorpheus-0.39.0-windows-x64-setup.exe",
+                  "bytes": 109648760,
+                  "sha256": "d07feadbacdbe1434f476761693c91ef668c712bb8859b2fcb4d803fa4b1fe38",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formmorpheus-0.39.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formmorpheus/0.39.0/formmorpheus-0.39.0-windows-x64.msi",
+                  "bytes": 117813248,
+                  "sha256": "b67051059397be22e700d9be062373bc13f1a33636b11bb7a5f65d9cb40516c6",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "8471f9c2b7c1e0a4e0c43bee99f8820e232f6a0d",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formmorpheus/0.39.0/form-app.json",
+                  "bytes": 331,
+                  "sha256": "7e561c5f56ae545fbe1e7c80c285ca2fd0aa638a7ed182c87086cad879bfc1bb"
+                }
+              }
+            },
             {
               "version": "0.38.0",
               "published": "2026-11-29T00:13:41Z",
@@ -20882,98 +21185,191 @@
       },
       "channels": {
         "stable": {
-          "version": "0.64.0",
-          "published": "2026-12-08T06:48:51Z",
-          "notes": "New Composition Settings and Project Settings dialogs, variable font axes in text animation, and a round of fixes to layers, snapping and paths.\n\nNew\n- Composition Settings: a new window with Basic and Advanced tabs, size and frame rate presets, the renderer, shutter and sample settings, and an anchor grid that arrow keys move.\n- Project Settings: a new dialog with Color, Time Display, Audio, Video Rendering and Compositions pages. The anchor chosen on Compositions is used whenever a composition is resized without naming one.\n- Motion blur: 2D layers take more samples the farther they move during the shutter, up to the composition's new Adaptive Sample Limit (16 to 256, default 128).\n- Text: variable font axes can be animated, one by name or all at once, from Add Animator and the Timeline menus, and the spacing follows the changing letters.\n- Layers: Invert Selection, Select Children, and a layer context menu.\n\nFixed\n- Layers now snap while you drag them, 3D layers included.\n- The Properties panel scrolls.\n- Every visual layer has its eye.\n- Right-clicking a layer keeps the selection.\n- Paths: a marquee selects vertices, path vertices snap, a vertex that sits on a handle can be picked, and the first vertex is marked.\n- Paths: Closed and Set First Vertex now work.",
+          "version": "0.64.1",
+          "published": "2026-12-08T23:19:35Z",
+          "notes": "A small fix release for fonts.\n\nFixed\n- Text: Bitcount Grid Double, and other fonts whose letters carry many variations, draw again. Before, those letters were missing from the text.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formvfx-0.64.0-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formvfx/0.64.0/formvfx-0.64.0-linux-x64.AppImage",
-              "bytes": 184084984,
-              "sha256": "f3798c2302331a9a24f21a35fe7d615d2e8064122ca136b82d39ab0c4107e242",
+              "file": "formvfx-0.64.1-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formvfx/0.64.1/formvfx-0.64.1-linux-x64.AppImage",
+              "bytes": 184216056,
+              "sha256": "cea96ab0e9ef7c5f34bf3740bbe582263d527ab018c5409cb14b1b340be2e908",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formvfx-0.64.0-linux-x64.deb",
-              "url": "https://dl.formai.studio/formvfx/0.64.0/formvfx-0.64.0-linux-x64.deb",
-              "bytes": 94993028,
-              "sha256": "87c8c1baeb998e4a548eedd5e2cde41a4cd34f45c748e890e4192cd6ae8a72a8",
+              "file": "formvfx-0.64.1-linux-x64.deb",
+              "url": "https://dl.formai.studio/formvfx/0.64.1/formvfx-0.64.1-linux-x64.deb",
+              "bytes": 95093282,
+              "sha256": "df4e077aaf9e7da04971017059ec5eea763908a1092ff1b0a2e2e4cb1591823e",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formvfx-0.64.0-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formvfx/0.64.0/formvfx-0.64.0-linux-x64.rpm",
-              "bytes": 94994533,
-              "sha256": "c494d4f4921fa2d199d77258c8f6983a5bde2987262f18c00a0e6db5bc82dfb4",
+              "file": "formvfx-0.64.1-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formvfx/0.64.1/formvfx-0.64.1-linux-x64.rpm",
+              "bytes": 95093914,
+              "sha256": "3a9e081ef45f7d056486ddabf0188173a2d0b571f588337095dd9d143499b0c5",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formvfx-0.64.0-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formvfx/0.64.0/formvfx-0.64.0-macos-arm64.dmg",
-              "bytes": 70425637,
-              "sha256": "d2a99c68889c91840b924c8701a6d603004f4dd89575dd5d5ec9d7bccb6305fd",
+              "file": "formvfx-0.64.1-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formvfx/0.64.1/formvfx-0.64.1-macos-arm64.dmg",
+              "bytes": 70487810,
+              "sha256": "bae5ed482801f3b9d2200882c18f24d8397667160c11ca1422b00d5d86c3e05e",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formvfx-0.64.0-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formvfx/0.64.0/formvfx-0.64.0-macos-x64.dmg",
-              "bytes": 72739098,
-              "sha256": "67ba867dc4d77da4e872b5d5cf90c89c9948e988425e5d540126a51dace512e3",
+              "file": "formvfx-0.64.1-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formvfx/0.64.1/formvfx-0.64.1-macos-x64.dmg",
+              "bytes": 72770670,
+              "sha256": "ed90c98f595def45afd67d61bb1cf564cf8b4b674cfe54a35ac2ad54056f5247",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formvfx-0.64.0-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formvfx/0.64.0/formvfx-0.64.0-windows-x64-setup.exe",
-              "bytes": 73135488,
-              "sha256": "e366d066f18b959a1aa2eb3826b6c445d6243b45cdcbca82d396143444e4743b",
+              "file": "formvfx-0.64.1-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formvfx/0.64.1/formvfx-0.64.1-windows-x64-setup.exe",
+              "bytes": 73184704,
+              "sha256": "f765b32cd7049bfb1ec96e0f814b3f2cf999312a8af5244894f0336af6b0703d",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formvfx-0.64.0-windows-x64.msi",
-              "url": "https://dl.formai.studio/formvfx/0.64.0/formvfx-0.64.0-windows-x64.msi",
-              "bytes": 73707520,
-              "sha256": "3c76305916a60f75c1c4ab9028442e7c6bacce1ffda85ab27fab163d3f36158a",
+              "file": "formvfx-0.64.1-windows-x64.msi",
+              "url": "https://dl.formai.studio/formvfx/0.64.1/formvfx-0.64.1-windows-x64.msi",
+              "bytes": 73744384,
+              "sha256": "1e98071b752ad0e4ae335b8c77595400d5cf931f13a60be6af2f50c7920a04ef",
               "minimum_os": ""
             }
           ],
-          "commit": "5d3cc38eab2acb2ed1356e81a2c3cfd230c26506",
+          "commit": "cd970277e0efe7ef0c8e7d1f403db34772ab31d4",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formvfx/0.64.0/form-app.json",
+              "url": "https://dl.formai.studio/formvfx/0.64.1/form-app.json",
               "bytes": 2704,
-              "sha256": "7a7305b6b202c4b0c6a8348bb4fa56a38b4ed81ba2c9b39fb1c4f3b429f26e84"
+              "sha256": "c735774076d799807a36134b117298020c24b350ae95b7fdf57b022996f8a16f"
             },
             "skills": {
-              "file": "formvfx-skills-v0.64.0.zip",
-              "url": "https://dl.formai.studio/formvfx/0.64.0/formvfx-skills-v0.64.0.zip",
+              "file": "formvfx-skills-v0.64.1.zip",
+              "url": "https://dl.formai.studio/formvfx/0.64.1/formvfx-skills-v0.64.1.zip",
               "bytes": 125037,
               "sha256": "65354723c6f9afa5f00806c05b6e07473028546cc3132881ce1d965746ff30aa"
             }
           },
           "history": [
+            {
+              "version": "0.64.0",
+              "published": "2026-12-08T06:48:51Z",
+              "notes": "New Composition Settings and Project Settings dialogs, variable font axes in text animation, and a round of fixes to layers, snapping and paths.\n\nNew\n- Composition Settings: a new window with Basic and Advanced tabs, size and frame rate presets, the renderer, shutter and sample settings, and an anchor grid that arrow keys move.\n- Project Settings: a new dialog with Color, Time Display, Audio, Video Rendering and Compositions pages. The anchor chosen on Compositions is used whenever a composition is resized without naming one.\n- Motion blur: 2D layers take more samples the farther they move during the shutter, up to the composition's new Adaptive Sample Limit (16 to 256, default 128).\n- Text: variable font axes can be animated, one by name or all at once, from Add Animator and the Timeline menus, and the spacing follows the changing letters.\n- Layers: Invert Selection, Select Children, and a layer context menu.\n\nFixed\n- Layers now snap while you drag them, 3D layers included.\n- The Properties panel scrolls.\n- Every visual layer has its eye.\n- Right-clicking a layer keeps the selection.\n- Paths: a marquee selects vertices, path vertices snap, a vertex that sits on a handle can be picked, and the first vertex is marked.\n- Paths: Closed and Set First Vertex now work.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formvfx-0.64.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formvfx/0.64.0/formvfx-0.64.0-linux-x64.AppImage",
+                  "bytes": 184084984,
+                  "sha256": "f3798c2302331a9a24f21a35fe7d615d2e8064122ca136b82d39ab0c4107e242",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formvfx-0.64.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formvfx/0.64.0/formvfx-0.64.0-linux-x64.deb",
+                  "bytes": 94993028,
+                  "sha256": "87c8c1baeb998e4a548eedd5e2cde41a4cd34f45c748e890e4192cd6ae8a72a8",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formvfx-0.64.0-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formvfx/0.64.0/formvfx-0.64.0-linux-x64.rpm",
+                  "bytes": 94994533,
+                  "sha256": "c494d4f4921fa2d199d77258c8f6983a5bde2987262f18c00a0e6db5bc82dfb4",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formvfx-0.64.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formvfx/0.64.0/formvfx-0.64.0-macos-arm64.dmg",
+                  "bytes": 70425637,
+                  "sha256": "d2a99c68889c91840b924c8701a6d603004f4dd89575dd5d5ec9d7bccb6305fd",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formvfx-0.64.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formvfx/0.64.0/formvfx-0.64.0-macos-x64.dmg",
+                  "bytes": 72739098,
+                  "sha256": "67ba867dc4d77da4e872b5d5cf90c89c9948e988425e5d540126a51dace512e3",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formvfx-0.64.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formvfx/0.64.0/formvfx-0.64.0-windows-x64-setup.exe",
+                  "bytes": 73135488,
+                  "sha256": "e366d066f18b959a1aa2eb3826b6c445d6243b45cdcbca82d396143444e4743b",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formvfx-0.64.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formvfx/0.64.0/formvfx-0.64.0-windows-x64.msi",
+                  "bytes": 73707520,
+                  "sha256": "3c76305916a60f75c1c4ab9028442e7c6bacce1ffda85ab27fab163d3f36158a",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "5d3cc38eab2acb2ed1356e81a2c3cfd230c26506",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formvfx/0.64.0/form-app.json",
+                  "bytes": 2704,
+                  "sha256": "7a7305b6b202c4b0c6a8348bb4fa56a38b4ed81ba2c9b39fb1c4f3b429f26e84"
+                },
+                "skills": {
+                  "file": "formvfx-skills-v0.64.0.zip",
+                  "url": "https://dl.formai.studio/formvfx/0.64.0/formvfx-skills-v0.64.0.zip",
+                  "bytes": 125037,
+                  "sha256": "65354723c6f9afa5f00806c05b6e07473028546cc3132881ce1d965746ff30aa"
+                }
+              }
+            },
             {
               "version": "0.63.0",
               "published": "2026-12-07T18:33:09Z",
@@ -22906,118 +23302,231 @@
       },
       "channels": {
         "stable": {
-          "version": "2.40.0",
-          "published": "2026-12-08T06:48:50Z",
-          "notes": "Four layouts to work in, plug-in folders you set yourself, and a redrawn note editor.\n\nNew\n- Layouts: View > Layouts offers four. Arrange is as before. Launch grid has slots for each track, scenes in the master column and strips under the columns. Pattern lanes have compact coloured track heads and filled clips, a slim row of strips along the bottom and an optional step rack. Loop cells put clip cells beside each track head.\n- Layouts: a layout editor, and layouts you can save and share.\n- Plug-ins: Settings > Plugins and Extensions lists your plug-in folders, each with Remove. A path field adds a folder, and FormWav keeps the list and scans those folders.\n- Note editor: Note names writes each note's name on it and names every key.\n\nImproved\n- Note editor: a note can be resized from either edge, with the Select and Draw tools, and the resize cursor shows when the pointer is over an edge.\n- Note editor: the keyboard is drawn as keys and names the pitch under the pointer, bars are numbered, the grid past the clip's end is darker, notes have edges, and the velocity lane has a scale.",
+          "version": "2.41.0",
+          "published": "2026-12-08T23:19:31Z",
+          "notes": "A Devices panel for each track, and note clips played live through FormWav's own instruments.\n\nNew\n- Devices: a new panel shows a track's instrument, MIDI effects and audio effects. Add any of them from one menu, change their settings, drag them into a new order, and open plug-in editors from there.\n\nImproved\n- Notes: note clips now play as MIDI through the track's live instrument, so edits are heard at once. The clip's audio is made again when you stop editing, ready for exports.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "linux",
               "arch": "arm64",
               "kind": "appimage",
-              "file": "formwav-2.40.0-linux-arm64.AppImage",
-              "url": "https://dl.formai.studio/formwav/2.40.0/formwav-2.40.0-linux-arm64.AppImage",
-              "bytes": 194165256,
-              "sha256": "7e7e5536b33a8055268bd9d6c0ed5975d8c0fe3a1b2168e3db006f418383aca4",
+              "file": "formwav-2.41.0-linux-arm64.AppImage",
+              "url": "https://dl.formai.studio/formwav/2.41.0/formwav-2.41.0-linux-arm64.AppImage",
+              "bytes": 194308616,
+              "sha256": "b5699b9eee7ef17200453108f5f8440c6622f891a9b24a52e8e71a4c6f14cad9",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "arm64",
               "kind": "deb",
-              "file": "formwav-2.40.0-linux-arm64.deb",
-              "url": "https://dl.formai.studio/formwav/2.40.0/formwav-2.40.0-linux-arm64.deb",
-              "bytes": 107567556,
-              "sha256": "7ea507c07a1f188fdbdb9ff5977f47904441899caecc4dc6af219457cf10391b",
+              "file": "formwav-2.41.0-linux-arm64.deb",
+              "url": "https://dl.formai.studio/formwav/2.41.0/formwav-2.41.0-linux-arm64.deb",
+              "bytes": 107713550,
+              "sha256": "c90ee4078dc1b93f45e5df3923f42d1e1551943234693b6b14b277f4a40c3f82",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "arm64",
               "kind": "rpm",
-              "file": "formwav-2.40.0-linux-arm64.rpm",
-              "url": "https://dl.formai.studio/formwav/2.40.0/formwav-2.40.0-linux-arm64.rpm",
-              "bytes": 107568394,
-              "sha256": "4ff2d2f7542cdb794b2b9fc0694339e833a6c7318e19572ee50676b4c0dc165e",
+              "file": "formwav-2.41.0-linux-arm64.rpm",
+              "url": "https://dl.formai.studio/formwav/2.41.0/formwav-2.41.0-linux-arm64.rpm",
+              "bytes": 107716812,
+              "sha256": "21c34e9cd25237f4003535bcc57b11fce674b2b32c555f47bf7b4c336f033198",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formwav-2.40.0-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formwav/2.40.0/formwav-2.40.0-linux-x64.AppImage",
-              "bytes": 200694264,
-              "sha256": "7d0f01f3be4b731ce007b50a9db06236664bf51ed9eea8b3c53c482c9c4ccc57",
+              "file": "formwav-2.41.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formwav/2.41.0/formwav-2.41.0-linux-x64.AppImage",
+              "bytes": 200862200,
+              "sha256": "cbb8625d0f4a0282b4d4033f2236a070c649d76257fd840994f56958109819bf",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formwav-2.40.0-linux-x64.deb",
-              "url": "https://dl.formai.studio/formwav/2.40.0/formwav-2.40.0-linux-x64.deb",
-              "bytes": 111773304,
-              "sha256": "1f746734a26181e06831f27a7fce8dbcaf9b0f0d01b08d32c8d31494fbc22482",
+              "file": "formwav-2.41.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formwav/2.41.0/formwav-2.41.0-linux-x64.deb",
+              "bytes": 111921606,
+              "sha256": "a34da76587e4e51e779a6f3c72b990c83e957ee5ea17ef4120f72b77d1ddb6ef",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formwav-2.40.0-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formwav/2.40.0/formwav-2.40.0-linux-x64.rpm",
-              "bytes": 111770105,
-              "sha256": "f261d29f25b2cae4542611c231f5bb2ef4a9fe76518d91968a2aea0f3a030569",
+              "file": "formwav-2.41.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formwav/2.41.0/formwav-2.41.0-linux-x64.rpm",
+              "bytes": 111919448,
+              "sha256": "59f37708939db2b52ee890130899c62bf085fb4126cfa59a994deeeb6ba54e2f",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formwav-2.40.0-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formwav/2.40.0/formwav-2.40.0-macos-arm64.dmg",
-              "bytes": 84873840,
-              "sha256": "b1304514acb3c09fe0492863f4f5f0039a99baf1ccc88126c7b0fb2ef89557ed",
+              "file": "formwav-2.41.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formwav/2.41.0/formwav-2.41.0-macos-arm64.dmg",
+              "bytes": 85053388,
+              "sha256": "f1ab3d14d9fcc95232024888e2537ebfb4bef8f50cf7f0861d67062acd834a02",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formwav-2.40.0-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formwav/2.40.0/formwav-2.40.0-macos-x64.dmg",
-              "bytes": 86637424,
-              "sha256": "7fbedb840b4532d32738098ff7859af05500a034961eca3cc5b3cbf499755ded",
+              "file": "formwav-2.41.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formwav/2.41.0/formwav-2.41.0-macos-x64.dmg",
+              "bytes": 86804138,
+              "sha256": "4a157bd4f0dc5399f8115ddb87b1b8f222afebba8bb03303c713e1d06ed3bb85",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formwav-2.40.0-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formwav/2.40.0/formwav-2.40.0-windows-x64-setup.exe",
-              "bytes": 82947704,
-              "sha256": "447e94f81c10151a411a6734b7bf2be8180524e3ff038029059257ea890ebb2e",
+              "file": "formwav-2.41.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formwav/2.41.0/formwav-2.41.0-windows-x64-setup.exe",
+              "bytes": 83083144,
+              "sha256": "1bb3be1ab5a74e9c06692c8882e20502f9212cf29c57c29a29df1f548f448821",
               "minimum_os": ""
             }
           ],
-          "commit": "b5712177e46a703dab7871341c5a44c718d8f7f9",
+          "commit": "a802517c6f655b6774d005ad8bd1d1bdcb058ab7",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formwav/2.40.0/form-app.json",
+              "url": "https://dl.formai.studio/formwav/2.41.0/form-app.json",
               "bytes": 1704,
-              "sha256": "3575c102113b9541ceeaa8bb8431f7b4f632843da0032ca8750110241d5bb34e"
+              "sha256": "84c18ceda860a5af9f672e60677ae364a2ef1967dbf5bd62d66fa6564ee1c301"
             },
             "skills": {
-              "file": "formwav-skills-v2.40.0.zip",
-              "url": "https://dl.formai.studio/formwav/2.40.0/formwav-skills-v2.40.0.zip",
+              "file": "formwav-skills-v2.41.0.zip",
+              "url": "https://dl.formai.studio/formwav/2.41.0/formwav-skills-v2.41.0.zip",
               "bytes": 31247,
               "sha256": "a3743dcdac53341c56e9b75e6cd23ef7b8c5f8f803ee9973b0deeb00c000b5cb"
             }
           },
           "history": [
+            {
+              "version": "2.40.0",
+              "published": "2026-12-08T06:48:50Z",
+              "notes": "Four layouts to work in, plug-in folders you set yourself, and a redrawn note editor.\n\nNew\n- Layouts: View > Layouts offers four. Arrange is as before. Launch grid has slots for each track, scenes in the master column and strips under the columns. Pattern lanes have compact coloured track heads and filled clips, a slim row of strips along the bottom and an optional step rack. Loop cells put clip cells beside each track head.\n- Layouts: a layout editor, and layouts you can save and share.\n- Plug-ins: Settings > Plugins and Extensions lists your plug-in folders, each with Remove. A path field adds a folder, and FormWav keeps the list and scans those folders.\n- Note editor: Note names writes each note's name on it and names every key.\n\nImproved\n- Note editor: a note can be resized from either edge, with the Select and Draw tools, and the resize cursor shows when the pointer is over an edge.\n- Note editor: the keyboard is drawn as keys and names the pitch under the pointer, bars are numbered, the grid past the clip's end is darker, notes have edges, and the velocity lane has a scale.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "appimage",
+                  "file": "formwav-2.40.0-linux-arm64.AppImage",
+                  "url": "https://dl.formai.studio/formwav/2.40.0/formwav-2.40.0-linux-arm64.AppImage",
+                  "bytes": 194165256,
+                  "sha256": "7e7e5536b33a8055268bd9d6c0ed5975d8c0fe3a1b2168e3db006f418383aca4",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "deb",
+                  "file": "formwav-2.40.0-linux-arm64.deb",
+                  "url": "https://dl.formai.studio/formwav/2.40.0/formwav-2.40.0-linux-arm64.deb",
+                  "bytes": 107567556,
+                  "sha256": "7ea507c07a1f188fdbdb9ff5977f47904441899caecc4dc6af219457cf10391b",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "rpm",
+                  "file": "formwav-2.40.0-linux-arm64.rpm",
+                  "url": "https://dl.formai.studio/formwav/2.40.0/formwav-2.40.0-linux-arm64.rpm",
+                  "bytes": 107568394,
+                  "sha256": "4ff2d2f7542cdb794b2b9fc0694339e833a6c7318e19572ee50676b4c0dc165e",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formwav-2.40.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formwav/2.40.0/formwav-2.40.0-linux-x64.AppImage",
+                  "bytes": 200694264,
+                  "sha256": "7d0f01f3be4b731ce007b50a9db06236664bf51ed9eea8b3c53c482c9c4ccc57",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formwav-2.40.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formwav/2.40.0/formwav-2.40.0-linux-x64.deb",
+                  "bytes": 111773304,
+                  "sha256": "1f746734a26181e06831f27a7fce8dbcaf9b0f0d01b08d32c8d31494fbc22482",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formwav-2.40.0-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formwav/2.40.0/formwav-2.40.0-linux-x64.rpm",
+                  "bytes": 111770105,
+                  "sha256": "f261d29f25b2cae4542611c231f5bb2ef4a9fe76518d91968a2aea0f3a030569",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formwav-2.40.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formwav/2.40.0/formwav-2.40.0-macos-arm64.dmg",
+                  "bytes": 84873840,
+                  "sha256": "b1304514acb3c09fe0492863f4f5f0039a99baf1ccc88126c7b0fb2ef89557ed",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formwav-2.40.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formwav/2.40.0/formwav-2.40.0-macos-x64.dmg",
+                  "bytes": 86637424,
+                  "sha256": "7fbedb840b4532d32738098ff7859af05500a034961eca3cc5b3cbf499755ded",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formwav-2.40.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formwav/2.40.0/formwav-2.40.0-windows-x64-setup.exe",
+                  "bytes": 82947704,
+                  "sha256": "447e94f81c10151a411a6734b7bf2be8180524e3ff038029059257ea890ebb2e",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "b5712177e46a703dab7871341c5a44c718d8f7f9",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formwav/2.40.0/form-app.json",
+                  "bytes": 1704,
+                  "sha256": "3575c102113b9541ceeaa8bb8431f7b4f632843da0032ca8750110241d5bb34e"
+                },
+                "skills": {
+                  "file": "formwav-skills-v2.40.0.zip",
+                  "url": "https://dl.formai.studio/formwav/2.40.0/formwav-skills-v2.40.0.zip",
+                  "bytes": 31247,
+                  "sha256": "a3743dcdac53341c56e9b75e6cd23ef7b8c5f8f803ee9973b0deeb00c000b5cb"
+                }
+              }
+            },
             {
               "version": "2.39.0",
               "published": "2026-12-07T18:33:07Z",
@@ -23465,119 +23974,6 @@
                 "skills": {
                   "file": "formwav-skills-v2.32.0.zip",
                   "url": "https://dl.formai.studio/formwav/2.32.0/formwav-skills-v2.32.0.zip",
-                  "bytes": 28573,
-                  "sha256": "a7a4ecd902f0348caa57806f731426e0337d6d3c21eae02d95b524aa6249b4fb"
-                }
-              }
-            },
-            {
-              "version": "2.31.1",
-              "published": "2026-11-21T05:17:16Z",
-              "notes": "This is the first release since 2.28.0. It carries 2.29.0, 2.30.0 and 2.31.0 as well, which were never published on their own.\n\nNew\n\n- One engine per data folder. Starting FormWav replaces an engine left over from an earlier session, and the engine leaves by itself when its app is gone.\n- On Windows the engine closes when you close FormWav, and a start that fails says why.\n- Settings, Agents names Antigravity beside Claude Code, Codex and Cursor, and the agent panel is the Form family's shared panel.\n\nImproved\n\n- On a slow first start the window waits up to 90 seconds for the engine instead of giving up early.\n- On Windows no console window flashes open, neither for the engine nor for the tools it runs.\n\nFixed\n\n- Timeline: nothing moves on screen when the rendering of a note track arrives late.\n- Windows: a rendering is saved even while its file is still being read. It could fail with an error before.\n- Antigravity: every agent tab keeps a folder of its own, so two tabs no longer share one entry.\n- Windows: the installer is built again. 2.31.0 could not be built for Windows because of a packaging mistake.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "appimage",
-                  "file": "formwav-2.31.1-linux-arm64.AppImage",
-                  "url": "https://dl.formai.studio/formwav/2.31.1/formwav-2.31.1-linux-arm64.AppImage",
-                  "bytes": 191011336,
-                  "sha256": "6461a607857b8b2e411c1509d264d9cd266de986441f58959964cf236ac4571b",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "deb",
-                  "file": "formwav-2.31.1-linux-arm64.deb",
-                  "url": "https://dl.formai.studio/formwav/2.31.1/formwav-2.31.1-linux-arm64.deb",
-                  "bytes": 104305308,
-                  "sha256": "37e9a48c2f86787cc13fb956da5cef48767c1eec785e1956e4f107fc34121734",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "rpm",
-                  "file": "formwav-2.31.1-linux-arm64.rpm",
-                  "url": "https://dl.formai.studio/formwav/2.31.1/formwav-2.31.1-linux-arm64.rpm",
-                  "bytes": 104307022,
-                  "sha256": "0a364245e3763eed7d1cbd4700d7ba72e194cee0eccd23628a99512986e85b29",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formwav-2.31.1-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formwav/2.31.1/formwav-2.31.1-linux-x64.AppImage",
-                  "bytes": 197499384,
-                  "sha256": "2a0b4edd82746ff3e7ed490ae2bff378f820845e828f08994a9891559b7952cf",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formwav-2.31.1-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formwav/2.31.1/formwav-2.31.1-linux-x64.deb",
-                  "bytes": 108454566,
-                  "sha256": "c7f63369c3c420470c5d1cdffef8b8ceb0923a5d165e39ff405ec3d4e3030f44",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formwav-2.31.1-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formwav/2.31.1/formwav-2.31.1-linux-x64.rpm",
-                  "bytes": 108455301,
-                  "sha256": "3fa30c35fa527d3af9078a909b57bbea86ed39aebd6a442d3b874862ce895620",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formwav-2.31.1-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formwav/2.31.1/formwav-2.31.1-macos-arm64.dmg",
-                  "bytes": 82641060,
-                  "sha256": "45e8b227a2630bb18394629eae9c25303f68e4ec8e29bd9d160fd5f0f94db078",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formwav-2.31.1-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formwav/2.31.1/formwav-2.31.1-macos-x64.dmg",
-                  "bytes": 84363813,
-                  "sha256": "fa9408e6e7cf0fed87bc1b7db7983e7eefbbe96ad495b8883981eafad3ea4f38",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formwav-2.31.1-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formwav/2.31.1/formwav-2.31.1-windows-x64-setup.exe",
-                  "bytes": 80802560,
-                  "sha256": "1ff0043f3a95f290ae9aa3329bd408c584dc9a075e0c84c0b484ddb7b906affe",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "63456c3568470abba66350885abff6661bc45c5d",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formwav/2.31.1/form-app.json",
-                  "bytes": 1704,
-                  "sha256": "12e722cb6bad70807c7a2f0a3548d163c72209a841ce722e4fbd1a221444efd8"
-                },
-                "skills": {
-                  "file": "formwav-skills-v2.31.1.zip",
-                  "url": "https://dl.formai.studio/formwav/2.31.1/formwav-skills-v2.31.1.zip",
                   "bytes": 28573,
                   "sha256": "a7a4ecd902f0348caa57806f731426e0337d6d3c21eae02d95b524aa6249b4fb"
                 }
