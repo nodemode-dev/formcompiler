@@ -275,13 +275,15 @@ jobs:
           BUNDLE: ${{ steps.bundle.outcome }}
           PLATFORM: ${{ matrix.platform }}
         run: |
-          made="$(find formcompiler-flatpak -name '*.flatpak' -type f 2>/dev/null | head -n 1)"
+          made="$(find formcompiler-flatpak -name '*.flatpak' -type f 2>/dev/null | head -n 1 || true)"
           if [ -n "$made" ]; then
             echo "- Flatpak for $PLATFORM: \`${made##*/}\`" >> "$GITHUB_STEP_SUMMARY"
           elif [ "$DESKTOP" != "success" ]; then
             echo "::warning::no Flatpak for $PLATFORM: the desktop build left no files for it; the release goes out without one"
           elif [ "$BUNDLE" = "failure" ]; then
             echo "::warning::the Flatpak for $PLATFORM could not be made (the Bundle step says why); the release goes out without one"
+          else
+            echo "- No Flatpak for $PLATFORM: the desktop build made no .deb to make it from" >> "$GITHUB_STEP_SUMMARY"
           fi
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: steps.bundle.outcome == 'success' && hashFiles('formcompiler-flatpak/*.flatpak') != ''

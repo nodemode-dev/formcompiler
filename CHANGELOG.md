@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.31.1 · 2026-12-08
+
+- A Linux build with no `.deb` no longer marks its flatpak job failed. FormCut 2.34.0's "flatpak linux-x64" failed in its step "Say what happened": with no bundle there was no `formcompiler-flatpak` folder, and under the runner's `pipefail` the `find` that looks in it stopped the step with exit 1. A Bundle that failed early hit the same line, so its warning never showed. The search now tolerates a missing folder, and a build without a `.deb` writes "No Flatpak for linux-x64: the desktop build made no .deb to make it from" to the run summary. The release was never blocked by it.
+- FormCut's `.deb` is a release file (`apps/formcut.json` adds `release-dist/*.deb`), so from FormCut 2.34.1, whose build makes the deb beside the AppImage, its Linux release carries the deb and the Flatpak made from it.
+- No test was added; 532 pass.
+
 ## v0.31.0 · 2026-12-08
 
 - Every Linux release also ships a Flatpak (formportal#48): after the desktop build, `scripts/flatpak.py` repackages the platform's `.deb` on `org.gnome.Platform//50` as `<app>-<version>-linux-<x64 or arm64>.flatpak`, installable with `flatpak install --bundle` on any distribution, fetching its runtime from Flathub. Its runtime brings a current Mesa, which helps older graphics cards. The AppImage, deb and rpm are unchanged.
