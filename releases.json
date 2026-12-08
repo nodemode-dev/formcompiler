@@ -1,7 +1,7 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2026-12-07T19:01:31Z",
+  "generated": "2026-12-08T00:23:37Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
@@ -2618,98 +2618,191 @@
       },
       "channels": {
         "stable": {
-          "version": "0.32.1",
-          "published": "2026-12-01T05:47:38Z",
-          "notes": "This release carries 0.32.0 as well, which was never published on its own, and fixes the Windows build.\n\nNew\n- A menu that is too long for the window shows a soft fade and a small pill with a down arrow at its bottom while more rows are below. Both fade away at the last row and come back when you scroll up. A menu that fits shows nothing.\n- Help, About FormCAD shows the licence texts of everything the app contains.\n\nImproved\n- Python macros run in a system sandbox and reach the engine only through a pipe: sandbox-exec on macOS, Landlock and a seccomp filter on Linux where available, and a restricted job object on Windows. Each run reports what was enforced.\n- Saving over a DXF, DWG or DWT file keeps a backup of the old file.\n\nFixed\n- Menus from the menu bar always open just under it and are at most three quarters of the window tall, with the rest scrolling. Before, a menu longer than the room under the bar was moved up over the bar, to the top of the window. Their submenus also stay under the bar.\n- Right-click menus on the drawing, the file tabs, the Properties panel, the command line, the feature tree and the layer and layout lists still open at the pointer but never cover the menu bar, and they take the same three-quarter limit. Before, a long right-click menu in a short window could open over the menu bar.\n- Agent folders: templates and the autosave and template variables now stay inside the granted folders. On Windows, npm, pnpm and bun shims start their own program.\n- Labels and port names read from a drawing or graph are shown as text.\n- The browser demos are up to date with this version and its menus.\n- Windows: the app builds again. The step that packs the engine had stopped because the licence notices file and the option after it ran together into one argument.",
+          "version": "0.32.2",
+          "published": "2026-12-08T00:08:49Z",
+          "notes": "https://github.com/nodemode-dev/formCAD/releases/tag/v0.32.2",
           "origin": "store",
           "artifacts": [
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formCAD-0.32.1-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formCAD/0.32.1/formCAD-0.32.1-linux-x64.AppImage",
-              "bytes": 212097528,
-              "sha256": "9116d3f1f54a1b95e062271461847313865e1ca2fefbbf4c8ebbce824c1c9a96",
+              "file": "formCAD-0.32.2-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formCAD/0.32.2/formCAD-0.32.2-linux-x64.AppImage",
+              "bytes": 212191736,
+              "sha256": "79a0103ed84fad1dca34a7cfe068dd41d0cb23cdd511bcc7acc8dec198014459",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formCAD-0.32.1-linux-x64.deb",
-              "url": "https://dl.formai.studio/formCAD/0.32.1/formCAD-0.32.1-linux-x64.deb",
-              "bytes": 166538562,
-              "sha256": "0dbd748531eecd3d01d13633e7cd84b8c448eedf712ca38a7d45a7064e9dbdc8",
+              "file": "formCAD-0.32.2-linux-x64.deb",
+              "url": "https://dl.formai.studio/formCAD/0.32.2/formCAD-0.32.2-linux-x64.deb",
+              "bytes": 166648918,
+              "sha256": "e1e6e4c00fa3eeb12ec4268ddec856888ebb778c2591807d125070860ce51047",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formCAD-0.32.1-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formCAD/0.32.1/formCAD-0.32.1-linux-x64.rpm",
-              "bytes": 428174257,
-              "sha256": "9186f0380146b79de86dc0b6c1cb54f3d02eaa64167df3f8e70cfbbbb778b1db",
+              "file": "formCAD-0.32.2-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formCAD/0.32.2/formCAD-0.32.2-linux-x64.rpm",
+              "bytes": 428305497,
+              "sha256": "a1fececd171caf0e225829e415e187b8e4617446c93ee7e84228dd6208f2882c",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formCAD-0.32.1-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formCAD/0.32.1/formCAD-0.32.1-macos-arm64.dmg",
-              "bytes": 87527793,
-              "sha256": "df861b27ac28569b3459b8b466fde3ddcbb8eeafd6831b2380a4d34e4651e7bd",
+              "file": "formCAD-0.32.2-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formCAD/0.32.2/formCAD-0.32.2-macos-arm64.dmg",
+              "bytes": 87683786,
+              "sha256": "9fa015c378d98938fe957a2b9de3f7cc272d374ca7f39c0817ad3070fecd35f9",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formCAD-0.32.1-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formCAD/0.32.1/formCAD-0.32.1-macos-x64.dmg",
-              "bytes": 84778802,
-              "sha256": "dc4a763ed3bb583f6a3b99c0197994f8084234799be68780dc5917502294ed84",
+              "file": "formCAD-0.32.2-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formCAD/0.32.2/formCAD-0.32.2-macos-x64.dmg",
+              "bytes": 84874475,
+              "sha256": "acc3b00167ca73561cb5453dc79e38f6a8352036893443ec68af1618fa1ffee7",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formCAD-0.32.1-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formCAD/0.32.1/formCAD-0.32.1-windows-x64-setup.exe",
-              "bytes": 78339688,
-              "sha256": "93599e8cc5124b1368fdfe36b0f3056ad61a21c95ccf8a9f03eb934b051561b2",
+              "file": "formCAD-0.32.2-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formCAD/0.32.2/formCAD-0.32.2-windows-x64-setup.exe",
+              "bytes": 78434112,
+              "sha256": "c4c37a3e89d0fe88fcc2bb019dce468822fe4c7a099e97fe0323bd83fb535d8e",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formCAD-0.32.1-windows-x64.msi",
-              "url": "https://dl.formai.studio/formCAD/0.32.1/formCAD-0.32.1-windows-x64.msi",
-              "bytes": 105816064,
-              "sha256": "f5d09dedc5652d839eb6ee9f45978dc1c2427ec6f147893525c4cb5e183f9241",
+              "file": "formCAD-0.32.2-windows-x64.msi",
+              "url": "https://dl.formai.studio/formCAD/0.32.2/formCAD-0.32.2-windows-x64.msi",
+              "bytes": 105906176,
+              "sha256": "a6ae2e23daf1d08dd9f065999d684a1c09c0b8b34d8ce163440779e32bd974ce",
               "minimum_os": ""
             }
           ],
-          "commit": "77274946dc14f5090bacc26bcbfc08b53f968f7a",
+          "commit": "3f4f0c52ed907a8682e392444c5deaabc501abde",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formCAD/0.32.1/form-app.json",
+              "url": "https://dl.formai.studio/formCAD/0.32.2/form-app.json",
               "bytes": 2047,
-              "sha256": "7eb43686ba494230bfa422e8a4dd37a8ad3ff406cbbb62cda0294443f9239432"
+              "sha256": "2e1426a9791e93f00c86cda4566b3bf6020b9ffb6b93bceeb21763684f976c67"
             },
             "skills": {
-              "file": "formCAD-skills-v0.32.1.zip",
-              "url": "https://dl.formai.studio/formCAD/0.32.1/formCAD-skills-v0.32.1.zip",
-              "bytes": 46650,
-              "sha256": "1bde34f0d13b2a99f13dc0bee780edbe38a371879c5d999df16835b51f9bac7b"
+              "file": "formCAD-skills-v0.32.2.zip",
+              "url": "https://dl.formai.studio/formCAD/0.32.2/formCAD-skills-v0.32.2.zip",
+              "bytes": 47758,
+              "sha256": "d2c0e75f1f7822905b0ad46d1e22daee52396ddf03c6a5ba4653a53628fff717"
             }
           },
           "history": [
+            {
+              "version": "0.32.1",
+              "published": "2026-12-01T05:47:38Z",
+              "notes": "This release carries 0.32.0 as well, which was never published on its own, and fixes the Windows build.\n\nNew\n- A menu that is too long for the window shows a soft fade and a small pill with a down arrow at its bottom while more rows are below. Both fade away at the last row and come back when you scroll up. A menu that fits shows nothing.\n- Help, About FormCAD shows the licence texts of everything the app contains.\n\nImproved\n- Python macros run in a system sandbox and reach the engine only through a pipe: sandbox-exec on macOS, Landlock and a seccomp filter on Linux where available, and a restricted job object on Windows. Each run reports what was enforced.\n- Saving over a DXF, DWG or DWT file keeps a backup of the old file.\n\nFixed\n- Menus from the menu bar always open just under it and are at most three quarters of the window tall, with the rest scrolling. Before, a menu longer than the room under the bar was moved up over the bar, to the top of the window. Their submenus also stay under the bar.\n- Right-click menus on the drawing, the file tabs, the Properties panel, the command line, the feature tree and the layer and layout lists still open at the pointer but never cover the menu bar, and they take the same three-quarter limit. Before, a long right-click menu in a short window could open over the menu bar.\n- Agent folders: templates and the autosave and template variables now stay inside the granted folders. On Windows, npm, pnpm and bun shims start their own program.\n- Labels and port names read from a drawing or graph are shown as text.\n- The browser demos are up to date with this version and its menus.\n- Windows: the app builds again. The step that packs the engine had stopped because the licence notices file and the option after it ran together into one argument.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formCAD-0.32.1-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formCAD/0.32.1/formCAD-0.32.1-linux-x64.AppImage",
+                  "bytes": 212097528,
+                  "sha256": "9116d3f1f54a1b95e062271461847313865e1ca2fefbbf4c8ebbce824c1c9a96",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formCAD-0.32.1-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formCAD/0.32.1/formCAD-0.32.1-linux-x64.deb",
+                  "bytes": 166538562,
+                  "sha256": "0dbd748531eecd3d01d13633e7cd84b8c448eedf712ca38a7d45a7064e9dbdc8",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formCAD-0.32.1-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formCAD/0.32.1/formCAD-0.32.1-linux-x64.rpm",
+                  "bytes": 428174257,
+                  "sha256": "9186f0380146b79de86dc0b6c1cb54f3d02eaa64167df3f8e70cfbbbb778b1db",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formCAD-0.32.1-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formCAD/0.32.1/formCAD-0.32.1-macos-arm64.dmg",
+                  "bytes": 87527793,
+                  "sha256": "df861b27ac28569b3459b8b466fde3ddcbb8eeafd6831b2380a4d34e4651e7bd",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formCAD-0.32.1-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formCAD/0.32.1/formCAD-0.32.1-macos-x64.dmg",
+                  "bytes": 84778802,
+                  "sha256": "dc4a763ed3bb583f6a3b99c0197994f8084234799be68780dc5917502294ed84",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formCAD-0.32.1-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formCAD/0.32.1/formCAD-0.32.1-windows-x64-setup.exe",
+                  "bytes": 78339688,
+                  "sha256": "93599e8cc5124b1368fdfe36b0f3056ad61a21c95ccf8a9f03eb934b051561b2",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formCAD-0.32.1-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formCAD/0.32.1/formCAD-0.32.1-windows-x64.msi",
+                  "bytes": 105816064,
+                  "sha256": "f5d09dedc5652d839eb6ee9f45978dc1c2427ec6f147893525c4cb5e183f9241",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "77274946dc14f5090bacc26bcbfc08b53f968f7a",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formCAD/0.32.1/form-app.json",
+                  "bytes": 2047,
+                  "sha256": "7eb43686ba494230bfa422e8a4dd37a8ad3ff406cbbb62cda0294443f9239432"
+                },
+                "skills": {
+                  "file": "formCAD-skills-v0.32.1.zip",
+                  "url": "https://dl.formai.studio/formCAD/0.32.1/formCAD-skills-v0.32.1.zip",
+                  "bytes": 46650,
+                  "sha256": "1bde34f0d13b2a99f13dc0bee780edbe38a371879c5d999df16835b51f9bac7b"
+                }
+              }
+            },
             {
               "version": "0.31.0",
               "published": "2026-11-25T23:18:56Z",
