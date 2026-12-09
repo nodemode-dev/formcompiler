@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.33.0 · 2026-12-09
+
+- The portable Windows zip of v0.32.0 is on for every app, now and for every app registered later: an entry with a `windows-*` platform gets `<app>-<version>-windows-<arch>-portable.zip` beside its installers without saying so. No registry file changed.
+- `"portable": {"windows": false}` turns it off. An entry whose own `artifacts` already release a `.zip` (FormVis, FormCut, FormREC, FormSlot) keeps its own and gets no second one unless it sets `"windows": true`.
+- Left at the default, the zip is optional: `scripts/portable.py --optional` turns a zip it cannot make (an app that is not a Tauri app, a sidecar or resource the build did not leave where its Tauri config says) into a `Windows portable` warning, and the release goes out with its installers as before. An entry that sets `"windows": true`, as FormMorpheus does, still fails its Windows build when the zip cannot be made.
+- Not tried on a Windows runner for any app but FormMorpheus: each app's next release is its test, and its run says in a warning when there was no zip and why. No test was added; 532 pass, the registry check passes, actionlint is clean.
+
 ## v0.32.1 · 2026-12-09
 
 - The portable Windows zip now keeps "portable" in its release name: `<app>-<version>-windows-<arch>-portable.zip`, such as `formmorpheus-0.45.2-windows-x64-portable.zip`. FormMorpheus 0.45.1 shipped it as `formmorpheus-0.45.1-windows-x64.zip`, because the release naming turned every zip into `<app>-<version>-<platform>.zip`; the name v0.32.0 gave below was never used on a release. The catalogue reads it as a Windows zip, as before.

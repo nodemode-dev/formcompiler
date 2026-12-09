@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img alt="version v0.32.1" src="https://img.shields.io/badge/version-v0.32.1-eef0f4?style=flat-square">
+  <img alt="version v0.33.0" src="https://img.shields.io/badge/version-v0.33.0-eef0f4?style=flat-square">
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-watch_%C2%B7_release-2088FF?style=flat-square&logo=githubactions&logoColor=white">
   <img alt="Python 3.11+" src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="Builds for macOS, Windows and Linux" src="https://img.shields.io/badge/builds-macOS_%C2%B7_Windows_%C2%B7_Linux-2f7bf5?style=flat-square">
@@ -91,14 +91,15 @@
     </td>
     <td width="33%" valign="top">
       <h4>Platforms</h4>
-      macos-arm64 · macos-x64 · linux-x64 · linux-arm64 · windows-x64 · windows-arm64 · plus phone apps, tarballs, Flatpak, servers and a container image per app
+      macos-arm64 · macos-x64 · linux-x64 · linux-arm64 · windows-x64 · windows-arm64 · plus phone apps, tarballs, Flatpak, Windows portable zips, servers and a container image per app
     </td>
   </tr>
 </table>
 
 ## Under the hood
 
-- **Language:** 24 Python scripts on the standard library; `cryptography` only signs the catalogue.
+- **Language:** 25 Python scripts on the standard library; `cryptography` only signs the catalogue.
+- **Windows portable:** each Windows release of a Tauri app also ships `<app>-<version>-windows-<chip>-portable.zip`, the program, its sidecars and its resources in one folder laid out as the installer lays them out, made by `scripts/portable.py`. On for every app unless its entry says `"portable": {"windows": false}` or it releases a zip of its own; an app it cannot be made for gets a warning, not a failed release.
 - **Linux Flatpak:** each Linux release also ships `<app>-<version>-linux-<chip>.flatpak`, made from the release's deb on Flathub's GNOME runtime by `scripts/flatpak.py`; the catalogue lists it under `packages`, which FormPortal 0.78.0 and later install.
 - **Contract:** [`docs/REGISTRY.md`](docs/REGISTRY.md) defines the registry file every app writes.
 - **Flow:** `watch.yml` runs every hour (`17 * * * *` UTC) and on demand, and `tick.yml` also starts it every 15 minutes; `release.yml` gates and builds, and a draft `vX.Y.Z` opens on the app's own repository.
