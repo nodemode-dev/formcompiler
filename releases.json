@@ -1,7 +1,7 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2026-12-09T08:20:17Z",
+  "generated": "2026-12-09T08:49:16Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
@@ -11553,102 +11553,199 @@
       },
       "channels": {
         "stable": {
-          "version": "0.45.1",
-          "published": "2026-12-09T06:08:18Z",
-          "notes": "This release carries 0.41.0 to 0.45.0 as well, which were never published on their own. Together they close issue 44: two new ways to lay out the window, vector drawings, symbols, a story board, and a movie as a web page.\n\nNew\n- Windows: a portable version, formmorpheus-0.45.1-windows-x64.zip. Unzip it anywhere, even on a USB stick, and open FormMorpheus in the folder it makes. Nothing is installed and no administrator is needed.\n- Dream and Frames: two layouts of the same movie, switched at the right of the title bar or with Ctrl+Alt+1 and Ctrl+Alt+2. Dream is the window you know. Frames adds a tools column, Properties, the Library and a frame grid with a row per layer, with Insert Keyframe (F6), Insert Frame (F5) and Remove Frame (Shift+F5).\n- Vector Drawing: lines and shapes that stay sharp and editable, with a pressure brush, Stroke Eraser, Select Strokes, Edit Points, Fill with gap closing, and Add, Subtract, Intersect and Exclude.\n- Vector drawings in time: New Drawing (F7), Copy Drawing (F6) and onion skin. SVG files come in as editable strokes and fills, and a drawing saves as SVG.\n- Symbols: Convert to Symbol (F8) makes a piece of animation once to place as often as you like. An edit inside one copy changes all of them. Symbols are listed in the Library with a picture, and save as .fmsym files to use in another movie.\n- Board, a third layout (Ctrl+Alt+3), on the desktop and the iPad: story panels with a sketch, a note, dialogue and a length. Make Scenes turns them into an animatic, and Contact Sheet saves every panel as one picture.\n- File > HTML Page saves the movie as one web page that plays in any browser. Button symbols in it react to the pointer, and a click can play, pause, go to a marker or open a link.\n\nFixed\n- Dragging the Playhead on the Ruler or the Frames grid stops at the first and last frame you can see. Before, it ran past the edge into frames scrolled out of view.",
+          "version": "0.45.3",
+          "published": "2026-12-09T08:37:41Z",
+          "notes": "A small release for the Timeline's Playhead and for updates on Windows. It carries 0.45.2 as well, which was never published on its own.\n\nChanged\n- Dragging the Playhead past the left edge of the Timeline now scrolls the Timeline back, faster the further you go, until it reaches the first frame. Past the right edge it scrolls on to the last frame. The Playhead stays in view and never goes under the track headers, on the Ruler, the Camera lane and the Frames grid alike, and your zoom is kept.\n\nFixed\n- Timeline: dragging the Playhead in the Camera lane, the strip just under the Ruler, stops at the first and last frame you can see. Before, a drag that began there could run past the left edge.\n- Windows: the app could keep showing an older interface after an update. The interface is now checked for changes each time the app opens. If yours still shows an older version after updating, press Ctrl+Shift+R in the window once.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formmorpheus-0.45.1-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formmorpheus/0.45.1/formmorpheus-0.45.1-linux-x64.AppImage",
+              "file": "formmorpheus-0.45.3-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formmorpheus/0.45.3/formmorpheus-0.45.3-linux-x64.AppImage",
               "bytes": 228461048,
-              "sha256": "1b6c6f9096860b579e70f8797eef7d35c33ce1116e82c7dda8adfdab486f778d",
+              "sha256": "9a0cd79a28f44a3ccc8eb9dcae5be6bd12d70f0fe4ae723fa6e06a0671c650a2",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formmorpheus-0.45.1-linux-x64.deb",
-              "url": "https://dl.formai.studio/formmorpheus/0.45.1/formmorpheus-0.45.1-linux-x64.deb",
-              "bytes": 140036028,
-              "sha256": "3b02144ddb2d267e80b4768b328153b6e3423ec1f78a8fe70f4a622f032c9edc",
+              "file": "formmorpheus-0.45.3-linux-x64.deb",
+              "url": "https://dl.formai.studio/formmorpheus/0.45.3/formmorpheus-0.45.3-linux-x64.deb",
+              "bytes": 140034014,
+              "sha256": "a0a0bbfb90102aaa1159caaebb1c11da9837f98a7e442ae2a49e3eb380fcab93",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formmorpheus-0.45.1-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formmorpheus/0.45.1/formmorpheus-0.45.1-linux-x64.rpm",
-              "bytes": 148857253,
-              "sha256": "7a3c9a94c696d2e3f54c88591ce70e63b2b2ed381a4118ace296aea47aa2ebcc",
+              "file": "formmorpheus-0.45.3-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formmorpheus/0.45.3/formmorpheus-0.45.3-linux-x64.rpm",
+              "bytes": 148856557,
+              "sha256": "08a78a033d4884ad72eae2a0215482beb374bb510a6ddc8ad1e8f55446aae70d",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formmorpheus-0.45.1-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formmorpheus/0.45.1/formmorpheus-0.45.1-macos-arm64.dmg",
-              "bytes": 117681738,
-              "sha256": "518bf38f06c391ed597621095024dc4c2649986b7b3b91a3a123b8ab0b23baa4",
+              "file": "formmorpheus-0.45.3-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formmorpheus/0.45.3/formmorpheus-0.45.3-macos-arm64.dmg",
+              "bytes": 117680885,
+              "sha256": "9ce8e89303a139fa5c294527f40b450b68af7c202ab638b09c38b47d96ce4096",
               "minimum_os": "macOS 11"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formmorpheus-0.45.1-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formmorpheus/0.45.1/formmorpheus-0.45.1-macos-x64.dmg",
-              "bytes": 119130373,
-              "sha256": "ebd905ccad4bd183a6c14c6ca494ee6d48c81134af044eeebf046453b631fb4e",
+              "file": "formmorpheus-0.45.3-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formmorpheus/0.45.3/formmorpheus-0.45.3-macos-x64.dmg",
+              "bytes": 119134436,
+              "sha256": "8f644b2bedffd6014268e7a15400c3922cd301ee0f713117a2db72b44ca9f20b",
               "minimum_os": "macOS 11"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
+              "kind": "zip",
+              "file": "formmorpheus-0.45.3-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formmorpheus/0.45.3/formmorpheus-0.45.3-windows-x64-portable.zip",
+              "bytes": 117816051,
+              "sha256": "3df0f5a2f76aed4012476acbea8e9f11b06726c421e48b6d48a7482baaf37fc0",
+              "minimum_os": ""
+            },
+            {
+              "platform": "windows",
+              "arch": "x86_64",
               "kind": "nsis",
-              "file": "formmorpheus-0.45.1-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formmorpheus/0.45.1/formmorpheus-0.45.1-windows-x64-setup.exe",
-              "bytes": 109979384,
-              "sha256": "526aacee44a44284d7511cdfccc2b22f7aac6803cc060488e8b3ea6e759760b2",
+              "file": "formmorpheus-0.45.3-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formmorpheus/0.45.3/formmorpheus-0.45.3-windows-x64-setup.exe",
+              "bytes": 109997288,
+              "sha256": "9d130c0c0dab3302d88cb9e8901022a37befb40fd85f1e91fb5a7af3863d4561",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formmorpheus-0.45.1-windows-x64.msi",
-              "url": "https://dl.formai.studio/formmorpheus/0.45.1/formmorpheus-0.45.1-windows-x64.msi",
-              "bytes": 118177792,
-              "sha256": "b0df21391ff954dd98a6b96cd0a1eb39ad996e05cbdedc034c7f820808a4cb58",
-              "minimum_os": ""
-            },
-            {
-              "platform": "windows",
-              "arch": "x86_64",
-              "kind": "zip",
-              "file": "formmorpheus-0.45.1-windows-x64.zip",
-              "url": "https://dl.formai.studio/formmorpheus/0.45.1/formmorpheus-0.45.1-windows-x64.zip",
-              "bytes": 117814959,
-              "sha256": "fe91ca4620d9843a70e62ad4513257ffe8902f50f0fea6bb05953dc2469d42b5",
+              "file": "formmorpheus-0.45.3-windows-x64.msi",
+              "url": "https://dl.formai.studio/formmorpheus/0.45.3/formmorpheus-0.45.3-windows-x64.msi",
+              "bytes": 118173696,
+              "sha256": "faf05fc75d48414c5df228643fa6166e07b27f2327d4a7acf07350df65f452e8",
               "minimum_os": ""
             }
           ],
-          "commit": "5796aabdd4be23d7077e917c2eada909a1c45bd4",
+          "commit": "1a6627f8198de389f666282be68c5e3b734f1a0f",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formmorpheus/0.45.1/form-app.json",
+              "url": "https://dl.formai.studio/formmorpheus/0.45.3/form-app.json",
               "bytes": 331,
-              "sha256": "5d8e022923802ddb5da50b8eed08dc59d2c9f303dae462f5ac0ec98d037f5008"
+              "sha256": "135eacd35a07cf62f75822df54ac777159f1b2fc0fbfeca91e946231d6912ce8"
             }
           },
           "history": [
+            {
+              "version": "0.45.1",
+              "published": "2026-12-09T06:08:18Z",
+              "notes": "This release carries 0.41.0 to 0.45.0 as well, which were never published on their own. Together they close issue 44: two new ways to lay out the window, vector drawings, symbols, a story board, and a movie as a web page.\n\nNew\n- Windows: a portable version, formmorpheus-0.45.1-windows-x64.zip. Unzip it anywhere, even on a USB stick, and open FormMorpheus in the folder it makes. Nothing is installed and no administrator is needed.\n- Dream and Frames: two layouts of the same movie, switched at the right of the title bar or with Ctrl+Alt+1 and Ctrl+Alt+2. Dream is the window you know. Frames adds a tools column, Properties, the Library and a frame grid with a row per layer, with Insert Keyframe (F6), Insert Frame (F5) and Remove Frame (Shift+F5).\n- Vector Drawing: lines and shapes that stay sharp and editable, with a pressure brush, Stroke Eraser, Select Strokes, Edit Points, Fill with gap closing, and Add, Subtract, Intersect and Exclude.\n- Vector drawings in time: New Drawing (F7), Copy Drawing (F6) and onion skin. SVG files come in as editable strokes and fills, and a drawing saves as SVG.\n- Symbols: Convert to Symbol (F8) makes a piece of animation once to place as often as you like. An edit inside one copy changes all of them. Symbols are listed in the Library with a picture, and save as .fmsym files to use in another movie.\n- Board, a third layout (Ctrl+Alt+3), on the desktop and the iPad: story panels with a sketch, a note, dialogue and a length. Make Scenes turns them into an animatic, and Contact Sheet saves every panel as one picture.\n- File > HTML Page saves the movie as one web page that plays in any browser. Button symbols in it react to the pointer, and a click can play, pause, go to a marker or open a link.\n\nFixed\n- Dragging the Playhead on the Ruler or the Frames grid stops at the first and last frame you can see. Before, it ran past the edge into frames scrolled out of view.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formmorpheus-0.45.1-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formmorpheus/0.45.1/formmorpheus-0.45.1-linux-x64.AppImage",
+                  "bytes": 228461048,
+                  "sha256": "1b6c6f9096860b579e70f8797eef7d35c33ce1116e82c7dda8adfdab486f778d",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formmorpheus-0.45.1-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formmorpheus/0.45.1/formmorpheus-0.45.1-linux-x64.deb",
+                  "bytes": 140036028,
+                  "sha256": "3b02144ddb2d267e80b4768b328153b6e3423ec1f78a8fe70f4a622f032c9edc",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formmorpheus-0.45.1-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formmorpheus/0.45.1/formmorpheus-0.45.1-linux-x64.rpm",
+                  "bytes": 148857253,
+                  "sha256": "7a3c9a94c696d2e3f54c88591ce70e63b2b2ed381a4118ace296aea47aa2ebcc",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formmorpheus-0.45.1-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formmorpheus/0.45.1/formmorpheus-0.45.1-macos-arm64.dmg",
+                  "bytes": 117681738,
+                  "sha256": "518bf38f06c391ed597621095024dc4c2649986b7b3b91a3a123b8ab0b23baa4",
+                  "minimum_os": "macOS 11"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formmorpheus-0.45.1-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formmorpheus/0.45.1/formmorpheus-0.45.1-macos-x64.dmg",
+                  "bytes": 119130373,
+                  "sha256": "ebd905ccad4bd183a6c14c6ca494ee6d48c81134af044eeebf046453b631fb4e",
+                  "minimum_os": "macOS 11"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formmorpheus-0.45.1-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formmorpheus/0.45.1/formmorpheus-0.45.1-windows-x64-setup.exe",
+                  "bytes": 109979384,
+                  "sha256": "526aacee44a44284d7511cdfccc2b22f7aac6803cc060488e8b3ea6e759760b2",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formmorpheus-0.45.1-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formmorpheus/0.45.1/formmorpheus-0.45.1-windows-x64.msi",
+                  "bytes": 118177792,
+                  "sha256": "b0df21391ff954dd98a6b96cd0a1eb39ad996e05cbdedc034c7f820808a4cb58",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formmorpheus-0.45.1-windows-x64.zip",
+                  "url": "https://dl.formai.studio/formmorpheus/0.45.1/formmorpheus-0.45.1-windows-x64.zip",
+                  "bytes": 117814959,
+                  "sha256": "fe91ca4620d9843a70e62ad4513257ffe8902f50f0fea6bb05953dc2469d42b5",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "5796aabdd4be23d7077e917c2eada909a1c45bd4",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formmorpheus/0.45.1/form-app.json",
+                  "bytes": 331,
+                  "sha256": "5d8e022923802ddb5da50b8eed08dc59d2c9f303dae462f5ac0ec98d037f5008"
+                }
+              }
+            },
             {
               "version": "0.40.0",
               "published": "2026-12-08T23:19:32Z",
@@ -15735,6 +15832,99 @@
                 "skills": {
                   "file": "formrig-skills-v0.15.1.zip",
                   "url": "https://dl.formai.studio/formrig/0.15.1/formrig-skills-v0.15.1.zip",
+                  "bytes": 6112,
+                  "sha256": "4377b9306fc83c7a90c3274fb120dcff852bad49552e9752c4725e40739b11d4"
+                }
+              }
+            },
+            {
+              "version": "0.14.4",
+              "published": "2026-11-29T00:13:37Z",
+              "notes": "This is the first release of FormRig you can download, so it carries everything built since the project began (0.0.1 up to this version), none of which was published on its own.\n\nNew\n- Rigging from any mesh: open GLB, glTF, FBX, OBJ, STL, PLY or VRM, place markers or let FormRig guess them, build a skeleton, then bind skin weights and paint them with a quality report, layers and masks.\n- Controls: an animator's control rig for a bound character, with IK and FK arms and legs, foot roll, finger curl, spline spines, space switching and a pose mode with key pose.\n- Face: face shapes including the 52 ARKit shapes, and lip sync that turns a WAV file into a viseme track on the face.\n- Springs: spring chains and bone grids for hair and skirts, and Bake Springs, which writes their motion into a new clip, over a clip or a still hold, with an optional warm-up.\n- Retarget: move a clip from the library, a file or a batch onto your character with planted feet. Open BVH files as motions too.\n- Export: save GLB, glTF, FBX, VRM and BVH, with profiles for Unity, Unreal and Godot, and USD through the optional OpenUSD add-on.\n- Agents: coding agents such as Claude Code, Codex and Cursor can drive FormRig over MCP, and ./formrig agents install sets them up. Save Project, Export Model, Export With Profile and Export Weights no longer replace an existing file unless the agent sends overwrite: true.\n- VRM: opening a VRM file keeps its humanoid bone map, expressions and, for VRM 1.0, its spring bones, colliders and look at settings, so exporting it again writes them back. Anything that cannot be kept is listed as a warning when the file opens.\n\nImproved\n- Workspace: primary buttons and finished-step badges now show white text on a darker orange fill.\n\nKnown issues\n- Export: the Unity, Unreal and Godot profiles are provided but not yet verified inside each engine, and a clean check reads \"Passes FormRig's own checks\".\n- Export: a clip made with Bake Springs does not loop.\n- The macOS and Windows builds are new and have not been run yet. USD export needs the optional OpenUSD add-on, and 11 motion clips are bundled.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formrig-0.14.4-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formrig/0.14.4/formrig-0.14.4-linux-x64.AppImage",
+                  "bytes": 140634616,
+                  "sha256": "f33043651204e3d5b6b89eb2e6b28b4fd517daacd13b79f0c132ec8c9c305cf0",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formrig-0.14.4-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formrig/0.14.4/formrig-0.14.4-linux-x64.deb",
+                  "bytes": 62246414,
+                  "sha256": "b4dae321dde53606198211fa3b9fffcb32a59fc11dce32cf1b1c4b2161d66de1",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formrig-0.14.4-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formrig/0.14.4/formrig-0.14.4-linux-x64.rpm",
+                  "bytes": 62250958,
+                  "sha256": "e9c1b8c573d344d4af32e6ed66cde42f02ca81f908d60adb99800e17e33456e4",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formrig-0.14.4-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formrig/0.14.4/formrig-0.14.4-macos-arm64.dmg",
+                  "bytes": 40582815,
+                  "sha256": "082330f4e9cdb7922234218d2c8ca9066671315e9e0e4e74bb807ea87d9d60d8",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formrig-0.14.4-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formrig/0.14.4/formrig-0.14.4-macos-x64.dmg",
+                  "bytes": 41409750,
+                  "sha256": "d792c97dbda8ee59a5a44441469fea0e9c3bdc791035ac403d6d06fe9d858dd0",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formrig-0.14.4-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formrig/0.14.4/formrig-0.14.4-windows-x64-setup.exe",
+                  "bytes": 38100456,
+                  "sha256": "27210e752bb07d0d117d19cdb3814f84dccdb2f05d4142661e0c653cf20d9886",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formrig-0.14.4-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formrig/0.14.4/formrig-0.14.4-windows-x64.msi",
+                  "bytes": 38817792,
+                  "sha256": "5ceb5cb8cfc8674ba51b9c75e5b2d7c1df0138ee89655fdc475501c8cbb9ae11",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "971ae6af8db1a53b0861aef5d3f7c16e5d064861",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formrig/0.14.4/form-app.json",
+                  "bytes": 2166,
+                  "sha256": "bbd59dd882ea493a38b61a8f4356802c7f49d05279a0c2c55833c7cb763e6a81"
+                },
+                "skills": {
+                  "file": "formrig-skills-v0.14.4.zip",
+                  "url": "https://dl.formai.studio/formrig/0.14.4/formrig-skills-v0.14.4.zip",
                   "bytes": 6112,
                   "sha256": "4377b9306fc83c7a90c3274fb120dcff852bad49552e9752c4725e40739b11d4"
                 }
