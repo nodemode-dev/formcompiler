@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.32.0 · 2026-12-08
+
+- Any app can release a portable Windows version: `"portable": {"windows": true}` in its registry entry. After the Windows build, `scripts/portable.py` puts the program, its sidecars and its resources in one folder, laid out as the installer lays them out, and releases it as `<app>-portable-windows-<arch>.zip` beside the installers. No installer and no administrator are needed: unzip and run. The `.exe` files inside are signed like the installers, and the catalogue already lists a Windows `.zip`, so formai.studio offers it with no change there.
+- FormMorpheus is the first to turn it on: from its next release, Windows also ships `formmorpheus-portable-windows-x64.zip`, with FormMorpheus.exe beside its engine folder.
+- Every other entry is unchanged until its `portable.windows` is set. No test was added; 532 pass.
+
 ## v0.31.1 · 2026-12-08
 
 - A Linux build with no `.deb` no longer marks its flatpak job failed. FormCut 2.34.0's "flatpak linux-x64" failed in its step "Say what happened": with no bundle there was no `formcompiler-flatpak` folder, and under the runner's `pipefail` the `find` that looks in it stopped the step with exit 1. A Bundle that failed early hit the same line, so its warning never showed. The search now tolerates a missing folder, and a build without a `.deb` writes "No Flatpak for linux-x64: the desktop build made no .deb to make it from" to the run summary. The release was never blocked by it.
