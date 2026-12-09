@@ -9,9 +9,13 @@ from pathlib import Path
 
 SKIP_DIRS = {"node_modules", "target", "dist", "build", ".git", "venv", ".venv"}
 ARCHES = {"x64": "x86_64-pc-windows-msvc", "arm64": "aarch64-pc-windows-msvc", "x86": "i686-pc-windows-msvc"}
+OPTIONAL = []
 
 
 def fail(message):
+    if OPTIONAL:
+        print(f"::warning title=Windows portable::portable: {message}; the release goes out without a portable zip")
+        sys.exit(0)
     print(f"::error::portable: {message}")
     sys.exit(1)
 
@@ -129,7 +133,10 @@ def main():
     parser.add_argument("--app-dir", default=".")
     parser.add_argument("--tauri-dir", default="")
     parser.add_argument("--out", default="portable")
+    parser.add_argument("--optional", action="store_true", help="a zip that cannot be made is a warning, not a failed build")
     args = parser.parse_args()
+    if args.optional:
+        OPTIONAL.append(True)
     arch = args.arch or os.environ.get("FORMCOMPILER_PLATFORM", "windows-x64").removeprefix("windows-")
     if arch not in ARCHES:
         fail(f"unknown Windows architecture {arch}")

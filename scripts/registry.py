@@ -274,8 +274,16 @@ def per_os(entry, key, os_name):
     return entry.get(key, {}).get(os_name, "")
 
 
+def portable_chosen(entry):
+    return "windows" in entry.get("portable", {})
+
+
 def portable_windows(entry):
-    return bool(entry.get("portable", {}).get("windows", False))
+    if portable_chosen(entry):
+        return bool(entry["portable"]["windows"])
+    has_windows = any(str(p).rstrip("?").startswith("windows-") for p in entry.get("platforms", []))
+    own_zip = any(str(g).lower().endswith(".zip") for g in entry.get("artifacts", []))
+    return has_windows and not own_zip
 
 
 def post_build_windows(entry):
@@ -283,6 +291,8 @@ def post_build_windows(entry):
     if not portable_windows(entry):
         return command
     step = f'python -I .formcompiler/scripts/portable.py --app="{entry["app"]}"'
+    if not portable_chosen(entry):
+        step += ' --optional || echo "::warning title=Windows portable::the portable zip step stopped; the release goes out without it"'
     return f"{command}\n{step}" if command.strip() else step
 
 
