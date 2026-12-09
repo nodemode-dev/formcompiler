@@ -5,6 +5,9 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from stage import DEFAULT_ARTIFACTS
+
 ROOT = Path(__file__).resolve().parent.parent
 APPS = ROOT / "apps"
 
@@ -26,8 +29,10 @@ TOP = {
     "assets": (STR, False), "notes": (STR, False), "updater": (OBJ, True), "signing": (OBJ, True),
     "catalog": (OBJ, True), "agents": (OBJ, False), "notes_for_owner": (STR, False), "with_portal": (BOOL, False),
     "tag_trigger": (BOOL, False), "file_names": (STR, False), "windows_start_check": (STR, False),
-    "flatpak": (OBJ, False),
+    "flatpak": (OBJ, False), "portable": (OBJ, False),
 }
+PORTABLE = {"windows": (BOOL, False)}
+PORTABLE_GLOB = "portable/*-portable-windows-*.zip"
 FLATPAK = {"enabled": (BOOL, False), "runtime": (STR, False), "runtime_version": (STR, False), "finish_args": (LIST, False)}
 FLATPAK_RUNTIME = "org.gnome.Platform"
 FLATPAK_RUNTIME_VERSION = "50"
@@ -228,6 +233,10 @@ def validate(entry, filename):
                     problems.append("agents.mcp_launch.command must be a path inside the installed app, relative to form-app.json")
                 if not all(isinstance(a, str) for a in launch.get("args", [])):
                     problems.append("agents.mcp_launch.args must be strings")
+    if "portable" in entry:
+        fields("portable", entry["portable"], PORTABLE, problems)
+        if isinstance(entry["portable"], dict) and entry["portable"].get("windows") and not any(str(p).rstrip("?").startswith("windows-") for p in entry.get("platforms", [])):
+            problems.append("portable.windows needs a windows platform")
     if "flatpak" in entry:
         flatpak = entry["flatpak"]
         fields("flatpak", flatpak, FLATPAK, problems)
@@ -265,6 +274,25 @@ def per_os(entry, key, os_name):
     return entry.get(key, {}).get(os_name, "")
 
 
+def portable_windows(entry):
+    return bool(entry.get("portable", {}).get("windows", False))
+
+
+def post_build_windows(entry):
+    command = per_os(entry, "post_build", "windows")
+    if not portable_windows(entry):
+        return command
+    step = f'python -I .formcompiler/scripts/portable.py --app="{entry["app"]}"'
+    return f"{command}\n{step}" if command.strip() else step
+
+
+def artifacts(entry):
+    globs = list(entry.get("artifacts", []))
+    if portable_windows(entry):
+        globs = (globs or list(DEFAULT_ARTIFACTS)) + ([PORTABLE_GLOB] if PORTABLE_GLOB not in globs else [])
+    return "\n".join(globs)
+
+
 def config(entry):
     tool, build = entry["toolchain"], entry["build"]
     return {
@@ -293,8 +321,8 @@ def config(entry):
         "setup_windows": per_os(entry, "setup", "windows"),
         "post_build_macos": per_os(entry, "post_build", "macos"),
         "post_build_linux": per_os(entry, "post_build", "linux"),
-        "post_build_windows": per_os(entry, "post_build", "windows"),
-        "artifacts": "\n".join(entry.get("artifacts", [])),
+        "post_build_windows": post_build_windows(entry),
+        "artifacts": artifacts(entry),
         "node": tool["node"],
         "python": tool["python"],
         "rust": tool["rust"],
