@@ -2,7 +2,8 @@
 
 Living log of all comment content, explainers, rationale, TODOs and removed code for the pipeline (the scripts, the workflows and the caller template). The source files stay comment-free per dev-rules `sub-skills/hashout-log/SUB-SKILL.md`; everything they would have said lives here, indexed. Read this first, then edit code surgically.
 
-Current build version: v0.32.0
+Current build version: v0.32.1
+Last updated: 2026-12-09 · v0.32.1 releases the entry headed "after v0.32.0" (heading left as written): the portable zip keeps portable in its release name (#portable-name)
 Last updated: 2026-12-08 · v0.32.0: any Tauri app can release a portable Windows zip with `portable.windows` in its entry; FormMorpheus turns it on (#portable-windows)
 Last updated: 2026-12-08 · v0.31.1: a Linux build with no .deb no longer fails its flatpak job, and FormCut's .deb is a release file so its Flatpak can be made (#flatpak-no-deb)
 Last updated: 2026-12-08 · v0.31.0 releases the entry headed "after v0.30.0" (heading left as written): every Linux release also ships a Flatpak, made from its deb on Flathub's GNOME runtime, listed under the catalogue's `packages` (#flatpak)

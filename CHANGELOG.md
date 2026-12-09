@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.32.1 · 2026-12-09
+
+- The portable Windows zip now keeps "portable" in its release name: `<app>-<version>-windows-<arch>-portable.zip`, such as `formmorpheus-0.45.2-windows-x64-portable.zip`. FormMorpheus 0.45.1 shipped it as `formmorpheus-0.45.1-windows-x64.zip`, because the release naming turned every zip into `<app>-<version>-<platform>.zip`; the name v0.32.0 gave below was never used on a release. The catalogue reads it as a Windows zip, as before.
+
 ## v0.32.0 · 2026-12-08
 
 - Any app can release a portable Windows version: `"portable": {"windows": true}` in its registry entry. After the Windows build, `scripts/portable.py` puts the program, its sidecars and its resources in one folder, laid out as the installer lays them out, and releases it as `<app>-portable-windows-<arch>.zip` beside the installers. No installer and no administrator are needed: unzip and run. The `.exe` files inside are signed like the installers, and the catalogue already lists a Windows `.zip`, so formai.studio offers it with no change there.
