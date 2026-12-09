@@ -48,6 +48,8 @@ def release_name(name, app, version, platform):
     if name.endswith(".sig"):
         return release_name(name[: -len(".sig")], app, version, platform) + ".sig"
     lower = name.lower()
+    if lower.endswith(".zip") and "-portable-" in lower:
+        return f"{app}-{version}-{platform}-portable.zip"
     for suffix in KINDS:
         if lower.endswith(suffix.lower()):
             return f"{app}-{version}-{platform}{suffix}"
