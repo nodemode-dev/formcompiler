@@ -708,6 +708,9 @@ jobs:
           python -I .formcompiler/scripts/stage.py --platform="$STAGE_PLATFORM" --os="$RUNNER_KIND"
           --arch="$ARCH" --updater-key="$UPDATER_KEY" --artifacts="$ARTIFACTS" --out=formcompiler-out
           --names="$NAMES" --app="$APP" --version="$VERSION"
+      - name: Linux menu entry
+        if: runner.os == 'Linux'
+        run: python -I .formcompiler/scripts/linux_desktop.py formcompiler-out
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: formcompiler-${{ inputs.app-name }}-${{ matrix.platform }}
