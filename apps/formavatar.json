@@ -38,7 +38,7 @@
   "artifacts": [],
   "extras": [],
   "assets": "",
-  "notes": "install_args --lite keeps the build from downloading the local voice (Kokoro-82M, about 340 MB); the person installs it from Preferences or the Voice panel, and the frozen engine excludes kokoro_onnx, phonemizer and espeakng_loader.",
+  "notes": "",
   "updater": {
     "tauri": false,
     "tag_json": false,
@@ -67,5 +67,5 @@
       "linux": "glibc 2.35"
     }
   },
-  "notes_for_owner": "Made from FormAnything's template. From 0.2.0 install builds a Rust extension, native/favatar-core, with maturin into the engine's venv (as FormVFX builds fvx-core); its rust-toolchain.toml pins Rust 1.100.1, which rustup installs where cargo runs. Windows runs ./formavatar in Git Bash; if that fails on its first run, set windows_shell to cmd (formavatar.bat passes --config on). install_args --lite installs everything, as the app has no optional part. The bundle needs the app's icons in src-tauri/icons. minimum_os repeats FormCAD's, built by the same pipeline. portable.windows is on: Windows also releases the portable zip."
+  "notes_for_owner": "Made from FormAnything's template. From 0.2.0 install builds a Rust extension, native/favatar-core, with maturin into the engine's venv (as FormVFX builds fvx-core); its rust-toolchain.toml pins Rust 1.100.1, which rustup installs where cargo runs. Windows runs ./formavatar in Git Bash; if that fails on its first run, set windows_shell to cmd (formavatar.bat passes --config on). install_args --lite installs everything, as the app has no optional part. The bundle needs the app's icons in src-tauri/icons. minimum_os repeats FormCAD's, built by the same pipeline. portable.windows is on: Windows also releases the portable zip. install_args --lite keeps the build from downloading the local voice (Kokoro-82M, about 340 MB); the person installs it from Preferences or the Voice panel, and the frozen engine excludes kokoro_onnx, phonemizer and espeakng_loader. notes is empty, so the release text is CHANGELOG.md's section for the version: notes is a shell command whose output becomes the release text, and from 0.33.1 to 0.33.2 it held the sentence above, which bash could not run, so FormAvatar's release stopped at the notes step."
 }
