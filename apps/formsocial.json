@@ -1,0 +1,57 @@
+{
+  "app": "formsocial",
+  "repository": "nodemode-dev/formsocial",
+  "title": "FormSocial",
+  "enabled": true,
+  "release": "draft",
+  "version": {"file": "web/package.json", "pattern": ""},
+  "checks": ["ci.yml"],
+  "platforms": ["macos-arm64", "macos-x64", "linux-x64"],
+  "toolchain": {
+    "node": "22",
+    "python": "",
+    "rust": true,
+    "rust_targets": "",
+    "rust_cache": ["src-tauri"],
+    "go": "go.mod",
+    "linux_packages": "",
+    "windows_msvc": false
+  },
+  "build": {
+    "mode": "commands",
+    "cli": "formsocial",
+    "install": false,
+    "install_args": "",
+    "install_desktop": false,
+    "windows_shell": "bash",
+    "macos": "./build_app --yes $FORMCOMPILER_CONFIG_ARG",
+    "linux": "./build_app --yes $FORMCOMPILER_CONFIG_ARG",
+    "windows": "",
+    "tauri_config": ""
+  },
+  "setup": {
+    "macos": "cd web && npm ci --no-audit --no-fund",
+    "linux": "cd web && npm ci --no-audit --no-fund",
+    "windows": ""
+  },
+  "post_build": {"macos": "", "linux": "", "windows": ""},
+  "artifacts": [],
+  "extras": [],
+  "assets": "",
+  "notes": "",
+  "updater": {"tauri": false, "tag_json": false, "files": []},
+  "signing": {"macos": "apple", "windows": "none"},
+  "agents": {"skills": ".claude/skills", "mcp": true},
+  "catalog": {
+    "id": "formsocial",
+    "name": "FormSocial",
+    "kind": "social",
+    "summary": "Social posts for your own accounts: write, review, voice and publish, from one self-hosted app.",
+    "identifier": "ai.nodemode.formsocial",
+    "licence": "GPL-3.0-only",
+    "state": "live",
+    "project_extensions": [],
+    "minimum_os": {"macos": "macOS 12", "windows": "", "linux": "glibc 2.35"}
+  },
+  "notes_for_owner": "FormSocial is one Go binary with its web client embedded, inside a Tauri shell, built like Form.md: build_app builds the web client, compiles bin/formsocial for the runner and hands it to tools/build_desktop, which copies it in as the sidecar and runs tauri build; from 0.5.0 both pass --config on to tauri build, so $FORMCOMPILER_CONFIG_ARG reaches the bundler. tools/build_desktop refuses Windows, so the entry has no Windows platform and therefore no portable zip. setup runs npm ci in web/ because build_app installs only when web/node_modules is missing. The checks are the repository's ci.yml from 0.5.0 (go vet, gofmt and the TypeScript check). The app is GPL-3.0-only. FormAI's own accounts live in the private nodemode-dev/formsocial-internal, which formcompiler does not build. Linux was built and run from source at 0.5.0; neither desktop bundle was built here."
+}
