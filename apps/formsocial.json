@@ -6,7 +6,7 @@
   "release": "draft",
   "version": {"file": "web/package.json", "pattern": ""},
   "checks": ["ci.yml"],
-  "platforms": ["macos-arm64", "macos-x64", "linux-x64"],
+  "platforms": ["macos-arm64", "macos-x64", "linux-x64", "windows-x64"],
   "toolchain": {
     "node": "22",
     "python": "",
@@ -26,21 +26,22 @@
     "windows_shell": "bash",
     "macos": "./build_app --yes $FORMCOMPILER_CONFIG_ARG",
     "linux": "./build_app --yes $FORMCOMPILER_CONFIG_ARG",
-    "windows": "",
+    "windows": "./build_app --yes $FORMCOMPILER_CONFIG_ARG",
     "tauri_config": ""
   },
   "setup": {
     "macos": "cd web && npm ci --no-audit --no-fund",
     "linux": "cd web && npm ci --no-audit --no-fund",
-    "windows": ""
+    "windows": "cd web && npm ci --no-audit --no-fund"
   },
   "post_build": {"macos": "", "linux": "", "windows": ""},
+  "portable": {"windows": true},
   "artifacts": [],
   "extras": [],
   "assets": "",
   "notes": "",
   "updater": {"tauri": false, "tag_json": false, "files": []},
-  "signing": {"macos": "apple", "windows": "none"},
+  "signing": {"macos": "apple", "windows": "certificate"},
   "agents": {"skills": ".claude/skills", "mcp": true},
   "catalog": {
     "id": "formsocial",
@@ -53,5 +54,5 @@
     "project_extensions": [],
     "minimum_os": {"macos": "macOS 12", "windows": "", "linux": "glibc 2.35"}
   },
-  "notes_for_owner": "FormSocial is one Go binary with its web client embedded, inside a Tauri shell, built like Form.md: build_app builds the web client, compiles bin/formsocial for the runner and hands it to tools/build_desktop, which copies it in as the sidecar and runs tauri build; from 0.5.0 both pass --config on to tauri build, so $FORMCOMPILER_CONFIG_ARG reaches the bundler. tools/build_desktop refuses Windows, so the entry has no Windows platform and therefore no portable zip. setup runs npm ci in web/ because build_app installs only when web/node_modules is missing. The checks are the repository's ci.yml from 0.5.0 (go vet, gofmt and the TypeScript check). The app is GPL-3.0-only. FormAI's own accounts live in the private nodemode-dev/formsocial-internal, which formcompiler does not build. Linux was built and run from source at 0.5.0; neither desktop bundle was built here."
+  "notes_for_owner": "FormSocial is one Go binary with its web client embedded, inside a Tauri shell, built like Form.md: build_app builds the web client, compiles bin/formsocial for the runner and hands it to tools/build_desktop, which copies it in as the sidecar and runs tauri build; from 0.5.0 both pass --config on to tauri build, so $FORMCOMPILER_CONFIG_ARG reaches the bundler. From 0.6.0 build_app runs on Windows in Git Bash (windows_shell bash): it compiles bin/formsocial.exe and tools/build_desktop bundles an NSIS installer with the server inside as formsocial-server-x86_64-pc-windows-msvc.exe, so the entry has windows-x64, signs it with the certificate as the other Form apps do, and has portable.windows on, which also releases the portable zip. On Windows the agent dock's terminals are off (the server refuses them there); the rest of the app runs. The first Windows build is formcompiler's first run of it: neither the installer nor the portable zip has been built anywhere yet. setup runs npm ci in web/ because build_app installs only when web/node_modules is missing. The checks are the repository's ci.yml from 0.5.0 (go vet, gofmt and the TypeScript check). The app is GPL-3.0-only. FormAI's own accounts live in the private nodemode-dev/formsocial-internal, which formcompiler does not build. Linux was built and run from source at 0.5.0; neither desktop bundle was built here."
 }

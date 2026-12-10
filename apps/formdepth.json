@@ -39,6 +39,7 @@
     "windows": ""
   },
   "post_build": {"macos": "", "linux": "", "windows": ""},
+  "portable": {"windows": true},
   "artifacts": [],
   "extras": [],
   "assets": "",
@@ -71,5 +72,5 @@
       "linux": "glibc 2.35"
     }
   },
-  "notes_for_owner": "Made from FormAnything's template. Windows runs ./formdepth in Git Bash; if that fails on its first run, set windows_shell to cmd (formdepth.bat passes --config on). install_args --lite installs the same as install; install-desktop adds the ONNX model runtime the frozen engine carries. setup.macos builds OpenCV from source without FFmpeg, GStreamer or OpenEXR, as FormVis does (FormDepth writes EXR itself and reads video through FFmpeg as a separate program), and pip_cache_macos keeps that wheel between builds; the first macOS build takes longer. From formcompiler 0.33.2 setup.macos also writes a build constraint, scikit-build<1, and points PIP_BUILD_CONSTRAINT (pip 25.3 and newer) and PIP_CONSTRAINT (older pip) at it: OpenCV's source build asks for scikit-build>=0.14.0 and calls skbuild.cmaker.CMaker, which scikit-build 1.0.0 (2 December 2026) removed, so both macOS builds of 0.8.2 stopped while getting OpenCV's build requirements. PyTorch is not in any installer: the person adds it from the Models page, and it needs a Python of the engine's version (toolchain.python) on their computer. The icons in src-tauri/icons are the owner's from 0.8.1. minimum_os repeats FormCAD's, built by the same pipeline. Linux was built and run from a fresh clone at 0.8.0; macOS and Windows not yet."
+  "notes_for_owner": "Made from FormAnything's template. Windows runs ./formdepth in Git Bash; if that fails on its first run, set windows_shell to cmd (formdepth.bat passes --config on). install_args --lite installs the same as install; install-desktop adds the ONNX model runtime the frozen engine carries. setup.macos builds OpenCV from source without FFmpeg, GStreamer or OpenEXR, as FormVis does (FormDepth writes EXR itself and reads video through FFmpeg as a separate program), and pip_cache_macos keeps that wheel between builds; the first macOS build takes longer. From formcompiler 0.33.2 setup.macos also writes a build constraint, scikit-build<1, and points PIP_BUILD_CONSTRAINT (pip 25.3 and newer) and PIP_CONSTRAINT (older pip) at it: OpenCV's source build asks for scikit-build>=0.14.0 and calls skbuild.cmaker.CMaker, which scikit-build 1.0.0 (2 December 2026) removed, so both macOS builds of 0.8.2 stopped while getting OpenCV's build requirements. portable.windows is on: Windows also releases the portable zip. PyTorch is not in any installer: the person adds it from the Models page, and it needs a Python of the engine's version (toolchain.python) on their computer. The icons in src-tauri/icons are the owner's from 0.8.1. minimum_os repeats FormCAD's, built by the same pipeline. Linux was built and run from a fresh clone at 0.8.0; macOS and Windows not yet."
 }
