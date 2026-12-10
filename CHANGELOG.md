@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.33.3 · 2026-12-10
+
+- FormAvatar's releases get past the notes step. Its entry's `notes`, which is a shell command whose output becomes the release text, held a sentence about `install_args` from v0.33.1 on, and bash stopped at its first parenthesis ("syntax error near unexpected token `('"), so FormAvatar 0.15.3's release failed there. `notes` is empty again, so the release text is the CHANGELOG section for the version, and the sentence is in `notes_for_owner`. No other entry has prose in `notes`: FormCut's and FormVis's are `cat` commands.
+- No script changed. The registry check passes with 45 entries.
+
 ## v0.33.2 · 2026-12-10
 
 - FormDepth's macOS builds work again. The six entries that build OpenCV from source on macOS (FormDepth, FormVis, FormDAM, FormLit, FormPDF, FormTxt) write a build constraint, `scikit-build<1`, in their `setup.macos` and point `PIP_BUILD_CONSTRAINT` (pip 25.3 and newer) and `PIP_CONSTRAINT` (older pip) at it. OpenCV's source build calls `skbuild.cmaker.CMaker`, which scikit-build 1.0.0 removed on 2 December 2026, so both macOS builds of FormDepth 0.8.2 stopped while getting OpenCV's build requirements. The other five had cached wheels and would have stopped on their next uncached build; the changed set-up changes their pip cache key, so each builds OpenCV once more, with the fix.
