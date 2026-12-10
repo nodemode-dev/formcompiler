@@ -2,7 +2,8 @@
 
 Living log of all comment content, explainers, rationale, TODOs and removed code for the pipeline (the scripts, the workflows and the caller template). The source files stay comment-free per dev-rules `sub-skills/hashout-log/SUB-SKILL.md`; everything they would have said lives here, indexed. Read this first, then edit code surgically.
 
-Current build version: v0.33.3
+Current build version: v0.34.0
+Last updated: 2026-12-10 · v0.34.0: every Linux package is checked for its menu entry and icon (#linux-menu-entry)
 Last updated: 2026-12-10 · v0.33.3 changes only the registry: FormAvatar's notes is empty, because notes is a shell command and v0.33.1 had put a sentence there that bash could not run; no pipeline file changed, so no new entry below; 2026-12-10 · v0.33.2 changes only the registry: the six entries that build OpenCV from source on macOS write a scikit-build<1 build constraint in setup.macos (OpenCV's setup.py calls skbuild.cmaker.CMaker, gone in scikit-build 1.0.0), FormSocial gets windows-x64 from its 0.6.0, and FormAvatar, FormDepth and FormSocial set portable.windows on; no pipeline file changed, so no new entry below; 2026-12-09 · v0.33.1 changes only the registry: FormAvatar and FormSocial are registered and live, FormSocial in commands mode for macOS and Linux only because its desktop script refuses Windows, and FormDepth goes live; no pipeline file changed, so no new entry below
 Last updated: 2026-12-09 · v0.33.0: the portable Windows zip is on by default for every entry with a Windows platform and no zip of its own, optional when left at the default (#portable-default)
 Last updated: 2026-12-09 · v0.32.1 releases the entry headed "after v0.32.0" (heading left as written): the portable zip keeps portable in its release name (#portable-name)
