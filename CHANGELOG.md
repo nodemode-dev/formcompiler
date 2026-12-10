@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.33.2 · 2026-12-10
+
+- FormDepth's macOS builds work again. The six entries that build OpenCV from source on macOS (FormDepth, FormVis, FormDAM, FormLit, FormPDF, FormTxt) write a build constraint, `scikit-build<1`, in their `setup.macos` and point `PIP_BUILD_CONSTRAINT` (pip 25.3 and newer) and `PIP_CONSTRAINT` (older pip) at it. OpenCV's source build calls `skbuild.cmaker.CMaker`, which scikit-build 1.0.0 removed on 2 December 2026, so both macOS builds of FormDepth 0.8.2 stopped while getting OpenCV's build requirements. The other five had cached wheels and would have stopped on their next uncached build; the changed set-up changes their pip cache key, so each builds OpenCV once more, with the fix.
+- FormSocial builds for Windows x64 from its 0.6.0, with the same `build_app` in Git Bash, signed with the certificate.
+- FormAvatar, FormDepth and FormSocial set `"portable": {"windows": true}`: each Windows release has its portable zip, and the Windows build fails if the zip cannot be made, as FormMorpheus's does.
+- No script changed. The registry check passes with 45 entries.
+
 ## v0.33.1 · 2026-12-09
 
 - FormAvatar (`nodemode-dev/formavatar`, from 0.15.1) and FormSocial (`nodemode-dev/formsocial`, from 0.5.0) are registered and live, for the launch of 9 December. FormAvatar builds in contract mode on four platforms, as its own `apps/formavatar.json` says. FormSocial builds as Form.md does, with `build_app --yes` and the config argument, for macOS on Apple silicon and Intel and for Linux x64; its desktop script refuses Windows, so it has no Windows build and no portable zip.
