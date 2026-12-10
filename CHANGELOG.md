@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.33.1 · 2026-12-09
+
+- FormAvatar (`nodemode-dev/formavatar`, from 0.15.1) and FormSocial (`nodemode-dev/formsocial`, from 0.5.0) are registered and live, for the launch of 9 December. FormAvatar builds in contract mode on four platforms, as its own `apps/formavatar.json` says. FormSocial builds as Form.md does, with `build_app --yes` and the config argument, for macOS on Apple silicon and Intel and for Linux x64; its desktop script refuses Windows, so it has no Windows build and no portable zip.
+- FormDepth moves from prelaunch to live, from 0.8.1 with the owner's icon.
+- No script changed. The registry check passes with 45 entries.
+
 ## v0.33.0 · 2026-12-09
 
 - The portable Windows zip of v0.32.0 is on for every app, now and for every app registered later: an entry with a `windows-*` platform gets `<app>-<version>-windows-<arch>-portable.zip` beside its installers without saying so. No registry file changed.

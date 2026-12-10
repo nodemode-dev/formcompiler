@@ -1,0 +1,70 @@
+{
+  "app": "formavatar",
+  "repository": "nodemode-dev/formavatar",
+  "title": "FormAvatar",
+  "enabled": true,
+  "release": "draft",
+  "version": {
+    "file": "src-tauri/tauri.conf.json",
+    "pattern": ""
+  },
+  "checks": ["ci.yml"],
+  "platforms": ["macos-arm64", "macos-x64", "linux-x64", "windows-x64"],
+  "toolchain": {
+    "node": "22",
+    "python": "3.12",
+    "rust": true,
+    "rust_targets": "",
+    "rust_cache": ["native/favatar-core", "src-tauri"],
+    "go": "",
+    "linux_packages": "",
+    "windows_msvc": false
+  },
+  "build": {
+    "mode": "contract",
+    "cli": "formavatar",
+    "install": true,
+    "install_args": "--lite",
+    "install_desktop": true,
+    "windows_shell": "bash",
+    "macos": "",
+    "linux": "",
+    "windows": "",
+    "tauri_config": ""
+  },
+  "setup": {"macos": "", "linux": "", "windows": ""},
+  "post_build": {"macos": "", "linux": "", "windows": ""},
+  "artifacts": [],
+  "extras": [],
+  "assets": "",
+  "notes": "install_args --lite keeps the build from downloading the local voice (Kokoro-82M, about 340 MB); the person installs it from Preferences or the Voice panel, and the frozen engine excludes kokoro_onnx, phonemizer and espeakng_loader.",
+  "updater": {
+    "tauri": false,
+    "tag_json": false,
+    "files": []
+  },
+  "signing": {
+    "macos": "apple",
+    "windows": "certificate"
+  },
+  "agents": {
+    "skills": "skills",
+    "mcp": true
+  },
+  "catalog": {
+    "id": "formavatar",
+    "name": "FormAvatar",
+    "kind": "avatar",
+    "summary": "2.5D character avatars made layer by layer in FormVis: rig, animate and give them a voice, on your own computer.",
+    "identifier": "ai.nodemode.formavatar",
+    "licence": "Apache-2.0",
+    "state": "live",
+    "project_extensions": [".fav"],
+    "minimum_os": {
+      "macos": "macOS 14",
+      "windows": "",
+      "linux": "glibc 2.35"
+    }
+  },
+  "notes_for_owner": "Made from FormAnything's template. From 0.2.0 install builds a Rust extension, native/favatar-core, with maturin into the engine's venv (as FormVFX builds fvx-core); its rust-toolchain.toml pins Rust 1.100.1, which rustup installs where cargo runs. Windows runs ./formavatar in Git Bash; if that fails on its first run, set windows_shell to cmd (formavatar.bat passes --config on). install_args --lite installs everything, as the app has no optional part. The bundle needs the app's icons in src-tauri/icons. minimum_os repeats FormCAD's, built by the same pipeline."
+}

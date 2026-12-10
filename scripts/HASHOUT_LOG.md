@@ -2,7 +2,8 @@
 
 Living log of all comment content, explainers, rationale, TODOs and removed code for the pipeline (the scripts, the workflows and the caller template). The source files stay comment-free per dev-rules `sub-skills/hashout-log/SUB-SKILL.md`; everything they would have said lives here, indexed. Read this first, then edit code surgically.
 
-Current build version: v0.33.0
+Current build version: v0.33.1
+Last updated: 2026-12-09 · v0.33.1 changes only the registry: FormAvatar and FormSocial are registered and live, FormSocial in commands mode for macOS and Linux only because its desktop script refuses Windows, and FormDepth goes live; no pipeline file changed, so no new entry below
 Last updated: 2026-12-09 · v0.33.0: the portable Windows zip is on by default for every entry with a Windows platform and no zip of its own, optional when left at the default (#portable-default)
 Last updated: 2026-12-09 · v0.32.1 releases the entry headed "after v0.32.0" (heading left as written): the portable zip keeps portable in its release name (#portable-name)
 Last updated: 2026-12-08 · v0.32.0: any Tauri app can release a portable Windows zip with `portable.windows` in its entry; FormMorpheus turns it on (#portable-windows)
