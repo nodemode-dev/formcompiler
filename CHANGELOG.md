@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.34.0 · 2026-12-10
+
+- Every Linux build checks its packages' applications-menu entry. After staging, `scripts/linux_desktop.py` opens each deb and AppImage and fails the build when the `.desktop` file is missing, when it has no `Type`, `Name`, `Exec` or `Icon`, or when the icon it names is not in the package. A missing `Categories` or `StartupWMClass` only warns, so an app whose own fix has not merged yet still releases. FormTray 0.19.0's released deb and AppImage pass.
+- Part of the FormAI suite sprint: from their next releases the apps add themselves to the applications menu when started from an AppImage, and this check makes sure the entry and icon they rely on are in every package.
+
 ## v0.33.3 · 2026-12-10
 
 - FormAvatar's releases get past the notes step. Its entry's `notes`, which is a shell command whose output becomes the release text, held a sentence about `install_args` from v0.33.1 on, and bash stopped at its first parenthesis ("syntax error near unexpected token `('"), so FormAvatar 0.15.3's release failed there. `notes` is empty again, so the release text is the CHANGELOG section for the version, and the sentence is in `notes_for_owner`. No other entry has prose in `notes`: FormCut's and FormVis's are `cat` commands.
