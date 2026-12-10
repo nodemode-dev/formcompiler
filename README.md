@@ -100,6 +100,7 @@
 
 - **Language:** 25 Python scripts on the standard library; `cryptography` only signs the catalogue.
 - **Windows portable:** each Windows release of a Tauri app also ships `<app>-<version>-windows-<chip>-portable.zip`, the program, its sidecars and its resources in one folder laid out as the installer lays them out, made by `scripts/portable.py`. On for every app unless its entry says `"portable": {"windows": false}` or it releases a zip of its own; an app it cannot be made for gets a warning, not a failed release.
+- **Linux menu entry:** every Linux build opens its staged deb and AppImage with `scripts/linux_desktop.py` and fails when the applications-menu entry or the icon it names is missing; a missing category or window class only warns.
 - **Linux Flatpak:** each Linux release also ships `<app>-<version>-linux-<chip>.flatpak`, made from the release's deb on Flathub's GNOME runtime by `scripts/flatpak.py`; the catalogue lists it under `packages`, which FormPortal 0.78.0 and later install.
 - **Contract:** [`docs/REGISTRY.md`](docs/REGISTRY.md) defines the registry file every app writes.
 - **Flow:** `watch.yml` runs every hour (`17 * * * *` UTC) and on demand, and `tick.yml` also starts it every 15 minutes; `release.yml` gates and builds, and a draft `vX.Y.Z` opens on the app's own repository.
