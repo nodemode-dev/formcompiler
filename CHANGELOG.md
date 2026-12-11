@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.34.1 · 2026-12-11
+
+- Windows builds get 60 minutes for the Build step and 76 for the job, up from 40 and 56. FormEncoder's Windows build, which builds LAME, its Python engine, two Rust workspaces and two installers with FFmpeg inside, stopped at 40 minutes three times when it started without a warm cache. Linux and macOS keep their limits, and the time after the Build step for saving the caches and the Windows start check is unchanged.
+
 ## v0.34.0 · 2026-12-10
 
 - Every Linux build checks its packages' applications-menu entry. After staging, `scripts/linux_desktop.py` opens each deb and AppImage and fails the build when the `.desktop` file is missing, when it has no `Type`, `Name`, `Exec` or `Icon`, or when the icon it names is not in the package. A missing `Categories` or `StartupWMClass` only warns, so an app whose own fix has not merged yet still releases. FormTray 0.19.0's released deb and AppImage pass.
