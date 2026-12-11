@@ -262,7 +262,7 @@ jobs:
     needs: plan
     runs-on: ${{ matrix.runner }}
     environment: signing
-    timeout-minutes: ${{ matrix.platform == 'macos-x64' && 125 || (matrix.os == 'macos' && 85 || 56) }}
+    timeout-minutes: ${{ matrix.platform == 'macos-x64' && 125 || (matrix.os == 'macos' && 85 || (matrix.os == 'windows' && 76 || 56)) }}
     continue-on-error: ${{ matrix.experimental }}
     strategy:
       fail-fast: false
@@ -507,7 +507,7 @@ jobs:
         with:
           arch: ${{ matrix.arch == 'aarch64' && 'arm64' || 'x64' }}
       - name: Build
-        timeout-minutes: ${{ matrix.platform == 'macos-x64' && 100 || (matrix.os == 'macos' && 60 || 40) }}
+        timeout-minutes: ${{ matrix.platform == 'macos-x64' && 100 || (matrix.os == 'macos' && 60 || (matrix.os == 'windows' && 60 || 40)) }}
         env:
           APPLE_CERTIFICATE: ${{ (inputs.macos-signing == 'apple' || inputs.macos-signing == 'developer-id') && env.FORMCOMPILER_KEYCHAIN == '' && secrets.APPLE_CERTIFICATE || '' }}
           APPLE_CERTIFICATE_PASSWORD: ${{ (inputs.macos-signing == 'apple' || inputs.macos-signing == 'developer-id') && env.FORMCOMPILER_KEYCHAIN == '' && secrets.APPLE_CERTIFICATE_PASSWORD || '' }}
