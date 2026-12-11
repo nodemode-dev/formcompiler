@@ -5,7 +5,7 @@ WORKFLOW = Path(__file__).resolve().parent.parent / ".github" / "workflows" / "d
 OS = {"macos-arm64": "macos", "macos-x64": "macos", "macos-universal": "macos", "windows-x64": "windows", "windows-arm64": "windows", "linux-x64": "linux", "linux-arm64": "linux"}
 CACHE_WINDOW = 9
 NOTARIZE_STEP = 15
-EXPECTED = {"macos-x64": (100, 125), "macos-arm64": (60, 85), "macos-universal": (60, 85)}
+EXPECTED = {"macos-x64": (100, 125), "macos-arm64": (60, 85), "macos-universal": (60, 85), "windows-x64": (60, 76), "windows-arm64": (60, 76)}
 OTHER = (40, 56)
 
 
@@ -20,13 +20,15 @@ def minutes(expression: str, platform: str) -> int:
     if expression.isdigit():
         return int(expression)
     m = re.fullmatch(
-        r"\$\{\{ matrix\.platform == '([a-z0-9-]+)' && (\d+) \|\| \(matrix\.os == '([a-z]+)' && (\d+) \|\| (\d+)\) \}\}",
+        r"\$\{\{ matrix\.platform == '([a-z0-9-]+)' && (\d+) \|\| \(matrix\.os == '([a-z]+)' && (\d+) \|\| \(matrix\.os == '([a-z]+)' && (\d+) \|\| (\d+)\)\) \}\}",
         expression,
     )
     assert m, expression
     if platform == m.group(1):
         return int(m.group(2))
-    return int(m.group(4)) if OS[platform] == m.group(3) else int(m.group(5))
+    if OS[platform] == m.group(3):
+        return int(m.group(4))
+    return int(m.group(6)) if OS[platform] == m.group(5) else int(m.group(7))
 
 
 def notarize_step(text: str) -> str:
