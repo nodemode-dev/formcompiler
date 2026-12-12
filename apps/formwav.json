@@ -30,7 +30,7 @@
     "tauri_config": ""
   },
   "setup": {
-    "macos": "HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK=1 brew install pkgconf libsndfile portaudio lilv",
+    "macos": "if [ \"$(uname -m)\" = x86_64 ]; then bash .formcompiler/scripts/macports_intel.sh pkgconfig libsndfile portaudio lilv; else HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK=1 brew install pkgconf libsndfile portaudio lilv; fi",
     "linux": "",
     "windows": "/c/msys64/usr/bin/bash.exe -lc \"pacman -Sy --noconfirm --needed mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-pkgconf mingw-w64-ucrt-x86_64-libsndfile mingw-w64-ucrt-x86_64-portaudio mingw-w64-ucrt-x86_64-lilv\""
   },
@@ -60,5 +60,5 @@
     "project_extensions": [".fmw"],
     "minimum_os": {"macos": "macOS 12", "windows": "", "linux": ""}
   },
-  "notes_for_owner": "Windows signing comes from formcompiler: it merges bundle.windows.signCommand into src-tauri/tauri.windows.conf.json (keeping its resources) or passes the certificate through its --config file; build_windows_app.ps1 has no signing hook of its own. Every build script passes FORMCOMPILER_CONFIG_ARG to tauri build. The macOS app carries its helpers' Homebrew libraries in Contents/Frameworks (src-tauri/gather_macos_libs) and is signed with src-tauri/entitlements.plist; setup.macos still needs brew install pkgconf libsndfile portaudio lilv at build time."
+  "notes_for_owner": "Windows signing comes from formcompiler: it merges bundle.windows.signCommand into src-tauri/tauri.windows.conf.json (keeping its resources) or passes the certificate through its --config file; build_windows_app.ps1 has no signing hook of its own. Every build script passes FORMCOMPILER_CONFIG_ARG to tauri build. The macOS app carries its helpers' Homebrew libraries in Contents/Frameworks (src-tauri/gather_macos_libs) and is signed with src-tauri/entitlements.plist; setup.macos still needs pkgconf libsndfile portaudio lilv at build time: from Homebrew on Apple silicon, from MacPorts ready-built packages on Intel (scripts/macports_intel.sh), because Homebrew no longer builds Intel bottles and the Intel job spent its whole time compiling the dependency tree."
 }

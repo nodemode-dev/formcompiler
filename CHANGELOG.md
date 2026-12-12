@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.34.3 · 2026-12-12
+
+- Intel Mac builds can take libraries from MacPorts: `scripts/macports_intel.sh PORT...` installs a pinned, checksummed MacPorts 2.12.5 and then only ready-built packages, failing in minutes rather than compiling. Homebrew moved Intel Macs to Tier 3 in September 2026 and no longer builds Intel bottles, so `brew install` on the Intel runner compiles whole dependency trees from source. FormWav's Intel build spent about an hour building sqlite, xz, cmake and more for `lilv`, and failed three times. FormWav now uses MacPorts on Intel and Homebrew on Apple silicon.
+
 ## v0.34.2 · 2026-12-12
 
 - Mac builds: the notary step no longer tries to sign the DMG script's working image (`rw.<pid>.<name>.dmg`), which a retried disk image can leave in `bundle/macos`. Form.md 0.66.0's Intel Mac build failed on it. The finished disk image is signed and notarized as before.
