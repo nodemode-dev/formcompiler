@@ -639,6 +639,7 @@ jobs:
             real="$(cd "$(dirname "$dmg")" && pwd -P)/$(basename "$dmg")"
             case "$seen" in *"|$real|"*) continue ;; esac
             seen="$seen$real|"
+            case "$(basename "$dmg")" in rw.*.dmg) echo "skipped, the DMG script's working image: $dmg"; continue ;; esac
             if xcrun stapler validate "$dmg" >/dev/null 2>&1; then echo "already stapled: $dmg"; continue; fi
             if ! codesign --verify "$dmg" >/dev/null 2>&1; then
               codesign --force --timestamp --sign "$APPLE_SIGNING_IDENTITY" "$dmg"
