@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.34.2 · 2026-12-12
+
+- Mac builds: the notary step no longer tries to sign the DMG script's working image (`rw.<pid>.<name>.dmg`), which a retried disk image can leave in `bundle/macos`. Form.md 0.66.0's Intel Mac build failed on it. The finished disk image is signed and notarized as before.
+
 ## v0.34.1 · 2026-12-11
 
 - Windows builds get 60 minutes for the Build step and 76 for the job, up from 40 and 56. FormEncoder's Windows build, which builds LAME, its Python engine, two Rust workspaces and two installers with FFmpeg inside, stopped at 40 minutes three times when it started without a warm cache. Linux and macOS keep their limits, and the time after the Build step for saving the caches and the Windows start check is unchanged.
