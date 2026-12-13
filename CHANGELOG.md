@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.34.4 · 2026-12-12
+
+- `scripts/macports_intel.sh` compiles a port when MacPorts has no ready-built Intel package for it, instead of stopping. FormWav's Intel build stopped at mpg123 1.34.1, whose Intel package MacPorts had not built yet. Ready-built packages are still used wherever they exist, and a failure now prints the MacPorts build logs.
+
 ## v0.34.3 · 2026-12-12
 
 - Intel Mac builds can take libraries from MacPorts: `scripts/macports_intel.sh PORT...` installs a pinned, checksummed MacPorts 2.12.5 and then only ready-built packages, failing in minutes rather than compiling. Homebrew moved Intel Macs to Tier 3 in September 2026 and no longer builds Intel bottles, so `brew install` on the Intel runner compiles whole dependency trees from source. FormWav's Intel build spent about an hour building sqlite, xz, cmake and more for `lilv`, and failed three times. FormWav now uses MacPorts on Intel and Homebrew on Apple silicon.

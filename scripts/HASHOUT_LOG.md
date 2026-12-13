@@ -2,7 +2,8 @@
 
 Living log of all comment content, explainers, rationale, TODOs and removed code for the pipeline (the scripts, the workflows and the caller template). The source files stay comment-free per dev-rules `sub-skills/hashout-log/SUB-SKILL.md`; everything they would have said lives here, indexed. Read this first, then edit code surgically.
 
-Current build version: v0.34.3
+Current build version: v0.34.4
+Last updated: 2026-12-12 · v0.34.4: MacPorts compiles the ports it has no Intel package for, instead of stopping (#macports-build-missing)
 Last updated: 2026-12-12 · v0.34.3: Intel Mac builds can take ready-built libraries from MacPorts, and FormWav does (#intel-macports)
 Last updated: 2026-12-12 · v0.34.2: the notary step skips the DMG script's leftover working image (#dmg-work-image)
 Last updated: 2026-12-11 · v0.34.1: a Windows build has 60 minutes for its Build step and 76 for the job, so FormEncoder's cold Windows build fits (#windows-60)
@@ -73,6 +74,13 @@ The owner asked for a portable Windows FormMorpheus on its releases, and for the
 - refers-to: .github/workflows/release.yml :: job `flatpak`, step "Say what happened" · apps/formcut.json :: `artifacts`
 - FormCut 2.34.0's run 48164667477 marked "flatpak linux-x64" failed in 30 seconds. FormCut's Linux build made only its zipped AppImage, so Bundle found no .deb, wrote its notice and stopped with success, as meant. "Say what happened" then failed on its first line: Actions runs bash with `-eo pipefail`, `formcompiler-flatpak` did not exist because nothing was bundled, so `find` exited 1, `pipefail` made the pipeline 1 through `head`, and the assignment `made="$(...)"` carries the substitution's status, so `-e` stopped the step there. The same happened whenever Bundle failed before writing the folder, so the warning branch could never be reached either. The step failed although nothing had gone wrong, against the v0.31.0 rule that a missing Flatpak is never a failure. The search now ends `|| true`, and a fourth branch writes "No Flatpak for <platform>: the desktop build made no .deb to make it from" to the run summary. Checked by running the step's script under `bash --noprofile --norc -eo pipefail` with no folder for desktop success and Bundle success, desktop success and Bundle failure, desktop failure, and with a bundle present: all four end 0 with their line; the v0.31.0 script ends 1 in the first case. Any app with no Linux .deb (FormCut before 2.34.1, FormSlot) took the same path. The release was never blocked: `release files` accepts a failed flatpak job.
 - FormCut's own build now makes its .deb beside the AppImage (formcut 2.34.1, `setup/build_release` and `setup/package_release.py`) as `formcut-<version>-linux-x86_64.deb`, so `artifacts` adds `release-dist/*.deb`: the deb becomes a release file and the flatpak job has its source. The catalogue reads its kind from `.deb` and its architecture from `x86_64`, as for every other deb.
+
+### scripts/macports_intel.sh · MacPorts compiles what it has no package for {#macports-build-missing}
+- refers-to: scripts/macports_intel.sh :: the `port install` line and its failure branch
+- kind: fix
+- logged: v0.34.4 · 2026-12-12 EST
+
+v0.34.3 installed with `port -b`, ready-built packages only. FormWav's next Intel run stopped at mpg123, a libsndfile dependency. The ports tree asked for 1.34.1, but packages.macports.org had Intel packages only up to 1.33.7 (checked 2026-12-12): MacPorts' build servers had not caught up with the update yet. Any of the roughly 15 ports in the tree can be in that state on a given day, so ready-built-only would keep failing at random. The script now runs plain `port -N install`, which still uses a ready-built package wherever one exists and compiles only the ports that have none. Those are small C libraries that take about a minute each. Homebrew's problem was different: it had no Intel packages at all, so it compiled whole trees, cmake included. On failure the script prints the last 40 lines of each MacPorts build log, so the error is readable in the job log without a re-run.
 
 ### scripts/macports_intel.sh, apps/formwav.json · Intel Mac libraries from MacPorts {#intel-macports}
 - refers-to: scripts/macports_intel.sh (whole file) · apps/formwav.json :: `setup.macos`, `notes_for_owner`
