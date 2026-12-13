@@ -14,8 +14,11 @@ if [ ! -x /opt/local/bin/port ]; then
   sudo installer -pkg "$pkg" -target /
 fi
 sudo /opt/local/bin/port -N selfupdate
-if ! sudo /opt/local/bin/port -N -b install "$@"; then
-  echo "::error::MacPorts has no ready-built Intel package for one of: $*. Nothing was built from source." >&2
+if ! sudo /opt/local/bin/port -N install "$@"; then
+  for log in /opt/local/var/macports/logs/*/*/main.log; do
+    [ -f "$log" ] && { echo "--- $log"; tail -n 40 "$log"; }
+  done
+  echo "::error::MacPorts could not install one of: $*." >&2
   exit 1
 fi
 [ -n "${GITHUB_PATH:-}" ] && echo /opt/local/bin >> "$GITHUB_PATH"
