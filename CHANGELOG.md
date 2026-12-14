@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.34.6 · 2026-12-14
+
+- FormPDF builds an Android APK, `formpdf-<version>-android-arm64.apk`, from formpdf 0.72.0: the extra named android runs formpdf's own `setup/build_android`. It is experimental for its first releases, so an APK failure does not block the desktop release.
+- No script changed. The registry check passes with 46 entries.
+
 ## v0.34.5 · 2026-12-14
 
 - FormLingo (`nodemode-dev/formlingo`, from 0.12.1) is registered and live. It builds in contract mode on four platforms, with MSVC on Windows for the Talk tutor's llama-cpp-python, as its own `apps/formlingo.json` says, and gets the portable Windows zip by default.
