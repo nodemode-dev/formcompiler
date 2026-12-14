@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.34.7 · 2026-12-14
+
+- FormAnything (`nodemode-dev/formanything`, from 0.11.0) is registered and live. It builds in contract mode on four platforms, as its own `apps/formanything.json` says, under GPL-3.0-only. While its repository is private, the release workflow reaches it only once it is added to `FORMCOMPILER_APP_TOKEN`.
+- No script changed. The registry check passes with 47 entries.
+
 ## v0.34.6 · 2026-12-14
 
 - FormPDF builds an Android APK, `formpdf-<version>-android-arm64.apk`, from formpdf 0.72.0: the extra named android runs formpdf's own `setup/build_android`. It is experimental for its first releases, so an APK failure does not block the desktop release.
