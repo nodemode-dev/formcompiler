@@ -2,7 +2,8 @@
 
 Living log of all comment content, explainers, rationale, TODOs and removed code for the pipeline (the scripts, the workflows and the caller template). The source files stay comment-free per dev-rules `sub-skills/hashout-log/SUB-SKILL.md`; everything they would have said lives here, indexed. Read this first, then edit code surgically.
 
-Current build version: v0.34.7
+Current build version: v0.34.8
+Last updated: 2026-12-14 · v0.34.8 changes only the registry: FormMark is registered and live, from its own apps/formmark.json at 0.14.0; no pipeline file changed
 Last updated: 2026-12-14 · v0.34.7 changes only the registry: FormAnything is registered and live, from its own apps/formanything.json at 0.11.0; no pipeline file changed
 Last updated: 2026-12-14 · v0.34.6 changes only the registry: formpdf gains an experimental android extra that runs its own setup/build_android from formpdf 0.72.0; no pipeline file changed
 Last updated: 2026-12-14 · v0.34.5 changes only the registry: FormLingo is registered and live, from its own apps/formlingo.json at 0.12.1; no pipeline file changed
