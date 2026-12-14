@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.34.5 · 2026-12-14
+
+- FormLingo (`nodemode-dev/formlingo`, from 0.12.1) is registered and live. It builds in contract mode on four platforms, with MSVC on Windows for the Talk tutor's llama-cpp-python, as its own `apps/formlingo.json` says, and gets the portable Windows zip by default.
+- No script changed. The registry check passes with 46 entries.
+
 ## v0.34.4 · 2026-12-12
 
 - `scripts/macports_intel.sh` compiles a port when MacPorts has no ready-built Intel package for it, instead of stopping. FormWav's Intel build stopped at mpg123 1.34.1, whose Intel package MacPorts had not built yet. Ready-built packages are still used wherever they exist, and a failure now prints the MacPorts build logs.
