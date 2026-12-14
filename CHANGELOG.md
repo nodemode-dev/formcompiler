@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.34.8 · 2026-12-14
+
+- FormMark (`nodemode-dev/formmark`, from 0.14.0) is registered and live. It builds in contract mode on four platforms, as its own `apps/formmark.json` says, under Apache-2.0. While its repository is private, the release workflow reaches it only once it is added to `FORMCOMPILER_APP_TOKEN`.
+- No script changed. The registry check passes with 48 entries.
+
 ## v0.34.7 · 2026-12-14
 
 - FormAnything (`nodemode-dev/formanything`, from 0.11.0) is registered and live. It builds in contract mode on four platforms, as its own `apps/formanything.json` says, under GPL-3.0-only. While its repository is private, the release workflow reaches it only once it is added to `FORMCOMPILER_APP_TOKEN`.
