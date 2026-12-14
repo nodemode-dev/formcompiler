@@ -33,7 +33,23 @@
   "setup": {"macos": "echo \"PIP_NO_BINARY=opencv-python,opencv-python-headless\" >> \"$GITHUB_ENV\"\necho \"CMAKE_ARGS=-DWITH_FFMPEG=OFF -DWITH_GSTREAMER=OFF -DWITH_OPENEXR=OFF -DWITH_VTK=OFF -DWITH_QT=OFF -DWITH_GTK=OFF -DWITH_EIGEN=OFF\" >> \"$GITHUB_ENV\"\necho \"CMAKE_BUILD_PARALLEL_LEVEL=4\" >> \"$GITHUB_ENV\"\necho 'scikit-build<1' > \"$RUNNER_TEMP/opencv-build-constraints.txt\"\necho \"PIP_BUILD_CONSTRAINT=$RUNNER_TEMP/opencv-build-constraints.txt\" >> \"$GITHUB_ENV\"\necho \"PIP_CONSTRAINT=$RUNNER_TEMP/opencv-build-constraints.txt\" >> \"$GITHUB_ENV\"", "linux": "", "windows": ""},
   "post_build": {"macos": "", "linux": "", "windows": ""},
   "artifacts": [],
-  "extras": [],
+  "extras": [
+    {
+      "name": "android",
+      "runner": "ubuntu-24.04",
+      "experimental": true,
+      "node": "22",
+      "python": "3.13",
+      "java": "17",
+      "go": "",
+      "android": true,
+      "rust_targets": "aarch64-linux-android",
+      "rust": true,
+      "linux_packages": "",
+      "run": "setup/build_android \"$FORMCOMPILER_VERSION\"",
+      "artifacts": ["release-dist/*.apk"]
+    }
+  ],
   "assets": "",
   "notes": "",
   "updater": {"tauri": true, "tag_json": false, "files": []},
@@ -50,5 +66,5 @@
     "project_extensions": [],
     "minimum_os": {"macos": "macOS 12", "windows": "", "linux": ""}
   },
-  "notes_for_owner": "Not in formportal's products.json: the catalog entry is written from the README and tauri.conf.json (no project file type: the app opens .pdf). plugins.updater.pubkey is empty, so the app skips update checks until a key pair is made. Linux installs libayatana-appindicator3-dev, the package Tauri 2 documents and formpdf's own setup/install_desktop asks for (the tray library is loaded at run time, so either builds; libxdo-dev is not needed). Since formpdf 0.56.9 a release build (FORMCOMPILER_VERSION set) fails when the OCR packages do not install or the frozen engine's selfcheck does not report OCR, unless FORMPDF_NO_OCR=1 is set on purpose."
+  "notes_for_owner": "Not in formportal's products.json: the catalog entry is written from the README and tauri.conf.json (no project file type: the app opens .pdf). plugins.updater.pubkey is empty, so the app skips update checks until a key pair is made. Linux installs libayatana-appindicator3-dev, the package Tauri 2 documents and formpdf's own setup/install_desktop asks for (the tray library is loaded at run time, so either builds; libxdo-dev is not needed). Since formpdf 0.56.9 a release build (FORMCOMPILER_VERSION set) fails when the OCR packages do not install or the frozen engine's selfcheck does not report OCR, unless FORMPDF_NO_OCR=1 is set on purpose. From formpdf 0.72.0 the android extra builds release-dist/formpdf-<version>-android-arm64.apk with formpdf's own setup/build_android: a Kotlin shell with Chaquopy running the same engine in the app, Python 3.13 (Chaquopy's build Python must match), Java 17, the Android SDK from setup-android (the script installs NDK 28.2.13676358 itself) and Rust with aarch64-linux-android for the pydantic-core wheel it builds. It is experimental for its first releases, so an APK failure does not block the desktop release. The APK is signed with Android's debug key unless FORMPDF_ANDROID_KEYSTORE, FORMPDF_ANDROID_KEYSTORE_PASSWORD, FORMPDF_ANDROID_KEY_ALIAS and FORMPDF_ANDROID_KEY_PASSWORD reach the extra; no secret is passed today, so each release installs over the last only while the key stays the debug key of the runner image, which changes between runners: a person updating removes the old app first until a release key is set."
 }

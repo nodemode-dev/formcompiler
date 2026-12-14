@@ -2,7 +2,8 @@
 
 Living log of all comment content, explainers, rationale, TODOs and removed code for the pipeline (the scripts, the workflows and the caller template). The source files stay comment-free per dev-rules `sub-skills/hashout-log/SUB-SKILL.md`; everything they would have said lives here, indexed. Read this first, then edit code surgically.
 
-Current build version: v0.34.5
+Current build version: v0.34.6
+Last updated: 2026-12-14 · v0.34.6 changes only the registry: formpdf gains an experimental android extra that runs its own setup/build_android from formpdf 0.72.0; no pipeline file changed
 Last updated: 2026-12-14 · v0.34.5 changes only the registry: FormLingo is registered and live, from its own apps/formlingo.json at 0.12.1; no pipeline file changed
 Last updated: 2026-12-12 · v0.34.4: MacPorts compiles the ports it has no Intel package for, instead of stopping (#macports-build-missing)
 Last updated: 2026-12-12 · v0.34.3: Intel Mac builds can take ready-built libraries from MacPorts, and FormWav does (#intel-macports)
