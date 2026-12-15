@@ -112,7 +112,7 @@ The fields of the app's product entry in FormPortal's catalogue (`catalog/schema
 | --- | --- | --- | --- |
 | `skills` | string | yes | The app's skills folder, relative to its repository root, usually `.claude/skills`; empty when it has none. Each folder in it with a `SKILL.md` is one skill. |
 | `mcp` | boolean | yes | The app has an MCP server agents can use. |
-| `mcp_launch` | object | no | `{"command": "<path>", "args": []}`: how an installed copy starts its stdio MCP server, relative to the folder holding `form-app.json`. Only with `mcp` true. Leave it out until the app's bundle carries such a launcher. |
+| `mcp_launch` | object | no | How an installed copy starts its stdio MCP server. Either `{"binary": "<program name>", "args": []}`, a plain program name such as `formvfx-engine` that FormPortal looks for inside the installed app on every system (`Contents/MacOS` on macOS, `usr/bin` in a Linux package, `<name>.exe` on Windows), or `{"command": "<path>", "args": []}`, a path relative to the folder holding `form-app.json`. Exactly one of the two. Only with `mcp` true. `form-app.json` carries it as `agents.mcp.binary` or `agents.mcp.command`, with `args`. |
 
 In the release job, after the app's own `assets` and before `SHA256SUMS.txt`, `scripts/agents.py build` writes two files from the app's checkout at the compile commit, and `scripts/agents.py check` refuses the release if either is wrong:
 

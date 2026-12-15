@@ -117,8 +117,12 @@ def build(args):
     dist.mkdir(parents=True, exist_ok=True)
     mcp = {"available": bool(agents.get("mcp"))}
     if agents.get("mcp_launch"):
-        mcp["command"] = agents["mcp_launch"]["command"]
-        mcp["args"] = list(agents["mcp_launch"].get("args", []))
+        launch = agents["mcp_launch"]
+        if launch.get("binary"):
+            mcp["binary"] = launch["binary"]
+        else:
+            mcp["command"] = launch["command"]
+        mcp["args"] = list(launch.get("args", []))
     manifest = {
         "format": FORMAT,
         "format_version": FORMAT_VERSION,

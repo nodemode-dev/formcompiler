@@ -44,7 +44,7 @@ FLATPAK_FINISH_ARGS = [
 FLATPAK_RUNNERS = {"linux-x64": ("ubuntu-24.04", "x86_64"), "linux-arm64": ("ubuntu-24.04-arm", "aarch64")}
 WINDOWS_START_CHECK = ("report", "gate", "off")
 AGENTS = {"skills": (STR, True), "mcp": (BOOL, True), "mcp_launch": (OBJ, False)}
-MCP_LAUNCH = {"command": (STR, True), "args": (LIST, False)}
+MCP_LAUNCH = {"command": (STR, False), "binary": (STR, False), "args": (LIST, False)}
 VERSION = {"file": (STR, True), "pattern": (STR, False)}
 TOOLCHAIN = {
     "node": (STR, True), "python": (STR, True), "rust": (BOOL, True), "rust_targets": (STR, False),
@@ -226,11 +226,16 @@ def validate(entry, filename):
         if isinstance(agents, dict) and "mcp_launch" in agents:
             fields("agents.mcp_launch", agents["mcp_launch"], MCP_LAUNCH, problems)
             launch = agents["mcp_launch"]
-            if isinstance(launch, dict) and isinstance(launch.get("command"), str):
+            if isinstance(launch, dict):
+                command, binary = launch.get("command"), launch.get("binary")
+                if (command is None) == (binary is None):
+                    problems.append("agents.mcp_launch names exactly one of command or binary")
                 if not agents.get("mcp"):
                     problems.append("agents.mcp_launch needs agents.mcp true")
-                if not launch["command"].strip() or launch["command"].startswith("/") or ".." in Path(launch["command"]).parts:
+                if isinstance(command, str) and (not command.strip() or command.startswith("/") or ".." in Path(command).parts):
                     problems.append("agents.mcp_launch.command must be a path inside the installed app, relative to form-app.json")
+                if isinstance(binary, str) and not re.fullmatch(r"[A-Za-z0-9_][A-Za-z0-9._-]{0,127}", binary):
+                    problems.append("agents.mcp_launch.binary must be a plain program name, for example formvfx-engine, that FormPortal finds inside the installed app")
                 if not all(isinstance(a, str) for a in launch.get("args", [])):
                     problems.append("agents.mcp_launch.args must be strings")
     if "portable" in entry:
