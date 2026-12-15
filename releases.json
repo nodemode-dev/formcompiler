@@ -1,7 +1,7 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2026-12-15T01:42:11Z",
+  "generated": "2026-12-15T05:14:45Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
@@ -17262,102 +17262,199 @@
       },
       "channels": {
         "stable": {
-          "version": "0.75.0",
-          "published": "2026-12-14T05:07:12Z",
-          "notes": "This release carries 0.59.0 to 0.74.0 as well, which were never published on their own. FormMorpheus gains layer folders and two Schematic views, a full vector toolkit for frame by frame drawing, and a Timeline that keeps its controls in every window size (issue 69 and the Discord bug report).\n\nNew\n- Layer folders in the Layers panel, with one eye, lock and Timeline box for all their layers, and an Opacity and Color Filter laid over them. Color Filter is also an effect for any block.\n- Stage Schematic (Alt+4): the table, every block and the camera as nodes linked by who follows whom. Drag between nodes to make a block follow another, or the camera follow it.\n- FX Schematic: each block's effects in the order they apply, to switch off, reorder or remove.\n- Vector brush: Ink, Brush, Pencil and Marker presets, Taper, Rope steadying, straight lines with Shift, Behind, Auto Close and Auto Fill, with smoother outlines.\n- Vector erase and fill: the Eraser cuts what it passes over, with five modes, Close Gap (G) joins line ends so Fill can close an area, and a Shift-drag lasso fills every closed area it reaches.\n- Vector select and transform: lasso picking, a transform box, Flip, Smooth Lines, Thicker and Thinner, copy and paste in place, and a Line Width tool (W).\n- Frame by frame: onion skin counts before and after, Light Table, hold Q to flip back, drawing hold buttons and Reverse. In-between makes 1 to 5 drawings between two, with easing, and Direct Selection gets falloff.\n- Timeline: tick layers in the Layers panel to show their channels together, Split Content, and Select All Keys, Copy, Paste and Reverse Keys in the menus.\n- The vector bar is two rows at most, and its tool row can float anywhere on the Stage.\n- Every new word is in all 27 languages.\n\nFaster\n- Onion skins are drawn once and then copied, and brush lines turn into shapes about four times faster.\n\nFixed\n- The Timeline's top row stays one row in a narrow window, and its controls no longer slide over Play or hide behind the Layers panel.\n- Alt with the wheel makes tracks taller or shorter, the Sequencer's zoom buttons work, and anything you pick scrolls into view.\n- Groups open and close in the Layers panel and the Dream Timeline together, and Objects lists a group's own layers, with eyes, and marks what is picked.\n- Shape strokes set to Inside or Outside have a smooth edge.\n- The movie's title no longer covers the Dream, Frames and Board switch, and the Stage's Undo and Redo can be clicked while drawing.",
+          "version": "0.76.0",
+          "published": "2026-12-15T04:51:08Z",
+          "notes": "Vector Drawing as a full workspace, picks that bring the Playhead along, and Split at Playhead for parts in groups.\n\nNew\n- Vector Drawing opens as a workspace: the tools sit in a column at the far left, which can float anywhere and dock again, with the control bar across the full width above. Preferences > Timeline > Vector tools picks two columns, one grouped column or the earlier bar.\n- Fill and Stroke swatches under the tools, with Swap (Shift+X), and an Eyedropper (I) that takes a line's, fill's or path's colors and stroke style.\n- Shape tools: Rectangle (S) with rounded corners, Ellipse (O), Polygon, Star and Line, each an editable path.\n- A Stroke section with line ends, corners, dashes and gradient fills, shown on the Stage and in SVG export, and an Arrange section to align, distribute, turn, round corners and reverse a path.\n- Snap (the magnet, or ;) to path points, line ends and the frame's corners, edge middles and centre.\n- Split at Playhead, Hide Part, Move out of group and Delete Part for a part inside a group, and Ctrl+B splits a part at any depth.\n- Preferences > Timeline sets whether a pick moves the Playhead, and whether one Direct Selection tool (A) edits both path points and drawn-line points.\n\nChanged\n- The Frames bar stays one row at every width and scrolls sideways where there is more.\n- The zoom pill gives Full Screen its own icon, so it is not taken for Fit Stage.\n- \"Split Content\" is now \"Split at Playhead\", as in the Edit menu.\n\nFixed\n- Picking a layer, group or part in Layers, Objects, Channels or the Sequencer now brings the Playhead to the middle of its block, so the Stage shows the pick.\n- After a group was trimmed at its start, its parts in Channels and Properties no longer sit late by the trim.\n- Objects measures a part's frames in a nested group from the right place, and clicking a group in Channels after one of its parts picks the group again.\n- Every new word is in all 27 languages.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formmorpheus-0.75.0-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formmorpheus/0.75.0/formmorpheus-0.75.0-linux-x64.AppImage",
-              "bytes": 229345784,
-              "sha256": "1ca08f0a211dc5d40deda964e79d3edc7e27208cfb2b062d37c52b1798f18060",
+              "file": "formmorpheus-0.76.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formmorpheus/0.76.0/formmorpheus-0.76.0-linux-x64.AppImage",
+              "bytes": 229485048,
+              "sha256": "e57cd4b19bb8a93e6a5bb589552b0aceb35d35d720933ebb4e0ae1b84105f347",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formmorpheus-0.75.0-linux-x64.deb",
-              "url": "https://dl.formai.studio/formmorpheus/0.75.0/formmorpheus-0.75.0-linux-x64.deb",
-              "bytes": 140936390,
-              "sha256": "34b432043369aea9491789c1619b936707ba428c2f026119ac9cc6f64c6c1a63",
+              "file": "formmorpheus-0.76.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formmorpheus/0.76.0/formmorpheus-0.76.0-linux-x64.deb",
+              "bytes": 141084742,
+              "sha256": "cf076323b11ef2a831aeea9202363c1e7e022079df6202fdc3ab1d9339d626fc",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formmorpheus-0.75.0-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formmorpheus/0.75.0/formmorpheus-0.75.0-linux-x64.rpm",
-              "bytes": 149820685,
-              "sha256": "a959587a6c6ca3e323c0962287379f7810911d4f59bbaebc7269d09539cf6ba8",
+              "file": "formmorpheus-0.76.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formmorpheus/0.76.0/formmorpheus-0.76.0-linux-x64.rpm",
+              "bytes": 149972213,
+              "sha256": "35c85fe338dfd7117a43687b150c312ee2b47ac3eb816ec55ffdd93d9bb62d98",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formmorpheus-0.75.0-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formmorpheus/0.75.0/formmorpheus-0.75.0-macos-arm64.dmg",
-              "bytes": 118645965,
-              "sha256": "af0ede085f661c7d7acb53de87998e54a79351f02f82a1d2bcf48d7ec956df12",
+              "file": "formmorpheus-0.76.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formmorpheus/0.76.0/formmorpheus-0.76.0-macos-arm64.dmg",
+              "bytes": 118775209,
+              "sha256": "90d8c05254d27b4ceb5bd7984267d5e50a1437be7a20e7a4370d29ac735edd7a",
               "minimum_os": "macOS 11"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formmorpheus-0.75.0-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formmorpheus/0.75.0/formmorpheus-0.75.0-macos-x64.dmg",
-              "bytes": 120061043,
-              "sha256": "0372a6ddc3253d49cee6d721ac1181edcc601848072b817ea431d15f8069a4bb",
+              "file": "formmorpheus-0.76.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formmorpheus/0.76.0/formmorpheus-0.76.0-macos-x64.dmg",
+              "bytes": 120239435,
+              "sha256": "eef6b2f0a25df635b3be6a809e903efe811af109f24b3866f804539daae4b27d",
               "minimum_os": "macOS 11"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formmorpheus-0.75.0-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formmorpheus/0.75.0/formmorpheus-0.75.0-windows-x64-portable.zip",
-              "bytes": 118712701,
-              "sha256": "c72ab8eb3779c8a52247da00a6806997a67cb4cac24e401b928ef568983951e1",
+              "file": "formmorpheus-0.76.0-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formmorpheus/0.76.0/formmorpheus-0.76.0-windows-x64-portable.zip",
+              "bytes": 118863251,
+              "sha256": "f8cc57975b78b66c3f805b2575701ed0ee264f96cc7348007069e393db497ecf",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formmorpheus-0.75.0-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formmorpheus/0.75.0/formmorpheus-0.75.0-windows-x64-setup.exe",
-              "bytes": 110709184,
-              "sha256": "6ea169c7e51049c033e9a8c762015b6634b5377dda23ff1d06d0b092e1fb6251",
+              "file": "formmorpheus-0.76.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formmorpheus/0.76.0/formmorpheus-0.76.0-windows-x64-setup.exe",
+              "bytes": 110810136,
+              "sha256": "152d714e588b30b8a6482d2b98cc4d1811dc3d0aceae496384d261972c58db55",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formmorpheus-0.75.0-windows-x64.msi",
-              "url": "https://dl.formai.studio/formmorpheus/0.75.0/formmorpheus-0.75.0-windows-x64.msi",
-              "bytes": 119144448,
-              "sha256": "44c257ec0a502dd645c8e878b04aee457070ee18704f28e4c1dc473ee7ae2c95",
+              "file": "formmorpheus-0.76.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/formmorpheus/0.76.0/formmorpheus-0.76.0-windows-x64.msi",
+              "bytes": 119308288,
+              "sha256": "fda70a00977d5cefef1ed2eb60d741f14776f1d9969276341fc770663552a5b1",
               "minimum_os": ""
             }
           ],
-          "commit": "8003f6e734225811f3629432b1e68dceca9980f5",
+          "commit": "dfcf7e25e0cabf8d76e854dc201e5bf7de7960cf",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formmorpheus/0.75.0/form-app.json",
+              "url": "https://dl.formai.studio/formmorpheus/0.76.0/form-app.json",
               "bytes": 331,
-              "sha256": "89e197727c15666d31d79d91db87aae9b237438ea61319eda96a202f143d7457"
+              "sha256": "90e6ebeaa6ea5921a869285b76a1a55a97779a76f7e63b10b6e1fd62fd595cbe"
             }
           },
           "history": [
+            {
+              "version": "0.75.0",
+              "published": "2026-12-14T05:07:12Z",
+              "notes": "This release carries 0.59.0 to 0.74.0 as well, which were never published on their own. FormMorpheus gains layer folders and two Schematic views, a full vector toolkit for frame by frame drawing, and a Timeline that keeps its controls in every window size (issue 69 and the Discord bug report).\n\nNew\n- Layer folders in the Layers panel, with one eye, lock and Timeline box for all their layers, and an Opacity and Color Filter laid over them. Color Filter is also an effect for any block.\n- Stage Schematic (Alt+4): the table, every block and the camera as nodes linked by who follows whom. Drag between nodes to make a block follow another, or the camera follow it.\n- FX Schematic: each block's effects in the order they apply, to switch off, reorder or remove.\n- Vector brush: Ink, Brush, Pencil and Marker presets, Taper, Rope steadying, straight lines with Shift, Behind, Auto Close and Auto Fill, with smoother outlines.\n- Vector erase and fill: the Eraser cuts what it passes over, with five modes, Close Gap (G) joins line ends so Fill can close an area, and a Shift-drag lasso fills every closed area it reaches.\n- Vector select and transform: lasso picking, a transform box, Flip, Smooth Lines, Thicker and Thinner, copy and paste in place, and a Line Width tool (W).\n- Frame by frame: onion skin counts before and after, Light Table, hold Q to flip back, drawing hold buttons and Reverse. In-between makes 1 to 5 drawings between two, with easing, and Direct Selection gets falloff.\n- Timeline: tick layers in the Layers panel to show their channels together, Split Content, and Select All Keys, Copy, Paste and Reverse Keys in the menus.\n- The vector bar is two rows at most, and its tool row can float anywhere on the Stage.\n- Every new word is in all 27 languages.\n\nFaster\n- Onion skins are drawn once and then copied, and brush lines turn into shapes about four times faster.\n\nFixed\n- The Timeline's top row stays one row in a narrow window, and its controls no longer slide over Play or hide behind the Layers panel.\n- Alt with the wheel makes tracks taller or shorter, the Sequencer's zoom buttons work, and anything you pick scrolls into view.\n- Groups open and close in the Layers panel and the Dream Timeline together, and Objects lists a group's own layers, with eyes, and marks what is picked.\n- Shape strokes set to Inside or Outside have a smooth edge.\n- The movie's title no longer covers the Dream, Frames and Board switch, and the Stage's Undo and Redo can be clicked while drawing.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formmorpheus-0.75.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formmorpheus/0.75.0/formmorpheus-0.75.0-linux-x64.AppImage",
+                  "bytes": 229345784,
+                  "sha256": "1ca08f0a211dc5d40deda964e79d3edc7e27208cfb2b062d37c52b1798f18060",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formmorpheus-0.75.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formmorpheus/0.75.0/formmorpheus-0.75.0-linux-x64.deb",
+                  "bytes": 140936390,
+                  "sha256": "34b432043369aea9491789c1619b936707ba428c2f026119ac9cc6f64c6c1a63",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formmorpheus-0.75.0-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formmorpheus/0.75.0/formmorpheus-0.75.0-linux-x64.rpm",
+                  "bytes": 149820685,
+                  "sha256": "a959587a6c6ca3e323c0962287379f7810911d4f59bbaebc7269d09539cf6ba8",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formmorpheus-0.75.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formmorpheus/0.75.0/formmorpheus-0.75.0-macos-arm64.dmg",
+                  "bytes": 118645965,
+                  "sha256": "af0ede085f661c7d7acb53de87998e54a79351f02f82a1d2bcf48d7ec956df12",
+                  "minimum_os": "macOS 11"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formmorpheus-0.75.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formmorpheus/0.75.0/formmorpheus-0.75.0-macos-x64.dmg",
+                  "bytes": 120061043,
+                  "sha256": "0372a6ddc3253d49cee6d721ac1181edcc601848072b817ea431d15f8069a4bb",
+                  "minimum_os": "macOS 11"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formmorpheus-0.75.0-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formmorpheus/0.75.0/formmorpheus-0.75.0-windows-x64-portable.zip",
+                  "bytes": 118712701,
+                  "sha256": "c72ab8eb3779c8a52247da00a6806997a67cb4cac24e401b928ef568983951e1",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formmorpheus-0.75.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formmorpheus/0.75.0/formmorpheus-0.75.0-windows-x64-setup.exe",
+                  "bytes": 110709184,
+                  "sha256": "6ea169c7e51049c033e9a8c762015b6634b5377dda23ff1d06d0b092e1fb6251",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formmorpheus-0.75.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formmorpheus/0.75.0/formmorpheus-0.75.0-windows-x64.msi",
+                  "bytes": 119144448,
+                  "sha256": "44c257ec0a502dd645c8e878b04aee457070ee18704f28e4c1dc473ee7ae2c95",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "8003f6e734225811f3629432b1e68dceca9980f5",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formmorpheus/0.75.0/form-app.json",
+                  "bytes": 331,
+                  "sha256": "89e197727c15666d31d79d91db87aae9b237438ea61319eda96a202f143d7457"
+                }
+              }
+            },
             {
               "version": "0.58.0",
               "published": "2026-12-13T03:20:59Z",
