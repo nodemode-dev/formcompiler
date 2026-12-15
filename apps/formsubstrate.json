@@ -32,7 +32,23 @@
   "setup": {"macos": "", "linux": "", "windows": ""},
   "post_build": {"macos": "", "linux": "", "windows": ""},
   "artifacts": [],
-  "extras": [],
+  "extras": [
+    {
+      "name": "android",
+      "runner": "ubuntu-24.04",
+      "experimental": true,
+      "node": "22",
+      "python": "3.13",
+      "java": "17",
+      "go": "",
+      "android": true,
+      "rust_targets": "aarch64-linux-android",
+      "rust": true,
+      "linux_packages": "",
+      "run": "setup/build_android \"$FORMCOMPILER_VERSION\"",
+      "artifacts": ["release-dist/*.apk"]
+    }
+  ],
   "assets": "",
   "notes": "",
   "updater": {"tauri": false, "tag_json": false, "files": []},
