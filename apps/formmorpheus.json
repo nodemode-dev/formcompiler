@@ -54,7 +54,7 @@
   "notes": "",
   "updater": {"tauri": false, "tag_json": false, "files": []},
   "signing": {"macos": "apple", "windows": "certificate"},
-  "agents": {"skills": "", "mcp": true},
+  "agents": {"skills": "", "mcp": true, "mcp_launch": {"binary": "formmorpheus-engine", "args": ["mcp"]}},
   "catalog": {
     "id": "formmorpheus",
     "name": "FormMorpheus",
