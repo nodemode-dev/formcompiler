@@ -37,7 +37,23 @@
   "post_build": {"macos": "", "linux": "", "windows": ""},
   "portable": {"windows": true},
   "artifacts": [],
-  "extras": [],
+  "extras": [
+    {
+      "name": "android",
+      "runner": "ubuntu-24.04",
+      "experimental": true,
+      "node": "22",
+      "python": "",
+      "java": "17",
+      "go": "go.mod",
+      "android": true,
+      "rust_targets": "",
+      "rust": false,
+      "linux_packages": "",
+      "run": "setup/build_android \"$FORMCOMPILER_VERSION\"",
+      "artifacts": ["release-dist/*.apk"]
+    }
+  ],
   "assets": "",
   "notes": "",
   "updater": {"tauri": false, "tag_json": false, "files": []},

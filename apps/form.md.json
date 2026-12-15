@@ -51,6 +51,21 @@
       "linux_packages": "",
       "run": "cd web && npm ci --no-audit --no-fund && cd ..\nmake check\nmake release\ncp install.sh deploy/form-md.service release/",
       "artifacts": ["release/*"]
+    },
+    {
+      "name": "android",
+      "runner": "ubuntu-24.04",
+      "experimental": true,
+      "node": "22",
+      "python": "",
+      "java": "17",
+      "go": "go.mod",
+      "android": true,
+      "rust_targets": "aarch64-linux-android",
+      "rust": true,
+      "linux_packages": "",
+      "run": "setup/build_android \"$FORMCOMPILER_VERSION\"",
+      "artifacts": ["release-dist/*.apk"]
     }
   ],
   "image": {
