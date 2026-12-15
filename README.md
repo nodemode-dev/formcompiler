@@ -91,7 +91,7 @@
     </td>
     <td width="33%" valign="top">
       <h4>Platforms</h4>
-      macos-arm64 · macos-x64 · linux-x64 · linux-arm64 · windows-x64 · windows-arm64 · plus phone apps, tarballs, Flatpak, Windows portable zips, servers and a container image per app
+      macos-arm64 · macos-x64 · linux-x64 · linux-arm64 · windows-x64 · windows-arm64 · plus Android APKs, tarballs, Flatpak, Windows portable zips, servers and a container image per app
     </td>
   </tr>
 </table>
