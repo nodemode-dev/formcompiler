@@ -502,12 +502,12 @@ def test_the_publish_job_attests_sha256sums_before_the_draft():
 
 
 def test_the_manifest_names_its_release(tmp_path):
-    out = script("agents.py", "build", "--app", "formtray", "--app-dir", str(tmp_path), "--dist", str(tmp_path / "dist"), "--version", "0.9.8", "--commit", SHA)
+    out = script("agents.py", "build", "--app", "formbench", "--app-dir", str(tmp_path), "--dist", str(tmp_path / "dist"), "--version", "0.9.8", "--commit", SHA)
     assert out.returncode == 0, out.stdout + out.stderr
     manifest = json.loads((tmp_path / "dist" / "form-app.json").read_text(encoding="utf-8"))
     assert {k: manifest[k] for k in ("app", "version", "repository", "tag", "commit")} == {
-        "app": "formtray", "version": "0.9.8", "repository": "nodemode-dev/formtray", "tag": "v0.9.8", "commit": SHA}
-    assert script("agents.py", "check", "--app", "formtray", "--dist", str(tmp_path / "dist")).returncode == 0
+        "app": "formbench", "version": "0.9.8", "repository": "nodemode-dev/formbench", "tag": "v0.9.8", "commit": SHA}
+    assert script("agents.py", "check", "--app", "formbench", "--dist", str(tmp_path / "dist")).returncode == 0
     for key, value in (("repository", "someone/formtray"), ("tag", "formtray-v0.9.8"), ("repository", None), ("tag", None)):
         broken = {k: v for k, v in manifest.items() if v is not None and k != key} if value is None else {**manifest, key: value}
         (tmp_path / "dist" / "form-app.json").write_text(json.dumps(broken), encoding="utf-8")

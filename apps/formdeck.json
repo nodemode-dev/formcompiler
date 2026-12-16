@@ -47,6 +47,21 @@
       "linux_packages": "libwebkit2gtk-4.1-dev libayatana-appindicator3-dev librsvg2-dev libxdo-dev libssl-dev patchelf rpm gstreamer1.0-plugins-base gstreamer1.0-plugins-good flatpak flatpak-builder elfutils",
       "run": "./formdeck install\n./formdeck install-desktop\n./formdeck desktop build --bundles deb\ncp \"$(ls src-tauri/target/release/bundle/deb/*.deb | head -1)\" src-tauri/flatpak/formdeck.deb\nflatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo\nflatpak install --user -y --noninteractive flathub org.gnome.Platform//47 org.gnome.Sdk//47\ncd src-tauri/flatpak\nflatpak-builder --user --disable-rofiles-fuse --force-clean --repo=../../flatpak-repo ../../flatpak-build ai.nodemode.formdeck.yml\ncd ../..\nflatpak build-bundle flatpak-repo formdeck.flatpak ai.nodemode.formdeck",
       "artifacts": ["formdeck.flatpak"]
+    },
+    {
+      "name": "android",
+      "runner": "ubuntu-24.04",
+      "experimental": true,
+      "node": "22",
+      "python": "3.13",
+      "java": "17",
+      "go": "",
+      "android": true,
+      "rust_targets": "aarch64-linux-android",
+      "rust": true,
+      "linux_packages": "",
+      "run": "setup/build_android \"$FORMCOMPILER_VERSION\"",
+      "artifacts": ["release-dist/*.apk"]
     }
   ],
   "assets": "",

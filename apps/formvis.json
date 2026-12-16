@@ -71,6 +71,21 @@
       "linux_packages": "",
       "run": "npm ci --prefix frontend\nnpm run build --prefix frontend\npython3 setup/package_desktop.py riscv64",
       "artifacts": ["formvis-linux-riscv64.tar.gz", "formvis-web.tar.gz"]
+    },
+    {
+      "name": "android",
+      "runner": "ubuntu-24.04",
+      "experimental": true,
+      "node": "22",
+      "python": "3.13",
+      "java": "17",
+      "go": "",
+      "android": true,
+      "rust_targets": "aarch64-linux-android",
+      "rust": true,
+      "linux_packages": "",
+      "run": "setup/build_android \"$FORMCOMPILER_VERSION\"",
+      "artifacts": ["release-dist/*.apk"]
     }
   ],
   "assets": "python3 setup/package_desktop.py feed --tag \"$FORMCOMPILER_TAG\" --base-url \"https://github.com/$FORMCOMPILER_REPOSITORY/releases/download/$FORMCOMPILER_TAG/\" --dir \"$DIST\"\npython3 setup/release_notes.py \"v$FORMCOMPILER_VERSION\" --out release-notes.md\npython3 setup/mcpb.py --out \"$DIST\"\npython3 setup/package_desktop.py sums --dir \"$DIST\"",

@@ -182,11 +182,30 @@ jobs:
           sudo apt-get update
           read -r -a list <<< "$PACKAGES"
           sudo apt-get install -y --no-install-recommends "${list[@]}"
+      - name: Android release key
+        if: matrix.android
+        env:
+          KEYSTORE_BASE64: ${{ secrets.FORMAI_ANDROID_KEYSTORE }}
+        run: |
+          if [ -z "$KEYSTORE_BASE64" ]; then
+            echo "::notice title=Android signing::no FORMAI_ANDROID_KEYSTORE secret, so this APK is signed with the debug key"
+            exit 0
+          fi
+          key="$RUNNER_TEMP/formai-android-release.jks"
+          (umask 077; printf '%s' "$KEYSTORE_BASE64" | base64 -d > "$key")
+          [ -s "$key" ] || { echo "::error title=Android signing::FORMAI_ANDROID_KEYSTORE is not a base64 keystore"; exit 1; }
+          echo "FORMAI_ANDROID_KEYSTORE=$key" >> "$GITHUB_ENV"
       - name: Run
         env:
           FORMCOMPILER_VERSION: ${{ needs.gate.outputs.version }}
           RUN: ${{ matrix.run }}
+          FORMAI_ANDROID_KEYSTORE_PASSWORD: ${{ matrix.android && secrets.FORMAI_ANDROID_KEYSTORE_PASSWORD || '' }}
+          FORMAI_ANDROID_KEY_ALIAS: ${{ matrix.android && secrets.FORMAI_ANDROID_KEY_ALIAS || '' }}
+          FORMAI_ANDROID_KEY_PASSWORD: ${{ matrix.android && secrets.FORMAI_ANDROID_KEY_PASSWORD || '' }}
         run: bash -eo pipefail -c "$RUN"
+      - name: Remove the Android release key
+        if: always() && matrix.android
+        run: rm -f "$RUNNER_TEMP/formai-android-release.jks"
       - name: Collect
         env:
           ARTIFACTS: ${{ matrix.artifacts }}

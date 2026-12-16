@@ -32,12 +32,28 @@
   "setup": {"macos": "", "linux": "", "windows": ""},
   "post_build": {"macos": "", "linux": "", "windows": ""},
   "artifacts": [],
-  "extras": [],
+  "extras": [
+    {
+      "name": "android",
+      "runner": "ubuntu-24.04",
+      "experimental": true,
+      "node": "22",
+      "python": "3.13",
+      "java": "17",
+      "go": "",
+      "android": true,
+      "rust_targets": "aarch64-linux-android,wasm32-unknown-unknown",
+      "rust": true,
+      "linux_packages": "",
+      "run": "setup/build_android \"$FORMCOMPILER_VERSION\"",
+      "artifacts": ["release-dist/*.apk"]
+    }
+  ],
   "assets": "",
   "notes": "",
   "updater": {"tauri": true, "tag_json": false, "files": []},
   "signing": {"macos": "apple", "windows": "certificate"},
-  "agents": {"skills": ".claude/skills", "mcp": true},
+  "agents": {"skills": ".claude/skills", "mcp": true, "mcp_launch": {"binary": "formsurface", "args": ["mcp"]}},
   "catalog": {
     "id": "formsurface",
     "name": "FormSurface",

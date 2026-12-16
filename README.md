@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img alt="version v0.34.8" src="https://img.shields.io/badge/version-v0.34.8-eef0f4?style=flat-square">
+  <img alt="version v0.35.0" src="https://img.shields.io/badge/version-v0.35.0-eef0f4?style=flat-square">
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-watch_%C2%B7_release-2088FF?style=flat-square&logo=githubactions&logoColor=white">
   <img alt="Python 3.11+" src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="Builds for macOS, Windows and Linux" src="https://img.shields.io/badge/builds-macOS_%C2%B7_Windows_%C2%B7_Linux-2f7bf5?style=flat-square">
@@ -91,7 +91,7 @@
     </td>
     <td width="33%" valign="top">
       <h4>Platforms</h4>
-      macos-arm64 · macos-x64 · linux-x64 · linux-arm64 · windows-x64 · windows-arm64 · plus phone apps, tarballs, Flatpak, Windows portable zips, servers and a container image per app
+      macos-arm64 · macos-x64 · linux-x64 · linux-arm64 · windows-x64 · windows-arm64 · plus Android APKs, tarballs, Flatpak, Windows portable zips, servers and a container image per app
     </td>
   </tr>
 </table>
@@ -146,7 +146,7 @@ git push origin main:refs/heads/compile_v1.96.5
 
 If a release run fails for a runner reason, use **Re-run failed jobs** in Actions, never **Re-run all jobs**.
 
-Secrets (`FORMCOMPILER_APP_TOKEN`, `APPLE_*`, `AZURE_*`, `TAURI_SIGNING_PRIVATE_KEY`, `FORMPIPE_DISPATCH_TOKEN`) are all optional; without them macOS builds are signed ad hoc and Windows builds are unsigned. The Apple certificate and notary key belong in the `signing` environment ([`docs/ACCOUNTS.md`](docs/ACCOUNTS.md)).
+Secrets (`FORMCOMPILER_APP_TOKEN`, `APPLE_*`, `AZURE_*`, `TAURI_SIGNING_PRIVATE_KEY`, `FORMPIPE_DISPATCH_TOKEN`, `FORMAI_ANDROID_*`) are all optional; without them macOS builds are signed ad hoc, Windows builds are unsigned and Android APKs are signed with the debug key. The Android release key is four repository secrets: `FORMAI_ANDROID_KEYSTORE` (the `.jks` file as base64), `FORMAI_ANDROID_KEYSTORE_PASSWORD`, `FORMAI_ANDROID_KEY_ALIAS` and `FORMAI_ANDROID_KEY_PASSWORD`; every Android extra signs with it, so every Form APK installs over the one before. The Apple certificate and notary key belong in the `signing` environment ([`docs/ACCOUNTS.md`](docs/ACCOUNTS.md)).
 
 > [!IMPORTANT]
 > **Status:** in use. It builds every enabled app in `apps/`; the catalogue lists each app once its release is published. See [`CHANGELOG.md`](CHANGELOG.md).

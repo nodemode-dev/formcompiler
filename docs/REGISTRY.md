@@ -23,7 +23,7 @@ A field that is not listed here is refused. Strings that hold commands are bash 
 | `setup` | object | no | `{"macos": "", "linux": "", "windows": ""}`: bash run before the build on that OS, after the Linux packages. Windows set-up runs in Git Bash. |
 | `post_build` | object | no | Same shape: bash run after the build and before the files are collected, for packaging the app's build does not do (portable zips, renames, checks). |
 | `artifacts` | array of strings | no | Globs, relative to the app root, of the files to release from each desktop runner. Empty means the Tauri bundles (dmg, the macOS updater `.app.tar.gz`, AppImage, deb, rpm, msi, nsis `-setup.exe` and every `.sig` under `src-tauri/target/**/bundle/`). |
-| `extras` | array of objects | no | Jobs beside the desktop matrix: phone apps, a riscv64 tarball, a Flatpak. See below. |
+| `extras` | array of objects | no | Jobs beside the desktop matrix: the Android APK, a riscv64 tarball, a Flatpak, a server. See below. |
 | `image` | object | no | A container image pushed to GitHub's registry. See below. |
 | `assets` | string | no | Bash run in the release files job after every file is downloaded, with the app's checkout at `app/` as the working directory, `$DIST` the folder of release files, `$FORMCOMPILER_VERSION`, `$FORMCOMPILER_TAG` (`v<version>`) and `$FORMCOMPILER_REPOSITORY` (`nodemode-dev/<repo>`); a URL to a release file is `https://github.com/$FORMCOMPILER_REPOSITORY/releases/download/$FORMCOMPILER_TAG/<file>`. The job holds no credential. For files made from all platforms together (a manifest, a checksum list in the app's own format, an MCP bundle, a licence source archive). Runs before formcompiler writes `SHA256SUMS.txt`. |
 | `file_names` | string | no | Default `formcompiler`: each release file is named `<app>-<version>-<platform>` plus its kind's suffix (`.dmg`, `.app.tar.gz`, `.AppImage`, `.AppImage.zsync`, `.deb`, `.rpm`, `.msi`, `-setup.exe`, `.zip`, `.tar.gz`), and its `.sig` follows it. `app` keeps the names the build gives them, for an app whose own scripts or update information depend on those names. |
@@ -70,14 +70,16 @@ A field that is not listed here is refused. Strings that hold commands are bash 
 
 Each extra is a job on its own runner with the app checked out at the compile commit.
 
+Every app with an Android build has one extra named `android`: `ubuntu-24.04`, `experimental` true, Node 22, Java 17, the Android SDK, Rust with `aarch64-linux-android`, Python 3.13 for a Python engine or `go` for a Go server, `run` `setup/build_android "$FORMCOMPILER_VERSION"` and `artifacts` `release-dist/*.apk`. The app's own script installs the NDK it pins, builds `<app>-<version>-android-arm64.apk` with `minSdk` 34, and fetches FFmpeg and the other formai-binaries programs for `aarch64-linux-android` at build time. An extra stays `experimental` until its APK builds well, then the entry sets it to `false`.
+
 | Field | Type | Meaning |
 | --- | --- | --- |
 | `name` | string | Short name, `[a-z0-9-]+`, unique in the app. |
 | `runner` | string | For example `ubuntu-24.04` or `macos-latest`. |
 | `experimental` | boolean | May fail without failing the release. |
 | `node`, `python`, `java`, `go` | string | Versions; empty skips. `java` installs Temurin. |
-| `android` | boolean | Install the Android SDK. |
-| `rust_targets` | string | Rust targets to install; empty with `rust: false` skips Rust. |
+| `android` | boolean | Install the Android SDK, and sign with the family's release key when the `FORMAI_ANDROID_*` secrets are set (`FORMAI_ANDROID_KEYSTORE` is then a path to the keystore for the run; the debug key otherwise). |
+| `rust_targets` | string | Rust targets to install, comma-separated (for example `aarch64-linux-android,wasm32-unknown-unknown`); empty with `rust: false` skips Rust. |
 | `rust` | boolean | Install stable Rust. |
 | `linux_packages` | string | apt packages. |
 | `run` | string | Bash. `$FORMCOMPILER_VERSION` holds the version. |
@@ -112,7 +114,7 @@ The fields of the app's product entry in FormPortal's catalogue (`catalog/schema
 | --- | --- | --- | --- |
 | `skills` | string | yes | The app's skills folder, relative to its repository root, usually `.claude/skills`; empty when it has none. Each folder in it with a `SKILL.md` is one skill. |
 | `mcp` | boolean | yes | The app has an MCP server agents can use. |
-| `mcp_launch` | object | no | `{"command": "<path>", "args": []}`: how an installed copy starts its stdio MCP server, relative to the folder holding `form-app.json`. Only with `mcp` true. Leave it out until the app's bundle carries such a launcher. |
+| `mcp_launch` | object | no | How an installed copy starts its stdio MCP server. Either `{"binary": "<program name>", "args": []}`, a plain program name such as `formvfx-engine` that FormPortal looks for inside the installed app on every system (`Contents/MacOS` on macOS, `usr/bin` in a Linux package, `<name>.exe` on Windows), or `{"command": "<path>", "args": []}`, a path relative to the folder holding `form-app.json`. Exactly one of the two. Only with `mcp` true. `form-app.json` carries it as `agents.mcp.binary` or `agents.mcp.command`, with `args`. |
 
 In the release job, after the app's own `assets` and before `SHA256SUMS.txt`, `scripts/agents.py build` writes two files from the app's checkout at the compile commit, and `scripts/agents.py check` refuses the release if either is wrong:
 

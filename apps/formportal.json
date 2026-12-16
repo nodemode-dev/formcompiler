@@ -37,7 +37,23 @@
     "windows": "case \"$FORMCOMPILER_PLATFORM\" in\n  windows-arm64) arch=arm64 ;;\n  *) arch=x86_64 ;;\nesac\npython setup/package_release.py --platform windows --arch \"$arch\""
   },
   "artifacts": ["release-dist/*"],
-  "extras": [],
+  "extras": [
+    {
+      "name": "android",
+      "runner": "ubuntu-24.04",
+      "experimental": true,
+      "node": "22",
+      "python": "3.13",
+      "java": "17",
+      "go": "",
+      "android": true,
+      "rust_targets": "aarch64-linux-android",
+      "rust": true,
+      "linux_packages": "",
+      "run": "setup/build_android \"$FORMCOMPILER_VERSION\"",
+      "artifacts": ["release-dist/*.apk"]
+    }
+  ],
   "assets": "python3 setup/package_release.py --finish --out \"$DIST\"",
   "notes": "",
   "updater": {"tauri": true, "tag_json": false, "files": []},

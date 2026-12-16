@@ -33,7 +33,23 @@
   "setup": {"macos": "echo \"PIP_NO_BINARY=opencv-python,opencv-python-headless\" >> \"$GITHUB_ENV\"\necho \"CMAKE_ARGS=-DWITH_FFMPEG=OFF -DWITH_GSTREAMER=OFF -DWITH_OPENEXR=OFF -DWITH_VTK=OFF -DWITH_QT=OFF -DWITH_GTK=OFF -DWITH_EIGEN=OFF\" >> \"$GITHUB_ENV\"\necho \"CMAKE_BUILD_PARALLEL_LEVEL=4\" >> \"$GITHUB_ENV\"\necho 'scikit-build<1' > \"$RUNNER_TEMP/opencv-build-constraints.txt\"\necho \"PIP_BUILD_CONSTRAINT=$RUNNER_TEMP/opencv-build-constraints.txt\" >> \"$GITHUB_ENV\"\necho \"PIP_CONSTRAINT=$RUNNER_TEMP/opencv-build-constraints.txt\" >> \"$GITHUB_ENV\"", "linux": "", "windows": ""},
   "post_build": {"macos": "", "linux": "", "windows": ""},
   "artifacts": [],
-  "extras": [],
+  "extras": [
+    {
+      "name": "android",
+      "runner": "ubuntu-24.04",
+      "experimental": true,
+      "node": "22",
+      "python": "3.13",
+      "java": "17",
+      "go": "",
+      "android": true,
+      "rust_targets": "aarch64-linux-android",
+      "rust": true,
+      "linux_packages": "",
+      "run": "setup/build_android \"$FORMCOMPILER_VERSION\"",
+      "artifacts": ["release-dist/*.apk"]
+    }
+  ],
   "assets": "",
   "notes": "",
   "updater": {"tauri": true, "tag_json": false, "files": []},
