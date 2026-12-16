@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.35.2 · 2026-12-16
+
+- Android: an android extra's Gradle asks Google's mirror of Maven Central before Maven Central itself. FormCite's and FormTools' APK builds stopped with "Plugin com.chaquo.python 17.2.0 was not found" because Maven Central answered 429 Too Many Requests; Gradle now finds the plugin and the other Maven Central libraries on the mirror, and still falls back to each app's own repositories.
+- The 547 tests pass (1 skipped).
+
 ## v0.35.1 · 2026-12-16
 
 - Intel Macs: a Mac build leaves one Rust compiler on the build machine's PATH. The macos-15-intel machines carry a second one in /usr/local/bin, and FormDeck's and FormChem's desktop check stopped on it, so their Intel Mac builds failed before compiling.

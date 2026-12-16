@@ -2,7 +2,8 @@
 
 Living log of all comment content, explainers, rationale, TODOs and removed code for the pipeline (the scripts, the workflows and the caller template). The source files stay comment-free per dev-rules `sub-skills/hashout-log/SUB-SKILL.md`; everything they would have said lives here, indexed. Read this first, then edit code surgically.
 
-Current build version: v0.35.1
+Current build version: v0.35.2
+Last updated: 2026-12-16 · v0.35.2: an android extra's Gradle asks Google's Maven Central mirror first, so a 429 from Maven Central no longer stops the Chaquopy plugin lookup (#gradle-maven-mirror)
 Last updated: 2026-12-16 · v0.35.1: every Mac build keeps one rustc on PATH, so an app's desktop check does not stop on the Intel image's second rustc (#one-rustc)
 Last updated: 2026-12-15 · v0.35.0: the Android suite: every Form app but FormBench and FormSlot gets an experimental android extra (#android-extras), Android extras sign with the family's release key (#android-release-key), FormCut's phone extras are replaced by its Android build (#formcut-android), mcp_launch can name a program and nine apps use it (#mcp-binary, #mcp-launch-apps), and every skills pack is read from .claude/skills (#skills-claude)
 Last updated: 2026-12-14 · v0.34.8 changes only the registry: FormMark is registered and live, from its own apps/formmark.json at 0.14.0; no pipeline file changed
