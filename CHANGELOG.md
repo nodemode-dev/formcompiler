@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.35.0 · 2026-12-15
+
+- Android: 46 of the 48 apps build an Android APK, `<app>-<version>-android-arm64.apk` (Android 14 or newer, 64-bit Arm), from each app's own `setup/build_android`, in an extra named android. Every one starts experimental, so an APK failure does not block the desktop release. FormBench is not in the Android work, and FormSlot ships inside the other apps' APKs.
+- Android signing: with the four `FORMAI_ANDROID_*` repository secrets set, every APK is signed with the family's one release key, so an update installs over the earlier copy; without them APKs are signed with the debug key as before.
+- FormCut: the phone shell's android and ios extras are gone (FormCut 2.37.0 removes `mobile/`); its android extra builds the real Android app.
+- MCP: `agents.mcp_launch` can name the MCP program by its file name (`binary`), which FormPortal finds inside the installed app on every system. FormVFX, FormPath, FormPublisher, FormEncoder, FormSurface, FormMorpheus, FormDesign, FormFabric and FormSubstrate now name theirs, so FormPortal can start their MCP servers from an installed copy (formVFX#57).
+- Skills: FormCAD, FormAnything, FormAvatar, FormBlocks, FormDepth, FormLingo and FormMark read their packs from `.claude/skills`, and FormMorpheus, FormDAM, FormSkills and FormTray ship a skills archive for the first time.
+- The registry check passes with 48 entries, and the 547 tests pass (1 skipped).
+
 ## v0.34.8 · 2026-12-14
 
 - FormMark (`nodemode-dev/formmark`, from 0.14.0) is registered and live. It builds in contract mode on four platforms, as its own `apps/formmark.json` says, under Apache-2.0. While its repository is private, the release workflow reaches it only once it is added to `FORMCOMPILER_APP_TOKEN`.
