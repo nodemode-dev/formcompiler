@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.35.1 · 2026-12-16
+
+- Intel Macs: a Mac build leaves one Rust compiler on the build machine's PATH. The macos-15-intel machines carry a second one in /usr/local/bin, and FormDeck's and FormChem's desktop check stopped on it, so their Intel Mac builds failed before compiling.
+- The 547 tests pass (1 skipped).
+
 ## v0.35.0 · 2026-12-15
 
 - Android: 46 of the 48 apps build an Android APK, `<app>-<version>-android-arm64.apk` (Android 14 or newer, 64-bit Arm), from each app's own `setup/build_android`, in an extra named android. Every one starts experimental, so an APK failure does not block the desktop release. FormBench is not in the Android work, and FormSlot ships inside the other apps' APKs.
