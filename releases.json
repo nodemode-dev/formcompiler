@@ -1,7 +1,7 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2026-12-16T21:52:17Z",
+  "generated": "2026-12-16T23:04:02Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
@@ -21,7 +21,7 @@
         "stable": {
           "version": "0.85.0",
           "published": "2026-12-16T18:11:09Z",
-          "notes": "https://github.com/nodemode-dev/formportal/releases/tag/v0.85.0",
+          "notes": "FormPortal comes to Android, draws its own titlebar on Linux and Windows, and can use a language model of your own.\n\nNew\n- Android: FormPortal for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: FormPortal lists the Form family from the same signed catalogue, installs each app's Android build and updates it when a newer one is out.\n- Linux and Windows: FormPortal draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n- macOS: the same menus are in the menu bar at the top of the screen, and none is drawn in the window.\n- Your own language model for FormPortal's assistant, in Preferences, Keys, Language model. It is off until you turn it on, and it only reads.\n- Ask your agent lists OpenCode and Ollama beside the agents it knew, and a Not found list with the line that installs each missing one.\n\nChanged\n- When an agent's formportal entry starts another copy of FormPortal, FormPortal points it at the copy you are running and tells you.\n- Grok is now named Grok Build, xAI's name for it.\n- The three browser demos are rebuilt.\n\nFixed\n- On KDE and other Linux desktops, FormPortal no longer shows the desktop's titlebar above its own bar.",
           "origin": "store",
           "artifacts": [
             {
@@ -2755,7 +2755,7 @@
         "stable": {
           "version": "0.13.0",
           "published": "2026-12-16T18:11:19Z",
-          "notes": "https://github.com/nodemode-dev/formanything/releases/tag/v0.13.0",
+          "notes": "FormAnything gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormAnything's own titlebar on Linux and Windows. FormAnything also comes to Android.\n\nNew\n- Android: FormAnything for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: the agent dock starts Claude Code, Codex, OpenCode and Grok Build in Termux sessions, and shows the two Termux settings it needs until they are done. Share text to FormAnything to start an idea with it.\n- Providers in Preferences, Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- The Assistant, off until you turn it on: ask in plain words and it runs FormAnything's own commands with the provider you chose, where you see each change.\n- OpenCode and Ollama join the agent dock, with Install buttons. An OpenCode tab is connected to FormAnything's tools, and an Ollama tab runs the model you chose.\n- Linux and Windows: FormAnything draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n- A Window menu: Minimise, Maximise or Restore, the agent dock, the Assistant and the dock's side.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- The agent dock's items moved from View to the new Window menu.\n\nFixed\n- macOS: the menus never show inside the window, even when the system menu bar cannot be built.\n- formMCP is found where FormPortal installed it, including an apps folder you chose, so agent tabs reach every Form app's tools.",
           "origin": "store",
           "artifacts": [
             {
@@ -3092,7 +3092,7 @@
         "stable": {
           "version": "0.44.0",
           "published": "2026-12-16T18:10:41Z",
-          "notes": "https://github.com/nodemode-dev/formAT/releases/tag/v0.44.0",
+          "notes": "FormAT gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormAT's own titlebar on Linux and Windows.\n\nNew\n- Settings, Providers lists OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama and LM Studio from the start: paste a key, pick a model and Use makes new chats use it. Add a provider adds your own.\n- OpenCode's models each go to the address OpenCode serves them on, so its GPT and Claude models work with tools as well.\n- The terminal's Agents menu adds OpenCode and Ollama, names Grok Build, and lists the programs it did not find with their install line.\n- Linux and Windows: FormAT draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n- Form apps FormPortal installed start from the Form apps pane without setting a folder, also in an apps folder of your own.\n\nChanged\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n\nKnown issues\n- Android: FormAT is prepared for Android 14 and newer, but this release carries no Android app file yet.",
           "origin": "store",
           "artifacts": [
             {
@@ -3990,7 +3990,7 @@
         "stable": {
           "version": "0.17.1",
           "published": "2026-12-16T18:11:14Z",
-          "notes": "https://github.com/nodemode-dev/formavatar/releases/tag/v0.17.1",
+          "notes": "This release carries 0.17.0 as well, which was never published on its own. FormAvatar gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormAvatar's own titlebar on Linux and Windows. FormAvatar also comes to Android.\n\nNew\n- Android: FormAvatar for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: video export works on the device, which carries FFmpeg.\n- Android: Claude Code, Codex, OpenCode and Grok Build run inside Termux from the agent dock, which lists the ones Termux has and shows the two setup steps when it is not ready. Ollama is reached by its address.\n- Providers in Preferences, Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- The Assistant, off until you turn it on: ask in plain words and it runs FormAvatar's own commands with the provider you chose, where you see each change.\n- OpenCode and Ollama join the agent dock, with Install buttons. An OpenCode tab is connected to FormAvatar's tools, and an Ollama tab runs the model you chose.\n- Linux and Windows: FormAvatar draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- The Commands menu sits before Window: File, Edit, View, Character, Commands, Window, Help.\n- Open in FormVis starts the FormVis that FormPortal installed, also in an apps folder of your choice.\n\nFixed\n- macOS: no menu bar is drawn in the window even when the system menu bar cannot be built, and Search Commands reaches every command.\n\nKnown issues\n- Android: the local voice (Kokoro) is not there; Speak uses a voice server, such as one in Termux.",
           "origin": "store",
           "artifacts": [
             {
@@ -4448,7 +4448,7 @@
         "stable": {
           "version": "0.26.0",
           "published": "2026-12-16T18:19:31Z",
-          "notes": "https://github.com/nodemode-dev/formblocks/releases/tag/v0.26.0",
+          "notes": "This release carries 0.25.0 as well, which was never published on its own. FormBlocks comes to Android, gets manual layout for building manuals, a realistic viewport and Render Image, and answers issues 33 and 35. It also gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormBlocks's own titlebar on Linux and Windows.\n\nNew\n- Android: FormBlocks for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: the agent dock has the Assistant, Ollama by its address, and Claude Code, Codex, OpenCode or Grok Build when Termux has them.\n- Manual layout in Make Building Manual: switch a submodel's manual to Manual, which starts from the model's steps and never changes them, and choose for each step whether it starts a new page, how many steps share a page and whether its parts box shows. The layout is saved in .fblk, .ldr and .mpd.\n- Pull Out draws chosen parts or a whole submodel out of place along a direction and distance you choose, with an arrow and a dashed guide line; In Place puts them back (issue 33).\n- Submodel pages: a submodel can get its own run of pages, labelled with its name, before the step where it goes into the main model (issue 33).\n- Realistic Viewport (View menu, the Display panel and Preferences): soft contact shadows, light from a built-in studio environment, a soft shadow on the ground, and plastic, transparent, chrome, metallic and pearl looks.\n- Render Image (File menu and top bar): a path-traced PNG at the size and samples you choose, rendered in the background with progress and Cancel.\n- Pivot along one axis: three arrows at the pivot dot move it along X, up or Z alone, in the grid step, and a Pivot row in Details takes its exact place.\n- A Limits switch in the status bar beside Floor, so a ball joint turns freely with Floor, Overlap and Limits off; a stopped turn says which switch stopped it (issue 33).\n- Favourite folders: make, rename, reorder and fill folders of favourites, and Export Favourites and Import Favourites take them to another computer.\n- Providers in Preferences, Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- The Assistant, a tab in the agent dock (Window, Assistant): the model you chose changes your model through FormBlocks' own commands, each one an undo step. It is off until you turn it on.\n- OpenCode and Ollama join the agent dock, with Install buttons. An OpenCode tab is connected to FormBlocks's tools, and an Ollama tab runs the model you chose.\n- Linux and Windows: FormBlocks draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n- Keys are kept in the system keychain, or where there is none in an encrypted file only you can read, with its key kept apart from it.\n- Send to FormShot also finds a FormShot that FormPortal installed, in a custom apps folder too.\n\nFixed\n- Custom parts from other LDraw editors whose lines carry texture numbers show their faces instead of only their edges, and keep those numbers when saved (issue 35).\n- Custom parts whose file starts with a 0 FILE line take their real title instead of landing in a \"FILE\" category (issue 35).\n- A pivot you moved is kept when you save as .ldr or .mpd and reopen, not only in .fblk (issue 33).\n...",
           "origin": "store",
           "artifacts": [
             {
@@ -5180,7 +5180,7 @@
         "stable": {
           "version": "0.68.0",
           "published": "2026-12-16T18:10:58Z",
-          "notes": "https://github.com/nodemode-dev/formCAD/releases/tag/v0.68.0",
+          "notes": "This release carries 0.67.0 as well, which was never published on its own. FormCAD comes to Android, plots to printers (issue 51), and gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormCAD's own titlebar on Linux and Windows.\n\nNew\n- Android: FormCAD for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: drawings open from Files, mail and other apps, and Save a Copy to the Device and Share send them out. On Android FormCAD drafts in 2D; the modeling kernel, mesher, BIM worker, DWG tools and EnergyPlus say they are desktop only.\n- Android: Claude Code, Codex, OpenCode and Grok Build run inside Termux from the agent dock, which lists the ones Termux has and shows the two setup steps when it is not ready. Ollama is reached by its address.\n- Plot to a printer (issue 51): every printer this computer can print to shows in the Plot dialog, with standard paper sizes and 1 to 999 copies. Add Print Server takes an IPP address, or a shared Windows printer.\n- Providers in Preferences, Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- An Assistant panel that changes the drawing with FormCAD's own commands through the provider you chose. It is off until you turn it on.\n- OpenCode and Ollama join the agent dock, with Install buttons. An OpenCode tab is connected to FormCAD's tools, and an Ollama tab runs the model you chose.\n- Linux and Windows: FormCAD draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n- Grok is now named Grok Build, xAI's name for it.\n- Every label, choice and note in Preferences shows in all 29 interface languages, Traditional Chinese included.\n\nFixed\n- Picking a section in the Preferences list scrolls its page into view, and the collapse button folds the list (issue 49).\n\nKnown issues\n- Printing from Windows and macOS, to an ipps:// server and to a physical printer is untested; printing was tested on Linux with a PDF printer.",
           "origin": "store",
           "artifacts": [
             {
@@ -6201,7 +6201,7 @@
         "stable": {
           "version": "0.52.0",
           "published": "2026-12-16T18:10:45Z",
-          "notes": "https://github.com/nodemode-dev/formcel/releases/tag/v0.52.0",
+          "notes": "This release carries 0.51.0 as well, which was never published on its own. FormCel can be your default spreadsheet app, remembers your settings, and gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormCel's own titlebar on Linux and Windows.\n\nNew\n- FormCel opens a workbook you double-click: the installers register .fcel and offer FormCel for .xlsx, .xlsm, .xls, .ods, .csv and .tsv files.\n- The assistant and =AI() can use OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, chosen in Options, Assistant and Services or in the Assistant pane.\n- OpenCode and Ollama join the terminal dock, with Install buttons. An OpenCode tab is connected to FormCel's tools, and an Ollama tab runs the model you chose.\n- An Assistant tab in the dock shows which provider the assistant uses.\n- Linux and Windows: FormCel draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n- Keys are kept in the system keychain, or where there is none in an encrypted file only you can read, with its key kept apart from it.\n\nFixed\n- The desktop app remembers your settings: the theme, the ribbon, the quick access toolbar and the status bar no longer go back to the defaults at every start.\n\nKnown issues\n- Android: FormCel is prepared for Android 14 and newer, but this release carries no Android app file yet.",
           "origin": "store",
           "artifacts": [
             {
@@ -6816,108 +6816,221 @@
       },
       "channels": {
         "stable": {
-          "version": "0.16.0",
-          "published": "2026-12-12T02:42:55Z",
-          "notes": "The Form family's suite release: Grok as a fifth agent program, one-click installs, safer starts on Windows, 26 themes, an interface size, and the Linux AppImage on Wayland and in your applications menu.\n\nNew\n- Agents: Grok (xAI's Grok Build) is the fifth agent program, beside Claude Code, Codex, Cursor and Antigravity, with a tab of its own in the dock, connected to FormChem's tools.\n- Agents: a program that is not on this computer gets an Install button in the dock. One click runs its maker's own installer in a new tab, with the command shown, and opens the program when it is done.\n- The dock opens on Claude Code when it is installed.\n- Themes: the Form family's 26, among them FORM-DARK and an AMOLED Black that is true black on every surface. New users start on FORM-DARK with FormChem's own accent; a theme and accent you already chose stay as they were. Text on the accent colour turns black or white, whichever reads better.\n- Interface size: 75, 90, 100, 110, 125 or 150%, or any size from 50 to 200%, with Zoom In, Zoom Out and Actual Size in the View menu.\n- Linux AppImage: FormChem adds itself to your applications menu, with its icon, the first time it starts. A notice says so with a Remove button, and a setting turns it off at any time.\n\nFixed\n- Linux AppImage: FormChem no longer crashes at start on Wayland desktops. It now uses the system's Wayland libraries when there are some; FORMCHEM_BUNDLED_WAYLAND=1 keeps its own copies.\n- Windows: Claude Code starts even when the command interpreter would refuse its words, such as a path with a space or a first prompt with &, % or quotes. Its settings and instructions go in private files, and a first prompt that cannot be passed is typed into the tab once it is ready.\n- Windows: the terminal tab starts your shell even when COMSPEC is quoted or names a missing file.\n- Windows: the installer stops a running FormChem engine before it replaces or removes files, so an update no longer stops with a file-in-use error.\n- The dock's Install buttons are drawn as FormChem buttons, and a long list of searched folders wraps inside the dock.",
+          "version": "0.17.0",
+          "published": "2026-12-16T22:33:03Z",
+          "notes": "FormChem comes to Android, the Chat talks to the model provider you choose, OpenCode and Ollama join the agent dock, and on Windows and Linux FormChem draws its own title bar with the menus in it.\n\nNew\n- Android: FormChem for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: it opens FormChem drawings and databases and MOL, SDF, RXN, SMILES, CML, CDX and CDXML files, including files shared from other apps.\n- Android: the window does the core chemistry itself with RDKit.js, bundled with the app: inserting, pasting, opening and importing SMILES, CXSMILES, MOL and SDF, with a 2D layout and canonical SMILES.\n- Android: Claude Code, Codex, OpenCode and Grok Build run in Termux from the dock's Termux tab, and the Ollama tab reaches an Ollama server by its address and can make it the Chat's provider.\n- Model providers for the Chat: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address. Test connection lists a provider's models.\n- OpenCode and Ollama join the agent dock, with Install buttons. An OpenCode tab is connected to FormChem's tools, and an Ollama tab runs the model you chose.\n- Linux and Windows: FormChem draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- Your earlier Anthropic, OpenAI-compatible and Ollama settings for the Chat move into the providers list on the first start, with their keys.\n- Keys are kept in the system keychain, or where there is none in an encrypted file only you can read, with its key kept apart from it.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n\nKnown issues\n- Android: the engine's RDKit and Indigo have no Android build, so reactions, names, standardising, predictions, 3D builds, HELM, database chemistry and similarity search say they are not available there.",
           "origin": "store",
           "artifacts": [
+            {
+              "platform": "android",
+              "arch": "arm64",
+              "kind": "apk",
+              "file": "formchem-0.17.0-android-arm64.apk",
+              "url": "https://dl.formai.studio/formchem/0.17.0/formchem-0.17.0-android-arm64.apk",
+              "bytes": 60827620,
+              "sha256": "da98406c7bbe2956701e6d7297be6f223118e7ad880a6e59db1c22649793d681",
+              "minimum_os": ""
+            },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formchem-0.16.0-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formchem/0.16.0/formchem-0.16.0-linux-x64.AppImage",
-              "bytes": 220682744,
-              "sha256": "264b24739593348a6ad17c7061243072cc2f536aeb2673ec67d57ed3790d06cf",
+              "file": "formchem-0.17.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formchem/0.17.0/formchem-0.17.0-linux-x64.AppImage",
+              "bytes": 225450488,
+              "sha256": "a6b449a51ef3a39c5b50a4957bf3837999ea447daa4e12d1352537897b2dc8ea",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formchem-0.16.0-linux-x64.deb",
-              "url": "https://dl.formai.studio/formchem/0.16.0/formchem-0.16.0-linux-x64.deb",
-              "bytes": 142546108,
-              "sha256": "7faf2b220913dbe47bebdeb47baf57bb32b34d564bd9c884c3d65f2efc720ca0",
+              "file": "formchem-0.17.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formchem/0.17.0/formchem-0.17.0-linux-x64.deb",
+              "bytes": 147308084,
+              "sha256": "6adf463795e1784e21d386a6f4dd66c37b992586c5d6ce5fd5aeecd1906eb39d",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formchem-0.16.0-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formchem/0.16.0/formchem-0.16.0-linux-x64.rpm",
-              "bytes": 153743337,
-              "sha256": "af3d714289a4cda5634cdbb595c06e0e304d4e6f0a180911dbcdc7969b0fef24",
+              "file": "formchem-0.17.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formchem/0.17.0/formchem-0.17.0-linux-x64.rpm",
+              "bytes": 158580005,
+              "sha256": "817ef686a406f7c8ed202da26555232f420da104ae461c1d478bf1770d85bf5f",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formchem-0.16.0-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formchem/0.16.0/formchem-0.16.0-macos-arm64.dmg",
-              "bytes": 114355408,
-              "sha256": "53f2ad9cd6e9de412fa895fc3f5e6e8e2d3c3cdbd67ac90c2313565560a5f945",
+              "file": "formchem-0.17.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formchem/0.17.0/formchem-0.17.0-macos-arm64.dmg",
+              "bytes": 123061104,
+              "sha256": "31da0e079b98207b9861ce15b36c7de06178f2dadd102f6f4839514dd1891bb9",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formchem-0.16.0-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formchem/0.16.0/formchem-0.16.0-macos-x64.dmg",
-              "bytes": 123848982,
-              "sha256": "46df3456fb5c819892095ee2b74db14899c9b31d0c55058fee1ea2a86b58ae13",
+              "file": "formchem-0.17.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formchem/0.17.0/formchem-0.17.0-macos-x64.dmg",
+              "bytes": 130762271,
+              "sha256": "1f29810dc052f8f81b9c708c2d3bc531ae7a1ec5fe27ced266cd60343889fedb",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formchem-0.16.0-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formchem/0.16.0/formchem-0.16.0-windows-x64-portable.zip",
-              "bytes": 96007770,
-              "sha256": "09d24fdc66b128c0d6cc8c7804682da98b70df7d1ff7682d1a97ac5d4b8015b8",
+              "file": "formchem-0.17.0-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formchem/0.17.0/formchem-0.17.0-windows-x64-portable.zip",
+              "bytes": 104805391,
+              "sha256": "14531803dbafed2663be50a1989928846eaf1510e8ceda983652ad75dec121c9",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formchem-0.16.0-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formchem/0.16.0/formchem-0.16.0-windows-x64-setup.exe",
-              "bytes": 95983400,
-              "sha256": "44b1cfa50bf93a7ac1e651cd733f4362df8bac4b5770b001787b9fae5f7afc67",
+              "file": "formchem-0.17.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formchem/0.17.0/formchem-0.17.0-windows-x64-setup.exe",
+              "bytes": 104849440,
+              "sha256": "3ce76f0a5e3adfbaae239f9219034d21ada60e4638011ad331e990c7bea60cbb",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formchem-0.16.0-windows-x64.msi",
-              "url": "https://dl.formai.studio/formchem/0.16.0/formchem-0.16.0-windows-x64.msi",
-              "bytes": 96497664,
-              "sha256": "f000c2060043115812b442c101114bf33c606c2923fc2572d7e5280c4670b0c3",
+              "file": "formchem-0.17.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/formchem/0.17.0/formchem-0.17.0-windows-x64.msi",
+              "bytes": 105304064,
+              "sha256": "dbc515e7a7b9434df5fbc91614cb592acf463493cfb0cdf113cdba4be329795f",
               "minimum_os": ""
             }
           ],
-          "commit": "3dae6ae5ccd025f7bef15fff51793337ac80e929",
+          "commit": "09aa79520148dc722a15ba76cb84132e3972559c",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formchem/0.16.0/form-app.json",
+              "url": "https://dl.formai.studio/formchem/0.17.0/form-app.json",
               "bytes": 2896,
-              "sha256": "66c7fa021d32d0f1279b2d962dad6482429138e1a219c723e633f5a15d1f6752"
+              "sha256": "1ca1f337083a86c3cdc9653d39ef298658e09b30f5077f538be22e894bf3bac4"
             },
             "skills": {
-              "file": "formchem-skills-v0.16.0.zip",
-              "url": "https://dl.formai.studio/formchem/0.16.0/formchem-skills-v0.16.0.zip",
-              "bytes": 211826,
-              "sha256": "d1db5f185e1c73637da4f2ec97126669865802e944aa8f39a667a507fa0d64ad"
+              "file": "formchem-skills-v0.17.0.zip",
+              "url": "https://dl.formai.studio/formchem/0.17.0/formchem-skills-v0.17.0.zip",
+              "bytes": 215005,
+              "sha256": "a52c5a789d420de1385a479372502c110297f919625865c93995b5cb21b00ea1"
             }
           },
           "history": [
+            {
+              "version": "0.16.0",
+              "published": "2026-12-12T02:42:55Z",
+              "notes": "The Form family's suite release: Grok as a fifth agent program, one-click installs, safer starts on Windows, 26 themes, an interface size, and the Linux AppImage on Wayland and in your applications menu.\n\nNew\n- Agents: Grok (xAI's Grok Build) is the fifth agent program, beside Claude Code, Codex, Cursor and Antigravity, with a tab of its own in the dock, connected to FormChem's tools.\n- Agents: a program that is not on this computer gets an Install button in the dock. One click runs its maker's own installer in a new tab, with the command shown, and opens the program when it is done.\n- The dock opens on Claude Code when it is installed.\n- Themes: the Form family's 26, among them FORM-DARK and an AMOLED Black that is true black on every surface. New users start on FORM-DARK with FormChem's own accent; a theme and accent you already chose stay as they were. Text on the accent colour turns black or white, whichever reads better.\n- Interface size: 75, 90, 100, 110, 125 or 150%, or any size from 50 to 200%, with Zoom In, Zoom Out and Actual Size in the View menu.\n- Linux AppImage: FormChem adds itself to your applications menu, with its icon, the first time it starts. A notice says so with a Remove button, and a setting turns it off at any time.\n\nFixed\n- Linux AppImage: FormChem no longer crashes at start on Wayland desktops. It now uses the system's Wayland libraries when there are some; FORMCHEM_BUNDLED_WAYLAND=1 keeps its own copies.\n- Windows: Claude Code starts even when the command interpreter would refuse its words, such as a path with a space or a first prompt with &, % or quotes. Its settings and instructions go in private files, and a first prompt that cannot be passed is typed into the tab once it is ready.\n- Windows: the terminal tab starts your shell even when COMSPEC is quoted or names a missing file.\n- Windows: the installer stops a running FormChem engine before it replaces or removes files, so an update no longer stops with a file-in-use error.\n- The dock's Install buttons are drawn as FormChem buttons, and a long list of searched folders wraps inside the dock.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formchem-0.16.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formchem/0.16.0/formchem-0.16.0-linux-x64.AppImage",
+                  "bytes": 220682744,
+                  "sha256": "264b24739593348a6ad17c7061243072cc2f536aeb2673ec67d57ed3790d06cf",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formchem-0.16.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formchem/0.16.0/formchem-0.16.0-linux-x64.deb",
+                  "bytes": 142546108,
+                  "sha256": "7faf2b220913dbe47bebdeb47baf57bb32b34d564bd9c884c3d65f2efc720ca0",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formchem-0.16.0-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formchem/0.16.0/formchem-0.16.0-linux-x64.rpm",
+                  "bytes": 153743337,
+                  "sha256": "af3d714289a4cda5634cdbb595c06e0e304d4e6f0a180911dbcdc7969b0fef24",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formchem-0.16.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formchem/0.16.0/formchem-0.16.0-macos-arm64.dmg",
+                  "bytes": 114355408,
+                  "sha256": "53f2ad9cd6e9de412fa895fc3f5e6e8e2d3c3cdbd67ac90c2313565560a5f945",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formchem-0.16.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formchem/0.16.0/formchem-0.16.0-macos-x64.dmg",
+                  "bytes": 123848982,
+                  "sha256": "46df3456fb5c819892095ee2b74db14899c9b31d0c55058fee1ea2a86b58ae13",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formchem-0.16.0-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formchem/0.16.0/formchem-0.16.0-windows-x64-portable.zip",
+                  "bytes": 96007770,
+                  "sha256": "09d24fdc66b128c0d6cc8c7804682da98b70df7d1ff7682d1a97ac5d4b8015b8",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formchem-0.16.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formchem/0.16.0/formchem-0.16.0-windows-x64-setup.exe",
+                  "bytes": 95983400,
+                  "sha256": "44b1cfa50bf93a7ac1e651cd733f4362df8bac4b5770b001787b9fae5f7afc67",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formchem-0.16.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formchem/0.16.0/formchem-0.16.0-windows-x64.msi",
+                  "bytes": 96497664,
+                  "sha256": "f000c2060043115812b442c101114bf33c606c2923fc2572d7e5280c4670b0c3",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "3dae6ae5ccd025f7bef15fff51793337ac80e929",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formchem/0.16.0/form-app.json",
+                  "bytes": 2896,
+                  "sha256": "66c7fa021d32d0f1279b2d962dad6482429138e1a219c723e633f5a15d1f6752"
+                },
+                "skills": {
+                  "file": "formchem-skills-v0.16.0.zip",
+                  "url": "https://dl.formai.studio/formchem/0.16.0/formchem-skills-v0.16.0.zip",
+                  "bytes": 211826,
+                  "sha256": "d1db5f185e1c73637da4f2ec97126669865802e944aa8f39a667a507fa0d64ad"
+                }
+              }
+            },
             {
               "version": "0.15.0",
               "published": "2026-12-10T08:40:28Z",
@@ -7135,7 +7248,7 @@
         "stable": {
           "version": "0.19.1",
           "published": "2026-12-16T21:27:21Z",
-          "notes": "https://github.com/nodemode-dev/formcite/releases/tag/v0.19.1",
+          "notes": "A small fix release that also carries 0.19.0, whose notes were not published with it. With it, FormCite for Android is out. FormCite gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormCite's own titlebar on Linux and Windows.\n\nNew\n- Android: FormCite for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: the app file is in this release; 0.19.0 was published without one.\n- Providers in Preferences, Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- The Assistant, off until you turn it on: a tab in the agent dock where the provider you chose runs FormCite's own window commands, each one shown as it runs.\n- OpenCode and Ollama join the agent dock, with Install buttons. An OpenCode tab is connected to FormCite's tools, and an Ollama tab runs the model you chose.\n- Linux and Windows: FormCite draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- Cursor is also found as cursor and Antigravity as antigravity.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n- Keys are kept in the system keychain, or where there is none in an encrypted file only you can read, with its key kept apart from it.\n\nFixed\n- The Android app builds again: the build fetches Python's Android runtime from a second source when the first turns it away, and checks it against a fixed fingerprint.",
           "origin": "store",
           "artifacts": [
             {
@@ -7857,7 +7970,7 @@
         "stable": {
           "version": "0.14.1",
           "published": "2026-12-16T21:26:04Z",
-          "notes": "https://github.com/nodemode-dev/formcraft/releases/tag/v0.14.1",
+          "notes": "A small fix release that also carries 0.14.0, whose notes were not published with it. With it, FormCraft for Android is out. FormCraft gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormCraft's own titlebar on Linux and Windows.\n\nNew\n- Android: FormCraft for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: the app file is in this release; 0.14.0 was published without one.\n- Providers in Preferences, Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- The Assistant, off until you turn it on: ask in plain words and it runs FormCraft's own commands with the provider you chose, where you see each change.\n- OpenCode and Ollama join the agent dock, with Install buttons. An OpenCode tab is connected to FormCraft's tools, and an Ollama tab runs the model you chose.\n\nChanged\n- Windows and Linux: FormCraft draws its own titlebar with the menus, the window buttons and resize edges from the first moment; the Custom Title Bar item is gone. On Linux you can keep the desktop's titlebar instead.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n- Grok is now named Grok Build, xAI's name for it.\n- Send to FormCut, FormVFX and FormEncoder find the apps where FormPortal installed them, including an apps folder you chose.\n\nFixed\n- The Android app builds again: the build fetches Python's Android runtime from a second source when the first turns it away, and checks it against a fixed fingerprint.\n- The Android app carries FFmpeg, so video and audio work on a phone or tablet: FormCraft now uses FFmpeg release 7.1.5-3. On a computer FFmpeg is the same, downloaded once more into a new folder.\n- On a computer with no system password store, keys are kept in an encrypted file instead of a plain one.",
           "origin": "store",
           "artifacts": [
             {
@@ -8579,7 +8692,7 @@
         "stable": {
           "version": "2.37.1",
           "published": "2026-12-16T21:26:09Z",
-          "notes": "https://github.com/nodemode-dev/formcut/releases/tag/v2.37.1",
+          "notes": "This release carries 2.37.0 as well, which was never published on its own. FormCut comes to Android, and gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormCut's own titlebar on Linux and Windows.\n\nNew\n- Android: FormCut for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: the timeline, effects, grade, captions, import and export work on the device, with effects and blending on the graphics processor through WebGPU where the device has it. The app carries its own FFmpeg.\n- Android: exports and projects are saved where you choose through Android's save sheet, and videos, sounds, pictures and projects shared to FormCut open in it, up to 4 GB each.\n- Android: Claude Code, Codex, OpenCode and Grok Build run inside Termux from the terminal panel, which lists the ones Termux has and shows the two setup steps when it is not ready. Ollama is reached by its address.\n- Providers in Settings, AI providers, Language models: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address.\n- An Assistant in the terminal panel that runs FormCut's own commands with the provider you chose. It is off until you turn it on.\n- OpenCode and Ollama join the terminal panel, and ./formcut agents install sets OpenCode up too.\n- Linux and Windows: FormCut draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n- A Window menu with minimise, maximise, full screen, the terminal panel and Settings.\n\nChanged\n- Keys are kept in the system keychain, or where there is none in an encrypted file only you can read, with its key kept apart from it.\n- Settings, Connections says when FormPortal installed this FormCut, and where.\n- macOS: the menus are only in the menu bar at the top of the screen.\n- Grok is now named Grok Build, xAI's name for it.\n- The phone companion that only opened a computer's FormCut is gone; the Android app replaces it.\n- The third-party notices name the FFmpeg release FormCut now uses, 7.1.5-3.\n\nFixed\n- A release no longer fails when one of its files, such as the Android app, is missing.",
           "origin": "store",
           "artifacts": [
             {
@@ -9185,7 +9298,7 @@
         "stable": {
           "version": "1.35.1",
           "published": "2026-12-16T18:11:13Z",
-          "notes": "https://github.com/nodemode-dev/formDAM/releases/tag/v1.35.1",
+          "notes": "This release carries 1.35.0 as well, which was never published on its own. formDAM comes to Android, gains language model providers with an Assistant and an agent dock, and draws its own titlebar on Linux and Windows.\n\nNew\n- Android: formDAM for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: the same library, albums, places, viewer and vault as on a computer. Share photos, videos or audio to formDAM from any app to add them, and video thumbnails work, since the app carries FFmpeg.\n- Android: features that need a package with no Android build, such as face and pet recognition, Clean Up, visual search, camera RAW and HEIC, say they are not available there.\n- Providers in Preferences, Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- Window > Assistant, off until you turn it on: ask in plain words and it runs formDAM's own menu commands, such as opening Albums or Advanced Find.\n- Window > Agents starts Claude Code, Codex, OpenCode, Grok Build, Cursor, Antigravity or Ollama on your library folder, with the install command for any that are missing.\n- Linux and Windows: formDAM draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- macOS: every menu is in the system menu bar, now with Library, File and Help menus and shortcuts for Import, Keywords, Agents and the Assistant.\n- Advanced Find (Ctrl+F) and Keywords (Ctrl+Shift+K) are menu items with the same shortcuts.\n\nFixed\n- Open in the app finds FormPortal's catalogue and FormPortal itself where FormPortal now keeps them, including a custom apps folder.",
           "origin": "store",
           "artifacts": [
             {
@@ -9681,7 +9794,7 @@
         "stable": {
           "version": "0.10.0",
           "published": "2026-12-16T18:11:25Z",
-          "notes": "https://github.com/nodemode-dev/formdepth/releases/tag/v0.10.0",
+          "notes": "FormDepth comes to Android, gains a menu bar and its own titlebar, language model providers with an Assistant, and OpenCode, Grok Build and Ollama in the agent dock.\n\nNew\n- Android: FormDepth for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: download Depth Anything V2 Small and SAM 2.1 from the Models page and make depth maps on the device.\n- A menu bar: File, Edit, View, Depth, Video, Commands, Window and Help, with their shortcuts. It replaces the single menu button.\n- Linux and Windows: FormDepth draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n- Providers in Preferences, Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- The Assistant, off until you turn it on: ask in plain words and it runs FormDepth's own commands with the provider you chose, where you see each change.\n- OpenCode and Ollama join the agent dock, with Install buttons. An OpenCode tab is connected to FormDepth's tools, and an Ollama tab runs the model you chose.\n\nChanged\n- macOS: the menus are in the menu bar at the top of the screen, and never in the window.\n- Grok is now named Grok Build, xAI's name for it.\n\nKnown issues\n- The new words are in English only, as FormDepth is.",
           "origin": "store",
           "artifacts": [
             {
@@ -10227,7 +10340,7 @@
         "stable": {
           "version": "0.98.0",
           "published": "2026-12-16T18:11:02Z",
-          "notes": "https://github.com/nodemode-dev/formdesign/releases/tag/v0.98.0",
+          "notes": "This release carries 0.97.0 as well, which was never published on its own. A new Print window (issue 24), FormDesign for Android, and the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormDesign's own titlebar on Linux and Windows.\n\nNew\n- File > Print opens a new Print window (issue 24): presets, the printer list, General, Setup, Marks and Bleed, Output and Summary sections, and a preview of the sheet.\n- Print: paper size, orientation, scale or Scale to fit, the page's place on the sheet, Collate and Reverse order, and presets that remember your settings. The preview says when part of the page falls off the sheet.\n- Android: FormDesign for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: Claude Code, Codex, OpenCode and Grok Build run inside Termux from the agent dock, which lists the ones Termux has and shows the two setup steps when it is not ready. Ollama is reached by its address.\n- Providers in Preferences, Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- OpenCode and Ollama join the agent dock, with Install buttons. An OpenCode tab is connected to FormDesign's tools, and an Ollama tab runs the model you chose.\n- An Assistant tab in the agent dock.\n- Linux and Windows: FormDesign draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n- The installed app answers formdesign-engine mcp, so an agent can start FormDesign's MCP server without the source folder.\n\nChanged\n- Print no longer shows a raw parameter form: every mark, the bleed and the inks have their own controls. With no printer found, Print saves a PDF as before.\n- Grok is now named Grok Build, xAI's name for it.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n\nFixed\n- API keys are no longer kept in plain text: they go to the system keychain, or an encrypted file only you can read.\n- The window buttons and the titlebar are right from the first frame.\n- Every new word is translated in all 23 languages.",
           "origin": "store",
           "artifacts": [
             {
@@ -11042,7 +11155,7 @@
         "stable": {
           "version": "0.17.1",
           "published": "2026-12-16T18:10:49Z",
-          "notes": "https://github.com/nodemode-dev/formencoder/releases/tag/v0.17.1",
+          "notes": "This release carries 0.17.0 as well, which was never published on its own. FormEncoder gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormEncoder's own titlebar on Linux and Windows.\n\nNew\n- Providers in Preferences, Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- The Assistant panel (Window, Assistant): ask in words and watch each change land in the queue, where you can undo it. It is off until you turn it on.\n- OpenCode and Ollama join the Terminal panel, with Install buttons. An OpenCode tab is connected to FormEncoder's tools, and an Ollama tab runs the model you chose.\n- Linux and Windows: FormEncoder draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- macOS: the menus are only in the menu bar at the top of the screen.\n- FormEncoder finds FormCut, FormVFX, FormWAV and FormVis where FormPortal installed them, in the apps folder you chose.\n- The FFmpeg notices name the release FormEncoder now uses, 7.1.5-3.\n\nKnown issues\n- Android: FormEncoder is prepared for Android 14 and newer, but this release carries no Android app file yet.",
           "origin": "store",
           "artifacts": [
             {
@@ -11927,7 +12040,7 @@
         "stable": {
           "version": "0.15.1",
           "published": "2026-12-16T21:26:13Z",
-          "notes": "https://github.com/nodemode-dev/form.ext/releases/tag/v0.15.1",
+          "notes": "A small fix release that also carries 0.15.0, whose notes were not published with it. With it, form.ext for Android is out. form.ext gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and form.ext's own titlebar on Linux and Windows.\n\nNew\n- Android: form.ext for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: the app file is in this release; 0.15.0 was published without one.\n- Providers in Preferences, Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- The Assistant (View, Assistant, Ctrl or Cmd Shift A), off until you turn it on: it answers in a small panel and runs form.ext's own commands.\n- OpenCode and Ollama join the agent dock, with Install buttons. An OpenCode tab is connected to form.ext's tools, and an Ollama tab runs the model you chose.\n- Linux and Windows: form.ext draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- macOS: the menus are only ever in the menu bar at the top of the screen.\n- Skills copied from the other Form apps are named formext- plus their own name, so they no longer clash with the apps' own skills.\n\nFixed\n- The Android app builds again: the build fetches Python's Android runtime from a second source when the first turns it away, and checks it against a fixed fingerprint.\n- The Android build's notices step no longer stops on a clean machine.\n- form.ext reads FormPortal's apps folder the way FormPortal does, so the Run pane and formext cli apps show where each app is.",
           "origin": "store",
           "artifacts": [
             {
@@ -13587,7 +13700,7 @@
         "stable": {
           "version": "0.48.0",
           "published": "2026-12-16T18:10:43Z",
-          "notes": "https://github.com/nodemode-dev/formfabric/releases/tag/v0.48.0",
+          "notes": "FormFabric gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormFabric's own titlebar on Linux and Windows.\n\nNew\n- Providers in Preferences, Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- The Model Assistant, off by default and turned on in Preferences, Providers: ask it in the dock and it changes the garment through FormFabric's own commands.\n- OpenCode and Ollama join the dock, with Install buttons. An OpenCode tab is connected to FormFabric's tools, and an Ollama tab runs the model you chose.\n- Linux and Windows: FormFabric draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- macOS: the menus are only in the menu bar at the top of the screen, and the Custom Title Bar option on Linux and Windows is gone.\n\nKnown issues\n- Android: FormFabric is prepared for Android 14 and newer, but this release carries no Android app file yet.",
           "origin": "store",
           "artifacts": [
             {
@@ -14668,7 +14781,7 @@
         "stable": {
           "version": "0.19.0",
           "published": "2026-12-16T18:11:26Z",
-          "notes": "https://github.com/nodemode-dev/formledger/releases/tag/v0.19.0",
+          "notes": "FormLedger gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormLedger's own titlebar on Linux and Windows. Keys are kept in the system keychain or a properly sealed file.\n\nNew\n- The Assistant: choose a provider under Preferences, Assistant: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address.\n- OpenCode and Ollama join Claude Code, Codex, Cursor and Antigravity in the agent dock; programs that are not on your computer are listed with their Install button.\n- Linux and Windows: FormLedger draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n- Grok is now named Grok Build, xAI's name for it.\n- Keys are kept in the system keychain, or where there is none in an encrypted file only you can read, with its key kept apart from it.\n\nKnown issues\n- Android: FormLedger is prepared for Android 14 and newer, but this release carries no Android app file yet.",
           "origin": "store",
           "artifacts": [
             {
@@ -15181,7 +15294,7 @@
         "stable": {
           "version": "0.15.0",
           "published": "2026-12-16T18:11:16Z",
-          "notes": "https://github.com/nodemode-dev/formlingo/releases/tag/v0.15.0",
+          "notes": "FormLingo gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormLingo's own titlebar on Linux and Windows. FormLingo also comes to Android, and the tutor can run with the service you choose.\n\nNew\n- Android: FormLingo for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: the whole menu row is at the top of the window on every device. Open or share a text, Markdown, subtitle, PDF, Word or image file with FormLingo, and shared text opens in Translate.\n- Providers in Preferences, Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- Talk and images: the tutor and reading text in a photo can run with the provider you chose, in Preferences, Speech.\n- Ollama's address is set in Providers, so an Ollama on another computer on your network works too.\n- Agent dock: OpenCode and Ollama join the other programs, and a Providers tab shows the services and sends the tutor to the chosen one.\n- Linux and Windows: FormLingo draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- macOS: the menus stay in the system menu bar even when it is slow to build.",
           "origin": "store",
           "artifacts": [
             {
@@ -15521,7 +15634,7 @@
         "stable": {
           "version": "0.61.1",
           "published": "2026-12-16T18:11:17Z",
-          "notes": "https://github.com/nodemode-dev/formlit/releases/tag/v0.61.1",
+          "notes": "This release carries 0.61.0 as well, which was never published on its own. FormLit comes to Android, and gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormLit's own titlebar on Linux and Windows.\n\nNew\n- Android: formlit for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: the catalog, the Library, metadata, developing photos, exports and the Assistant, and video frames and durations, since the app carries FFmpeg.\n- Android: the AI models run in the window, on the GPU where the device offers WebGPU and otherwise on the CPU, more slowly.\n- Android: Claude Code, Codex, OpenCode and Grok Build run inside Termux from the terminal dock, which lists the ones Termux has and shows the two setup steps when it is not ready. Ollama is reached by its address.\n- Providers in Preferences, Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- Window, Assistant: ask in plain words and the chosen model runs formlit's menu commands, each change undoable. It is off until you turn it on.\n- OpenCode and Ollama join the terminal dock, with Install buttons. An OpenCode tab is connected to formlit's tools, and an Ollama tab runs the model you chose.\n\nChanged\n- Linux and Windows: formlit draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n- Grok is now named Grok Build, xAI's name for it.\n- The extensions folder is found the way every Form app finds FormPortal's data.\n- The FFmpeg formlit downloads on macOS, Windows and Linux comes from a new FFmpeg 7.1.5 release; the programs are the same.\n- Every new string is in all 25 languages.",
           "origin": "store",
           "artifacts": [
             {
@@ -16625,7 +16738,7 @@
         "stable": {
           "version": "0.19.0",
           "published": "2026-12-16T18:19:30Z",
-          "notes": "https://github.com/nodemode-dev/formmark/releases/tag/v0.19.0",
+          "notes": "This release carries 0.17.0 to 0.18.0 as well, which were never published on their own. FormMark comes to Android, and gets TrueType hinting by hand with its own autohinter and preview, variable components and skins, drawing and tracing tools, Python scripting, colour fonts in depth, new exports and a kerning audit. It also gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormMark's own titlebar on Linux and Windows.\n\nNew\n- Android: FormMark for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: the app carries ttfautohint, so TrueType hinting works there too.\n- TrueType hinting by hand: hint each glyph per master with zones, links, interpolate, shift, anchor, round and deltas, on both axes. FormMark's own autohinter turns a glyph or the whole font into editable hints, and Build Font chooses no hinting, ttfautohint or FormMark's hints.\n- Hinting preview: the inspector shows the hinted glyph at 6 to 72 pixels per em beside the unhinted one, drawn by FormMark's own TrueType interpreter.\n- Variable components, glyph axes and glyph layers: a component sits at its own place on its base glyph's axes or the font's, with a full transform, and builds keep them as outlines or in a VARC table.\n- Skins: reusable stroke styles turn skeleton paths into filled outlines live, with widths per master, and Expand Skin turns them into plain outlines.\n- Pencil (N), Brush (B) and Polygon (F) tools, background images behind a glyph, and tracing an image into clean outlines with a live preview.\n- Python scripting over the open project, named action sets you record and run on selections, and Batch Export with saved export profiles.\n- Live booleans between a glyph's contours and components that stay editable, and Delta Transform for small caps, superiors, condensed and slanted variants that keep their stems.\n- Snap Suggestions and Quick Measurements on the canvas, with a Canvas section in Preferences to tune them.\n- Colour fonts in depth: gradients written as COLRv1, colour that changes between masters, bitmap colour glyphs (sbix, CBDT/CBLC) and SVG colour glyphs, in fonts as well as icon sets.\n- Exports as UFO 3 with a .designspace, .glyphs, VFJ, SFD, BDF and EOT. Each export says what its format cannot keep.\n- A Kerning Audit tab, right-to-left kerning in reading order, metrics expressions such as =n or =o+10, saved selections, Generate Glyphs, Compare Fonts, Check Glyph Set (36 languages), Match Moves and Stem Analytics.\n- Providers in Preferences, Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- The Assistant, a tab in the agent dock (Window, Assistant), off until you turn it on in Preferences, Providers: it runs FormMark's own commands on the open project, where you see each change and can undo it.\n- OpenCode and Ollama join Claude Code, Codex, Cursor and Antigravity in the agent dock, and ./formmark agents install opencode registers FormMark with OpenCode.\n- Linux and Windows: FormMark draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- Help holds What FormMark Sends and What the Person Sees, and Edit no longer collects about sixty commands that are not edits.\n- Commands that write files or run code ask you every time an agent calls them.\n\nFixed\n- TrueType hinting works: FormMark downloads ttfautohint 1.8.4 the first time a hinted TrueType font is built, and checks every file against its record.\n...",
           "origin": "store",
           "artifacts": [
             {
@@ -16962,7 +17075,7 @@
         "stable": {
           "version": "0.17.0",
           "published": "2026-12-16T18:10:46Z",
-          "notes": "https://github.com/nodemode-dev/formMCP/releases/tag/v0.17.0",
+          "notes": "FormMCP finds apps in the folder you chose in FormPortal, lists every Form app, and gets an agent dock, language model providers and its own titlebar.\n\nNew\n- An agent dock: Agents, beside Settings, and the Agents menu list Claude Code, Codex, OpenCode, Grok Build, Cursor, Antigravity, Ollama and the providers. What is installed starts in a new terminal; what is missing is listed with how to install it.\n- Providers in Settings: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address.\n- An assistant panel, off until you turn it on in Settings, that runs FormMCP's own menu commands through the chosen model.\n- Linux and Windows: FormMCP draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n- Nine apps join the family list: FormAnything, FormAvatar, FormBlocks, FormChem, FormDepth, FormLingo, FormMark, FormShot and FormSocial.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n\nFixed\n- Apps FormPortal installed into a folder you chose are started again. FormMCP looked only in FormPortal's default folder.\n\nKnown issues\n- Android: FormMCP is prepared for Android 14 and newer, but this release carries no Android app file yet.\n- The three browser demos are not rebuilt for this version.",
           "origin": "store",
           "artifacts": [
             {
@@ -18003,7 +18116,7 @@
         "stable": {
           "version": "0.68.0",
           "published": "2026-12-16T21:26:12Z",
-          "notes": "https://github.com/nodemode-dev/form.md/releases/tag/v0.68.0",
+          "notes": "form.md comes to Android and joins the Form family's shared setup: more AI providers, a fuller terminal panel, and its own titlebar with the menus on Windows and Linux.\n\nNew\n- Android: form.md for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: Markdown, text, HTML, CSV, OPML, ENEX, JSON, ZIP, PDF, Word and Excel files open in form.md from other apps and from Share, straight into Import. Downloads go through Android's save sheet.\n- Android: your workspace stays on the device, encrypted with a key the Android Keystore protects. If that key cannot be unlocked, form.md says why and does not start; it never replaces the key.\n- Android: Claude Code, Codex, OpenCode and Grok Build run inside Termux from the terminal panel, which lists the ones Termux has and shows the two setup steps when it is not ready. Ollama is reached by its address.\n- Android: FormSlot, the family's codebase memory for agents, ships inside the app as its own program, and other Form apps on the device (FormMCP, FormPortal, form.ext) can find form.md's server.\n- AI providers in Admin settings, AI: OpenCode, OpenCode Go, xAI, OpenRouter, Ollama and LM Studio join Anthropic, OpenAI, Google and your own OpenAI-compatible provider.\n- Terminal panel: OpenCode, Grok Build and Ollama join Claude Code, Codex, Cursor and Antigravity. Programs that are missing are listed under Not found with an Install button, and a Providers tab shows the provider in use.\n- Linux and Windows: form.md draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- Cursor is also found as cursor, and Antigravity as antigravity.\n- form.md reads FormPortal's chosen apps folder the way FormPortal does.\n- The new menus, window buttons, settings and terminal tabs are in all 26 languages.\n- macOS: unchanged; the menus stay in the menu bar at the top of the screen.",
           "origin": "store",
           "artifacts": [
             {
@@ -19806,7 +19919,7 @@
         "stable": {
           "version": "0.87.0",
           "published": "2026-12-16T18:11:12Z",
-          "notes": "https://github.com/nodemode-dev/formmorpheus/releases/tag/v0.87.0",
+          "notes": "This release carries 0.77.0 to 0.86.0 as well, which were never published on their own. FormMorpheus comes to Android, gets squash, stretch and skew, object layers in drawings, a fuller Board, and effects and keys in Properties.\n\nNew\n- Android: FormMorpheus for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: the terminal panel has the Assistant, Termux agents (Claude Code, Codex, OpenCode or Grok Build) and Ollama by its address.\n- Providers in Preferences, Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- The Assistant (Window, Assistant), off until you turn it on: ask in words and it runs FormMorpheus's own menu commands, where you see each change and can undo it.\n- OpenCode and Ollama in the terminal panel, and a Window menu with the Graph Editor, the Media Bin, Characters, the Build panel and the terminal panel.\n- Squash, stretch and skew on every content: corner handles scale each way, side nodes stretch one way, and Ctrl (Cmd on a Mac) with a side node skews. Skew X and Skew Y can be keyed and eased.\n- Keys: Shift-click picks a range of keys across rows and tracks, and Alt-drag on the first or last picked key stretches or squeezes the pick in time.\n- Vector drawings get object layers and groups, Clipping Masks, and skew inside a drawing with the Select Strokes box (Bug 4 from the Discord bug reports).\n- Snap joins brush lines to nearby points, line ends and other lines, with a Low, Medium or High reach (issue 86).\n- A fuller Board (issue 87): Drawing Layout, pictures and sounds on panels, camera directions, a board timeline with cuts, dissolves and wipes, Play Animatic, and Use as Reference.\n- Properties shows an effect's settings at the Playhead, has a key button after every value, and numbers change by dragging their label. Add Effect is on the Sequencer's and Channels' right-click menus.\n\nChanged\n- On Windows and Linux FormMorpheus draws its own titlebar from the moment the window opens.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n- Grok is now named Grok Build, xAI's name for it.\n- Keys are kept in the system keychain, or where there is none in an encrypted file only you can read, with its key kept apart from it.\n- In Channels, Ctrl-click (Cmd-click on a Mac) adds or drops one key, and Shift-click picks a range.\n- Make Scenes links each panel to its scene and, run again, updates those scenes instead of replacing every scene.\n\nFixed\n- A vector drawing's box hugs what is drawn instead of filling the whole movie frame, and a part's box follows its animated group.\n- Groups open in every Timeline mode, and the Graph pans with a trackpad, zooms with its own buttons and switches channels quickly.\n- A value typed in Properties on a block without keys sets the first key at the Playhead instead of moving the block.\n- Board commands run from a menu bring up the Board, Ctrl+K opens Search in Draw & Paint, and Search finds commands typed with their dots.\n- Every new word is in all 27 languages.",
           "origin": "store",
           "artifacts": [
             {
@@ -21225,7 +21338,7 @@
         "stable": {
           "version": "0.13.0",
           "published": "2026-12-16T18:11:11Z",
-          "notes": "https://github.com/nodemode-dev/formNET/releases/tag/v0.13.0",
+          "notes": "FormNET for Android, an assistant with the provider you choose, OpenCode and Ollama in the terminal panel, and the window's own titlebar.\n\nNew\n- Android: FormNET for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: the same server and window run on the device, with the proxy on 127.0.0.1:8761, Flows, Hosts, rules, breakpoints, throttle, HAR and session files. Point an app or the Wi-Fi proxy at it.\n- Android: the machine view, the system proxy switch and terminals inside the app are not available, and FormNET says so where each would be.\n- The assistant, off until you turn it on in Preferences > Assistant, with OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address.\n- OpenCode and Ollama join the terminal panel, with Install buttons. An OpenCode tab is connected to FormNET's tools, and an Ollama tab runs the model you chose.\n- A Window menu with Minimize, Maximize, Terminal, New Terminal and Assistant.\n\nChanged\n- Linux and Windows: FormNET draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n- Grok is now named Grok Build, xAI's name for it.\n- Keys are kept in the system keychain, or where there is none in an encrypted file only you can read, with its key kept apart from it.\n- Programs that are not on this computer are listed under Not found with their Install button.\n- Every new word is in all of FormNET's languages.",
           "origin": "store",
           "artifacts": [
             {
@@ -21901,7 +22014,7 @@
         "stable": {
           "version": "0.73.0",
           "published": "2026-12-16T18:11:03Z",
-          "notes": "https://github.com/nodemode-dev/formpath/releases/tag/v0.73.0",
+          "notes": "This release carries 0.72.0 as well, which was never published on its own. FormPath comes to Android, gets default colour profiles and faster opening of PDF and .ai files, and the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormPath's own titlebar on Linux and Windows.\n\nNew\n- Preferences > File Handling > Color Management: default RGB and CMYK working spaces, rendering intent and black point compensation for new documents and files without their own.\n- When an opened PDF or .ai carries its own CMYK profile, you choose whether the file's profile or your working space is used.\n- Android: FormPath for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: Claude Code, Codex, OpenCode and Grok Build run inside Termux from the agent dock, which lists the ones Termux has and shows the two setup steps when it is not ready. Ollama is reached by its address.\n- Providers in Preferences, Plugins: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- An Assistant tab in the agent dock; Use the Assistant in Preferences, Plugins turns it on or off.\n- OpenCode and Ollama join the agent dock, with Install buttons. An OpenCode tab is connected to FormPath's tools, and an Ollama tab runs the model you chose.\n- The installed app answers formpath-engine mcp, an MCP server on stdio that finds the running window by itself.\n\nChanged\n- Linux and Windows: FormPath draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n- Grok is now named Grok Build, xAI's name for it.\n- Your earlier language model address and key move into the new provider list the first time FormPath starts.\n- Keys are kept in the system keychain, or where there is none in an encrypted file only you can read, with its key kept apart from it.\n\nFixed\n- Opening a PDF or .ai reads the file fewer times, so large .ai files open noticeably sooner (issue 41).\n- The desktop app keeps your preferences, theme and last session between starts.",
           "origin": "store",
           "artifacts": [
             {
@@ -23083,118 +23196,231 @@
       },
       "channels": {
         "stable": {
-          "version": "0.72.1",
-          "published": "2026-12-14T12:54:40Z",
-          "notes": "FormPDF comes to Android: tablets, Samsung DeX, Chromebooks with Arm processors, and phones. This release carries 0.72.0 as well, which shipped without its Android app.\n\nNew\n- Android: an app with the same window and engine as the desktop app. The engine runs inside the app, so PDFs never leave the device.\n- Android: FormPDF is offered when you open a PDF from Files, Drive, a mail attachment or any other app, and Share to FormPDF opens it too.\n- Android: saving and exporting use Android's save sheet, so a file can go to the device, an SD card or any cloud storage; printing uses Android's print system.\n- Android: resizing a DeX or ChromeOS window, rotating a tablet or connecting a keyboard reflows the window without reloading it.\n\nFixed\n- In a window narrower than 1024 pixels, and on an upright tablet, the page fills the free width beside the side panel instead of dropping into the bottom corner.\n\nKnown issues\n- Android: the agent dock, terminals, agent programs, OCR and Office to PDF stay on the desktop apps.\n- Android: the app needs a 64-bit Arm device; Intel and AMD Chromebooks are not covered yet.\n- Android: Save always asks where to save, even for a file opened from another app.\n- Android: until the app is signed with a release key, a new version may not install over the last one; remove the old app first.",
+          "version": "0.73.0",
+          "published": "2026-12-16T22:33:01Z",
+          "notes": "A one-page PDF prints on one page again (issue 30), and FormPDF joins the Form family's shared setup: more AI providers, a fuller agent dock, its own titlebar on Windows and Linux, and its Android app now for Android 14 and newer.\n\nNew\n- AI providers in Preferences > AI: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address. List models fills the model field from the provider's own list.\n- Agent dock: OpenCode and Ollama join Claude Code, Codex, Grok Build, Cursor and Antigravity, missing programs are listed under Not found with an Install button, and a Providers tab chooses the provider and opens the Assistant.\n- Linux and Windows: FormPDF draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n- Android: a desktop window (DeX, a Chromebook, a large screen with a mouse) gets the desktop layout, a tablet touch-sized controls and a phone one column, all with the whole menu row.\n- Android: the agent dock opens with Providers and Termux agents. Claude Code, Codex, OpenCode and Grok Build start in Termux when Termux has them.\n- Android: other Form apps signed with the same key (FormMCP, FormPortal, form.ext) can find FormPDF's engine on the device.\n\nChanged\n- Your earlier AI setting moves to the new provider list on first start, with its model and key.\n- AI keys are kept in the system keychain, or in an encrypted file where there is none, sealed with the Android Keystore on Android.\n- Grok is now named Grok Build, xAI's name for it.\n- macOS: the menus are always in the menu bar at the top of the screen; the Menus in Window option is gone.\n- Android: the app now needs Android 14 or newer.\n\nFixed\n- Print: a one-page document no longer prints as two pages with the second one blank. The printed page matches the sheet at any interface size (issue 30).\n- Android: the print dialog shows the document's own page count.\n\nKnown issues\n- Android: terminals inside FormPDF, Cursor and Antigravity stay on the desktop apps, and a Termux agent opens in Termux, not inside FormPDF.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formpdf-0.72.1-android-arm64.apk",
-              "url": "https://dl.formai.studio/formpdf/0.72.1/formpdf-0.72.1-android-arm64.apk",
-              "bytes": 68682972,
-              "sha256": "38ca854ca9fc96435f434a0b7edc4b4ce5052799feb01777cb62003ba43b257d",
+              "file": "formpdf-0.73.0-android-arm64.apk",
+              "url": "https://dl.formai.studio/formpdf/0.73.0/formpdf-0.73.0-android-arm64.apk",
+              "bytes": 72705352,
+              "sha256": "71dafaa6197b87e14efbc7123eab5d9b8f8680f65dc512de4b47450142beab39",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formpdf-0.72.1-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formpdf/0.72.1/formpdf-0.72.1-linux-x64.AppImage",
-              "bytes": 322927096,
-              "sha256": "0008ded6f7a0578e24d3eed942a01b6fcf5dcdbeec1c7844c8a95d9ec7f5869e",
+              "file": "formpdf-0.73.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formpdf/0.73.0/formpdf-0.73.0-linux-x64.AppImage",
+              "bytes": 323123704,
+              "sha256": "ca7ab2e40b6829e22fbe44a9dd56abb5af9a3ab6aca058489ce7fb0cb2cdc748",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formpdf-0.72.1-linux-x64.deb",
-              "url": "https://dl.formai.studio/formpdf/0.72.1/formpdf-0.72.1-linux-x64.deb",
-              "bytes": 244737940,
-              "sha256": "68b63b512a99ef38b1b71cc393a7b0d87fe851e93bb0f0f34f3f90b56c637801",
+              "file": "formpdf-0.73.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formpdf/0.73.0/formpdf-0.73.0-linux-x64.deb",
+              "bytes": 244948746,
+              "sha256": "ec023beb9538cc58c7d6fda2bba73d621c27c60d566b84ecd8e78132eb106bf4",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formpdf-0.72.1-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formpdf/0.72.1/formpdf-0.72.1-linux-x64.rpm",
-              "bytes": 256294761,
-              "sha256": "6980248ddfb3842898ea796c91d827def02df33d686c8982ac78f3fec6548a2c",
+              "file": "formpdf-0.73.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formpdf/0.73.0/formpdf-0.73.0-linux-x64.rpm",
+              "bytes": 256514089,
+              "sha256": "0c5d6e795bc24913aa56c346be7ba800b5f485d2efdaa44d674b120eef22b00f",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formpdf-0.72.1-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formpdf/0.72.1/formpdf-0.72.1-macos-arm64.dmg",
-              "bytes": 154131831,
-              "sha256": "094f1c0d2af3ca12b080488a29ffe516e5684f37b8dac804edcca9fd8d6e414e",
+              "file": "formpdf-0.73.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formpdf/0.73.0/formpdf-0.73.0-macos-arm64.dmg",
+              "bytes": 154303912,
+              "sha256": "954cf8e62fb04e50d694e262a001f11733b4bfe45d481c6af821c5c366457a0b",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formpdf-0.72.1-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formpdf/0.72.1/formpdf-0.72.1-macos-x64.dmg",
-              "bytes": 177958847,
-              "sha256": "7fa8a5436a60e0d4be1544a65cb1fb3b80470426b83fa5aafb012b1617363cdd",
+              "file": "formpdf-0.73.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formpdf/0.73.0/formpdf-0.73.0-macos-x64.dmg",
+              "bytes": 178167397,
+              "sha256": "226a4670edc7c078de3604dcdc9a92abc332f38f2ebfcc975148ebfedf12fa5c",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formpdf-0.72.1-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formpdf/0.72.1/formpdf-0.72.1-windows-x64-portable.zip",
-              "bytes": 188072078,
-              "sha256": "28529afc725f46cdd92cb401787fc527c2deb4c1307ad46b71e94dcd00dfcf61",
+              "file": "formpdf-0.73.0-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formpdf/0.73.0/formpdf-0.73.0-windows-x64-portable.zip",
+              "bytes": 188260467,
+              "sha256": "62ce6ab99d2f816ad8381731763c5067e59f7da5f4421a1045065e2d8967d9a4",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formpdf-0.72.1-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formpdf/0.72.1/formpdf-0.72.1-windows-x64-setup.exe",
-              "bytes": 187327192,
-              "sha256": "9d76c9855137c5f5c59f25ebeabaa311ad6347bda298568d513e97446dfbe23b",
+              "file": "formpdf-0.73.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formpdf/0.73.0/formpdf-0.73.0-windows-x64-setup.exe",
+              "bytes": 187511808,
+              "sha256": "a00a654494159331092ea13c1e4f39d7b068fa06be94da1f3aa0ae1e8d0089d4",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formpdf-0.72.1-windows-x64.msi",
-              "url": "https://dl.formai.studio/formpdf/0.72.1/formpdf-0.72.1-windows-x64.msi",
-              "bytes": 188669952,
-              "sha256": "cfc013f15f9d13725beed39e5c257a68f7fa0368acb6f1693d0d518ee76ebd22",
+              "file": "formpdf-0.73.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/formpdf/0.73.0/formpdf-0.73.0-windows-x64.msi",
+              "bytes": 188862464,
+              "sha256": "471904443ab5d6b5ccaeca451cdbcaa8a48a9e641dbc82421b1009ab8a9d2778",
               "minimum_os": ""
             }
           ],
-          "commit": "2cc111517e3e46dd33952c393da8ac78e4be39cd",
+          "commit": "5da900ffd53099fc15d0760ae86210e9a084c11f",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formpdf/0.72.1/form-app.json",
-              "bytes": 3108,
-              "sha256": "a88729be3acfeb265e0370b13ba88bd28221d1edf3a5d133da71e78966a200b4"
+              "url": "https://dl.formai.studio/formpdf/0.73.0/form-app.json",
+              "bytes": 2843,
+              "sha256": "222f4a88e1e347195e9badc423dc1207df8642d4b421727f8e2c926db549d8d3"
             },
             "skills": {
-              "file": "formpdf-skills-v0.72.1.zip",
-              "url": "https://dl.formai.studio/formpdf/0.72.1/formpdf-skills-v0.72.1.zip",
-              "bytes": 42840,
-              "sha256": "51674e2f419c599c794d0d85af48f0ef753a4dcffd21a710c63567563de1ba64"
+              "file": "formpdf-skills-v0.73.0.zip",
+              "url": "https://dl.formai.studio/formpdf/0.73.0/formpdf-skills-v0.73.0.zip",
+              "bytes": 45256,
+              "sha256": "8a195547cb43e053ba3938803eee3c81dacae993277a2113f0f53b645a3ba079"
             }
           },
           "history": [
+            {
+              "version": "0.72.1",
+              "published": "2026-12-14T12:54:40Z",
+              "notes": "FormPDF comes to Android: tablets, Samsung DeX, Chromebooks with Arm processors, and phones. This release carries 0.72.0 as well, which shipped without its Android app.\n\nNew\n- Android: an app with the same window and engine as the desktop app. The engine runs inside the app, so PDFs never leave the device.\n- Android: FormPDF is offered when you open a PDF from Files, Drive, a mail attachment or any other app, and Share to FormPDF opens it too.\n- Android: saving and exporting use Android's save sheet, so a file can go to the device, an SD card or any cloud storage; printing uses Android's print system.\n- Android: resizing a DeX or ChromeOS window, rotating a tablet or connecting a keyboard reflows the window without reloading it.\n\nFixed\n- In a window narrower than 1024 pixels, and on an upright tablet, the page fills the free width beside the side panel instead of dropping into the bottom corner.\n\nKnown issues\n- Android: the agent dock, terminals, agent programs, OCR and Office to PDF stay on the desktop apps.\n- Android: the app needs a 64-bit Arm device; Intel and AMD Chromebooks are not covered yet.\n- Android: Save always asks where to save, even for a file opened from another app.\n- Android: until the app is signed with a release key, a new version may not install over the last one; remove the old app first.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formpdf-0.72.1-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formpdf/0.72.1/formpdf-0.72.1-android-arm64.apk",
+                  "bytes": 68682972,
+                  "sha256": "38ca854ca9fc96435f434a0b7edc4b4ce5052799feb01777cb62003ba43b257d",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formpdf-0.72.1-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formpdf/0.72.1/formpdf-0.72.1-linux-x64.AppImage",
+                  "bytes": 322927096,
+                  "sha256": "0008ded6f7a0578e24d3eed942a01b6fcf5dcdbeec1c7844c8a95d9ec7f5869e",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formpdf-0.72.1-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formpdf/0.72.1/formpdf-0.72.1-linux-x64.deb",
+                  "bytes": 244737940,
+                  "sha256": "68b63b512a99ef38b1b71cc393a7b0d87fe851e93bb0f0f34f3f90b56c637801",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formpdf-0.72.1-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formpdf/0.72.1/formpdf-0.72.1-linux-x64.rpm",
+                  "bytes": 256294761,
+                  "sha256": "6980248ddfb3842898ea796c91d827def02df33d686c8982ac78f3fec6548a2c",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formpdf-0.72.1-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formpdf/0.72.1/formpdf-0.72.1-macos-arm64.dmg",
+                  "bytes": 154131831,
+                  "sha256": "094f1c0d2af3ca12b080488a29ffe516e5684f37b8dac804edcca9fd8d6e414e",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formpdf-0.72.1-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formpdf/0.72.1/formpdf-0.72.1-macos-x64.dmg",
+                  "bytes": 177958847,
+                  "sha256": "7fa8a5436a60e0d4be1544a65cb1fb3b80470426b83fa5aafb012b1617363cdd",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formpdf-0.72.1-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formpdf/0.72.1/formpdf-0.72.1-windows-x64-portable.zip",
+                  "bytes": 188072078,
+                  "sha256": "28529afc725f46cdd92cb401787fc527c2deb4c1307ad46b71e94dcd00dfcf61",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formpdf-0.72.1-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formpdf/0.72.1/formpdf-0.72.1-windows-x64-setup.exe",
+                  "bytes": 187327192,
+                  "sha256": "9d76c9855137c5f5c59f25ebeabaa311ad6347bda298568d513e97446dfbe23b",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formpdf-0.72.1-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formpdf/0.72.1/formpdf-0.72.1-windows-x64.msi",
+                  "bytes": 188669952,
+                  "sha256": "cfc013f15f9d13725beed39e5c257a68f7fa0368acb6f1693d0d518ee76ebd22",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "2cc111517e3e46dd33952c393da8ac78e4be39cd",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formpdf/0.72.1/form-app.json",
+                  "bytes": 3108,
+                  "sha256": "a88729be3acfeb265e0370b13ba88bd28221d1edf3a5d133da71e78966a200b4"
+                },
+                "skills": {
+                  "file": "formpdf-skills-v0.72.1.zip",
+                  "url": "https://dl.formai.studio/formpdf/0.72.1/formpdf-skills-v0.72.1.zip",
+                  "bytes": 42840,
+                  "sha256": "51674e2f419c599c794d0d85af48f0ef753a4dcffd21a710c63567563de1ba64"
+                }
+              }
+            },
             {
               "version": "0.71.0",
               "published": "2026-12-13T03:21:25Z",
@@ -24066,7 +24292,7 @@
         "stable": {
           "version": "2.14.1",
           "published": "2026-12-16T18:11:05Z",
-          "notes": "https://github.com/nodemode-dev/formpromo/releases/tag/v2.14.1",
+          "notes": "This release carries 2.14.0 as well, which was never published on its own. FormPromo gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormPromo's own titlebar on Linux and Windows. FormPromo also comes to Android.\n\nNew\n- Android: FormPromo for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: Render film draws every frame on the device and encodes the MP4 with FFmpeg, then asks where to save it. The Loop export and the FormCut, FormVFX and FormEncoder projects stay on the computer.\n- Android: .fptemplate files open from other apps, and pictures, video and audio shared to FormPromo join the kit you are working on.\n- Android: Claude Code, Codex, OpenCode and Grok Build run inside Termux from the terminal dock, which lists the ones Termux has and shows the two setup steps when it is not ready. Ollama is reached by its address.\n- Providers in Preferences, Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- The Assistant, off until you turn it on: ask in plain words and it runs FormPromo's own commands with the provider you chose, where you see each change.\n- OpenCode and Ollama join the terminal dock, with Install buttons. An OpenCode tab is connected to FormPromo's tools, and an Ollama tab runs the model you chose.\n- Linux and Windows: FormPromo draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n- FormPromo finds Form apps where FormPortal installed them, including an apps folder you chose in FormPortal.\n- The third-party notices name the FFmpeg release FormPromo now downloads, 7.1.5-3.",
           "origin": "store",
           "artifacts": [
             {
@@ -24589,7 +24815,7 @@
         "stable": {
           "version": "0.14.1",
           "published": "2026-12-16T21:26:00Z",
-          "notes": "https://github.com/nodemode-dev/formpublisher/releases/tag/v0.14.1",
+          "notes": "A small fix release that also carries 0.14.0, whose notes were not published with it. With it, FormPublisher for Android is out. FormPublisher gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormPublisher's own titlebar on Linux and Windows.\n\nNew\n- Android: FormPublisher for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: the app file is in this release; 0.14.0 was published without one.\n- Providers in Preferences, Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- The Assistant, off until you turn it on: ask in plain words and it runs FormPublisher's own commands with the provider you chose, where you see each change.\n- OpenCode and Ollama join the agent dock, with Install buttons. An OpenCode tab is connected to FormPublisher's tools, and an Ollama tab runs the model you chose.\n- Linux and Windows: FormPublisher draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n- The new words are in all 26 languages.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- Signing keys and provider keys are kept in the system password store, or where there is none in an encrypted file only you can read.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n\nFixed\n- The Android app builds again: the build fetches Python's Android runtime from a second source when the first turns it away, and checks it against a fixed fingerprint.\n- The Android build's notices step no longer stops on a clean machine.\n- A key store that cannot be opened is reported with its reason, and is never read as empty or overwritten.",
           "origin": "store",
           "artifacts": [
             {
@@ -25203,78 +25429,161 @@
       },
       "channels": {
         "stable": {
-          "version": "0.14.2",
-          "published": "2026-12-13T03:21:11Z",
-          "notes": "This release carries 0.14.0 and 0.14.1 as well, which were never published on their own. The Linux AppImage starts on Wayland desktops and joins your applications menu, and the window follows the interface size in a browser tab.\n\nNew\n- Linux AppImage: FormREC adds itself to your applications menu, with its icon, the first time it starts, and keeps the entry pointing at the AppImage when you move it. A notice says so with a Remove button, and Settings has an Applications menu switch.\n\nFixed\n- Linux AppImage: FormREC no longer stops at start with \"Could not create default EGL display: EGL_BAD_PARAMETER\" on Wayland desktops whose graphics drivers need newer Wayland libraries. It now uses the system's Wayland libraries, as the other Form apps do.\n- In a browser tab at 125% or 150% interface size, the layout follows the size: the sidebar becomes the icon rail when space is short, and Home's Start card puts its buttons under the text.\n- Windows: the build bundles its Node runtime again. 0.14.1's Windows build had stopped there.",
+          "version": "0.15.1",
+          "published": "2026-12-16T22:33:02Z",
+          "notes": "This release carries 0.15.0 as well, whose Linux build stopped before it was published. FormREC comes to Android, gains a choice of language model providers, and draws its own titlebar on Linux and Windows.\n\nNew\n- Android: FormREC for Android 14 or newer records the screen, the front or back camera, or the screen with the camera as a bubble, with the microphone, keeps the library, plays every recording and answers Ask. Android asks before every screen recording.\n- Android: the camera effects (mirror, touch-up, auto light, background blur or picture, colour filters, the avatar) work, and a camera take can be recorded through them.\n- Android: Transcribe makes a transcript on the device with Whisper, on the GPU where the device has WebGPU. The speech model, about 80 MB, is downloaded once after you agree.\n- Android: the editor trims, cuts, splits, moves and removes spans, keeps versions, and exports the edited take as MP4 through Android's save sheet. A video another app shares with FormREC becomes a recording.\n- Android: the agent dock starts Claude Code, Codex, OpenCode and Grok Build in Termux, and lists Ollama when a server answers at its address.\n- Settings, AI: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its key and model list.\n- The agent dock adds OpenCode and Ollama.\n- Linux and Windows: FormREC draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n- The menu bar gains Edit and Window menus.\n\nChanged\n- Settings, AI has an Assistant switch: on, Ask answers with the language model; off, the default for new installs, it answers from your recordings on this computer. A computer that already had an Anthropic key keeps answering with it.\n- Keys are kept in the system keychain, or where there is none in an encrypted file only you can read, with its key kept apart from it.\n- When FormCut is not running, Open in FormCut says where FormPortal installed it, or that FormPortal has no FormCut install.\n- macOS: the menus are always in the menu bar at the top of the screen; the Menus in Window choice is gone.\n- Grok is now named Grok Build, xAI's name for it.\n- The phone companion app is now FormREC Companion, so it installs beside FormREC for Android.\n\nFixed\n- Linux build: the AppImage step no longer stops on the key store's musl library; the bundle keeps the standard one, which FormREC loads.\n\nKnown issues\n- Android: guests, Live, agent walkthroughs, the MCP server and the editor's tools beyond trim and cuts need FormREC's desktop app.",
           "origin": "store",
           "artifacts": [
+            {
+              "platform": "android",
+              "arch": "arm64",
+              "kind": "apk",
+              "file": "formrec-0.15.1-android-arm64.apk",
+              "url": "https://dl.formai.studio/formrec/0.15.1/formrec-0.15.1-android-arm64.apk",
+              "bytes": 27437003,
+              "sha256": "4cef1e511535526c0836a248670b0eba064d3e7a4b5ca04bb9bc7de590974d6e",
+              "minimum_os": ""
+            },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formrec-0.14.2-linux-x64.zip",
-              "url": "https://dl.formai.studio/formrec/0.14.2/formrec-0.14.2-linux-x64.zip",
-              "bytes": 155417566,
-              "sha256": "6dc31c14d2657aaf0ac2db9c361517c280576916c7faedf75fb693c165c1fb17",
+              "file": "formrec-0.15.1-linux-x64.zip",
+              "url": "https://dl.formai.studio/formrec/0.15.1/formrec-0.15.1-linux-x64.zip",
+              "bytes": 156579080,
+              "sha256": "87d15df75765b89e8ee4b1f9420770dd09d8ca6467242c69ed339db5f1aa6364",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "zip",
-              "file": "formrec-0.14.2-macos-arm64.zip",
-              "url": "https://dl.formai.studio/formrec/0.14.2/formrec-0.14.2-macos-arm64.zip",
-              "bytes": 66135379,
-              "sha256": "389a8b540607992648911354608c8e83ec4aafe101a6b21406803508674bfcf3",
+              "file": "formrec-0.15.1-macos-arm64.zip",
+              "url": "https://dl.formai.studio/formrec/0.15.1/formrec-0.15.1-macos-arm64.zip",
+              "bytes": 66464175,
+              "sha256": "6cd79fbd14ec0517c8b59ee56cebc2ee78c0488b720c86c7a7ba833fcd1651df",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formrec-0.14.2-macos-x64.zip",
-              "url": "https://dl.formai.studio/formrec/0.14.2/formrec-0.14.2-macos-x64.zip",
-              "bytes": 68263324,
-              "sha256": "30ca7c6af5f4ec9f903e7b4c7bb40a60e40318465d49ce2cb0bb4a1d67e44554",
+              "file": "formrec-0.15.1-macos-x64.zip",
+              "url": "https://dl.formai.studio/formrec/0.15.1/formrec-0.15.1-macos-x64.zip",
+              "bytes": 68615079,
+              "sha256": "9e1241e4cf2b3409d3bd1e4fc630448a95e3831f075ba786d7132304c030e2d1",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formrec-0.14.2-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formrec/0.14.2/formrec-0.14.2-windows-x64-setup.exe",
-              "bytes": 42850872,
-              "sha256": "739b2518907bf66f5c2eb46022fb680c3f8d30a327cf0e55c92e4116c31b35b2",
+              "file": "formrec-0.15.1-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formrec/0.15.1/formrec-0.15.1-windows-x64-setup.exe",
+              "bytes": 43433544,
+              "sha256": "481d96a2766047d83b20f8c0c428ca5e1ea14dc921faa2c44493b9d1ce97c8a2",
               "minimum_os": "Windows 10"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formrec-0.14.2-windows-x64.zip",
-              "url": "https://dl.formai.studio/formrec/0.14.2/formrec-0.14.2-windows-x64.zip",
-              "bytes": 61657008,
-              "sha256": "27eab71f464bd7187e3db77ac749d7435587427a6890f6323ea9fa338e432762",
+              "file": "formrec-0.15.1-windows-x64.zip",
+              "url": "https://dl.formai.studio/formrec/0.15.1/formrec-0.15.1-windows-x64.zip",
+              "bytes": 62468317,
+              "sha256": "3b0e2c8128c2b28c6994b522f8efd096e2964807f22327d0530099c45c12552f",
               "minimum_os": "Windows 10"
             }
           ],
-          "commit": "43b2824f11886ad9b8e8dfe062f6d07b6176589e",
+          "commit": "7998536ca84b5482c0c2b811dcdf03ad91a13566",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formrec/0.14.2/form-app.json",
+              "url": "https://dl.formai.studio/formrec/0.15.1/form-app.json",
               "bytes": 2841,
-              "sha256": "6372e501a7a40d206cf981d6f2940405a44822ba7fccdd108fcf247b2a8fb511"
+              "sha256": "62cdfc06116043625043468693075aed81d0cd938e93b7fa5b3805c8b9371625"
             },
             "skills": {
-              "file": "formrec-skills-v0.14.2.zip",
-              "url": "https://dl.formai.studio/formrec/0.14.2/formrec-skills-v0.14.2.zip",
-              "bytes": 62513,
-              "sha256": "c8dd126c3094691729f27526e4b3866e3e84437d8cfc66373d12fa10d314cf56"
+              "file": "formrec-skills-v0.15.1.zip",
+              "url": "https://dl.formai.studio/formrec/0.15.1/formrec-skills-v0.15.1.zip",
+              "bytes": 63914,
+              "sha256": "75dadda46448ac55c90cea41dc324585f88d98bb2c3265711fe265996adf8c61"
             }
           },
           "history": [
+            {
+              "version": "0.14.2",
+              "published": "2026-12-13T03:21:11Z",
+              "notes": "This release carries 0.14.0 and 0.14.1 as well, which were never published on their own. The Linux AppImage starts on Wayland desktops and joins your applications menu, and the window follows the interface size in a browser tab.\n\nNew\n- Linux AppImage: FormREC adds itself to your applications menu, with its icon, the first time it starts, and keeps the entry pointing at the AppImage when you move it. A notice says so with a Remove button, and Settings has an Applications menu switch.\n\nFixed\n- Linux AppImage: FormREC no longer stops at start with \"Could not create default EGL display: EGL_BAD_PARAMETER\" on Wayland desktops whose graphics drivers need newer Wayland libraries. It now uses the system's Wayland libraries, as the other Form apps do.\n- In a browser tab at 125% or 150% interface size, the layout follows the size: the sidebar becomes the icon rail when space is short, and Home's Start card puts its buttons under the text.\n- Windows: the build bundles its Node runtime again. 0.14.1's Windows build had stopped there.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formrec-0.14.2-linux-x64.zip",
+                  "url": "https://dl.formai.studio/formrec/0.14.2/formrec-0.14.2-linux-x64.zip",
+                  "bytes": 155417566,
+                  "sha256": "6dc31c14d2657aaf0ac2db9c361517c280576916c7faedf75fb693c165c1fb17",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "zip",
+                  "file": "formrec-0.14.2-macos-arm64.zip",
+                  "url": "https://dl.formai.studio/formrec/0.14.2/formrec-0.14.2-macos-arm64.zip",
+                  "bytes": 66135379,
+                  "sha256": "389a8b540607992648911354608c8e83ec4aafe101a6b21406803508674bfcf3",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formrec-0.14.2-macos-x64.zip",
+                  "url": "https://dl.formai.studio/formrec/0.14.2/formrec-0.14.2-macos-x64.zip",
+                  "bytes": 68263324,
+                  "sha256": "30ca7c6af5f4ec9f903e7b4c7bb40a60e40318465d49ce2cb0bb4a1d67e44554",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formrec-0.14.2-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formrec/0.14.2/formrec-0.14.2-windows-x64-setup.exe",
+                  "bytes": 42850872,
+                  "sha256": "739b2518907bf66f5c2eb46022fb680c3f8d30a327cf0e55c92e4116c31b35b2",
+                  "minimum_os": "Windows 10"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formrec-0.14.2-windows-x64.zip",
+                  "url": "https://dl.formai.studio/formrec/0.14.2/formrec-0.14.2-windows-x64.zip",
+                  "bytes": 61657008,
+                  "sha256": "27eab71f464bd7187e3db77ac749d7435587427a6890f6323ea9fa338e432762",
+                  "minimum_os": "Windows 10"
+                }
+              ],
+              "commit": "43b2824f11886ad9b8e8dfe062f6d07b6176589e",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formrec/0.14.2/form-app.json",
+                  "bytes": 2841,
+                  "sha256": "6372e501a7a40d206cf981d6f2940405a44822ba7fccdd108fcf247b2a8fb511"
+                },
+                "skills": {
+                  "file": "formrec-skills-v0.14.2.zip",
+                  "url": "https://dl.formai.studio/formrec/0.14.2/formrec-skills-v0.14.2.zip",
+                  "bytes": 62513,
+                  "sha256": "c8dd126c3094691729f27526e4b3866e3e84437d8cfc66373d12fa10d314cf56"
+                }
+              }
+            },
             {
               "version": "0.13.0",
               "published": "2026-12-12T02:42:16Z",
@@ -25515,7 +25824,7 @@
         "stable": {
           "version": "0.49.0",
           "published": "2026-12-16T18:11:07Z",
-          "notes": "https://github.com/nodemode-dev/formref/releases/tag/v0.49.0",
+          "notes": "FormRef comes to Android, the Agent panel works with model providers, OpenCode and Ollama join the agent programs, and FormRef draws its own titlebar on Linux and Windows.\n\nNew\n- Android: FormRef for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: PDF Pages to Images, PDF text search, Remove Background, cutouts, SVG pictures in PNG exports, palettes and colour sampling all work on the device.\n- Android: Claude Code, Codex, OpenCode and Grok Build run inside Termux from the terminal panel, which lists the ones Termux has and shows the two setup steps when it is not ready. Ollama is reached by its address.\n- Model providers in the Agent panel: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address.\n- OpenCode and Ollama join the terminal panel, with Install buttons. An OpenCode tab is connected to FormRef's tools, and an Ollama tab runs the model you chose.\n- Linux and Windows: FormRef draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- The Agent panel's Ollama runner is now Model provider, with Ollama as one provider; your Ollama address and model carry over.\n- Keys and sign-ins are kept in the system's password store, or where there is none in an encrypted file only your account can read.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n\nKnown issues\n- Android: PDF export and Click to select need parts that have no Android version yet, and the terminal and Claude Code's Chat are left out.",
           "origin": "store",
           "artifacts": [
             {
@@ -26414,7 +26723,7 @@
         "stable": {
           "version": "0.17.1",
           "published": "2026-12-16T21:26:06Z",
-          "notes": "https://github.com/nodemode-dev/formrig/releases/tag/v0.17.1",
+          "notes": "A small fix release that also carries 0.17.0, whose notes were not published with it. With it, FormRig for Android is out. FormRig gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormRig's own titlebar on Linux and Windows.\n\nNew\n- Android: FormRig for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: the app file is in this release; 0.17.0 was published without one.\n- Providers in Preferences, Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- The Assistant (Window, Assistant): it runs FormRig's own commands with the provider you chose, where you see each change and can undo it. It is off until you turn it on.\n- OpenCode and Ollama join the agent dock, with Install buttons. An OpenCode tab is connected to FormRig's tools, and an Ollama tab runs the model you chose.\n- Linux and Windows: FormRig draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n- Send to: FormCraft, FormFabric and FormSurface are found where FormPortal installed them, and the send pane says when one is not installed.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- The new words are translated into every language FormRig ships.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n- Your cloud rigging keys and provider keys are kept in the system password store first, otherwise in an encrypted file only you can read.\n\nFixed\n- The Android app builds again: the build fetches Python's Android runtime from a second source when the first turns it away, and checks it against a fixed fingerprint.",
           "origin": "store",
           "artifacts": [
             {
@@ -27033,7 +27342,7 @@
         "stable": {
           "version": "1.42.0",
           "published": "2026-12-16T18:10:52Z",
-          "notes": "https://github.com/nodemode-dev/formsculpt/releases/tag/v1.42.0",
+          "notes": "FormSculpt gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormSculpt's own titlebar on Linux and Windows.\n\nNew\n- Providers (Edit, Providers, also from Preferences): OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address.\n- The Assistant (Window, Assistant): the model you chose changes the scene through FormSculpt's own commands, each change one undo step. It is off until you turn it on.\n- OpenCode and Ollama in the dock, with Install buttons; an OpenCode tab is connected to FormSculpt's tools.\n- Linux and Windows: FormSculpt draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n\nKnown issues\n- Android: FormSculpt is prepared for Android 14 and newer, but this release carries no Android app file yet.",
           "origin": "store",
           "artifacts": [
             {
@@ -27672,7 +27981,7 @@
         "stable": {
           "version": "0.24.0",
           "published": "2026-12-16T18:10:59Z",
-          "notes": "https://github.com/nodemode-dev/formshot/releases/tag/v0.24.0",
+          "notes": "FormShot gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormShot's own titlebar on Linux and Windows. FormShot also comes to Android, and Chat answers through the provider you choose.\n\nNew\n- Android: FormShot for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: the same window, service and Rust engine run inside the app.\n- Providers in Preferences > Agents > Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- OpenCode and Ollama join the agent dock, with Install buttons. An OpenCode tab is connected to FormShot's tools, and an Ollama tab runs the model you chose.\n- Linux and Windows: FormShot draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n- Hand-off settings say which Form apps are installed through FormPortal, wherever its apps folder was moved.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n- The Chat tab's local model setting becomes your own provider, Local model, on first start.\n\nFixed\n- Keys are no longer kept in plain text: they go to the system's password store, or to an encrypted file only your account can read.",
           "origin": "store",
           "artifacts": [
             {
@@ -28381,7 +28690,7 @@
         "stable": {
           "version": "0.16.0",
           "published": "2026-12-16T18:11:23Z",
-          "notes": "https://github.com/nodemode-dev/formskills/releases/tag/v0.16.0",
+          "notes": "FormSkills comes to Android, lists thirteen more apps, and gets a menu bar, language model providers and an assistant.\n\nNew\n- Android: FormSkills for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: agents on Android run in Termux, so FormSkills installs, updates and removes skills in Termux's home folder.\n- Thirteen more apps in the list: FormAnything, FormAvatar, FormBlocks, FormChem, FormDAM, FormDepth, FormLingo, FormMark, FormMorpheus, FormShot, FormSkills, FormSocial and FormTray.\n- A menu bar: File, Edit, View, Skills, Agents, Extensions, Window and Help, with their shortcuts. On Linux and Windows it sits in FormSkills' own titlebar.\n- The Agents menu starts Claude Code, Codex, OpenCode, Grok Build, Cursor or Antigravity when they are installed, and says how to install the others.\n- Providers in Settings: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address. Keys are kept in the system keychain.\n- An assistant, off until you turn it on in Settings: Window, Assistant runs FormSkills' own menu commands with the provider you chose and lists each one it ran.\n- FormSkills' own skill, formskills-packs, for installing, updating and removing skill packs, Android included.\n\nChanged\n- The Extensions, View and Help buttons in the header became menus in the menu bar.\n\nFixed\n- Scripts in a skill stay runnable after FormSkills downloads and installs it.",
           "origin": "store",
           "artifacts": [
             {
@@ -29201,7 +29510,7 @@
         "stable": {
           "version": "0.51.0",
           "published": "2026-12-16T21:26:11Z",
-          "notes": "https://github.com/nodemode-dev/formdeck/releases/tag/v0.51.0",
+          "notes": "FormDeck comes to Android, and gets language model providers in the chat panel, OpenCode and Ollama in the agent dock, and its own title bar on Linux and Windows.\n\nNew\n- Android: FormDeck for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: Remove Background works in the app, on the graphics chip where the device offers WebGPU and on the processor otherwise.\n- Android: Claude Code, Codex, OpenCode and Grok Build run inside Termux from the agent dock, which lists the ones Termux has and shows the two setup steps when it is not ready. Ollama is reached by its address.\n- Language model providers in the chat panel: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address. Test connection lists the provider's models.\n- OpenCode and Ollama join the agent dock, with Install buttons. An OpenCode tab is connected to FormDeck's tools, and an Ollama tab runs the model you chose.\n- Linux and Windows: FormDeck draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- The chat panel's Anthropic, OpenAI-compatible and Ollama choices became one Language model provider choice, and your settings move into it by themselves.\n- Keys are kept in the system keychain, or where there is none in an encrypted file only you can read, with its key kept apart from it.\n- Grok is now named Grok Build, xAI's name for it.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n- Every new sentence is translated into all 25 languages.\n\nKnown issues\n- Android: terminal tabs and the desktop agent programs are not available, and agents cannot use the remove_background tool there; the window's Remove Background works.\n- The Android app has not been tried on a device for this release.\n- Translations are machine quality and have not been reviewed by native speakers.",
           "origin": "store",
           "artifacts": [
             {
@@ -30848,7 +31157,7 @@
         "stable": {
           "version": "0.20.0",
           "published": "2026-12-16T18:11:18Z",
-          "notes": "https://github.com/nodemode-dev/formslot/releases/tag/v0.20.0",
+          "notes": "FormSlot is ready to run on Android, inside the Form apps that offer coding agents there, and in Termux.\n\nNew\n- Termux: formslot setup puts formslot in $PREFIX/bin and shows the pkg install lines for git and ripgrep.\n- When HOME is not set, as in an Android app's process, the data folder falls back to XDG_DATA_HOME.\n\nChanged\n- The Form apps that carry FormSlot on Android say in their notices that its code is GPL-3.0, with where its source is.\n\nFixed\n- Android: counting tokens with your Anthropic key works, checking the server against the bundled Mozilla roots.\n\nKnown issues\n- This release's files carry no Android build of FormSlot yet.",
           "origin": "store",
           "artifacts": [
             {
@@ -31232,88 +31541,181 @@
       },
       "channels": {
         "stable": {
-          "version": "0.9.0",
-          "published": "2026-12-16T18:11:22Z",
-          "notes": "https://github.com/nodemode-dev/formsocial/releases/tag/v0.9.0",
+          "version": "0.9.1",
+          "published": "2026-12-16T22:33:05Z",
+          "notes": "A small fix release that also carries 0.9.0, whose notes were not published with it. With it, FormSocial for Android is out. The dock's chat can answer through a provider you choose, Windows and Linux get FormSocial's own titlebar, and keys move into the system keychain.\n\nNew\n- Android: FormSocial for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: the app file is in this release; 0.9.0 was published without one.\n- Android: share videos and pictures from another app into FormSocial to start a post; exports, rendered videos, subtitles and review files are saved through Android's save sheet.\n- Android: Connect for X and YouTube signs in through a Custom Tab; every other platform takes pasted details.\n- Android: the dock lists Ollama by its address and the agents Termux reports, which start in Termux.\n- Assistant: the dock's chat can answer through a language model provider you choose, working with FormSocial's own tools. It is off until you turn it on in Settings, Agents, Assistant and providers.\n- OpenCode is in the dock and the Install menu, with FormSocial's tools.\n- Linux and Windows: FormSocial draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- Cursor and Antigravity are found under either of their program names.\n- Account tokens, sign-in secrets, webhook secrets and the ElevenLabs key move into the system keychain at the first start, or into an encrypted file where there is none.\n- macOS: every menu is in the Mac's menu bar, and none is drawn in the window.\n\nFixed\n- The Android app carries FFmpeg 7.1.5-3, so mixing audio and rendering video work on a phone or tablet.\n- A sign-in that comes back to a browser without your FormSocial session waits for you to return to the window, so X and YouTube also sign in from the desktop app's browser.",
           "origin": "store",
           "artifacts": [
+            {
+              "platform": "android",
+              "arch": "arm64",
+              "kind": "apk",
+              "file": "formsocial-0.9.1-android-arm64.apk",
+              "url": "https://dl.formai.studio/formsocial/0.9.1/formsocial-0.9.1-android-arm64.apk",
+              "bytes": 24781610,
+              "sha256": "72dba0cfcd2f832e61e5a8db84ae0dc47e739d25c70c241cbfe1eb4f7428debd",
+              "minimum_os": ""
+            },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formsocial-0.9.0-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formsocial/0.9.0/formsocial-0.9.0-linux-x64.AppImage",
+              "file": "formsocial-0.9.1-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formsocial/0.9.1/formsocial-0.9.1-linux-x64.AppImage",
               "bytes": 88484344,
-              "sha256": "48b3764bbb6c5098317ea53033b16e18b47ed33e3abb40447ba058bfdeebb7f6",
+              "sha256": "e50e0d76d35a46aeb9b4d96cba99e71f4e89ca09f75dc49eeab8b4d408ed844e",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formsocial-0.9.0-linux-x64.deb",
-              "url": "https://dl.formai.studio/formsocial/0.9.0/formsocial-0.9.0-linux-x64.deb",
-              "bytes": 10869130,
-              "sha256": "ef548c82c2244410312293360c7d5ea7b510d744226362dd58cd8cc8fce256fc",
+              "file": "formsocial-0.9.1-linux-x64.deb",
+              "url": "https://dl.formai.studio/formsocial/0.9.1/formsocial-0.9.1-linux-x64.deb",
+              "bytes": 10869298,
+              "sha256": "5ad5161fc0f374d6f4bfe938872494b173035ce288fec06ece6504903ccad402",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formsocial-0.9.0-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formsocial/0.9.0/formsocial-0.9.0-macos-arm64.dmg",
-              "bytes": 10845133,
-              "sha256": "76868ae5da4281e12ab910cc03ab8edb0c897b8f9a36bb580ead95cbd80c8b88",
+              "file": "formsocial-0.9.1-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formsocial/0.9.1/formsocial-0.9.1-macos-arm64.dmg",
+              "bytes": 10845048,
+              "sha256": "b4cac0acaf67a6ec6aa200afef088b4245aa4142bf889b94e07a9c3ff1d968cc",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formsocial-0.9.0-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formsocial/0.9.0/formsocial-0.9.0-macos-x64.dmg",
-              "bytes": 11667706,
-              "sha256": "879ed205a3d4d11a0f4ec4f0e7cac01cb48351c2c00e0ff4ee933dd973828e63",
+              "file": "formsocial-0.9.1-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formsocial/0.9.1/formsocial-0.9.1-macos-x64.dmg",
+              "bytes": 11667603,
+              "sha256": "fc8139c39cfcf4ccd67cafe108890e2d10bb21874e5b079bde90246937158def",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formsocial-0.9.0-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formsocial/0.9.0/formsocial-0.9.0-windows-x64-portable.zip",
-              "bytes": 9035390,
-              "sha256": "6efb0f20daa7deb94a64b48683f17d5afe4e6013eb48ee10011c1ec4bcb71846",
+              "file": "formsocial-0.9.1-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formsocial/0.9.1/formsocial-0.9.1-windows-x64-portable.zip",
+              "bytes": 9035400,
+              "sha256": "f5f9f7a4ae889da386d4e7cc0bfc8c158dd04a3c1436f4db0b18e903c5a8cbd9",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formsocial-0.9.0-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formsocial/0.9.0/formsocial-0.9.0-windows-x64-setup.exe",
-              "bytes": 7243224,
-              "sha256": "e3fb100bf0536a9d5d7bd1c7cffc9b192ec309d2a553745007eb896ac91fa47c",
+              "file": "formsocial-0.9.1-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formsocial/0.9.1/formsocial-0.9.1-windows-x64-setup.exe",
+              "bytes": 7243440,
+              "sha256": "23d9620eac9235e2bc6b522471351530ab6c4ade5ad39ce5729f0f4531763eb8",
               "minimum_os": ""
             }
           ],
-          "commit": "2ea3cb594e791ddaabd725e4801603860f088210",
+          "commit": "62c7096c4573373f0db7c826c63abcc2e7d3d46c",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formsocial/0.9.0/form-app.json",
+              "url": "https://dl.formai.studio/formsocial/0.9.1/form-app.json",
               "bytes": 1730,
-              "sha256": "cc431153095e88aa24f4fb2fd10b60bbf0a828c6c069b56a4ed5caf651878810"
+              "sha256": "0edbfbdb9b79d5e045654bdb5dc2e0b3477a92a362c626c7982f0838afd537dd"
             },
             "skills": {
-              "file": "formsocial-skills-v0.9.0.zip",
-              "url": "https://dl.formai.studio/formsocial/0.9.0/formsocial-skills-v0.9.0.zip",
+              "file": "formsocial-skills-v0.9.1.zip",
+              "url": "https://dl.formai.studio/formsocial/0.9.1/formsocial-skills-v0.9.1.zip",
               "bytes": 31368,
               "sha256": "91cfd797a1cadcac92a2c1db14cd23fc3e4adeae4b99c08d483ea6b68cfb0051"
             }
           },
           "history": [
+            {
+              "version": "0.9.0",
+              "published": "2026-12-16T18:11:22Z",
+              "notes": "https://github.com/nodemode-dev/formsocial/releases/tag/v0.9.0",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formsocial-0.9.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formsocial/0.9.0/formsocial-0.9.0-linux-x64.AppImage",
+                  "bytes": 88484344,
+                  "sha256": "48b3764bbb6c5098317ea53033b16e18b47ed33e3abb40447ba058bfdeebb7f6",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formsocial-0.9.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formsocial/0.9.0/formsocial-0.9.0-linux-x64.deb",
+                  "bytes": 10869130,
+                  "sha256": "ef548c82c2244410312293360c7d5ea7b510d744226362dd58cd8cc8fce256fc",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formsocial-0.9.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formsocial/0.9.0/formsocial-0.9.0-macos-arm64.dmg",
+                  "bytes": 10845133,
+                  "sha256": "76868ae5da4281e12ab910cc03ab8edb0c897b8f9a36bb580ead95cbd80c8b88",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formsocial-0.9.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formsocial/0.9.0/formsocial-0.9.0-macos-x64.dmg",
+                  "bytes": 11667706,
+                  "sha256": "879ed205a3d4d11a0f4ec4f0e7cac01cb48351c2c00e0ff4ee933dd973828e63",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formsocial-0.9.0-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formsocial/0.9.0/formsocial-0.9.0-windows-x64-portable.zip",
+                  "bytes": 9035390,
+                  "sha256": "6efb0f20daa7deb94a64b48683f17d5afe4e6013eb48ee10011c1ec4bcb71846",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formsocial-0.9.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formsocial/0.9.0/formsocial-0.9.0-windows-x64-setup.exe",
+                  "bytes": 7243224,
+                  "sha256": "e3fb100bf0536a9d5d7bd1c7cffc9b192ec309d2a553745007eb896ac91fa47c",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "2ea3cb594e791ddaabd725e4801603860f088210",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formsocial/0.9.0/form-app.json",
+                  "bytes": 1730,
+                  "sha256": "cc431153095e88aa24f4fb2fd10b60bbf0a828c6c069b56a4ed5caf651878810"
+                },
+                "skills": {
+                  "file": "formsocial-skills-v0.9.0.zip",
+                  "url": "https://dl.formai.studio/formsocial/0.9.0/formsocial-skills-v0.9.0.zip",
+                  "bytes": 31368,
+                  "sha256": "91cfd797a1cadcac92a2c1db14cd23fc3e4adeae4b99c08d483ea6b68cfb0051"
+                }
+              }
+            },
             {
               "version": "0.8.0",
               "published": "2026-12-13T03:21:37Z",
@@ -31584,7 +31986,7 @@
         "stable": {
           "version": "0.29.1",
           "published": "2026-12-16T21:26:08Z",
-          "notes": "https://github.com/nodemode-dev/formsubstrate/releases/tag/v0.29.1",
+          "notes": "This release carries 0.29.0 as well, which was never published on its own. Substrate comes to Android, and gets every language model provider in the Console, OpenCode and Ollama in the dock, its own titlebar on Linux and Windows, and keys that are never kept in plain text.\n\nNew\n- Android: Substrate for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: the dock lists the providers, Ollama at its address, and Claude Code, Codex, OpenCode and Grok Build when Termux has them, or the two steps that set Termux up.\n- Console, Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its own key and model list.\n- OpenCode and Ollama in the terminal dock, the Terminal and Agents menus and Install. When only an Ollama server answers, Use Ollama for API Agents makes it the provider.\n- Linux and Windows: Substrate draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- formMCP and formslot are found where FormPortal installed them before they are looked for on the PATH.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n\nFixed\n- The Android app builds again: the build fetches Python's Android runtime from Google's mirror when Maven Central turns it away, and checks it against a fixed fingerprint.\n- Where a computer has no keychain, keys were kept in a plain file in the data folder; they are now sealed in a file only you can read, and the plain file of earlier versions is sealed and removed at the first start.",
           "origin": "store",
           "artifacts": [
             {
@@ -32208,98 +32610,201 @@
       },
       "channels": {
         "stable": {
-          "version": "0.72.0",
-          "published": "2026-12-16T18:10:53Z",
-          "notes": "https://github.com/nodemode-dev/formsurface/releases/tag/v0.72.0",
+          "version": "0.72.1",
+          "published": "2026-12-16T22:33:06Z",
+          "notes": "A small fix release that also carries 0.72.0, whose notes were not published with it. With it, FormSurface for Android is out. FormSurface gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormSurface's own titlebar on Linux and Windows.\n\nNew\n- Android: FormSurface for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: the app file is in this release; 0.72.0 was published without one.\n- Android: Claude Code, Codex, OpenCode and Grok Build run inside Termux from the agent dock, which lists the ones Termux has and shows the two setup steps when it is not ready. Ollama is reached by its address.\n- Providers in Preferences, Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- The Assistant (Window, Assistant): it runs FormSurface's own commands in the open window, where you see every change and can undo it. It is off until you turn it on.\n- OpenCode and Ollama join the agent dock, with Install buttons. An OpenCode tab is connected to FormSurface's tools, and an Ollama tab runs the model you chose.\n- Linux and Windows: FormSurface draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n- The installed desktop app answers formsurface mcp: its MCP server starts on stdio with no window.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n- Keys are kept in the system keychain, or where there is none in an encrypted file only you can read, with its key kept apart from it.\n\nFixed\n- The Android app builds again: the Python runtime it is built with also comes from a second, identical source when the first is busy, and is checked against a fixed fingerprint.\n- The Android app builds on a fresh build machine: the build sets up the paint engine's tools when they are missing.",
           "origin": "store",
           "artifacts": [
+            {
+              "platform": "android",
+              "arch": "arm64",
+              "kind": "apk",
+              "file": "formsurface-0.72.1-android-arm64.apk",
+              "url": "https://dl.formai.studio/formsurface/0.72.1/formsurface-0.72.1-android-arm64.apk",
+              "bytes": 44221872,
+              "sha256": "d794b4cbe6a0c006da3fec22d83df45f08ea4230fe046c99beaaf8757ec74333",
+              "minimum_os": ""
+            },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formsurface-0.72.0-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formsurface/0.72.0/formsurface-0.72.0-linux-x64.AppImage",
-              "bytes": 146622968,
-              "sha256": "45acefa44f697d9ffdbff0bdd0070d56e2dec55bace770a2a6fc3d007af46738",
+              "file": "formsurface-0.72.1-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formsurface/0.72.1/formsurface-0.72.1-linux-x64.AppImage",
+              "bytes": 146618872,
+              "sha256": "3ff1b9ba4b4291adef1a6613892978bde8cc5626ebb0ef4f4f4cf7718995e0ec",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formsurface-0.72.0-linux-x64.deb",
-              "url": "https://dl.formai.studio/formsurface/0.72.0/formsurface-0.72.0-linux-x64.deb",
-              "bytes": 68365020,
-              "sha256": "300e27833be4ca4f43d5138a450aaf4cd010708c3997ae57b6a746713a8b8033",
+              "file": "formsurface-0.72.1-linux-x64.deb",
+              "url": "https://dl.formai.studio/formsurface/0.72.1/formsurface-0.72.1-linux-x64.deb",
+              "bytes": 68362496,
+              "sha256": "abb5def6223f622e929015e190cbf640cdd11ad874f0de5f2ea0f0bb61bf5f9e",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formsurface-0.72.0-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formsurface/0.72.0/formsurface-0.72.0-macos-arm64.dmg",
-              "bytes": 53890330,
-              "sha256": "5cdb8cde5e5538f97d0204dda3b4b3d281576161004b80f7385a6d7fabf8589c",
+              "file": "formsurface-0.72.1-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formsurface/0.72.1/formsurface-0.72.1-macos-arm64.dmg",
+              "bytes": 53888779,
+              "sha256": "25a9465a53712e15a4d6f042010c0d9dfa18194ee714db27616f12146f2aa367",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formsurface-0.72.0-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formsurface/0.72.0/formsurface-0.72.0-macos-x64.dmg",
-              "bytes": 55529039,
-              "sha256": "ca5482b92df08226b4303d8e2ea8297561d64c91558c352bc375862c29339a02",
+              "file": "formsurface-0.72.1-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formsurface/0.72.1/formsurface-0.72.1-macos-x64.dmg",
+              "bytes": 55528655,
+              "sha256": "d1e3b3de9d02cc93821cd2c00a9fa7d00acb2767212004537e338b1e7c749b7b",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formsurface-0.72.0-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formsurface/0.72.0/formsurface-0.72.0-windows-x64-portable.zip",
-              "bytes": 52710815,
-              "sha256": "3cd33cbad3b94fbebd7c0504747c097dd2a6cf4200db40e9d78773fe77d87edc",
+              "file": "formsurface-0.72.1-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formsurface/0.72.1/formsurface-0.72.1-windows-x64-portable.zip",
+              "bytes": 52711426,
+              "sha256": "cfe614f53a9e728089bab1f8d1aa383f38d6aca69baed08c74e7a2c07b7efb4c",
               "minimum_os": "Windows 10"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formsurface-0.72.0-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formsurface/0.72.0/formsurface-0.72.0-windows-x64-setup.exe",
-              "bytes": 52414952,
-              "sha256": "99a32f7c5d2ec754bfccbcb00f6c22696c11bac55bd39bab515adcab3fb8b815",
+              "file": "formsurface-0.72.1-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formsurface/0.72.1/formsurface-0.72.1-windows-x64-setup.exe",
+              "bytes": 52414976,
+              "sha256": "768030952be3ce53dde838b17ba09ed9d26c359e8e90b35d2fd975cb4604747f",
               "minimum_os": "Windows 10"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formsurface-0.72.0-windows-x64.msi",
-              "url": "https://dl.formai.studio/formsurface/0.72.0/formsurface-0.72.0-windows-x64.msi",
+              "file": "formsurface-0.72.1-windows-x64.msi",
+              "url": "https://dl.formai.studio/formsurface/0.72.1/formsurface-0.72.1-windows-x64.msi",
               "bytes": 53170176,
-              "sha256": "f876c0049f52df4d9ed8a6446924c1c1a085af763a49f1b86bd32c85ee1739a5",
+              "sha256": "30bd03c090e9ab25888f8f5f52a7077554054e7f8a282226ecf73ac68647204b",
               "minimum_os": "Windows 10"
             }
           ],
-          "commit": "9beb7093ec2c5e9a7f40183e29ac7adfd0db3fdb",
+          "commit": "2057feb16df89adc6dce498397a9a790cb5115a0",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formsurface/0.72.0/form-app.json",
+              "url": "https://dl.formai.studio/formsurface/0.72.1/form-app.json",
               "bytes": 2482,
-              "sha256": "9a0fe80e5e7ad4a7bae5a4c1cd0c3ca2de598a1bca49ae4a4063d0a52d4a12c7"
+              "sha256": "c8c80aa4da7aa79a6a951e305476eaedef0daf6b20fd1c87133b0efe1b4c9d0f"
             },
             "skills": {
-              "file": "formsurface-skills-v0.72.0.zip",
-              "url": "https://dl.formai.studio/formsurface/0.72.0/formsurface-skills-v0.72.0.zip",
-              "bytes": 40503,
-              "sha256": "cdd5fa11cf28dea126d440499034f2d446b8ffc9be9957aa3c3248f241388a02"
+              "file": "formsurface-skills-v0.72.1.zip",
+              "url": "https://dl.formai.studio/formsurface/0.72.1/formsurface-skills-v0.72.1.zip",
+              "bytes": 40507,
+              "sha256": "1dbfb463cfdbdc1ca7b651b07e3589f672b86124eadc4874d8249769dfe03a87"
             }
           },
           "history": [
+            {
+              "version": "0.72.0",
+              "published": "2026-12-16T18:10:53Z",
+              "notes": "https://github.com/nodemode-dev/formsurface/releases/tag/v0.72.0",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formsurface-0.72.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formsurface/0.72.0/formsurface-0.72.0-linux-x64.AppImage",
+                  "bytes": 146622968,
+                  "sha256": "45acefa44f697d9ffdbff0bdd0070d56e2dec55bace770a2a6fc3d007af46738",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formsurface-0.72.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formsurface/0.72.0/formsurface-0.72.0-linux-x64.deb",
+                  "bytes": 68365020,
+                  "sha256": "300e27833be4ca4f43d5138a450aaf4cd010708c3997ae57b6a746713a8b8033",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formsurface-0.72.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formsurface/0.72.0/formsurface-0.72.0-macos-arm64.dmg",
+                  "bytes": 53890330,
+                  "sha256": "5cdb8cde5e5538f97d0204dda3b4b3d281576161004b80f7385a6d7fabf8589c",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formsurface-0.72.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formsurface/0.72.0/formsurface-0.72.0-macos-x64.dmg",
+                  "bytes": 55529039,
+                  "sha256": "ca5482b92df08226b4303d8e2ea8297561d64c91558c352bc375862c29339a02",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formsurface-0.72.0-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formsurface/0.72.0/formsurface-0.72.0-windows-x64-portable.zip",
+                  "bytes": 52710815,
+                  "sha256": "3cd33cbad3b94fbebd7c0504747c097dd2a6cf4200db40e9d78773fe77d87edc",
+                  "minimum_os": "Windows 10"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formsurface-0.72.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formsurface/0.72.0/formsurface-0.72.0-windows-x64-setup.exe",
+                  "bytes": 52414952,
+                  "sha256": "99a32f7c5d2ec754bfccbcb00f6c22696c11bac55bd39bab515adcab3fb8b815",
+                  "minimum_os": "Windows 10"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formsurface-0.72.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formsurface/0.72.0/formsurface-0.72.0-windows-x64.msi",
+                  "bytes": 53170176,
+                  "sha256": "f876c0049f52df4d9ed8a6446924c1c1a085af763a49f1b86bd32c85ee1739a5",
+                  "minimum_os": "Windows 10"
+                }
+              ],
+              "commit": "9beb7093ec2c5e9a7f40183e29ac7adfd0db3fdb",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formsurface/0.72.0/form-app.json",
+                  "bytes": 2482,
+                  "sha256": "9a0fe80e5e7ad4a7bae5a4c1cd0c3ca2de598a1bca49ae4a4063d0a52d4a12c7"
+                },
+                "skills": {
+                  "file": "formsurface-skills-v0.72.0.zip",
+                  "url": "https://dl.formai.studio/formsurface/0.72.0/formsurface-skills-v0.72.0.zip",
+                  "bytes": 40503,
+                  "sha256": "cdd5fa11cf28dea126d440499034f2d446b8ffc9be9957aa3c3248f241388a02"
+                }
+              }
+            },
             {
               "version": "0.71.0",
               "published": "2026-12-13T03:21:15Z",
@@ -32922,7 +33427,7 @@
         "stable": {
           "version": "0.17.2",
           "published": "2026-12-16T21:26:03Z",
-          "notes": "https://github.com/nodemode-dev/formtools/releases/tag/v0.17.2",
+          "notes": "A small fix release that also carries 0.17.1, whose notes were not published with it. With it, formtools for Android is out. It also carries 0.17.0 as well, which was never published on its own. formtools gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and formtools's own titlebar on Linux and Windows.\n\nNew\n- Android: formtools for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: the app file is in this release; 0.17.1 was published without one.\n- Providers in Preferences, Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- The Assistant: once you turn it on, the Assistant tab in the dock (Window, Assistant) asks your model, which works only through formtools' own commands.\n- OpenCode and Ollama join the dock, with Install buttons. An OpenCode tab is connected to formtools's tools, and an Ollama tab runs the model you chose.\n- A Window menu with the dock, the Assistant and, on Windows and Linux, Minimize and Maximize.\n\nChanged\n- Windows and Linux: the window opens without the system frame, and formtools' title bar holds its icon, the menus, the title and the window buttons. On Linux you can keep the desktop's titlebar.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n- Grok is now named Grok Build, xAI's name for it.\n- Keys are kept in the system keychain, or where there is none in an encrypted file only you can read, with its key kept apart from it.\n- The FFmpeg formtools downloads comes from a new FFmpeg 7.1.5 release; the programs are the same.\n\nFixed\n- The Android app builds again: the build fetches Python's Android runtime from a second source when the first turns it away, and checks it against a fixed fingerprint.",
           "origin": "store",
           "artifacts": [
             {
@@ -33817,7 +34322,7 @@
         "stable": {
           "version": "0.21.0",
           "published": "2026-12-16T18:11:06Z",
-          "notes": "https://github.com/nodemode-dev/formtray/releases/tag/v0.21.0",
+          "notes": "FormTray comes to Android, and Settings gains menus, language models and agents.\n\nNew\n- Android: FormTray for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: with no tray, a notification keeps your first two pinned apps and the Switcher one tap away, and a Quick Settings tile opens the Switcher. Form apps on the device are found and opened from every view.\n- Menus: File, Edit, View, Apps, Go, Window and Help, with the same shortcuts everywhere. On macOS they are only in the menu bar; on Linux and Windows Settings draws its own titlebar, and Linux can keep the desktop's.\n- Settings, Language model: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, with its model list and key.\n- Assistant, off by default: it opens apps, views and Settings sections for you through FormTray's own menu commands and says what it did.\n- Settings, Agents: Claude Code, Codex, OpenCode, Grok Build, Cursor, Antigravity and Ollama start in a terminal in your home folder; missing ones are listed with how to install them.\n\nChanged\n- Keys are kept in the system keychain, or where there is none in an encrypted file only you can read, with its key kept apart from it.\n- An app FormPortal installed into a custom apps folder is found even when FormPortal has no record of it.\n- Settings resizes on Linux and Windows.\n\nKnown issues\n- Android: Quit says plainly that Android does not let one app close another.",
           "origin": "store",
           "artifacts": [
             {
@@ -34634,7 +35139,7 @@
         "stable": {
           "version": "0.41.0",
           "published": "2026-12-16T18:10:42Z",
-          "notes": "https://github.com/nodemode-dev/formtxt/releases/tag/v0.41.0",
+          "notes": "FormTxt gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormTxt's own titlebar on Linux and Windows.\n\nNew\n- AI providers in Preferences, AI and the AI settings dialog: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address. Ollama and LM Studio can be on another computer.\n- OpenCode models are sent to the endpoint each one needs.\n- The terminal dock adds OpenCode and Ollama tabs when those programs are on this computer, View > Install Agent Program installs them, and a Providers tab shows the provider in use.\n- Linux and Windows: FormTxt draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n- FormSlot Status in the View menu says whether FormSlot, the codebase memory agents use, is available.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- macOS: FormTxt never draws a menu bar inside its window.\n- Keys and passwords: where there is no system password store, FormTxt keeps them in an encrypted file only you can read.\n- The browser demos show this version.\n\nKnown issues\n- Android: FormTxt is prepared for Android 14 and newer, but this release carries no Android app file yet.",
           "origin": "store",
           "artifacts": [
             {
@@ -35327,7 +35832,7 @@
         "stable": {
           "version": "0.82.1",
           "published": "2026-12-16T18:10:57Z",
-          "notes": "https://github.com/nodemode-dev/formVFX/releases/tag/v0.82.1",
+          "notes": "This release carries 0.82.0 as well, which was never published on its own. FormVFX comes to Android, the playhead keys work (issues 57, 58 and 59), and it gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormVFX's own titlebar on Linux and Windows.\n\nNew\n- Android: FormVFX for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: movies and audio files work on the device, which carries FFmpeg.\n- Playhead keys with the Timeline or the viewer focused: Left and Right move one frame, Shift with them jumps 10 frames, Home and End go to the work area's start and end, and Page Up and Page Down go to the previous and next keyframe.\n- Shift + Arrow Jump in Settings, Composition, Timeline sets how many frames Shift moves.\n- Providers in Settings: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- An Assistant panel (Window, Assistant): it changes the project through FormVFX's own commands, one undo step each. It is off until you turn it on.\n- OpenCode and Ollama join the agent dock, with Install buttons. An OpenCode tab is connected to FormVFX's tools, and an Ollama tab runs the model you chose.\n- Linux and Windows: FormVFX draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n\nFixed\n- The installed FormVFX answers formvfx mcp, so FormPortal can connect agents to it.\n- Agent Activity and Setup in the Agent menu work from the Start screen.\n- FormVFX finds Form apps where FormPortal installed them, including an apps folder you chose in FormPortal.\n- The Keyframe Inspector beside the Graph Editor scrolls, with the wheel too.\n- A black composition shows its edge as a thin outline on the viewer's black background.",
           "origin": "store",
           "artifacts": [
             {
@@ -36691,7 +37196,7 @@
         "stable": {
           "version": "2.16.0",
           "published": "2026-12-16T18:10:55Z",
-          "notes": "https://github.com/nodemode-dev/formvis/releases/tag/v2.16.0",
+          "notes": "This release carries 2.15.0 and 2.15.1 as well, which were never published on their own. Properties edits type and adjustments live, angles are wheels, there is one gradient editor everywhere, text in a shape survives PSD, and formvis gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and formvis's own titlebar on Linux and Windows.\n\nNew\n- A type layer shows its own Character, Paragraph and Type Options in Properties.\n- Adjustment and fill layers are edited live in Properties, with nothing to confirm, and a new adjustment layer opens Properties instead of a dialog.\n- Every angle is a wheel with its number beside it: layer styles, Global Light, gradients, filters and Rotate Canvas among them.\n- One gradient editor everywhere a gradient is edited, with colour and opacity stops; ranges such as Levels, Threshold and Blend If are one gradient bar with handles.\n- The Styles panel shows each style as a preview swatch, and contour, gloss and pattern pickers show thumbnails.\n- A PSD's area type in a shape opens as live Text in Shape, and its type on a path as live type on a path.\n- Preferences > Plugins > Language model offers ready-made providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address.\n- The terminal dock runs OpenCode and Ollama, with a Providers tab that shows the provider in use.\n\nChanged\n- Windows and Linux: formvis's own title bar with the menus is the default, and the window resizes from any edge. On Linux, View > Use the Desktop's Title Bar gives it back to your desktop.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n- Grok is now named Grok Build, xAI's name for it.\n- API keys are never written in plain text.\n\nFixed\n- Text in a shape saved as a PSD keeps its shape in other editors, and paragraph text in a box sits where it was.\n- A Stroke effect's gradient keeps every stop and midpoint, and gradient midpoints survive PSD files.\n- The FFmpeg formvis downloads comes from a new FFmpeg 7.1.5 release; the programs are the same.\n\nKnown issues\n- Android: formvis is prepared for Android 14 and newer, but this release carries no Android app file yet.\n- Writing a shape's outline into a PSD was checked with two independent PSD readers, not yet in other editors.",
           "origin": "store",
           "artifacts": [
             {
@@ -37783,7 +38288,7 @@
         "stable": {
           "version": "2.48.0",
           "published": "2026-12-16T21:26:05Z",
-          "notes": "https://github.com/nodemode-dev/formwav/releases/tag/v2.48.0",
+          "notes": "This release carries 2.45.5, 2.46.0 and 2.47.0 as well; their notes were not published with them. It fixes plug-in windows (issue 59), plug-ins on Linux from a Discord report, and starting on Windows, and gets the Form suite's providers, agent dock and Window menu.\n\nNew\n- A plug-in with no window of its own, such as Airwindows, shows its parameters as knobs on its card in Devices, and a plug-in whose window cannot open shows knobs too, with the reason on hover.\n- The agent's provider in Preferences, Keys and Models: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- OpenCode and Ollama in the agent dock. OpenCode opens connected to FormWav; Ollama opens a chat with the model chosen for it.\n- A Window menu before Help: Minimize, Maximize or restore, Close window.\n- Linux: Use the desktop's titlebar in Preferences, Workspace, with FormWav's menus in a row under it.\n- Linux: a plug-in that needs an executable stack, which glibc 2.41 and later refuse, loads in a separate helper process, while FormWav keeps the protection. It is on by default.\n- LV2 plug-ins that ask for a fixed or power-of-two block length, Vex among them, run in whole blocks.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n\nFixed\n- A plug-in's own window opens on the plug-in that plays the track: its meters show the track's sound, and changes are heard at once while it plays (issue 59).\n- Changes made in a CLAP or VST3 plug-in's window while playback is stopped are kept when you press Done, and moving a value in FormWav no longer closes the plug-in's window.\n- When two tracks use the same plug-in with the same settings, its window opens on the track you asked from.\n- VST3 plug-ins whose window talks to their engine through messages, such as DISTRHO's, open a working window and no longer report an error in every audio block.\n- Linux: Vital and Gridline Suite no longer fail with \"GLIBCXX not found\", Surge's VST3 loads on glibc 2.41 and later, LV2 plug-ins with CV ports are hosted, and CLAP plug-ins that are a folder, such as Cardinal, are found.\n- Windows: FormWav no longer stops at \"Starting FormWav\" waiting for its engine; the engine no longer unpacks itself into the Temp folder at every start, and a start that runs out says whether the engine ever ran.\n- FormWav reads FormPortal's own setting for where apps are kept.\n\nKnown issues\n- Android: FormWav for Android is announced in 2.46.0, but this release carries no Android app file yet.\n- While a plug-in's window opens during playback, or shows a dialog of its own, that plug-in is skipped for the moment; the rest of the mix plays on.\n- An LV2 plug-in's window: a change sent as a message while playback is stopped may not be kept when you press Done. Start playback for a moment first.",
           "origin": "store",
           "artifacts": [
             {
@@ -38529,7 +39034,7 @@
         "stable": {
           "version": "0.45.0",
           "published": "2026-12-16T18:11:00Z",
-          "notes": "https://github.com/nodemode-dev/formweb/releases/tag/v0.45.0",
+          "notes": "This release carries 0.44.0 as well, which was never published on its own. FormWeb comes to Android, gets a bottom toolbar and value lists, and the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormWeb's own titlebar on Linux and Windows.\n\nNew\n- Android: FormWeb for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- AI copy and Generate pages can write with OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, chosen in Preferences.\n- OpenCode and Ollama join the agent dock, with Install buttons. An OpenCode tab is connected to FormWeb's tools, and an Ollama tab runs the model you chose.\n- Linux and Windows: FormWeb draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n- A bottom toolbar under the canvas, like Figma's, that never covers the page: Select several, Frame, Quick insert, Vector panel, Edit text, Stock icons and photos and Search commands.\n- Value lists in the Design inspector for width, height, gap, padding, radius, font size and other fields, and + buttons to add filters, transforms, transitions and shadows.\n\nChanged\n- The formvis and formlit hints name where FormPortal installed them, honouring its apps folder setting.\n\nFixed\n- A design board's name moves with the board while you drag it (issue 59).\n- The canvas outlines follow the editor's accent instead of staying orange.\n- At large interface sizes the Home side panel's header and four-digit canvas widths show in full.\n\nUnder the hood\n- FormSlot, the family's codebase memory for agents, ships inside the Android app as its own program (GPL-3.0; see NOTICE.md).",
           "origin": "store",
           "artifacts": [
             {
