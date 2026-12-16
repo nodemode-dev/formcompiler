@@ -326,6 +326,25 @@ jobs:
         with:
           toolchain: stable
           targets: ${{ matrix.targets }}
+      - name: One rustc on PATH
+        if: runner.os == 'macOS'
+        run: |
+          first=$(command -v rustc)
+          if brew list --formula rust >/dev/null 2>&1; then
+            echo "removing Homebrew's rust formula; the build uses rustup's toolchain at $first"
+            brew uninstall --ignore-dependencies --force rust
+          fi
+          type -ap rustc | awk '!seen[$0]++' | while read -r extra; do
+            [ "$extra" = "$first" ] && continue
+            if [ -L "$extra" ]; then
+              echo "removing the second rustc link $extra -> $(readlink "$extra")"
+              rm -f "$extra" 2>/dev/null || sudo rm -f "$extra"
+            else
+              echo "::error::a second rustc at $extra is not a link and not Homebrew's rust formula; the app's desktop check stops on two"
+              exit 1
+            fi
+          done
+          echo "rustc: $(type -ap rustc | awk '!seen[$0]++' | tr '\n' ' ')"
       - name: Go
         if: inputs.go-version != ''
         uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
