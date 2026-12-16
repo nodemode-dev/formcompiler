@@ -195,6 +195,35 @@ jobs:
           (umask 077; printf '%s' "$KEYSTORE_BASE64" | base64 -d > "$key")
           [ -s "$key" ] || { echo "::error title=Android signing::FORMAI_ANDROID_KEYSTORE is not a base64 keystore"; exit 1; }
           echo "FORMAI_ANDROID_KEYSTORE=$key" >> "$GITHUB_ENV"
+      - name: Maven Central mirror for Gradle
+        if: matrix.android
+        run: |
+          mkdir -p "$HOME/.gradle/init.d"
+          cat > "$HOME/.gradle/init.d/formcompiler-maven-mirror.gradle" <<'EOF'
+          def mirror = "https://maven-central.storage-download.googleapis.com/maven2/"
+          def first = { repos ->
+              if (repos.isEmpty() || repos.findByName("MavenCentralMirror") != null) return
+              def m = repos.maven {
+                  name = "MavenCentralMirror"
+                  url = mirror
+                  content {
+                      excludeGroupByRegex "com\\.android(\\..*)?"
+                      excludeGroupByRegex "androidx(\\..*)?"
+                      excludeGroupByRegex "com\\.google\\.android(\\..*)?"
+                  }
+              }
+              repos.remove(m)
+              repos.addFirst(m)
+          }
+          settingsEvaluated { settings ->
+              first(settings.pluginManagement.repositories)
+              first(settings.dependencyResolutionManagement.repositories)
+              settings.gradle.allprojects { project ->
+                  first(project.buildscript.repositories)
+                  project.afterEvaluate { first(project.repositories) }
+              }
+          }
+          EOF
       - name: Run
         env:
           FORMCOMPILER_VERSION: ${{ needs.gate.outputs.version }}
