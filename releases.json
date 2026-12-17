@@ -1,7 +1,7 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2026-12-17T06:33:17Z",
+  "generated": "2026-12-17T07:24:17Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
@@ -19,138 +19,271 @@
       },
       "channels": {
         "stable": {
-          "version": "0.85.0",
-          "published": "2026-12-16T18:11:09Z",
-          "notes": "FormPortal comes to Android, draws its own titlebar on Linux and Windows, and can use a language model of your own.\n\nNew\n- Android: FormPortal for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: FormPortal lists the Form family from the same signed catalogue, installs each app's Android build and updates it when a newer one is out.\n- Linux and Windows: FormPortal draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n- macOS: the same menus are in the menu bar at the top of the screen, and none is drawn in the window.\n- Your own language model for FormPortal's assistant, in Preferences, Keys, Language model. It is off until you turn it on, and it only reads.\n- Ask your agent lists OpenCode and Ollama beside the agents it knew, and a Not found list with the line that installs each missing one.\n\nChanged\n- When an agent's formportal entry starts another copy of FormPortal, FormPortal points it at the copy you are running and tells you.\n- Grok is now named Grok Build, xAI's name for it.\n- The three browser demos are rebuilt.\n\nFixed\n- On KDE and other Linux desktops, FormPortal no longer shows the desktop's titlebar above its own bar.",
+          "version": "0.85.1",
+          "published": "2026-12-17T06:59:41Z",
+          "notes": "https://github.com/nodemode-dev/formportal/releases/tag/v0.85.1",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formportal-0.85.0-android-arm64.apk",
-              "url": "https://dl.formai.studio/formportal/0.85.0/formportal-0.85.0-android-arm64.apk",
-              "bytes": 38539865,
-              "sha256": "6451be9a793ce12688f6ce9d74fc7106fc193e72eebedcebe177bde1c6e69cb6",
+              "file": "formportal-0.85.1-android-arm64.apk",
+              "url": "https://dl.formai.studio/formportal/0.85.1/formportal-0.85.1-android-arm64.apk",
+              "bytes": 38539673,
+              "sha256": "490f398b12a0cfa269aad4a9ba0f2fe29202aa80b9ddbc7d89c976b5ecb6c9ac",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "arm64",
               "kind": "appimage",
-              "file": "formportal-0.85.0-linux-arm64.AppImage",
-              "url": "https://dl.formai.studio/formportal/0.85.0/formportal-0.85.0-linux-arm64.AppImage",
-              "bytes": 109857288,
-              "sha256": "acc549852755989ef18cbddc675a03e1a23f9f33dbd1dfe74e98e87a208de7d9",
+              "file": "formportal-0.85.1-linux-arm64.AppImage",
+              "url": "https://dl.formai.studio/formportal/0.85.1/formportal-0.85.1-linux-arm64.AppImage",
+              "bytes": 109853192,
+              "sha256": "9e8931c6eb5ac7d124ef5f4f0f972714b50ec9ba3572e14e2f9484ac12a4220b",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "arm64",
               "kind": "deb",
-              "file": "formportal-0.85.0-linux-arm64.deb",
-              "url": "https://dl.formai.studio/formportal/0.85.0/formportal-0.85.0-linux-arm64.deb",
-              "bytes": 34037660,
-              "sha256": "01d446e664ce19869ada10d463214044062420faf52418a197b7324c033c4a79",
+              "file": "formportal-0.85.1-linux-arm64.deb",
+              "url": "https://dl.formai.studio/formportal/0.85.1/formportal-0.85.1-linux-arm64.deb",
+              "bytes": 34035810,
+              "sha256": "58c4111683a2855a5646b97bbb1d1f652e3650eb0d219df1945d4536f6886af6",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "arm64",
               "kind": "rpm",
-              "file": "formportal-0.85.0-linux-arm64.rpm",
-              "url": "https://dl.formai.studio/formportal/0.85.0/formportal-0.85.0-linux-arm64.rpm",
-              "bytes": 34036076,
-              "sha256": "6d23ab67e1b649e32532656a3c99b9fe56bf6fe811334c049d430654c0b3ab30",
+              "file": "formportal-0.85.1-linux-arm64.rpm",
+              "url": "https://dl.formai.studio/formportal/0.85.1/formportal-0.85.1-linux-arm64.rpm",
+              "bytes": 34032728,
+              "sha256": "28a35edc70ceed8846b4dbfa91a14e6d91a76f62f12a28252752b0c2cb2e43fd",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formportal-0.85.0-linux-x86_64.AppImage",
-              "url": "https://dl.formai.studio/formportal/0.85.0/formportal-0.85.0-linux-x86_64.AppImage",
-              "bytes": 112282104,
-              "sha256": "1194a4d578c50cb9f68df24095f173bcd6a6528c82b53a05a1dbb1e8da6270d3",
+              "file": "formportal-0.85.1-linux-x86_64.AppImage",
+              "url": "https://dl.formai.studio/formportal/0.85.1/formportal-0.85.1-linux-x86_64.AppImage",
+              "bytes": 112286200,
+              "sha256": "6f024efacaad84417309168de6f57c2a38447680339e5f83050f0298e1477abb",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formportal-0.85.0-linux-x86_64.deb",
-              "url": "https://dl.formai.studio/formportal/0.85.0/formportal-0.85.0-linux-x86_64.deb",
-              "bytes": 34586536,
-              "sha256": "3212cd9bdd85803ad609b413bd5c30e4c728959330f68aad5e4f746aed13d453",
+              "file": "formportal-0.85.1-linux-x86_64.deb",
+              "url": "https://dl.formai.studio/formportal/0.85.1/formportal-0.85.1-linux-x86_64.deb",
+              "bytes": 34582446,
+              "sha256": "b189ce3d34cf03f979c36e90bfe9a52d7f1f2a3ca5a4bf0a41399c170098c10b",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formportal-0.85.0-linux-x86_64.rpm",
-              "url": "https://dl.formai.studio/formportal/0.85.0/formportal-0.85.0-linux-x86_64.rpm",
-              "bytes": 34590650,
-              "sha256": "3bae18c10d821d22bd0e7822839ae128275b820b33c26341116f41bed6ad6e4e",
+              "file": "formportal-0.85.1-linux-x86_64.rpm",
+              "url": "https://dl.formai.studio/formportal/0.85.1/formportal-0.85.1-linux-x86_64.rpm",
+              "bytes": 34585140,
+              "sha256": "4973873309b4efe64672ae6431a46f00a5306ddbf4fccbcd5b14910913eeeb46",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formportal-0.85.0-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formportal/0.85.0/formportal-0.85.0-macos-arm64.dmg",
-              "bytes": 33675275,
-              "sha256": "65421a10fbd5838ef45d992b00e120cd6aa7e6768bcc463dbf9dc4450200dfdb",
+              "file": "formportal-0.85.1-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formportal/0.85.1/formportal-0.85.1-macos-arm64.dmg",
+              "bytes": 33685965,
+              "sha256": "2fd61cb6a15d2a67ad4471ea27080552bbcdf4cbee79ecd0bfd6db1f09a7ca50",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formportal-0.85.0-macos-x86_64.dmg",
-              "url": "https://dl.formai.studio/formportal/0.85.0/formportal-0.85.0-macos-x86_64.dmg",
-              "bytes": 34466039,
-              "sha256": "e7746e555f82db0031913fe4db41ef22ec7ef5ce3639a784e5d0b6bb99c87a76",
+              "file": "formportal-0.85.1-macos-x86_64.dmg",
+              "url": "https://dl.formai.studio/formportal/0.85.1/formportal-0.85.1-macos-x86_64.dmg",
+              "bytes": 34477557,
+              "sha256": "82670b64020a9f885be90b8385fb649eed5ac43d1a7aef8c79a206d0b5910540",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "windows",
               "arch": "arm64",
               "kind": "nsis",
-              "file": "formportal-0.85.0-windows-arm64-setup.exe",
-              "url": "https://dl.formai.studio/formportal/0.85.0/formportal-0.85.0-windows-arm64-setup.exe",
-              "bytes": 29524288,
-              "sha256": "a560b0755be56800f62311352143df69def5e3c595d3e7137585213eea648d11",
+              "file": "formportal-0.85.1-windows-arm64-setup.exe",
+              "url": "https://dl.formai.studio/formportal/0.85.1/formportal-0.85.1-windows-arm64-setup.exe",
+              "bytes": 29546304,
+              "sha256": "8c758910dd0a147ef6f87677983d06785bc1435c00cb7262857e61fe76f2f7cd",
               "minimum_os": "Windows 10"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formportal-0.85.0-windows-x86_64-setup.exe",
-              "url": "https://dl.formai.studio/formportal/0.85.0/formportal-0.85.0-windows-x86_64-setup.exe",
-              "bytes": 30245840,
-              "sha256": "0d0168d6f13f0967de1a7f53f8e362169f55f2b8ca7d9bf432c2d2f85ccd94e7",
+              "file": "formportal-0.85.1-windows-x86_64-setup.exe",
+              "url": "https://dl.formai.studio/formportal/0.85.1/formportal-0.85.1-windows-x86_64-setup.exe",
+              "bytes": 30269104,
+              "sha256": "612080b308c853f62476b9f606173a189ff5bcae9ca04e4135a5f6b4bc624423",
               "minimum_os": "Windows 10"
             }
           ],
-          "commit": "1e8643add6dabcbd0780eba32a7d1b56634a1a72",
+          "commit": "77f99e9a8760c3bbbab8ee9fae6e88ba3e5ce763",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formportal/0.85.0/form-app.json",
+              "url": "https://dl.formai.studio/formportal/0.85.1/form-app.json",
               "bytes": 2843,
-              "sha256": "1f467f33fbfa3dfc228c19612f10d82c177de112ec30f4bcee575ca35b859846"
+              "sha256": "c5b30dabfbee533873406da13fe7e67245d7c2102e88df518bc448f1e6f6b54c"
             },
             "skills": {
-              "file": "formportal-skills-v0.85.0.zip",
-              "url": "https://dl.formai.studio/formportal/0.85.0/formportal-skills-v0.85.0.zip",
+              "file": "formportal-skills-v0.85.1.zip",
+              "url": "https://dl.formai.studio/formportal/0.85.1/formportal-skills-v0.85.1.zip",
               "bytes": 47280,
               "sha256": "6ff428d7fd19614760d533c6470803f266015919b654c05d48140e689cd5ad16"
             }
           },
           "history": [
+            {
+              "version": "0.85.0",
+              "published": "2026-12-16T18:11:09Z",
+              "notes": "FormPortal comes to Android, draws its own titlebar on Linux and Windows, and can use a language model of your own.\n\nNew\n- Android: FormPortal for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: FormPortal lists the Form family from the same signed catalogue, installs each app's Android build and updates it when a newer one is out.\n- Linux and Windows: FormPortal draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n- macOS: the same menus are in the menu bar at the top of the screen, and none is drawn in the window.\n- Your own language model for FormPortal's assistant, in Preferences, Keys, Language model. It is off until you turn it on, and it only reads.\n- Ask your agent lists OpenCode and Ollama beside the agents it knew, and a Not found list with the line that installs each missing one.\n\nChanged\n- When an agent's formportal entry starts another copy of FormPortal, FormPortal points it at the copy you are running and tells you.\n- Grok is now named Grok Build, xAI's name for it.\n- The three browser demos are rebuilt.\n\nFixed\n- On KDE and other Linux desktops, FormPortal no longer shows the desktop's titlebar above its own bar.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formportal-0.85.0-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formportal/0.85.0/formportal-0.85.0-android-arm64.apk",
+                  "bytes": 38539865,
+                  "sha256": "6451be9a793ce12688f6ce9d74fc7106fc193e72eebedcebe177bde1c6e69cb6",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "appimage",
+                  "file": "formportal-0.85.0-linux-arm64.AppImage",
+                  "url": "https://dl.formai.studio/formportal/0.85.0/formportal-0.85.0-linux-arm64.AppImage",
+                  "bytes": 109857288,
+                  "sha256": "acc549852755989ef18cbddc675a03e1a23f9f33dbd1dfe74e98e87a208de7d9",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "deb",
+                  "file": "formportal-0.85.0-linux-arm64.deb",
+                  "url": "https://dl.formai.studio/formportal/0.85.0/formportal-0.85.0-linux-arm64.deb",
+                  "bytes": 34037660,
+                  "sha256": "01d446e664ce19869ada10d463214044062420faf52418a197b7324c033c4a79",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "rpm",
+                  "file": "formportal-0.85.0-linux-arm64.rpm",
+                  "url": "https://dl.formai.studio/formportal/0.85.0/formportal-0.85.0-linux-arm64.rpm",
+                  "bytes": 34036076,
+                  "sha256": "6d23ab67e1b649e32532656a3c99b9fe56bf6fe811334c049d430654c0b3ab30",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formportal-0.85.0-linux-x86_64.AppImage",
+                  "url": "https://dl.formai.studio/formportal/0.85.0/formportal-0.85.0-linux-x86_64.AppImage",
+                  "bytes": 112282104,
+                  "sha256": "1194a4d578c50cb9f68df24095f173bcd6a6528c82b53a05a1dbb1e8da6270d3",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formportal-0.85.0-linux-x86_64.deb",
+                  "url": "https://dl.formai.studio/formportal/0.85.0/formportal-0.85.0-linux-x86_64.deb",
+                  "bytes": 34586536,
+                  "sha256": "3212cd9bdd85803ad609b413bd5c30e4c728959330f68aad5e4f746aed13d453",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formportal-0.85.0-linux-x86_64.rpm",
+                  "url": "https://dl.formai.studio/formportal/0.85.0/formportal-0.85.0-linux-x86_64.rpm",
+                  "bytes": 34590650,
+                  "sha256": "3bae18c10d821d22bd0e7822839ae128275b820b33c26341116f41bed6ad6e4e",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formportal-0.85.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formportal/0.85.0/formportal-0.85.0-macos-arm64.dmg",
+                  "bytes": 33675275,
+                  "sha256": "65421a10fbd5838ef45d992b00e120cd6aa7e6768bcc463dbf9dc4450200dfdb",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formportal-0.85.0-macos-x86_64.dmg",
+                  "url": "https://dl.formai.studio/formportal/0.85.0/formportal-0.85.0-macos-x86_64.dmg",
+                  "bytes": 34466039,
+                  "sha256": "e7746e555f82db0031913fe4db41ef22ec7ef5ce3639a784e5d0b6bb99c87a76",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "arm64",
+                  "kind": "nsis",
+                  "file": "formportal-0.85.0-windows-arm64-setup.exe",
+                  "url": "https://dl.formai.studio/formportal/0.85.0/formportal-0.85.0-windows-arm64-setup.exe",
+                  "bytes": 29524288,
+                  "sha256": "a560b0755be56800f62311352143df69def5e3c595d3e7137585213eea648d11",
+                  "minimum_os": "Windows 10"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formportal-0.85.0-windows-x86_64-setup.exe",
+                  "url": "https://dl.formai.studio/formportal/0.85.0/formportal-0.85.0-windows-x86_64-setup.exe",
+                  "bytes": 30245840,
+                  "sha256": "0d0168d6f13f0967de1a7f53f8e362169f55f2b8ca7d9bf432c2d2f85ccd94e7",
+                  "minimum_os": "Windows 10"
+                }
+              ],
+              "commit": "1e8643add6dabcbd0780eba32a7d1b56634a1a72",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formportal/0.85.0/form-app.json",
+                  "bytes": 2843,
+                  "sha256": "1f467f33fbfa3dfc228c19612f10d82c177de112ec30f4bcee575ca35b859846"
+                },
+                "skills": {
+                  "file": "formportal-skills-v0.85.0.zip",
+                  "url": "https://dl.formai.studio/formportal/0.85.0/formportal-skills-v0.85.0.zip",
+                  "bytes": 47280,
+                  "sha256": "6ff428d7fd19614760d533c6470803f266015919b654c05d48140e689cd5ad16"
+                }
+              }
+            },
             {
               "version": "0.84.1",
               "published": "2026-12-15T01:19:08Z",
@@ -638,129 +771,6 @@
                 "skills": {
                   "file": "formportal-skills-v0.80.1.zip",
                   "url": "https://dl.formai.studio/formportal/0.80.1/formportal-skills-v0.80.1.zip",
-                  "bytes": 44954,
-                  "sha256": "69989e44e39a9113fbbe6fbb17006f4c388f0655c2395a18c4c5358e5cf31de1"
-                }
-              }
-            },
-            {
-              "version": "0.80.0",
-              "published": "2026-12-12T02:42:41Z",
-              "notes": "Grok joins the agents, a new accent, an interface size, and Form apps installed as AppImages get their place in your applications menu.\n\nNew\n- Grok (xAI's Grok Build) is the fifth agent beside Claude Code, Codex, Cursor and Antigravity: Preferences, FormPortal in your agent, and every app's AI tools tab connect it.\n- The Form spectrum, the gradient of the FormAI mark, is the default accent for new users. A saved accent and your chosen look stay exactly as they were.\n- Interface size in Preferences, Interface: 75, 90, 100, 110, 125 or 150%, or any size from 50 to 200%. Ctrl or Cmd with +, - and 0 change it anywhere, and on macOS the View menu has Zoom In, Zoom Out and Actual Size.\n- Linux AppImage: FormPortal adds itself to your applications menu, with its icons, the first time it starts, says so once with a Remove button, and Preferences, General can turn it off at any time.\n- Linux: an app FormPortal installs as an AppImage gets its applications menu entry and icons, kept pointing at the installed version after updates and Go back, and taken out when the app is removed.\n- About shows FormPortal's version.\n\nChanged\n- Text on the accent colour is black or white, whichever reads better, so an orange or yellow accent now has black text.\n- The app pages of FormTools, FormRig, FormFabric, FormCraft, FormBlocks, FormAvatar, FormSocial and FormNET give the new ports those apps moved to, so no two Form apps use the same one.\n\nFixed\n- Linux AppImage: FormPortal no longer crashes at start on Wayland desktops. It now uses the system's Wayland libraries when there are some; FORMPORTAL_BUNDLED_WAYLAND=1 keeps its own copies.\n- Windows: Ask your agent no longer puts your question on the command line, where the command interpreter could change or act on it. Claude Code and Codex read it on standard input, and Grok from a private file.\n- Ask your agent's \"Asking\" and \"It could not answer\" lines, and the sentence on each app's AI tools tab, are translated in Spanish.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "appimage",
-                  "file": "formportal-0.80.0-linux-arm64.AppImage",
-                  "url": "https://dl.formai.studio/formportal/0.80.0/formportal-0.80.0-linux-arm64.AppImage",
-                  "bytes": 109611528,
-                  "sha256": "82ffff8135d092c4dd077fa4b77e7fe42042095834640f72e34bbc03ed3c6014",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "deb",
-                  "file": "formportal-0.80.0-linux-arm64.deb",
-                  "url": "https://dl.formai.studio/formportal/0.80.0/formportal-0.80.0-linux-arm64.deb",
-                  "bytes": 33770788,
-                  "sha256": "64ee1550134ac3cebf1f591f6ee71dfbd1e8aaaca3aa428b277490743fddfa87",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "rpm",
-                  "file": "formportal-0.80.0-linux-arm64.rpm",
-                  "url": "https://dl.formai.studio/formportal/0.80.0/formportal-0.80.0-linux-arm64.rpm",
-                  "bytes": 33777723,
-                  "sha256": "0fcf84d571cd69b1a1e7bf37c8f43a7b82c8c2351b17315d655af37591570fbf",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formportal-0.80.0-linux-x86_64.AppImage",
-                  "url": "https://dl.formai.studio/formportal/0.80.0/formportal-0.80.0-linux-x86_64.AppImage",
-                  "bytes": 112032248,
-                  "sha256": "7caad7b4127ddf0b6d1560044371e64f017cf29c404024fd3dc3e4e57f6c53fd",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formportal-0.80.0-linux-x86_64.deb",
-                  "url": "https://dl.formai.studio/formportal/0.80.0/formportal-0.80.0-linux-x86_64.deb",
-                  "bytes": 34321408,
-                  "sha256": "04a44a04eb0fa5bb6fb3f2ec8efa1ce12849c51474000cd8175c18170f25c75e",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formportal-0.80.0-linux-x86_64.rpm",
-                  "url": "https://dl.formai.studio/formportal/0.80.0/formportal-0.80.0-linux-x86_64.rpm",
-                  "bytes": 34325525,
-                  "sha256": "4e0ad7c9b83755fc0d8d29f254277339627baf8f8f2e17dc3ba9ac009e98668f",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formportal-0.80.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formportal/0.80.0/formportal-0.80.0-macos-arm64.dmg",
-                  "bytes": 33416293,
-                  "sha256": "c78e86bdffb47e7dd295b5c926f7c18ea7f953fc1fffa1171c49988d410b55a1",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formportal-0.80.0-macos-x86_64.dmg",
-                  "url": "https://dl.formai.studio/formportal/0.80.0/formportal-0.80.0-macos-x86_64.dmg",
-                  "bytes": 34216116,
-                  "sha256": "581ff4bbd604e1c2624134362cebb0e88e78d56746d3db43f2b5862456d106af",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "arm64",
-                  "kind": "nsis",
-                  "file": "formportal-0.80.0-windows-arm64-setup.exe",
-                  "url": "https://dl.formai.studio/formportal/0.80.0/formportal-0.80.0-windows-arm64-setup.exe",
-                  "bytes": 29255504,
-                  "sha256": "ebb3b9663a01c254772a1e584601c156241f654df5155a01463719c25da5a468",
-                  "minimum_os": "Windows 10"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formportal-0.80.0-windows-x86_64-setup.exe",
-                  "url": "https://dl.formai.studio/formportal/0.80.0/formportal-0.80.0-windows-x86_64-setup.exe",
-                  "bytes": 29939696,
-                  "sha256": "2a6a3dfa9ceb4b14f6f6c613987ab6884aadc9f48d8000e7c31c765df7ac13b9",
-                  "minimum_os": "Windows 10"
-                }
-              ],
-              "commit": "13abcfaf72d0382b524fe505db8f0f9e7bb6538f",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formportal/0.80.0/form-app.json",
-                  "bytes": 2736,
-                  "sha256": "d74035013a5810a53ffb57743355a241c545764ba90bbc6d52b9b010bdccab25"
-                },
-                "skills": {
-                  "file": "formportal-skills-v0.80.0.zip",
-                  "url": "https://dl.formai.studio/formportal/0.80.0/formportal-skills-v0.80.0.zip",
                   "bytes": 44954,
                   "sha256": "69989e44e39a9113fbbe6fbb17006f4c388f0655c2395a18c4c5358e5cf31de1"
                 }
