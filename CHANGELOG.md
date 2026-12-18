@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.35.3 · 2026-12-18
+
+- FormDeck is listed under the id `formdeck`, its own name, instead of the legacy `formslide`, in the catalogue and in each new release's form-app.json. FormPortal 0.86.0 reads either id and moves FormDeck installs kept under `formslide`; publish it before this reaches the catalogue.
+- The 550 tests pass.
+
 ## v0.35.2 · 2026-12-16
 
 - Android: an android extra's Gradle asks Google's mirror of Maven Central before Maven Central itself. FormCite's and FormTools' APK builds stopped with "Plugin com.chaquo.python 17.2.0 was not found" because Maven Central answered 429 Too Many Requests; Gradle now finds the plugin and the other Maven Central libraries on the mirror, and still falls back to each app's own repositories.
