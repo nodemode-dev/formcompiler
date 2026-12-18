@@ -1,7 +1,7 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2026-12-18T09:32:56Z",
+  "generated": "2026-12-18T23:24:24Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
@@ -10335,6 +10335,1656 @@
                   "url": "https://dl.formai.studio/formDAM/1.32.0/form-app.json",
                   "bytes": 312,
                   "sha256": "aaf1fe213397fa033f0416dc22cbc3795d47653130baad3b0594325d71e1164e"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "formdeck",
+      "name": "FormDeck",
+      "kind": "slides",
+      "summary": "Presentations: build slides, present and export.",
+      "identifier": "ai.nodemode.formdeck",
+      "repository": "https://github.com/nodemode-dev/formdeck",
+      "licence": "Apache-2.0",
+      "project_extensions": [
+        ".fdec"
+      ],
+      "state": "live",
+      "agents": {
+        "mcp": true,
+        "skills": true
+      },
+      "channels": {
+        "stable": {
+          "version": "0.51.0",
+          "published": "2026-12-16T21:26:11Z",
+          "notes": "FormDeck comes to Android, and gets language model providers in the chat panel, OpenCode and Ollama in the agent dock, and its own title bar on Linux and Windows.\n\nNew\n- Android: FormDeck for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: Remove Background works in the app, on the graphics chip where the device offers WebGPU and on the processor otherwise.\n- Android: Claude Code, Codex, OpenCode and Grok Build run inside Termux from the agent dock, which lists the ones Termux has and shows the two setup steps when it is not ready. Ollama is reached by its address.\n- Language model providers in the chat panel: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address. Test connection lists the provider's models.\n- OpenCode and Ollama join the agent dock, with Install buttons. An OpenCode tab is connected to FormDeck's tools, and an Ollama tab runs the model you chose.\n- Linux and Windows: FormDeck draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- The chat panel's Anthropic, OpenAI-compatible and Ollama choices became one Language model provider choice, and your settings move into it by themselves.\n- Keys are kept in the system keychain, or where there is none in an encrypted file only you can read, with its key kept apart from it.\n- Grok is now named Grok Build, xAI's name for it.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n- Every new sentence is translated into all 25 languages.\n\nKnown issues\n- Android: terminal tabs and the desktop agent programs are not available, and agents cannot use the remove_background tool there; the window's Remove Background works.\n- The Android app has not been tried on a device for this release.\n- Translations are machine quality and have not been reviewed by native speakers.",
+          "origin": "store",
+          "artifacts": [
+            {
+              "platform": "android",
+              "arch": "arm64",
+              "kind": "apk",
+              "file": "formdeck-0.51.0-android-arm64.apk",
+              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-android-arm64.apk",
+              "bytes": 78729220,
+              "sha256": "221d66bdb4e0b6c9ac42fd126d4588e94601fdc26559d2863cbd9eecfc774412",
+              "minimum_os": ""
+            },
+            {
+              "platform": "linux",
+              "arch": "arm64",
+              "kind": "appimage",
+              "file": "formdeck-0.51.0-linux-arm64.AppImage",
+              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-linux-arm64.AppImage",
+              "bytes": 252496392,
+              "sha256": "fc32634975435c92215abbcea1c6817e35f4a32d28945276748e1fbcecd6bb44",
+              "minimum_os": ""
+            },
+            {
+              "platform": "linux",
+              "arch": "arm64",
+              "kind": "deb",
+              "file": "formdeck-0.51.0-linux-arm64.deb",
+              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-linux-arm64.deb",
+              "bytes": 165745140,
+              "sha256": "325836ccf9a1d428a7f3b36782ed9186c51137961dfed8b00bb637596f431eb4",
+              "minimum_os": ""
+            },
+            {
+              "platform": "linux",
+              "arch": "arm64",
+              "kind": "rpm",
+              "file": "formdeck-0.51.0-linux-arm64.rpm",
+              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-linux-arm64.rpm",
+              "bytes": 165744797,
+              "sha256": "7086dbad9d3bf6b2f6cbc75656f201f851d3da3bd24ef27277bfa39135ce9ba2",
+              "minimum_os": ""
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "kind": "appimage",
+              "file": "formdeck-0.51.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-linux-x64.AppImage",
+              "bytes": 259189240,
+              "sha256": "6ae6a3706f0527afadc4fbaea8630fdc13fe3ba85301d6605bcd52672a77862a",
+              "minimum_os": ""
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "kind": "deb",
+              "file": "formdeck-0.51.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-linux-x64.deb",
+              "bytes": 170141956,
+              "sha256": "eefc762f448075f15eb3fde04e019445a3fcb0faad1fdefaf95a15ce630c5022",
+              "minimum_os": ""
+            },
+            {
+              "platform": "linux",
+              "arch": "x86_64",
+              "kind": "rpm",
+              "file": "formdeck-0.51.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-linux-x64.rpm",
+              "bytes": 170147079,
+              "sha256": "82815a4753cc86b46d400307b37131fc811cabd4337c710822483ed5cc22a709",
+              "minimum_os": ""
+            },
+            {
+              "platform": "macos",
+              "arch": "arm64",
+              "kind": "dmg",
+              "file": "formdeck-0.51.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-macos-arm64.dmg",
+              "bytes": 143461831,
+              "sha256": "9801bd0c44e546f146ba69ddda42daf4ba8896521eda5595c3199a0b36720e61",
+              "minimum_os": "macOS 12"
+            },
+            {
+              "platform": "macos",
+              "arch": "x86_64",
+              "kind": "dmg",
+              "file": "formdeck-0.51.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-macos-x64.dmg",
+              "bytes": 145465492,
+              "sha256": "fbe566b16c731d0d7197645979c6da5e8ab8de50454693b76ea4398a032060a5",
+              "minimum_os": "macOS 12"
+            },
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "kind": "zip",
+              "file": "formdeck-0.51.0-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-windows-x64-portable.zip",
+              "bytes": 144596224,
+              "sha256": "406e495bad0755d7bbb758d04c8e6203ecec0d87dc647bbe93150163dca5e520",
+              "minimum_os": ""
+            },
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "kind": "nsis",
+              "file": "formdeck-0.51.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-windows-x64-setup.exe",
+              "bytes": 144307464,
+              "sha256": "90d45d518fb5d991a3b6f523b8826fcd521f36e7684fcfc721f454c03b830b02",
+              "minimum_os": ""
+            },
+            {
+              "platform": "windows",
+              "arch": "x86_64",
+              "kind": "msi",
+              "file": "formdeck-0.51.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-windows-x64.msi",
+              "bytes": 145137664,
+              "sha256": "f42c01ba79cd43d59100477c8b572d286364abf3c2c373f366d6334610d24255",
+              "minimum_os": ""
+            }
+          ],
+          "commit": "492758962f0b3d20acefa5037813b8b87d2a1e7d",
+          "agents": {
+            "manifest": {
+              "file": "form-app.json",
+              "url": "https://dl.formai.studio/formdeck/0.51.0/form-app.json",
+              "bytes": 2815,
+              "sha256": "7fdb7717d041eafb065a7eb3c9071b3a51342b0f4aff9db4dcb87c0281d22bfb"
+            },
+            "skills": {
+              "file": "formdeck-skills-v0.51.0.zip",
+              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-skills-v0.51.0.zip",
+              "bytes": 154008,
+              "sha256": "010b33b99f09b5a3764966b5ffaa882fa349cb2947250c74dc262c334f4ead4a"
+            }
+          },
+          "history": [
+            {
+              "version": "0.50.0",
+              "published": "2026-12-12T02:42:54Z",
+              "notes": "The Form family's suite release: Grok as a fifth agent program, one-click installs, safer starts on Windows, 26 themes, an interface size, and the Linux AppImage on Wayland and in your applications menu.\n\nNew\n- Agents: Grok (xAI's Grok Build) is the fifth agent program, beside Claude Code, Codex, Cursor and Antigravity, with a tab of its own in the agent dock, connected to FormDeck's tools.\n- Agents: a program that is not on this computer gets an Install button in the agent dock. One click runs its maker's own installer in a new tab, with the command shown, and opens the program when it is done.\n- Themes: the Form family's 26, among them FORM-DARK and an AMOLED Black that is true black on every surface. New users start on FORM-DARK with FormDeck's own accent; a theme and accent you already chose stay as they were. Text on the accent colour turns black or white, whichever reads better.\n- Interface size: 75, 90, 100, 110, 125 or 150%, or any size from 50 to 200%, with Zoom In, Zoom Out and Actual Size in the View menu.\n- Linux AppImage: FormDeck adds itself to your applications menu, with its icon, the first time it starts. A notice says so with a Remove button, and a setting turns it off at any time.\n- Linux: FormDeck also comes as a Flatpak.\n- The Home side panel reads FormDeck by nodemode.ai, and its agents row shows all five names.\n- Every new label is translated in all 25 languages.\n\nFixed\n- Linux AppImage: FormDeck no longer crashes at start on Wayland desktops. It now uses the system's Wayland libraries when there are some; FORMDECK_BUNDLED_WAYLAND=1 keeps its own copies.\n- Windows: Claude Code starts even when the command interpreter would refuse its words, such as a path with a space or a first prompt with &, % or quotes. Its settings and instructions go in private files, and a first prompt that cannot be passed is typed into the tab once it is ready.\n- Windows: the terminal tab starts your shell even when COMSPEC is quoted or names a missing file.\n- Windows: the installer stops a running FormDeck engine before it replaces or removes files, so an update no longer stops with a file-in-use error.\n- Windows: the Cursor install line shown in the dock is Cursor's PowerShell line.\n\nKnown issues\n- In a browser tab the interface size is CSS zoom, so at 150% a tall dialog can be taller than the window. The desktop app is not affected.\n- The translations are machine translations and have not been reviewed by native speakers.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.50.0-linux-arm64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-0.50.0-linux-arm64.AppImage",
+                  "bytes": 239811080,
+                  "sha256": "d92510541cb2590ef4b3ca3d03198ed5d4b5527ab97433622786da686ee9dcdf",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "deb",
+                  "file": "formdeck-0.50.0-linux-arm64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-0.50.0-linux-arm64.deb",
+                  "bytes": 153070844,
+                  "sha256": "c36bd98888a5dbcd95d23caff054d71be8e4a25ac728868bc5a6b630b5bd7d7b",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.50.0-linux-arm64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-0.50.0-linux-arm64.rpm",
+                  "bytes": 153074312,
+                  "sha256": "66b4caa2aeef2eb3a0fcf1f68f6cf3a6bd09771978395658c4e21110e7247abf",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.50.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-0.50.0-linux-x64.AppImage",
+                  "bytes": 246548984,
+                  "sha256": "ecb6aaf148d5b7abe8f4c5a5550c82016263be2d93d94b095f909c4e844e85a8",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formdeck-0.50.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-0.50.0-linux-x64.deb",
+                  "bytes": 157469632,
+                  "sha256": "97a2519916a0a55ced94f0d6b942bd49360bb70df3c7f9c784f324370c62aa2a",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.50.0-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-0.50.0-linux-x64.rpm",
+                  "bytes": 157472464,
+                  "sha256": "4b1b330905b74a20bc3295b6a66192e59483ca158ff4c72cf9ce6965c3b381dc",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.50.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-0.50.0-macos-arm64.dmg",
+                  "bytes": 130713813,
+                  "sha256": "29689caaf0a04ee03bee68a0988cc9a00bbe8c2aab6761075916a3db3893a569",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.50.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-0.50.0-macos-x64.dmg",
+                  "bytes": 132654546,
+                  "sha256": "b626294352d94650d8065731d3c0d7739f2feff81438f89ddf11ee1c13abf8e3",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formdeck-0.50.0-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-0.50.0-windows-x64-portable.zip",
+                  "bytes": 131929289,
+                  "sha256": "2799fb20f096bd0328353781660190a2e117b1d242ca467a8488a2fec9817c2b",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formdeck-0.50.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-0.50.0-windows-x64-setup.exe",
+                  "bytes": 131576992,
+                  "sha256": "bb188faae031cab73c1f9d0af4dd07d357955a554a51ff09e7945aeab307dc7e",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formdeck-0.50.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-0.50.0-windows-x64.msi",
+                  "bytes": 132456448,
+                  "sha256": "37b00c9a93263109ba4988c1f63102eaa449e9b7799dd8de468299bfbf73dd8e",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "d3b016782064655c6c2bd608d22e6978bdfed8a1",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formdeck/0.50.0/form-app.json",
+                  "bytes": 2815,
+                  "sha256": "be44ea2269080535c0b7768d21acb1f4675668bdaab82958a683d8dee86252f6"
+                },
+                "skills": {
+                  "file": "formdeck-skills-v0.50.0.zip",
+                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-skills-v0.50.0.zip",
+                  "bytes": 151941,
+                  "sha256": "8c11786b4764b36eba71465e8eab1ebbf15feeac62c5ff9371026e25c9f85d40"
+                }
+              }
+            },
+            {
+              "version": "0.49.0",
+              "published": "2026-12-02T23:50:26Z",
+              "notes": "This release makes decks quicker to design and easier to share. Copy a slide as a picture, cut a picture's background out on your own computer, set a slide's background and its opacity in one or two clicks, and let the editor follow your agent from slide to slide. Slide Show gets an Auto-advance switch, sharper animated pictures and video poster frames.\n\nNew\n- Copy Slide as Picture: Edit menu, the slide's right-click menu, or Alt+Ctrl+C (Option-Command-C on a Mac) copies the current slide, or every selected slide, as a picture. Paste it into any slide, in FormDeck or in another app. Several slides paste as a cascade, and one Undo takes them all back.\n- Remove Background: on the Picture Format tab, in the picture's right-click menu and in Format, Picture. It runs on your computer, so your pictures never leave it. The first time, FormDeck offers a one-time 176 MB download that every deck shares. A pill on the picture shows progress, Cancel or Esc stops it, and the result keeps its transparency. Undo or Restore Background brings the original back. Preferences, Editing, Pictures installs or removes the model.\n- Pictures from websites: paste a picture you copied from a web page, or a picture's address, and it lands on the slide as a picture. Dragging a picture from a browser window onto the slide works in the browser version.\n- Background in the Design tab: one click applies your last background colour, and the menu next to it has theme and recent colours, opacity, gradient, picture, Apply to all slides and Reset to layout. With nothing selected, the right panel shows background swatches and an opacity field too. Background is also on the Slide menu and the slide's right-click menu.\n- Colour schemes and variants in the Design tab: nine colour schemes, and four variants that swap light and dark or move the accent colours along.\n- Opacity in every colour picker: a slider with a percent field, a row of recent colours that remembers each one's opacity, and a hex field. Translucent colours show over a checkerboard. Opacity looks the same on the slide, in the show, and in PNG, PDF and .pptx files.\n- Follow agent: a new button left of Notes in the bottom bar, off until you turn it on (Alt+Shift+F). While it is on, the editor goes to the slide your agent is working on, and in slide sorter view it highlights that slide and scrolls to it. It waits while you type. When the agent works in another open deck, a Go there notice offers to switch. Orange when on.\n- Auto-advance: a switch and a Seconds field in the Slide Show tab, the A key during the show, and a button in the show's controls and Presenter View. Off until you turn it on. A slide's own timing wins, and a playing video, the pen, the laser and the slide picker hold it.\n- The right panel's sections move: drag a section by its grip, drop a tab on another section to put them together, or pull a tab out to make a section of its own. Alt+Up and Alt+Down move the focused section from the keyboard. Drag the line between two sections to share their height, and double-click it to reset. View, Reset Panel Layout puts everything back. Your layout is remembered.\n- A Back to decks button at the top left of Home returns to the deck you had open. Alt+Left works too, and so does Esc.\n- Agents: a remove_background tool, which asks you before it downloads the model.\n\nImproved\n- The agent dock opens on Claude Code when it is installed, and on a terminal with the install line when it is not. A tab you pick yourself is remembered.\n- Save and Save As to a new file name rename the deck in its tab, the window title, Home and your recent decks at once. Saving a new, unnamed deck asks for a name.\n- The agent button and the gear now sit together at the far right of the top bar. View, Agent Dock names the dock, and Preferences has an Agents section with Show the agent dock.\n- Esc closes any right-click menu and puts the keyboard back where it was.\n...",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.49.0-linux-arm64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.49.0/formdeck-0.49.0-linux-arm64.AppImage",
+                  "bytes": 239528456,
+                  "sha256": "f918ec8b0d1c712713d0a7c8d5622e7844db3c7a1d141e2607591fb62c420f0a",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "deb",
+                  "file": "formdeck-0.49.0-linux-arm64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.49.0/formdeck-0.49.0-linux-arm64.deb",
+                  "bytes": 152830468,
+                  "sha256": "891c3534763dc841cedfa661cf53ed63a69bf18c9f6a5e5a2f252f5a413c0293",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.49.0-linux-arm64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.49.0/formdeck-0.49.0-linux-arm64.rpm",
+                  "bytes": 152829654,
+                  "sha256": "5862e2e0cbc037e110365e5f5886f9b490e6a232fb045b943accbb8a3eacbfee",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.49.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.49.0/formdeck-0.49.0-linux-x64.AppImage",
+                  "bytes": 246315512,
+                  "sha256": "44e54379d5036d82bbe386a207303aa5dc845f72ee045e87b973fa05bacb2282",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formdeck-0.49.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.49.0/formdeck-0.49.0-linux-x64.deb",
+                  "bytes": 157230572,
+                  "sha256": "f7ebc72c4a610aeca9103476f21ea33ac185d58331aa90616da04fc537088ce0",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.49.0-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.49.0/formdeck-0.49.0-linux-x64.rpm",
+                  "bytes": 157237014,
+                  "sha256": "02af75364e4a034a7ac89f433ff7c33631daa899d7db1ba01bf796561f2dcfcd",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.49.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.49.0/formdeck-0.49.0-macos-arm64.dmg",
+                  "bytes": 130499297,
+                  "sha256": "055b094dbba3137bfae0483a3dba2d62c92b43d4abbbb218e24ac98aed4bed12",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.49.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.49.0/formdeck-0.49.0-macos-x64.dmg",
+                  "bytes": 132513863,
+                  "sha256": "59b49bc1801d101eae59ad2214049f4b89b77c2759f66c9c0e377d6d6d31fac1",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formdeck-0.49.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formdeck/0.49.0/formdeck-0.49.0-windows-x64-setup.exe",
+                  "bytes": 131361728,
+                  "sha256": "d023a9430346212a1e7cf1742dc76c56fac5c606c6c1800eab9add2351ed0cf1",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formdeck-0.49.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formdeck/0.49.0/formdeck-0.49.0-windows-x64.msi",
+                  "bytes": 132247552,
+                  "sha256": "81d9acfa50b792890f16760933f8b2f928bce04093a680ae589b3148eac4b992",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "4b304513be00db0b95c4fec1fa3d76a05b474810",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formdeck/0.49.0/form-app.json",
+                  "bytes": 2815,
+                  "sha256": "53d12082b4ca1db1b6c4b34d01dca8c66ab76081ac03e243560ce31fd83b6b82"
+                },
+                "skills": {
+                  "file": "formdeck-skills-v0.49.0.zip",
+                  "url": "https://dl.formai.studio/formdeck/0.49.0/formdeck-skills-v0.49.0.zip",
+                  "bytes": 151485,
+                  "sha256": "e6bc44eb9d2d888d8cb7ebeda2e0584d005b6ff1ec7f89ba7090b7a134a72f47"
+                }
+              }
+            },
+            {
+              "version": "0.47.0",
+              "published": "2026-12-01T02:15:22Z",
+              "notes": "Menus now always open below the menu bar and tell you when there is more to scroll to, and saves and exports are safer.\n\nNew\n- A menu that is too long for the window shows a soft fade and a small down arrow at its bottom while more items are below. Both go away when you reach the last item.\n- Help now shows the third-party notices for everything the app ships.\n\nFixed\n- Menu bar menus no longer run off the bottom of a short window. They are now at most three quarters of the window tall and scroll inside, and their submenus no longer open over the menu bar.\n- Right-click menus, ribbon menus and the menus on Home cards no longer slide up over the menu bar when opened low in a small window. They still open at the pointer.\n- Saving or exporting no longer leaves a cut-short file if the write fails partway. The file is replaced whole or not at all.\n- Exporting the same deck again without choosing a path now saves a new file, such as Title (2).pptx, instead of replacing the earlier export.\n- Saving over a file that is a shortcut (symbolic link) keeps the link instead of replacing it with a plain file.\n- On Windows, the Chat prompt reaches Claude Code in full, even when it has line breaks.\n- An agent now asks before it exports a deck to a folder of its choosing.\n- A window opened from a share link is treated as a guest from the start, so agent questions are never sent to it.\n\nUnder the hood\n- Library files opened directly in a browser are served as plain data and cannot run script.\n- On Windows, agent programs installed through npm are started directly, and unsafe command words are refused with a clear message.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.47.0-linux-arm64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.47.0/formdeck-0.47.0-linux-arm64.AppImage",
+                  "bytes": 214329864,
+                  "sha256": "b03e520e1306e58a9316c64cd7b62f7f942122d47de027fd2c16e5062890c11d",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "deb",
+                  "file": "formdeck-0.47.0-linux-arm64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.47.0/formdeck-0.47.0-linux-arm64.deb",
+                  "bytes": 127670170,
+                  "sha256": "59ca20da4e9252caef54124ea7dd1bb582231af59faa9474b6905b73d742087b",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.47.0-linux-arm64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.47.0/formdeck-0.47.0-linux-arm64.rpm",
+                  "bytes": 127671254,
+                  "sha256": "81ad38776fbc3e1c5d8628d16514996ba54a7ccfbd52f38d7afa5bbae736becc",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.47.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.47.0/formdeck-0.47.0-linux-x64.AppImage",
+                  "bytes": 219101688,
+                  "sha256": "84e5e6b33e5f0546896bc6699cdc3e209684623ca14742bf66e36068a558c921",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formdeck-0.47.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.47.0/formdeck-0.47.0-linux-x64.deb",
+                  "bytes": 130046960,
+                  "sha256": "08734bcdb451454dbb248eb80f3299ac5ff4702c88fc7919565bed9451656873",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.47.0-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.47.0/formdeck-0.47.0-linux-x64.rpm",
+                  "bytes": 130049513,
+                  "sha256": "46019ae48483c6ca9f45bc782a293160f4068b3fc587d828e7b0e29b4f02d447",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.47.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.47.0/formdeck-0.47.0-macos-arm64.dmg",
+                  "bytes": 105568234,
+                  "sha256": "53b57f69aea80c7bb8347eeff1d9f6f38c7469def0ceefda6067f7e111dedd91",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.47.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.47.0/formdeck-0.47.0-macos-x64.dmg",
+                  "bytes": 107936915,
+                  "sha256": "b81ef04987ce5d87e346d1ee29cf13dd9139a7d60d4531942a40629655916bb4",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formdeck-0.47.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formdeck/0.47.0/formdeck-0.47.0-windows-x64-setup.exe",
+                  "bytes": 104248640,
+                  "sha256": "fa4d0e5a6c7501c86e470f967ad6815ca32e66ef04242ffe945e1f6c34bf901a",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formdeck-0.47.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formdeck/0.47.0/formdeck-0.47.0-windows-x64.msi",
+                  "bytes": 105066496,
+                  "sha256": "462af1b12e58b248b609004c6f49fe791f04676de446eeff32066b2113c34501",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "d332149025f65c6218ed70e225f9ef4b738d431e",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formdeck/0.47.0/form-app.json",
+                  "bytes": 2815,
+                  "sha256": "0b8b52832ffa30f9cd9ed9654b42aa7e42d2b1a5e6eed0bdbe333efb044e89f2"
+                },
+                "skills": {
+                  "file": "formdeck-skills-v0.47.0.zip",
+                  "url": "https://dl.formai.studio/formdeck/0.47.0/formdeck-skills-v0.47.0.zip",
+                  "bytes": 151117,
+                  "sha256": "fe8dac11ada359de79f5c2dca11a9c24a426cdede32f73de7a810dd61049e6e7"
+                }
+              }
+            },
+            {
+              "version": "0.46.3",
+              "published": "2026-11-21T17:30:15Z",
+              "notes": "This release carries 0.46.2 as well, which was never published on its own.\n\nNew\n\n- Every sentence in the window can now be translated: the last ones that were English only are in all 25 languages.\n- The Help line about keyboard shortcuts is translated in all 25 languages too. No native speaker has read these new translations yet, so tell us if one reads badly.\n\nFixed\n\n- The message about the engine no longer appears during a normal start. It waits long enough for the engine to come up.\n- When the engine refuses the window, the message now says why.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.46.3-linux-arm64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.46.3/formdeck-0.46.3-linux-arm64.AppImage",
+                  "bytes": 214088200,
+                  "sha256": "27026d006c5676034b4f6dc829e98f0cc4aca1173b9157452f33075b4f7d6f76",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "deb",
+                  "file": "formdeck-0.46.3-linux-arm64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.46.3/formdeck-0.46.3-linux-arm64.deb",
+                  "bytes": 127408452,
+                  "sha256": "837b53da932d09d55ad066cc11111e1de15998be8642f5811073087ea2aa43b6",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.46.3-linux-arm64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.46.3/formdeck-0.46.3-linux-arm64.rpm",
+                  "bytes": 127407260,
+                  "sha256": "01ac1ca56261f18a6e00cedd99b1ae885711c7236497ade83c399559183013d9",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.46.3-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.46.3/formdeck-0.46.3-linux-x64.AppImage",
+                  "bytes": 218860024,
+                  "sha256": "3146290b70c590695ecae36064d05ac1412dfe5e6f495da4425afc7fa1ad0193",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formdeck-0.46.3-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.46.3/formdeck-0.46.3-linux-x64.deb",
+                  "bytes": 129778608,
+                  "sha256": "a3634cf3f715ce39e35dabdfc792256b61d533eab9d10ea8b2d58b829cf632d8",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.46.3-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.46.3/formdeck-0.46.3-linux-x64.rpm",
+                  "bytes": 129783383,
+                  "sha256": "e418a7e1999a56ba64d38a58d494526b965e581f81a85d9f5bbb3333d3946a1e",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.46.3-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.46.3/formdeck-0.46.3-macos-arm64.dmg",
+                  "bytes": 105277621,
+                  "sha256": "d7615e40b25d664b5ef95e4f6239da7cee064b77736451a8779baa31efe52392",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.46.3-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.46.3/formdeck-0.46.3-macos-x64.dmg",
+                  "bytes": 107691489,
+                  "sha256": "aaf31beb522a504fc44fd80e23f9263131b43ff089dae729373c85ff288b4b9e",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formdeck-0.46.3-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formdeck/0.46.3/formdeck-0.46.3-windows-x64-setup.exe",
+                  "bytes": 103883168,
+                  "sha256": "d2f63671aac19311d4fab8958f4378514cca4ac55e02da4747c7001089dcf1f7",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formdeck-0.46.3-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formdeck/0.46.3/formdeck-0.46.3-windows-x64.msi",
+                  "bytes": 104595456,
+                  "sha256": "f487df14b06fdec7bd057c385c3b6d915bbb4d75cdb8347701577f1f5bb3feac",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "96b8e0e8deda6cceb468bdc9ffce9b4022d107bc",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formdeck/0.46.3/form-app.json",
+                  "bytes": 2815,
+                  "sha256": "b0ca02709c0bf9c0837de9abb1f49f434ad1dbb7273724f2395daedb85eb1ba6"
+                },
+                "skills": {
+                  "file": "formdeck-skills-v0.46.3.zip",
+                  "url": "https://dl.formai.studio/formdeck/0.46.3/formdeck-skills-v0.46.3.zip",
+                  "bytes": 151016,
+                  "sha256": "bb73191aa2cdfec88c93e5ad13a3e398cbadc2db41776a3a492f0a1a646e9652"
+                }
+              }
+            },
+            {
+              "version": "0.46.1",
+              "published": "2026-11-21T05:17:20Z",
+              "notes": "New\n\n- The Help dialog's agent step is translated in all 25 languages.\n\nUnder the hood\n\n- The public server files are described as what you set up yourself.\n- The code sizes are back under the hood, so counts --check passes.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.46.1-linux-arm64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.46.1/formdeck-0.46.1-linux-arm64.AppImage",
+                  "bytes": 213715464,
+                  "sha256": "b35dbc8e47f0d5b8e2a7dabeb4cc1c2c6d8ae77476fd79b256bcbe6a35b22f58",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "deb",
+                  "file": "formdeck-0.46.1-linux-arm64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.46.1/formdeck-0.46.1-linux-arm64.deb",
+                  "bytes": 126998516,
+                  "sha256": "cf9fe646f25e9dcfb877e1eaa591d5265b547caaffac28ea0c3ab36e5a20b77c",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.46.1-linux-arm64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.46.1/formdeck-0.46.1-linux-arm64.rpm",
+                  "bytes": 126999312,
+                  "sha256": "0420e438d16597df13f4d663be33a52fa67a6174c23a07f1fe534b9a939c624b",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.46.1-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.46.1/formdeck-0.46.1-linux-x64.AppImage",
+                  "bytes": 218450424,
+                  "sha256": "56085e9644e4aba6c7412083aef498ec502c34990f2f4d6c1e55601f01027e2c",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formdeck-0.46.1-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.46.1/formdeck-0.46.1-linux-x64.deb",
+                  "bytes": 129368682,
+                  "sha256": "65c2423ff431ef653d7da5d261d490be8292fae3cd2353bc1172ccd6b3795211",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.46.1-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.46.1/formdeck-0.46.1-linux-x64.rpm",
+                  "bytes": 129370383,
+                  "sha256": "edbededce6d49dadc1723c54aafbb9516fc9dce8d95715ec9a4ada2e3f59e48f",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.46.1-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.46.1/formdeck-0.46.1-macos-arm64.dmg",
+                  "bytes": 104856541,
+                  "sha256": "a69a6b5145de462af6028a190be38be7d4ebb37c74a8209e21f8122bdab4d0b3",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.46.1-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.46.1/formdeck-0.46.1-macos-x64.dmg",
+                  "bytes": 107284702,
+                  "sha256": "351ea9cc61e0761c31316e554d72955b7a5e834da961118046c2677c10295f3c",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formdeck-0.46.1-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formdeck/0.46.1/formdeck-0.46.1-windows-x64-setup.exe",
+                  "bytes": 103471264,
+                  "sha256": "75dae7bb55dd41103d83ff63c99414b59b480bbb8ad1d776dc2fd6ac7c46eeff",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formdeck-0.46.1-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formdeck/0.46.1/formdeck-0.46.1-windows-x64.msi",
+                  "bytes": 104185856,
+                  "sha256": "2bdf5d93cecdecb38011221c3a2280212de4e4a3d105ddeddeb4db5ec2e7926f",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "fd2564b749961b4de9b05c2c442b58eafd951ec9",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formdeck/0.46.1/form-app.json",
+                  "bytes": 2815,
+                  "sha256": "b1103da638947a4da91be17b0628d5aaab038171028d9f300acf2c6a61418480"
+                },
+                "skills": {
+                  "file": "formdeck-skills-v0.46.1.zip",
+                  "url": "https://dl.formai.studio/formdeck/0.46.1/formdeck-skills-v0.46.1.zip",
+                  "bytes": 151016,
+                  "sha256": "bb73191aa2cdfec88c93e5ad13a3e398cbadc2db41776a3a492f0a1a646e9652"
+                }
+              }
+            },
+            {
+              "version": "0.42.0",
+              "published": "2026-11-20T09:42:49Z",
+              "notes": "New\n\n- One engine per data folder, and the engine leaves when its app is gone.\n- The dock is shared module 2.2.0 and Antigravity is the fourth agent tab.\n- The family's finder finds the agent programs, and Antigravity is the fourth.\n- Chat has one input, the terminal panel's ask line, and its words name no provider.\n- The dock is shared module 2.1.0 and the ask line under every tab is the module's.\n- The terminal and agent dock is the family's shared module 2.0.1.\n- Blocked stops every agent, the tabs' MCP entry is formdeck_tab, and a question survives a reload.\n- The engine answers the shared dock's contract: allow once, a withdrawn question, agent status, Codex and Cursor tabs.\n- agents/manifest.json says what the app offers agents.\n- AMOLED Black, a true-black theme for OLED screens.\n- A changed agent permission is told once in the Agents dialog.\n- The desktop shell hands the engine's window key to its own windows only.\n- Only the app window can change things, and each agent tab gets its own token.\n\nFixed\n\n- A failed engine start is said before the app goes.\n- The engine starts when it has no output streams.\n- A comment-role guest can only add, reply to and resolve comments.\n- The shell waits ten seconds for the window key and opens no window without it.\n- A reload from source uses the kept window key before asking the engine again.\n\nUnder the hood\n\n- Each window test starts its own engine, so the demo test's page is the one that holds the key.\n- The documents and the command help name four agent programs.\n- And 7 more changes to documents, tests and the build.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.42.0-linux-arm64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.42.0/formdeck-0.42.0-linux-arm64.AppImage",
+                  "bytes": 213555720,
+                  "sha256": "c5e382d669948d0430eb16a233ff7e15074e1819467d9386f989dfc96267bba1",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "deb",
+                  "file": "formdeck-0.42.0-linux-arm64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.42.0/formdeck-0.42.0-linux-arm64.deb",
+                  "bytes": 126877286,
+                  "sha256": "1045fe4e9f86f49edbfb4526b460cb3faf44785c4cbbaff2131a5c9d7c5acfea",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.42.0-linux-arm64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.42.0/formdeck-0.42.0-linux-arm64.rpm",
+                  "bytes": 126877351,
+                  "sha256": "35976e46a31ac81de3ee1c9761435adda32df91c31f90db8d2e0d0b434fbee81",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.42.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.42.0/formdeck-0.42.0-linux-x64.AppImage",
+                  "bytes": 218331640,
+                  "sha256": "099a541a1e70697f1a6a04b7bc17a6a0d0b93ca15228689be0c54f10bc4be891",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formdeck-0.42.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.42.0/formdeck-0.42.0-linux-x64.deb",
+                  "bytes": 129252400,
+                  "sha256": "6b96844000128ec7fc2323cf174f007e08338ffb5e389947662ff69d7e5399d9",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.42.0-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.42.0/formdeck-0.42.0-linux-x64.rpm",
+                  "bytes": 129252094,
+                  "sha256": "29336f8e3248a409e920222b16cb8823394df6a0117cc5c0ce824846616b3f0d",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.42.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.42.0/formdeck-0.42.0-macos-arm64.dmg",
+                  "bytes": 104761553,
+                  "sha256": "d5c5bfaed435a8517a900f6cb451da0cbfcb6616729436a7e7de067a43d03e78",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.42.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.42.0/formdeck-0.42.0-macos-x64.dmg",
+                  "bytes": 107236603,
+                  "sha256": "cab352a906fd7a29174016b51af8634d649f0b0896a687f2b0100183398e48fd",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formdeck-0.42.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formdeck/0.42.0/formdeck-0.42.0-windows-x64-setup.exe",
+                  "bytes": 103396784,
+                  "sha256": "b990ef9f8e0430f8ea80727dc2269ac8842f75208d902092a7dcea09478756da",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formdeck-0.42.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formdeck/0.42.0/formdeck-0.42.0-windows-x64.msi",
+                  "bytes": 104103936,
+                  "sha256": "0370009620d6bdce4ebc1a438e402d3c9806bca0ecd7fe0c679b4c71aa9b25de",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "2ca4c038537863091d1cabade469e8e9cbb6353b",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formdeck/0.42.0/form-app.json",
+                  "bytes": 2815,
+                  "sha256": "29b733110664d4dbc3a91c89d5281da2b0504e0d9292d62710be73ab11b8aa20"
+                },
+                "skills": {
+                  "file": "formdeck-skills-v0.42.0.zip",
+                  "url": "https://dl.formai.studio/formdeck/0.42.0/formdeck-skills-v0.42.0.zip",
+                  "bytes": 150960,
+                  "sha256": "bc946a31eee023aed8c013199ea6a3cf280ce8da29cb5be10808d3a0fd701f7d"
+                }
+              }
+            },
+            {
+              "version": "0.39.0",
+              "published": "2026-11-17T04:33:52Z",
+              "notes": "New\n\n- The terminal and Claude Code panel can sit on the right.\n- A clean copy of the formdeck file, to share.\n- Slides {action: layout} sets one layout on many slides in one call.\n- lint_deck reports an unlisted picture, and apply_ops lists the media it places.\n- lint_deck reports a bullet typed into the text, and the guide says to use a real one.\n\nFixed\n\n- The hold follows the pointer's position, so a slow diagonal holds too.\n- A picture with no media entry is drawn at its own proportions.\n- An open menu holds while the pointer travels into it.\n- A dragged slide lands in the section the drop marker showed.\n- A colour picked while editing text is kept, and applies to the whole box when only a caret is placed.\n- A change from outside shows in a text box that is open for editing.\n- A locked element lets clicks through to what is under it.\n- A theme nested too deep falls back instead of stopping the import.\n- Deck theme survives .odp, edit_elements refuses unknown keys.\n\nUnder the hood\n\n- The 0.39.0 sorter, menu, picture, export, layout and panel entries are in the HASHOUT logs.\n- The 0.38.2 lock, live edit and colour fixes are in the frontend HASHOUT log.\n- Fall back from the Azure apt mirror.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.39.0-linux-arm64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.39.0/formdeck-0.39.0-linux-arm64.AppImage",
+                  "bytes": 213219848,
+                  "sha256": "a667fe86f525e2f2f375dc3f334c66a6ca8bbf3d28319511ae583e11e855540f",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "deb",
+                  "file": "formdeck-0.39.0-linux-arm64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.39.0/formdeck-0.39.0-linux-arm64.deb",
+                  "bytes": 126492690,
+                  "sha256": "683160c13c58ff84e67e1cf06087fe59d7027a7a980ab7248d3d3bdbcd2e3a67",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.39.0-linux-arm64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.39.0/formdeck-0.39.0-linux-arm64.rpm",
+                  "bytes": 126492671,
+                  "sha256": "9b00daae328911fa22c465ea7334d23665a446397a3127c7a495dbaf273acbd4",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.39.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.39.0/formdeck-0.39.0-linux-x64.AppImage",
+                  "bytes": 217958904,
+                  "sha256": "be97a7e8185a3134f5b347e3cdae78d5eeac829f6884e91d1c5ab2085c8653f6",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formdeck-0.39.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.39.0/formdeck-0.39.0-linux-x64.deb",
+                  "bytes": 128868592,
+                  "sha256": "51148bf682659b0edde4de9659137f06f3ad417c905043672134ec09d557c6fe",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.39.0-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.39.0/formdeck-0.39.0-linux-x64.rpm",
+                  "bytes": 128869383,
+                  "sha256": "d0284bdea12e9de60d98e4575ebbe6acb0692a069d308ac96f94ced0ca01991e",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.39.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.39.0/formdeck-0.39.0-macos-arm64.dmg",
+                  "bytes": 104436046,
+                  "sha256": "16396ce45f8dab7ae0834c5276d1749c01c1797a417fb2fc053322a400044c48",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.39.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.39.0/formdeck-0.39.0-macos-x64.dmg",
+                  "bytes": 106842280,
+                  "sha256": "e6a42f1516c6a16fb30dee8b8516f76be610e08831988d91396772ba499dc6a4",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formdeck-0.39.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formdeck/0.39.0/formdeck-0.39.0-windows-x64-setup.exe",
+                  "bytes": 102813936,
+                  "sha256": "c13616bace8a0bcea29b1258c098599dc38c2d42d6b2ac5c866e85f6dba43a5c",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formdeck-0.39.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formdeck/0.39.0/formdeck-0.39.0-windows-x64.msi",
+                  "bytes": 103522304,
+                  "sha256": "4c99eb6a857245f1bdf44ccd5b1966917789b4d264c8fff853c69fd2bfc60981",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "d26fc829e6a0ce02efbc0c02036e994f7046faf6",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formdeck/0.39.0/form-app.json",
+                  "bytes": 2816,
+                  "sha256": "ab1b112a785e6c2c5ae752bf2869d8de913eaf064a0157740b1699e5a74e7b79"
+                },
+                "skills": {
+                  "file": "formdeck-skills-v0.39.0.zip",
+                  "url": "https://dl.formai.studio/formdeck/0.39.0/formdeck-skills-v0.39.0.zip",
+                  "bytes": 150157,
+                  "sha256": "eea32be79861f2eb88aa160bd0f96fc148a251bbdfb4f43eac28c802e38a3bca"
+                }
+              }
+            },
+            {
+              "version": "0.38.0",
+              "published": "2026-11-11T11:48:19Z",
+              "notes": "New\n\n- The restore toast says when ids were repaired.\n- Fit pasted content to the slide size, and Paste with Source Formatting.\n- Copy and paste slides between open decks and windows.\n\nFixed\n\n- A deck opened at start keeps its tab title.\n- Reload never strands the window; arrows follow the pane.\n- Hidden and unused masters keep their shapes; master themes from a file are cleaned.\n- Text in a flipped shape is never mirrored.\n- A failed views chunk recovers, and Reload brings the tabs back.\n- Copy, cut, delete and duplicate follow the pane you are in.\n- Several masters survive an ODP round trip.\n- Panes act on the deck in front; duplicates move with their children.\n- Renaming yourself reaches peers and mentions at once.\n- Only the outline of an outward-cropped picture moves to the frame.\n- A window does not start a tool call the engine gave up on.\n- Source formatting is recognised by content and survives export.\n- A drifting finger keeps its drop.\n- One native menu build per reason.\n- Away holds until Home closes.\n- Say how much of a big table or PDF was kept.\n- A transform's scale reaches the imported frame.\n- Restore repair keeps diagrams whole; failover notices closed and Home windows.\n- The counter counts what is left after slides are deleted.\n- Peers leave when they leave, stay while idle, and have names.\n- A thumbnail drag cancels outside the strip and on Escape.\n- Views load once, Home clears presence, attach is idempotent.\n- The status bar and the new-tab button hold still.\n- The macOS app menu follows the key window.\n- An outward-cropped picture keeps its border on the frame.\n- Read matrix and skew transforms; rotate/translate order confirmed.\n- Restoring an old version repairs its duplicate ids.\n- Read-only tools fail over in proportional slices.\n- An outward crop imports at the size it is drawn.\n- A failed upload cleans up after itself, and paging past the end says so.\n- Packages and zip uploads are bounded, and package media ids remap by structure.\n- Extra columns and items continue on (cont.) slides instead of being dropped.\n- Agent commands name their deck, and window tools fail over only when it is safe.\n- A stale range or custom show says what plays, and deletions keep the show in its list.\n- Duplicate Slide keeps animations, and copied diagrams stay diagrams.\n- Filmstrip drags end with their strip.\n- Tabs keep their view and collaborators, windows keep unsaved edits, a deck keeps one slide.\n- Edits survive a dropped connection exactly once, refused steps stop, the window resyncs.\n- Steps apply once, keep the deck whole, undo per target, deleted decks stay deleted.\n- Files opened from the system reach a deck window after main closes.\n- Each deck window gets its own audience window.\n- Clipboard stamp, notes saved on slide change, deleted decks close at once.\n- Switching template keeps every preserved layout.\n- Overflow slides keep one section, and picture bullets keep their picture.\n- Rotated groups import as drawn, and videos keep their attributes on export.\n- OpenDocument tables, notes, control characters and slide names.\n- Non-Latin titles download, exports read a copy, packages are size-checked.\n- Autosave never marks an unwritten edit saved, and a malformed op is refused.\n- Each show reaches its own audience window.\n- Move Deck to New Window keeps the tab when the browser blocks the window.\n- Deleting slides keeps sections, comments and custom shows whole.\n\nUnder the hood\n\n- Complete both tables of contents.\n- Bring the manual from 0.6.0 up to 0.38.0.\n- Copying slides between decks, tabs and windows.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.38.0-linux-arm64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.38.0/formdeck-0.38.0-linux-arm64.AppImage",
+                  "bytes": 213178888,
+                  "sha256": "bc89f0203b2829a5a09dd75fcacc3a971e717121de012a5295d2e2f5070e75a8",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "deb",
+                  "file": "formdeck-0.38.0-linux-arm64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.38.0/formdeck-0.38.0-linux-arm64.deb",
+                  "bytes": 126460572,
+                  "sha256": "86a673c35106d12f8a9a69ce3757926adc2fb246bd05d46e2e6a345469be40c1",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.38.0-linux-arm64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.38.0/formdeck-0.38.0-linux-arm64.rpm",
+                  "bytes": 126462696,
+                  "sha256": "fdf484098d24ed6cae8edd85685e41f1546a22ecabce845a2924891d89ecc81c",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.38.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.38.0/formdeck-0.38.0-linux-x64.AppImage",
+                  "bytes": 217926136,
+                  "sha256": "4797fc3b6fc0efcc1ffdf605cbaf46b3adc314267a9ef43192330be690b3c4bb",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formdeck-0.38.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.38.0/formdeck-0.38.0-linux-x64.deb",
+                  "bytes": 128840764,
+                  "sha256": "fc2b74a88938ea0fd78a9d060dd6aedfa79cef68683111fb6a85ef81fcf42054",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.38.0-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.38.0/formdeck-0.38.0-linux-x64.rpm",
+                  "bytes": 128844486,
+                  "sha256": "8486e9cc0ddad1788336fc74e830f81420b438d408dae640322887c8fa105189",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.38.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.38.0/formdeck-0.38.0-macos-arm64.dmg",
+                  "bytes": 104391550,
+                  "sha256": "4391638a34c6ef8b02842bd4e123ffc611546301ce932e28e431ad5494c76af2",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.38.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.38.0/formdeck-0.38.0-macos-x64.dmg",
+                  "bytes": 104811974,
+                  "sha256": "52bd479edadc7d7cd599de21e6bc0fbe642dccffdb1730640a31bc0fe539eb2f",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formdeck-0.38.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formdeck/0.38.0/formdeck-0.38.0-windows-x64-setup.exe",
+                  "bytes": 102780944,
+                  "sha256": "4081909e36a44fc360f991261e667aaf51744ea99e0847aa30b1bfb233be0534",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formdeck-0.38.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formdeck/0.38.0/formdeck-0.38.0-windows-x64.msi",
+                  "bytes": 103489536,
+                  "sha256": "e15667d21fcc3736b59cb07b5ff06bda5f8641f7acd9f89e99c00bea36eed567",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "02cbcfbf217cd4dd00d8160f5a68d12e3de2afc8",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formdeck/0.38.0/form-app.json",
+                  "bytes": 2816,
+                  "sha256": "7a16257de45b9dc08621b68de6b3a6432660102fcc4783463a08f5c4d8a8f9e1"
+                },
+                "skills": {
+                  "file": "formdeck-skills-v0.38.0.zip",
+                  "url": "https://dl.formai.studio/formdeck/0.38.0/formdeck-skills-v0.38.0.zip",
+                  "bytes": 149622,
+                  "sha256": "4fc9b2236adc164d0d1b9170198ae565ef6aee340c0f42c33a1d68a21ebb78dd"
+                }
+              }
+            },
+            {
+              "version": "0.34.0",
+              "published": "2026-11-09T11:31:52Z",
+              "notes": "New\n\n- Deck tabs and New Window, and edits stay in their own deck.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.34.0-linux-arm64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.34.0/formdeck-0.34.0-linux-arm64.AppImage",
+                  "bytes": 213023240,
+                  "sha256": "74348bf56aea93d93a5415b2d16ad65435781cf48e4b842005154898f5fefc4f",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "deb",
+                  "file": "formdeck-0.34.0-linux-arm64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.34.0/formdeck-0.34.0-linux-arm64.deb",
+                  "bytes": 126340626,
+                  "sha256": "264f0c0a793d757df408fb7960d709af3af4e21b12b5a39e279a0ed5f96d8662",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.34.0-linux-arm64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.34.0/formdeck-0.34.0-linux-arm64.rpm",
+                  "bytes": 126341976,
+                  "sha256": "aa4ffd3c2309b4ed40e42138fa3f921e598639dd7c171005e4fed1c5308e274a",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.34.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.34.0/formdeck-0.34.0-linux-x64.AppImage",
+                  "bytes": 217795064,
+                  "sha256": "1b26527514a0bfd621463ee2df40c76a3fb1a11eaadced99a4bb7b2b4b2e2a50",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formdeck-0.34.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.34.0/formdeck-0.34.0-linux-x64.deb",
+                  "bytes": 128725658,
+                  "sha256": "07cc838035d46115fdf8ed8987296a347a711249135ec3bc1543c316eb8784df",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.34.0-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.34.0/formdeck-0.34.0-linux-x64.rpm",
+                  "bytes": 128726036,
+                  "sha256": "6129aad9d4864dfd2c65266535220e5ecee157703dbee8fe9dec582ba667740c",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.34.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.34.0/formdeck-0.34.0-macos-arm64.dmg",
+                  "bytes": 104254803,
+                  "sha256": "b4300b70daf23ab66f0d54fe7ce2002c00334812413b1912dc78646765aafcaf",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.34.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.34.0/formdeck-0.34.0-macos-x64.dmg",
+                  "bytes": 104687834,
+                  "sha256": "015ca1f33671e4a29ba2eb8f05bb8c3b3a27f6254627737dbf73ff0e6f872325",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formdeck-0.34.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formdeck/0.34.0/formdeck-0.34.0-windows-x64-setup.exe",
+                  "bytes": 102668256,
+                  "sha256": "7aaedc11a5d10358b3b689ed45501dfc4ecdc7a81adff6ac2129de685942e667",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formdeck-0.34.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formdeck/0.34.0/formdeck-0.34.0-windows-x64.msi",
+                  "bytes": 103374848,
+                  "sha256": "00c4ca5d020b688c822ce8e1332723adbf0396a1d85f3165f308ee6b70c2ee60",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "29786a4defb49f0ccb0304b53e5ff19cab8f8579",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formdeck/0.34.0/form-app.json",
+                  "bytes": 2816,
+                  "sha256": "1ed298b1101f1603126d689ad4fb95bfb57b91d4a06cbe8015ad5515207acd5c"
+                },
+                "skills": {
+                  "file": "formdeck-skills-v0.34.0.zip",
+                  "url": "https://dl.formai.studio/formdeck/0.34.0/formdeck-skills-v0.34.0.zip",
+                  "bytes": 149622,
+                  "sha256": "4fc9b2236adc164d0d1b9170198ae565ef6aee340c0f42c33a1d68a21ebb78dd"
+                }
+              }
+            },
+            {
+              "version": "0.33.0",
+              "published": "2026-11-09T09:23:15Z",
+              "notes": "New\n\n- FormDeck opens its three demos inside the app.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.33.0-linux-arm64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.33.0/formdeck-0.33.0-linux-arm64.AppImage",
+                  "bytes": 212990472,
+                  "sha256": "80b5da0358e644df249b6246763dfd7eed02f20a2f3fd2e75c9b37460811f4c6",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "deb",
+                  "file": "formdeck-0.33.0-linux-arm64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.33.0/formdeck-0.33.0-linux-arm64.deb",
+                  "bytes": 126308856,
+                  "sha256": "b4f9e412de008f0c14f1522dbd62e6eed12aed450ac305602c0668ddc4b64cc0",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.33.0-linux-arm64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.33.0/formdeck-0.33.0-linux-arm64.rpm",
+                  "bytes": 126315999,
+                  "sha256": "035d3d7c4e4eb80479dc52fdff66962cb34c008287881f0aaf2b3e507dae0583",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.33.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.33.0/formdeck-0.33.0-linux-x64.AppImage",
+                  "bytes": 217770488,
+                  "sha256": "ace3ad22655501041150dc7b10584a6486d640b461fd0527cc89277cbf5d2596",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formdeck-0.33.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.33.0/formdeck-0.33.0-linux-x64.deb",
+                  "bytes": 128698524,
+                  "sha256": "313e643b4948cf061842f10d715575cb00905230e549db5cdb1c28b57be5bb35",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.33.0-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.33.0/formdeck-0.33.0-linux-x64.rpm",
+                  "bytes": 128701098,
+                  "sha256": "f3481b6c0e3d0cda11404cf8bceb2fb6782a524c47c1c1579e28d981c356b995",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.33.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.33.0/formdeck-0.33.0-macos-arm64.dmg",
+                  "bytes": 104236674,
+                  "sha256": "cfcd8c0548aa3a21bee3739adff72dc8b2c6d29f94f97e77e6e42d87d1155e0e",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.33.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.33.0/formdeck-0.33.0-macos-x64.dmg",
+                  "bytes": 104659364,
+                  "sha256": "f8cee911d1ead1c9f8c64915e76bfe9d7e80cdfdb639b6246865968c1154d0ef",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formdeck-0.33.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formdeck/0.33.0/formdeck-0.33.0-windows-x64-setup.exe",
+                  "bytes": 102644680,
+                  "sha256": "0cfcd49e641f3b9a17108aff33f9d90a53563dcb991edf2af647766ab65494f8",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formdeck-0.33.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formdeck/0.33.0/formdeck-0.33.0-windows-x64.msi",
+                  "bytes": 103350272,
+                  "sha256": "e40a7b5db2f42dbc0104fcef99b9e3899d47e7cc7347b8bb4b690db2c3f7e266",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "a57463e1bb7472f2f9c051370fd8e7a62bf4a1d8",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formdeck/0.33.0/form-app.json",
+                  "bytes": 2816,
+                  "sha256": "89fa82208bd11dc5db13d5a05933ce1dae83b995e0ea9d46bc28f63dd2c65ea2"
+                },
+                "skills": {
+                  "file": "formdeck-skills-v0.33.0.zip",
+                  "url": "https://dl.formai.studio/formdeck/0.33.0/formdeck-skills-v0.33.0.zip",
+                  "bytes": 149622,
+                  "sha256": "4fc9b2236adc164d0d1b9170198ae565ef6aee340c0f42c33a1d68a21ebb78dd"
+                }
+              }
+            },
+            {
+              "version": "0.32.0",
+              "published": "2026-11-09T01:16:43Z",
+              "notes": "A release that brings the app in line with the rest of the family.\n\nNew\n\n- The app can host Form extensions. None is installed to begin with, and extensions come from the Form extension registry only.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.32.0-linux-arm64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.32.0/formdeck-0.32.0-linux-arm64.AppImage",
+                  "bytes": 207637000,
+                  "sha256": "54ef20da39f62629306f95bce7a06304006fb69d4ddea2f0b6d8b9d0b0218257",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "deb",
+                  "file": "formdeck-0.32.0-linux-arm64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.32.0/formdeck-0.32.0-linux-arm64.deb",
+                  "bytes": 120932200,
+                  "sha256": "ff4c6373b204dce86bf62500b81de5901ee30f9055e74fb1bb7a3bb948b165bf",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.32.0-linux-arm64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.32.0/formdeck-0.32.0-linux-arm64.rpm",
+                  "bytes": 120940472,
+                  "sha256": "91dfd2bfc5b6055a6252e872b95d7c1646b0bc90166abb1a92557f78e177751f",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.32.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.32.0/formdeck-0.32.0-linux-x64.AppImage",
+                  "bytes": 212400632,
+                  "sha256": "3c104a41c889d76b100dc55dff298cc27d9874c54ecb067bf4e830f2764ea6bc",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formdeck-0.32.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.32.0/formdeck-0.32.0-linux-x64.deb",
+                  "bytes": 123321368,
+                  "sha256": "48617d9486194a86519e7418c61960c555b5d5d77b20dd79bb7dce36e56e2972",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.32.0-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.32.0/formdeck-0.32.0-linux-x64.rpm",
+                  "bytes": 123324089,
+                  "sha256": "6a708caf29fc5fb5a55fe93baddee52f231b5b54849369f3616f71e08e2bccfd",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.32.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.32.0/formdeck-0.32.0-macos-arm64.dmg",
+                  "bytes": 98846625,
+                  "sha256": "043e009599894717ef665261ab76bc0de7fede4332bf0b820bf14b667e81fc4f",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.32.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.32.0/formdeck-0.32.0-macos-x64.dmg",
+                  "bytes": 99242310,
+                  "sha256": "0e20e315404dd158383c9642f8d0fe1dcafedff7a3cec017d03a766781db1f31",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formdeck-0.32.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formdeck/0.32.0/formdeck-0.32.0-windows-x64-setup.exe",
+                  "bytes": 97194648,
+                  "sha256": "60b813152c21481138be987ef2fc397bd78431d081c0257e6ab564efdab335ca",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formdeck-0.32.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formdeck/0.32.0/formdeck-0.32.0-windows-x64.msi",
+                  "bytes": 97964032,
+                  "sha256": "2d454ad7e4f0eeffdbaa6ef5116288a059781f5f7c43764765b2f3442da37726",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "f0bfb2d38844a4b9a1b7b079164746eecfc98106",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formdeck/0.32.0/form-app.json",
+                  "bytes": 2816,
+                  "sha256": "c6fe37643914f5c13be7188274b887bfe1c17ce71bc2bb17b8c0c6e943cc5261"
+                },
+                "skills": {
+                  "file": "formdeck-skills-v0.32.0.zip",
+                  "url": "https://dl.formai.studio/formdeck/0.32.0/formdeck-skills-v0.32.0.zip",
+                  "bytes": 149286,
+                  "sha256": "8b089ea7396683d71055fbbd3b9c7a5c115ebb000be3c1a51a095a14f55a1323"
+                }
+              }
+            },
+            {
+              "version": "0.30.8",
+              "published": "2026-11-07T01:32:19Z",
+              "notes": "Fixed\n\n- No Bonjour lookup of this computer's name.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.30.8-linux-arm64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.30.8/formdeck-0.30.8-linux-arm64.AppImage",
+                  "bytes": 207571464,
+                  "sha256": "e80cde56f01a277be3ebbd8bed9e7afea6fc7baf7c7ad03feeb2966c25c85632",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "deb",
+                  "file": "formdeck-0.30.8-linux-arm64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.30.8/formdeck-0.30.8-linux-arm64.deb",
+                  "bytes": 120852996,
+                  "sha256": "5634593c5341ccfe15c8da3edb1d2c4edc868061ad6802ae7c4811f50e4078ba",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.30.8-linux-arm64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.30.8/formdeck-0.30.8-linux-arm64.rpm",
+                  "bytes": 120857907,
+                  "sha256": "4a2b3e39c1f7e559bbb2f4030d2eabb8bce21465498c7f4b27195900b5bfa2c1",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formdeck-0.30.8-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formdeck/0.30.8/formdeck-0.30.8-linux-x64.AppImage",
+                  "bytes": 212318712,
+                  "sha256": "e3df581d2b26602564f381f7cd4e1ca8d16ae468aa6c5712d057f078edd118c9",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formdeck-0.30.8-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formdeck/0.30.8/formdeck-0.30.8-linux-x64.deb",
+                  "bytes": 123238644,
+                  "sha256": "423c9dbf55a7dbc3fd59cbde35a77b5ba01d757a4db63aea1488660ceed183ef",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formdeck-0.30.8-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formdeck/0.30.8/formdeck-0.30.8-linux-x64.rpm",
+                  "bytes": 123236939,
+                  "sha256": "ff938443de290459538e3de2eba03636de961fbe0de8b469ebf03624b406a8f9",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.30.8-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.30.8/formdeck-0.30.8-macos-arm64.dmg",
+                  "bytes": 98766458,
+                  "sha256": "486da0676a4421ed203613810ac3f1f3cb8efe377b129d402e9f06afc7077dbe",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formdeck-0.30.8-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formdeck/0.30.8/formdeck-0.30.8-macos-x64.dmg",
+                  "bytes": 99159479,
+                  "sha256": "cc66fea73465b22412c9282426060b5ee5e65282ff770f7de629745c9d417183",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formdeck-0.30.8-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formdeck/0.30.8/formdeck-0.30.8-windows-x64-setup.exe",
+                  "bytes": 97108032,
+                  "sha256": "84f453bbf421dc5d3912adb025832bf04ef31450f526d6f0bd45d81ded154487",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formdeck-0.30.8-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formdeck/0.30.8/formdeck-0.30.8-windows-x64.msi",
+                  "bytes": 97886208,
+                  "sha256": "5e5c3c0e931f5756a793607dea2f5732eb3de0703fb7030ef6778e10a20eaa7f",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "8ab05b93884650969acd04b05bf350e97ca50450",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formdeck/0.30.8/form-app.json",
+                  "bytes": 2816,
+                  "sha256": "dba896af3d01b12b258b3edcab8deff165cb0a680e0b313f6b1778cfac701eb5"
+                },
+                "skills": {
+                  "file": "formdeck-skills-v0.30.8.zip",
+                  "url": "https://dl.formai.studio/formdeck/0.30.8/formdeck-skills-v0.30.8.zip",
+                  "bytes": 148435,
+                  "sha256": "891dd5fbaaa670680974b811ae737fcf19c2f24f75cf32ea4371a1d82fa513fb"
                 }
               }
             }
@@ -31105,1656 +32755,6 @@
                   "url": "https://dl.formai.studio/formskills/0.7.7/form-app.json",
                   "bytes": 322,
                   "sha256": "5a5938dc8884417dcd9501a10414f6395d71942642d6352268150a2cfde84da4"
-                }
-              }
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "formslide",
-      "name": "FormDeck",
-      "kind": "slides",
-      "summary": "Presentations: build slides, present and export.",
-      "identifier": "ai.nodemode.formdeck",
-      "repository": "https://github.com/nodemode-dev/formdeck",
-      "licence": "Apache-2.0",
-      "project_extensions": [
-        ".fdec"
-      ],
-      "state": "live",
-      "agents": {
-        "mcp": true,
-        "skills": true
-      },
-      "channels": {
-        "stable": {
-          "version": "0.51.0",
-          "published": "2026-12-16T21:26:11Z",
-          "notes": "FormDeck comes to Android, and gets language model providers in the chat panel, OpenCode and Ollama in the agent dock, and its own title bar on Linux and Windows.\n\nNew\n- Android: FormDeck for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: Remove Background works in the app, on the graphics chip where the device offers WebGPU and on the processor otherwise.\n- Android: Claude Code, Codex, OpenCode and Grok Build run inside Termux from the agent dock, which lists the ones Termux has and shows the two setup steps when it is not ready. Ollama is reached by its address.\n- Language model providers in the chat panel: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address. Test connection lists the provider's models.\n- OpenCode and Ollama join the agent dock, with Install buttons. An OpenCode tab is connected to FormDeck's tools, and an Ollama tab runs the model you chose.\n- Linux and Windows: FormDeck draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- The chat panel's Anthropic, OpenAI-compatible and Ollama choices became one Language model provider choice, and your settings move into it by themselves.\n- Keys are kept in the system keychain, or where there is none in an encrypted file only you can read, with its key kept apart from it.\n- Grok is now named Grok Build, xAI's name for it.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n- Every new sentence is translated into all 25 languages.\n\nKnown issues\n- Android: terminal tabs and the desktop agent programs are not available, and agents cannot use the remove_background tool there; the window's Remove Background works.\n- The Android app has not been tried on a device for this release.\n- Translations are machine quality and have not been reviewed by native speakers.",
-          "origin": "store",
-          "artifacts": [
-            {
-              "platform": "android",
-              "arch": "arm64",
-              "kind": "apk",
-              "file": "formdeck-0.51.0-android-arm64.apk",
-              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-android-arm64.apk",
-              "bytes": 78729220,
-              "sha256": "221d66bdb4e0b6c9ac42fd126d4588e94601fdc26559d2863cbd9eecfc774412",
-              "minimum_os": ""
-            },
-            {
-              "platform": "linux",
-              "arch": "arm64",
-              "kind": "appimage",
-              "file": "formdeck-0.51.0-linux-arm64.AppImage",
-              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-linux-arm64.AppImage",
-              "bytes": 252496392,
-              "sha256": "fc32634975435c92215abbcea1c6817e35f4a32d28945276748e1fbcecd6bb44",
-              "minimum_os": ""
-            },
-            {
-              "platform": "linux",
-              "arch": "arm64",
-              "kind": "deb",
-              "file": "formdeck-0.51.0-linux-arm64.deb",
-              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-linux-arm64.deb",
-              "bytes": 165745140,
-              "sha256": "325836ccf9a1d428a7f3b36782ed9186c51137961dfed8b00bb637596f431eb4",
-              "minimum_os": ""
-            },
-            {
-              "platform": "linux",
-              "arch": "arm64",
-              "kind": "rpm",
-              "file": "formdeck-0.51.0-linux-arm64.rpm",
-              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-linux-arm64.rpm",
-              "bytes": 165744797,
-              "sha256": "7086dbad9d3bf6b2f6cbc75656f201f851d3da3bd24ef27277bfa39135ce9ba2",
-              "minimum_os": ""
-            },
-            {
-              "platform": "linux",
-              "arch": "x86_64",
-              "kind": "appimage",
-              "file": "formdeck-0.51.0-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-linux-x64.AppImage",
-              "bytes": 259189240,
-              "sha256": "6ae6a3706f0527afadc4fbaea8630fdc13fe3ba85301d6605bcd52672a77862a",
-              "minimum_os": ""
-            },
-            {
-              "platform": "linux",
-              "arch": "x86_64",
-              "kind": "deb",
-              "file": "formdeck-0.51.0-linux-x64.deb",
-              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-linux-x64.deb",
-              "bytes": 170141956,
-              "sha256": "eefc762f448075f15eb3fde04e019445a3fcb0faad1fdefaf95a15ce630c5022",
-              "minimum_os": ""
-            },
-            {
-              "platform": "linux",
-              "arch": "x86_64",
-              "kind": "rpm",
-              "file": "formdeck-0.51.0-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-linux-x64.rpm",
-              "bytes": 170147079,
-              "sha256": "82815a4753cc86b46d400307b37131fc811cabd4337c710822483ed5cc22a709",
-              "minimum_os": ""
-            },
-            {
-              "platform": "macos",
-              "arch": "arm64",
-              "kind": "dmg",
-              "file": "formdeck-0.51.0-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-macos-arm64.dmg",
-              "bytes": 143461831,
-              "sha256": "9801bd0c44e546f146ba69ddda42daf4ba8896521eda5595c3199a0b36720e61",
-              "minimum_os": "macOS 12"
-            },
-            {
-              "platform": "macos",
-              "arch": "x86_64",
-              "kind": "dmg",
-              "file": "formdeck-0.51.0-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-macos-x64.dmg",
-              "bytes": 145465492,
-              "sha256": "fbe566b16c731d0d7197645979c6da5e8ab8de50454693b76ea4398a032060a5",
-              "minimum_os": "macOS 12"
-            },
-            {
-              "platform": "windows",
-              "arch": "x86_64",
-              "kind": "zip",
-              "file": "formdeck-0.51.0-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-windows-x64-portable.zip",
-              "bytes": 144596224,
-              "sha256": "406e495bad0755d7bbb758d04c8e6203ecec0d87dc647bbe93150163dca5e520",
-              "minimum_os": ""
-            },
-            {
-              "platform": "windows",
-              "arch": "x86_64",
-              "kind": "nsis",
-              "file": "formdeck-0.51.0-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-windows-x64-setup.exe",
-              "bytes": 144307464,
-              "sha256": "90d45d518fb5d991a3b6f523b8826fcd521f36e7684fcfc721f454c03b830b02",
-              "minimum_os": ""
-            },
-            {
-              "platform": "windows",
-              "arch": "x86_64",
-              "kind": "msi",
-              "file": "formdeck-0.51.0-windows-x64.msi",
-              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-0.51.0-windows-x64.msi",
-              "bytes": 145137664,
-              "sha256": "f42c01ba79cd43d59100477c8b572d286364abf3c2c373f366d6334610d24255",
-              "minimum_os": ""
-            }
-          ],
-          "commit": "492758962f0b3d20acefa5037813b8b87d2a1e7d",
-          "agents": {
-            "manifest": {
-              "file": "form-app.json",
-              "url": "https://dl.formai.studio/formdeck/0.51.0/form-app.json",
-              "bytes": 2815,
-              "sha256": "7fdb7717d041eafb065a7eb3c9071b3a51342b0f4aff9db4dcb87c0281d22bfb"
-            },
-            "skills": {
-              "file": "formdeck-skills-v0.51.0.zip",
-              "url": "https://dl.formai.studio/formdeck/0.51.0/formdeck-skills-v0.51.0.zip",
-              "bytes": 154008,
-              "sha256": "010b33b99f09b5a3764966b5ffaa882fa349cb2947250c74dc262c334f4ead4a"
-            }
-          },
-          "history": [
-            {
-              "version": "0.50.0",
-              "published": "2026-12-12T02:42:54Z",
-              "notes": "The Form family's suite release: Grok as a fifth agent program, one-click installs, safer starts on Windows, 26 themes, an interface size, and the Linux AppImage on Wayland and in your applications menu.\n\nNew\n- Agents: Grok (xAI's Grok Build) is the fifth agent program, beside Claude Code, Codex, Cursor and Antigravity, with a tab of its own in the agent dock, connected to FormDeck's tools.\n- Agents: a program that is not on this computer gets an Install button in the agent dock. One click runs its maker's own installer in a new tab, with the command shown, and opens the program when it is done.\n- Themes: the Form family's 26, among them FORM-DARK and an AMOLED Black that is true black on every surface. New users start on FORM-DARK with FormDeck's own accent; a theme and accent you already chose stay as they were. Text on the accent colour turns black or white, whichever reads better.\n- Interface size: 75, 90, 100, 110, 125 or 150%, or any size from 50 to 200%, with Zoom In, Zoom Out and Actual Size in the View menu.\n- Linux AppImage: FormDeck adds itself to your applications menu, with its icon, the first time it starts. A notice says so with a Remove button, and a setting turns it off at any time.\n- Linux: FormDeck also comes as a Flatpak.\n- The Home side panel reads FormDeck by nodemode.ai, and its agents row shows all five names.\n- Every new label is translated in all 25 languages.\n\nFixed\n- Linux AppImage: FormDeck no longer crashes at start on Wayland desktops. It now uses the system's Wayland libraries when there are some; FORMDECK_BUNDLED_WAYLAND=1 keeps its own copies.\n- Windows: Claude Code starts even when the command interpreter would refuse its words, such as a path with a space or a first prompt with &, % or quotes. Its settings and instructions go in private files, and a first prompt that cannot be passed is typed into the tab once it is ready.\n- Windows: the terminal tab starts your shell even when COMSPEC is quoted or names a missing file.\n- Windows: the installer stops a running FormDeck engine before it replaces or removes files, so an update no longer stops with a file-in-use error.\n- Windows: the Cursor install line shown in the dock is Cursor's PowerShell line.\n\nKnown issues\n- In a browser tab the interface size is CSS zoom, so at 150% a tall dialog can be taller than the window. The desktop app is not affected.\n- The translations are machine translations and have not been reviewed by native speakers.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.50.0-linux-arm64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-0.50.0-linux-arm64.AppImage",
-                  "bytes": 239811080,
-                  "sha256": "d92510541cb2590ef4b3ca3d03198ed5d4b5527ab97433622786da686ee9dcdf",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "deb",
-                  "file": "formdeck-0.50.0-linux-arm64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-0.50.0-linux-arm64.deb",
-                  "bytes": 153070844,
-                  "sha256": "c36bd98888a5dbcd95d23caff054d71be8e4a25ac728868bc5a6b630b5bd7d7b",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.50.0-linux-arm64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-0.50.0-linux-arm64.rpm",
-                  "bytes": 153074312,
-                  "sha256": "66b4caa2aeef2eb3a0fcf1f68f6cf3a6bd09771978395658c4e21110e7247abf",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.50.0-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-0.50.0-linux-x64.AppImage",
-                  "bytes": 246548984,
-                  "sha256": "ecb6aaf148d5b7abe8f4c5a5550c82016263be2d93d94b095f909c4e844e85a8",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formdeck-0.50.0-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-0.50.0-linux-x64.deb",
-                  "bytes": 157469632,
-                  "sha256": "97a2519916a0a55ced94f0d6b942bd49360bb70df3c7f9c784f324370c62aa2a",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.50.0-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-0.50.0-linux-x64.rpm",
-                  "bytes": 157472464,
-                  "sha256": "4b1b330905b74a20bc3295b6a66192e59483ca158ff4c72cf9ce6965c3b381dc",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.50.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-0.50.0-macos-arm64.dmg",
-                  "bytes": 130713813,
-                  "sha256": "29689caaf0a04ee03bee68a0988cc9a00bbe8c2aab6761075916a3db3893a569",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.50.0-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-0.50.0-macos-x64.dmg",
-                  "bytes": 132654546,
-                  "sha256": "b626294352d94650d8065731d3c0d7739f2feff81438f89ddf11ee1c13abf8e3",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formdeck-0.50.0-windows-x64-portable.zip",
-                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-0.50.0-windows-x64-portable.zip",
-                  "bytes": 131929289,
-                  "sha256": "2799fb20f096bd0328353781660190a2e117b1d242ca467a8488a2fec9817c2b",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formdeck-0.50.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-0.50.0-windows-x64-setup.exe",
-                  "bytes": 131576992,
-                  "sha256": "bb188faae031cab73c1f9d0af4dd07d357955a554a51ff09e7945aeab307dc7e",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formdeck-0.50.0-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-0.50.0-windows-x64.msi",
-                  "bytes": 132456448,
-                  "sha256": "37b00c9a93263109ba4988c1f63102eaa449e9b7799dd8de468299bfbf73dd8e",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "d3b016782064655c6c2bd608d22e6978bdfed8a1",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formdeck/0.50.0/form-app.json",
-                  "bytes": 2815,
-                  "sha256": "be44ea2269080535c0b7768d21acb1f4675668bdaab82958a683d8dee86252f6"
-                },
-                "skills": {
-                  "file": "formdeck-skills-v0.50.0.zip",
-                  "url": "https://dl.formai.studio/formdeck/0.50.0/formdeck-skills-v0.50.0.zip",
-                  "bytes": 151941,
-                  "sha256": "8c11786b4764b36eba71465e8eab1ebbf15feeac62c5ff9371026e25c9f85d40"
-                }
-              }
-            },
-            {
-              "version": "0.49.0",
-              "published": "2026-12-02T23:50:26Z",
-              "notes": "This release makes decks quicker to design and easier to share. Copy a slide as a picture, cut a picture's background out on your own computer, set a slide's background and its opacity in one or two clicks, and let the editor follow your agent from slide to slide. Slide Show gets an Auto-advance switch, sharper animated pictures and video poster frames.\n\nNew\n- Copy Slide as Picture: Edit menu, the slide's right-click menu, or Alt+Ctrl+C (Option-Command-C on a Mac) copies the current slide, or every selected slide, as a picture. Paste it into any slide, in FormDeck or in another app. Several slides paste as a cascade, and one Undo takes them all back.\n- Remove Background: on the Picture Format tab, in the picture's right-click menu and in Format, Picture. It runs on your computer, so your pictures never leave it. The first time, FormDeck offers a one-time 176 MB download that every deck shares. A pill on the picture shows progress, Cancel or Esc stops it, and the result keeps its transparency. Undo or Restore Background brings the original back. Preferences, Editing, Pictures installs or removes the model.\n- Pictures from websites: paste a picture you copied from a web page, or a picture's address, and it lands on the slide as a picture. Dragging a picture from a browser window onto the slide works in the browser version.\n- Background in the Design tab: one click applies your last background colour, and the menu next to it has theme and recent colours, opacity, gradient, picture, Apply to all slides and Reset to layout. With nothing selected, the right panel shows background swatches and an opacity field too. Background is also on the Slide menu and the slide's right-click menu.\n- Colour schemes and variants in the Design tab: nine colour schemes, and four variants that swap light and dark or move the accent colours along.\n- Opacity in every colour picker: a slider with a percent field, a row of recent colours that remembers each one's opacity, and a hex field. Translucent colours show over a checkerboard. Opacity looks the same on the slide, in the show, and in PNG, PDF and .pptx files.\n- Follow agent: a new button left of Notes in the bottom bar, off until you turn it on (Alt+Shift+F). While it is on, the editor goes to the slide your agent is working on, and in slide sorter view it highlights that slide and scrolls to it. It waits while you type. When the agent works in another open deck, a Go there notice offers to switch. Orange when on.\n- Auto-advance: a switch and a Seconds field in the Slide Show tab, the A key during the show, and a button in the show's controls and Presenter View. Off until you turn it on. A slide's own timing wins, and a playing video, the pen, the laser and the slide picker hold it.\n- The right panel's sections move: drag a section by its grip, drop a tab on another section to put them together, or pull a tab out to make a section of its own. Alt+Up and Alt+Down move the focused section from the keyboard. Drag the line between two sections to share their height, and double-click it to reset. View, Reset Panel Layout puts everything back. Your layout is remembered.\n- A Back to decks button at the top left of Home returns to the deck you had open. Alt+Left works too, and so does Esc.\n- Agents: a remove_background tool, which asks you before it downloads the model.\n\nImproved\n- The agent dock opens on Claude Code when it is installed, and on a terminal with the install line when it is not. A tab you pick yourself is remembered.\n- Save and Save As to a new file name rename the deck in its tab, the window title, Home and your recent decks at once. Saving a new, unnamed deck asks for a name.\n- The agent button and the gear now sit together at the far right of the top bar. View, Agent Dock names the dock, and Preferences has an Agents section with Show the agent dock.\n- Esc closes any right-click menu and puts the keyboard back where it was.\n...",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.49.0-linux-arm64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.49.0/formdeck-0.49.0-linux-arm64.AppImage",
-                  "bytes": 239528456,
-                  "sha256": "f918ec8b0d1c712713d0a7c8d5622e7844db3c7a1d141e2607591fb62c420f0a",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "deb",
-                  "file": "formdeck-0.49.0-linux-arm64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.49.0/formdeck-0.49.0-linux-arm64.deb",
-                  "bytes": 152830468,
-                  "sha256": "891c3534763dc841cedfa661cf53ed63a69bf18c9f6a5e5a2f252f5a413c0293",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.49.0-linux-arm64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.49.0/formdeck-0.49.0-linux-arm64.rpm",
-                  "bytes": 152829654,
-                  "sha256": "5862e2e0cbc037e110365e5f5886f9b490e6a232fb045b943accbb8a3eacbfee",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.49.0-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.49.0/formdeck-0.49.0-linux-x64.AppImage",
-                  "bytes": 246315512,
-                  "sha256": "44e54379d5036d82bbe386a207303aa5dc845f72ee045e87b973fa05bacb2282",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formdeck-0.49.0-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.49.0/formdeck-0.49.0-linux-x64.deb",
-                  "bytes": 157230572,
-                  "sha256": "f7ebc72c4a610aeca9103476f21ea33ac185d58331aa90616da04fc537088ce0",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.49.0-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.49.0/formdeck-0.49.0-linux-x64.rpm",
-                  "bytes": 157237014,
-                  "sha256": "02af75364e4a034a7ac89f433ff7c33631daa899d7db1ba01bf796561f2dcfcd",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.49.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.49.0/formdeck-0.49.0-macos-arm64.dmg",
-                  "bytes": 130499297,
-                  "sha256": "055b094dbba3137bfae0483a3dba2d62c92b43d4abbbb218e24ac98aed4bed12",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.49.0-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.49.0/formdeck-0.49.0-macos-x64.dmg",
-                  "bytes": 132513863,
-                  "sha256": "59b49bc1801d101eae59ad2214049f4b89b77c2759f66c9c0e377d6d6d31fac1",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formdeck-0.49.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formdeck/0.49.0/formdeck-0.49.0-windows-x64-setup.exe",
-                  "bytes": 131361728,
-                  "sha256": "d023a9430346212a1e7cf1742dc76c56fac5c606c6c1800eab9add2351ed0cf1",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formdeck-0.49.0-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formdeck/0.49.0/formdeck-0.49.0-windows-x64.msi",
-                  "bytes": 132247552,
-                  "sha256": "81d9acfa50b792890f16760933f8b2f928bce04093a680ae589b3148eac4b992",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "4b304513be00db0b95c4fec1fa3d76a05b474810",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formdeck/0.49.0/form-app.json",
-                  "bytes": 2815,
-                  "sha256": "53d12082b4ca1db1b6c4b34d01dca8c66ab76081ac03e243560ce31fd83b6b82"
-                },
-                "skills": {
-                  "file": "formdeck-skills-v0.49.0.zip",
-                  "url": "https://dl.formai.studio/formdeck/0.49.0/formdeck-skills-v0.49.0.zip",
-                  "bytes": 151485,
-                  "sha256": "e6bc44eb9d2d888d8cb7ebeda2e0584d005b6ff1ec7f89ba7090b7a134a72f47"
-                }
-              }
-            },
-            {
-              "version": "0.47.0",
-              "published": "2026-12-01T02:15:22Z",
-              "notes": "Menus now always open below the menu bar and tell you when there is more to scroll to, and saves and exports are safer.\n\nNew\n- A menu that is too long for the window shows a soft fade and a small down arrow at its bottom while more items are below. Both go away when you reach the last item.\n- Help now shows the third-party notices for everything the app ships.\n\nFixed\n- Menu bar menus no longer run off the bottom of a short window. They are now at most three quarters of the window tall and scroll inside, and their submenus no longer open over the menu bar.\n- Right-click menus, ribbon menus and the menus on Home cards no longer slide up over the menu bar when opened low in a small window. They still open at the pointer.\n- Saving or exporting no longer leaves a cut-short file if the write fails partway. The file is replaced whole or not at all.\n- Exporting the same deck again without choosing a path now saves a new file, such as Title (2).pptx, instead of replacing the earlier export.\n- Saving over a file that is a shortcut (symbolic link) keeps the link instead of replacing it with a plain file.\n- On Windows, the Chat prompt reaches Claude Code in full, even when it has line breaks.\n- An agent now asks before it exports a deck to a folder of its choosing.\n- A window opened from a share link is treated as a guest from the start, so agent questions are never sent to it.\n\nUnder the hood\n- Library files opened directly in a browser are served as plain data and cannot run script.\n- On Windows, agent programs installed through npm are started directly, and unsafe command words are refused with a clear message.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.47.0-linux-arm64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.47.0/formdeck-0.47.0-linux-arm64.AppImage",
-                  "bytes": 214329864,
-                  "sha256": "b03e520e1306e58a9316c64cd7b62f7f942122d47de027fd2c16e5062890c11d",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "deb",
-                  "file": "formdeck-0.47.0-linux-arm64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.47.0/formdeck-0.47.0-linux-arm64.deb",
-                  "bytes": 127670170,
-                  "sha256": "59ca20da4e9252caef54124ea7dd1bb582231af59faa9474b6905b73d742087b",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.47.0-linux-arm64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.47.0/formdeck-0.47.0-linux-arm64.rpm",
-                  "bytes": 127671254,
-                  "sha256": "81ad38776fbc3e1c5d8628d16514996ba54a7ccfbd52f38d7afa5bbae736becc",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.47.0-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.47.0/formdeck-0.47.0-linux-x64.AppImage",
-                  "bytes": 219101688,
-                  "sha256": "84e5e6b33e5f0546896bc6699cdc3e209684623ca14742bf66e36068a558c921",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formdeck-0.47.0-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.47.0/formdeck-0.47.0-linux-x64.deb",
-                  "bytes": 130046960,
-                  "sha256": "08734bcdb451454dbb248eb80f3299ac5ff4702c88fc7919565bed9451656873",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.47.0-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.47.0/formdeck-0.47.0-linux-x64.rpm",
-                  "bytes": 130049513,
-                  "sha256": "46019ae48483c6ca9f45bc782a293160f4068b3fc587d828e7b0e29b4f02d447",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.47.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.47.0/formdeck-0.47.0-macos-arm64.dmg",
-                  "bytes": 105568234,
-                  "sha256": "53b57f69aea80c7bb8347eeff1d9f6f38c7469def0ceefda6067f7e111dedd91",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.47.0-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.47.0/formdeck-0.47.0-macos-x64.dmg",
-                  "bytes": 107936915,
-                  "sha256": "b81ef04987ce5d87e346d1ee29cf13dd9139a7d60d4531942a40629655916bb4",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formdeck-0.47.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formdeck/0.47.0/formdeck-0.47.0-windows-x64-setup.exe",
-                  "bytes": 104248640,
-                  "sha256": "fa4d0e5a6c7501c86e470f967ad6815ca32e66ef04242ffe945e1f6c34bf901a",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formdeck-0.47.0-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formdeck/0.47.0/formdeck-0.47.0-windows-x64.msi",
-                  "bytes": 105066496,
-                  "sha256": "462af1b12e58b248b609004c6f49fe791f04676de446eeff32066b2113c34501",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "d332149025f65c6218ed70e225f9ef4b738d431e",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formdeck/0.47.0/form-app.json",
-                  "bytes": 2815,
-                  "sha256": "0b8b52832ffa30f9cd9ed9654b42aa7e42d2b1a5e6eed0bdbe333efb044e89f2"
-                },
-                "skills": {
-                  "file": "formdeck-skills-v0.47.0.zip",
-                  "url": "https://dl.formai.studio/formdeck/0.47.0/formdeck-skills-v0.47.0.zip",
-                  "bytes": 151117,
-                  "sha256": "fe8dac11ada359de79f5c2dca11a9c24a426cdede32f73de7a810dd61049e6e7"
-                }
-              }
-            },
-            {
-              "version": "0.46.3",
-              "published": "2026-11-21T17:30:15Z",
-              "notes": "This release carries 0.46.2 as well, which was never published on its own.\n\nNew\n\n- Every sentence in the window can now be translated: the last ones that were English only are in all 25 languages.\n- The Help line about keyboard shortcuts is translated in all 25 languages too. No native speaker has read these new translations yet, so tell us if one reads badly.\n\nFixed\n\n- The message about the engine no longer appears during a normal start. It waits long enough for the engine to come up.\n- When the engine refuses the window, the message now says why.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.46.3-linux-arm64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.46.3/formdeck-0.46.3-linux-arm64.AppImage",
-                  "bytes": 214088200,
-                  "sha256": "27026d006c5676034b4f6dc829e98f0cc4aca1173b9157452f33075b4f7d6f76",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "deb",
-                  "file": "formdeck-0.46.3-linux-arm64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.46.3/formdeck-0.46.3-linux-arm64.deb",
-                  "bytes": 127408452,
-                  "sha256": "837b53da932d09d55ad066cc11111e1de15998be8642f5811073087ea2aa43b6",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.46.3-linux-arm64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.46.3/formdeck-0.46.3-linux-arm64.rpm",
-                  "bytes": 127407260,
-                  "sha256": "01ac1ca56261f18a6e00cedd99b1ae885711c7236497ade83c399559183013d9",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.46.3-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.46.3/formdeck-0.46.3-linux-x64.AppImage",
-                  "bytes": 218860024,
-                  "sha256": "3146290b70c590695ecae36064d05ac1412dfe5e6f495da4425afc7fa1ad0193",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formdeck-0.46.3-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.46.3/formdeck-0.46.3-linux-x64.deb",
-                  "bytes": 129778608,
-                  "sha256": "a3634cf3f715ce39e35dabdfc792256b61d533eab9d10ea8b2d58b829cf632d8",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.46.3-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.46.3/formdeck-0.46.3-linux-x64.rpm",
-                  "bytes": 129783383,
-                  "sha256": "e418a7e1999a56ba64d38a58d494526b965e581f81a85d9f5bbb3333d3946a1e",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.46.3-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.46.3/formdeck-0.46.3-macos-arm64.dmg",
-                  "bytes": 105277621,
-                  "sha256": "d7615e40b25d664b5ef95e4f6239da7cee064b77736451a8779baa31efe52392",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.46.3-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.46.3/formdeck-0.46.3-macos-x64.dmg",
-                  "bytes": 107691489,
-                  "sha256": "aaf31beb522a504fc44fd80e23f9263131b43ff089dae729373c85ff288b4b9e",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formdeck-0.46.3-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formdeck/0.46.3/formdeck-0.46.3-windows-x64-setup.exe",
-                  "bytes": 103883168,
-                  "sha256": "d2f63671aac19311d4fab8958f4378514cca4ac55e02da4747c7001089dcf1f7",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formdeck-0.46.3-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formdeck/0.46.3/formdeck-0.46.3-windows-x64.msi",
-                  "bytes": 104595456,
-                  "sha256": "f487df14b06fdec7bd057c385c3b6d915bbb4d75cdb8347701577f1f5bb3feac",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "96b8e0e8deda6cceb468bdc9ffce9b4022d107bc",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formdeck/0.46.3/form-app.json",
-                  "bytes": 2815,
-                  "sha256": "b0ca02709c0bf9c0837de9abb1f49f434ad1dbb7273724f2395daedb85eb1ba6"
-                },
-                "skills": {
-                  "file": "formdeck-skills-v0.46.3.zip",
-                  "url": "https://dl.formai.studio/formdeck/0.46.3/formdeck-skills-v0.46.3.zip",
-                  "bytes": 151016,
-                  "sha256": "bb73191aa2cdfec88c93e5ad13a3e398cbadc2db41776a3a492f0a1a646e9652"
-                }
-              }
-            },
-            {
-              "version": "0.46.1",
-              "published": "2026-11-21T05:17:20Z",
-              "notes": "New\n\n- The Help dialog's agent step is translated in all 25 languages.\n\nUnder the hood\n\n- The public server files are described as what you set up yourself.\n- The code sizes are back under the hood, so counts --check passes.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.46.1-linux-arm64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.46.1/formdeck-0.46.1-linux-arm64.AppImage",
-                  "bytes": 213715464,
-                  "sha256": "b35dbc8e47f0d5b8e2a7dabeb4cc1c2c6d8ae77476fd79b256bcbe6a35b22f58",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "deb",
-                  "file": "formdeck-0.46.1-linux-arm64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.46.1/formdeck-0.46.1-linux-arm64.deb",
-                  "bytes": 126998516,
-                  "sha256": "cf9fe646f25e9dcfb877e1eaa591d5265b547caaffac28ea0c3ab36e5a20b77c",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.46.1-linux-arm64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.46.1/formdeck-0.46.1-linux-arm64.rpm",
-                  "bytes": 126999312,
-                  "sha256": "0420e438d16597df13f4d663be33a52fa67a6174c23a07f1fe534b9a939c624b",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.46.1-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.46.1/formdeck-0.46.1-linux-x64.AppImage",
-                  "bytes": 218450424,
-                  "sha256": "56085e9644e4aba6c7412083aef498ec502c34990f2f4d6c1e55601f01027e2c",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formdeck-0.46.1-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.46.1/formdeck-0.46.1-linux-x64.deb",
-                  "bytes": 129368682,
-                  "sha256": "65c2423ff431ef653d7da5d261d490be8292fae3cd2353bc1172ccd6b3795211",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.46.1-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.46.1/formdeck-0.46.1-linux-x64.rpm",
-                  "bytes": 129370383,
-                  "sha256": "edbededce6d49dadc1723c54aafbb9516fc9dce8d95715ec9a4ada2e3f59e48f",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.46.1-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.46.1/formdeck-0.46.1-macos-arm64.dmg",
-                  "bytes": 104856541,
-                  "sha256": "a69a6b5145de462af6028a190be38be7d4ebb37c74a8209e21f8122bdab4d0b3",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.46.1-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.46.1/formdeck-0.46.1-macos-x64.dmg",
-                  "bytes": 107284702,
-                  "sha256": "351ea9cc61e0761c31316e554d72955b7a5e834da961118046c2677c10295f3c",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formdeck-0.46.1-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formdeck/0.46.1/formdeck-0.46.1-windows-x64-setup.exe",
-                  "bytes": 103471264,
-                  "sha256": "75dae7bb55dd41103d83ff63c99414b59b480bbb8ad1d776dc2fd6ac7c46eeff",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formdeck-0.46.1-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formdeck/0.46.1/formdeck-0.46.1-windows-x64.msi",
-                  "bytes": 104185856,
-                  "sha256": "2bdf5d93cecdecb38011221c3a2280212de4e4a3d105ddeddeb4db5ec2e7926f",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "fd2564b749961b4de9b05c2c442b58eafd951ec9",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formdeck/0.46.1/form-app.json",
-                  "bytes": 2815,
-                  "sha256": "b1103da638947a4da91be17b0628d5aaab038171028d9f300acf2c6a61418480"
-                },
-                "skills": {
-                  "file": "formdeck-skills-v0.46.1.zip",
-                  "url": "https://dl.formai.studio/formdeck/0.46.1/formdeck-skills-v0.46.1.zip",
-                  "bytes": 151016,
-                  "sha256": "bb73191aa2cdfec88c93e5ad13a3e398cbadc2db41776a3a492f0a1a646e9652"
-                }
-              }
-            },
-            {
-              "version": "0.42.0",
-              "published": "2026-11-20T09:42:49Z",
-              "notes": "New\n\n- One engine per data folder, and the engine leaves when its app is gone.\n- The dock is shared module 2.2.0 and Antigravity is the fourth agent tab.\n- The family's finder finds the agent programs, and Antigravity is the fourth.\n- Chat has one input, the terminal panel's ask line, and its words name no provider.\n- The dock is shared module 2.1.0 and the ask line under every tab is the module's.\n- The terminal and agent dock is the family's shared module 2.0.1.\n- Blocked stops every agent, the tabs' MCP entry is formdeck_tab, and a question survives a reload.\n- The engine answers the shared dock's contract: allow once, a withdrawn question, agent status, Codex and Cursor tabs.\n- agents/manifest.json says what the app offers agents.\n- AMOLED Black, a true-black theme for OLED screens.\n- A changed agent permission is told once in the Agents dialog.\n- The desktop shell hands the engine's window key to its own windows only.\n- Only the app window can change things, and each agent tab gets its own token.\n\nFixed\n\n- A failed engine start is said before the app goes.\n- The engine starts when it has no output streams.\n- A comment-role guest can only add, reply to and resolve comments.\n- The shell waits ten seconds for the window key and opens no window without it.\n- A reload from source uses the kept window key before asking the engine again.\n\nUnder the hood\n\n- Each window test starts its own engine, so the demo test's page is the one that holds the key.\n- The documents and the command help name four agent programs.\n- And 7 more changes to documents, tests and the build.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.42.0-linux-arm64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.42.0/formdeck-0.42.0-linux-arm64.AppImage",
-                  "bytes": 213555720,
-                  "sha256": "c5e382d669948d0430eb16a233ff7e15074e1819467d9386f989dfc96267bba1",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "deb",
-                  "file": "formdeck-0.42.0-linux-arm64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.42.0/formdeck-0.42.0-linux-arm64.deb",
-                  "bytes": 126877286,
-                  "sha256": "1045fe4e9f86f49edbfb4526b460cb3faf44785c4cbbaff2131a5c9d7c5acfea",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.42.0-linux-arm64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.42.0/formdeck-0.42.0-linux-arm64.rpm",
-                  "bytes": 126877351,
-                  "sha256": "35976e46a31ac81de3ee1c9761435adda32df91c31f90db8d2e0d0b434fbee81",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.42.0-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.42.0/formdeck-0.42.0-linux-x64.AppImage",
-                  "bytes": 218331640,
-                  "sha256": "099a541a1e70697f1a6a04b7bc17a6a0d0b93ca15228689be0c54f10bc4be891",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formdeck-0.42.0-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.42.0/formdeck-0.42.0-linux-x64.deb",
-                  "bytes": 129252400,
-                  "sha256": "6b96844000128ec7fc2323cf174f007e08338ffb5e389947662ff69d7e5399d9",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.42.0-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.42.0/formdeck-0.42.0-linux-x64.rpm",
-                  "bytes": 129252094,
-                  "sha256": "29336f8e3248a409e920222b16cb8823394df6a0117cc5c0ce824846616b3f0d",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.42.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.42.0/formdeck-0.42.0-macos-arm64.dmg",
-                  "bytes": 104761553,
-                  "sha256": "d5c5bfaed435a8517a900f6cb451da0cbfcb6616729436a7e7de067a43d03e78",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.42.0-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.42.0/formdeck-0.42.0-macos-x64.dmg",
-                  "bytes": 107236603,
-                  "sha256": "cab352a906fd7a29174016b51af8634d649f0b0896a687f2b0100183398e48fd",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formdeck-0.42.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formdeck/0.42.0/formdeck-0.42.0-windows-x64-setup.exe",
-                  "bytes": 103396784,
-                  "sha256": "b990ef9f8e0430f8ea80727dc2269ac8842f75208d902092a7dcea09478756da",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formdeck-0.42.0-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formdeck/0.42.0/formdeck-0.42.0-windows-x64.msi",
-                  "bytes": 104103936,
-                  "sha256": "0370009620d6bdce4ebc1a438e402d3c9806bca0ecd7fe0c679b4c71aa9b25de",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "2ca4c038537863091d1cabade469e8e9cbb6353b",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formdeck/0.42.0/form-app.json",
-                  "bytes": 2815,
-                  "sha256": "29b733110664d4dbc3a91c89d5281da2b0504e0d9292d62710be73ab11b8aa20"
-                },
-                "skills": {
-                  "file": "formdeck-skills-v0.42.0.zip",
-                  "url": "https://dl.formai.studio/formdeck/0.42.0/formdeck-skills-v0.42.0.zip",
-                  "bytes": 150960,
-                  "sha256": "bc946a31eee023aed8c013199ea6a3cf280ce8da29cb5be10808d3a0fd701f7d"
-                }
-              }
-            },
-            {
-              "version": "0.39.0",
-              "published": "2026-11-17T04:33:52Z",
-              "notes": "New\n\n- The terminal and Claude Code panel can sit on the right.\n- A clean copy of the formdeck file, to share.\n- Slides {action: layout} sets one layout on many slides in one call.\n- lint_deck reports an unlisted picture, and apply_ops lists the media it places.\n- lint_deck reports a bullet typed into the text, and the guide says to use a real one.\n\nFixed\n\n- The hold follows the pointer's position, so a slow diagonal holds too.\n- A picture with no media entry is drawn at its own proportions.\n- An open menu holds while the pointer travels into it.\n- A dragged slide lands in the section the drop marker showed.\n- A colour picked while editing text is kept, and applies to the whole box when only a caret is placed.\n- A change from outside shows in a text box that is open for editing.\n- A locked element lets clicks through to what is under it.\n- A theme nested too deep falls back instead of stopping the import.\n- Deck theme survives .odp, edit_elements refuses unknown keys.\n\nUnder the hood\n\n- The 0.39.0 sorter, menu, picture, export, layout and panel entries are in the HASHOUT logs.\n- The 0.38.2 lock, live edit and colour fixes are in the frontend HASHOUT log.\n- Fall back from the Azure apt mirror.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.39.0-linux-arm64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.39.0/formdeck-0.39.0-linux-arm64.AppImage",
-                  "bytes": 213219848,
-                  "sha256": "a667fe86f525e2f2f375dc3f334c66a6ca8bbf3d28319511ae583e11e855540f",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "deb",
-                  "file": "formdeck-0.39.0-linux-arm64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.39.0/formdeck-0.39.0-linux-arm64.deb",
-                  "bytes": 126492690,
-                  "sha256": "683160c13c58ff84e67e1cf06087fe59d7027a7a980ab7248d3d3bdbcd2e3a67",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.39.0-linux-arm64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.39.0/formdeck-0.39.0-linux-arm64.rpm",
-                  "bytes": 126492671,
-                  "sha256": "9b00daae328911fa22c465ea7334d23665a446397a3127c7a495dbaf273acbd4",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.39.0-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.39.0/formdeck-0.39.0-linux-x64.AppImage",
-                  "bytes": 217958904,
-                  "sha256": "be97a7e8185a3134f5b347e3cdae78d5eeac829f6884e91d1c5ab2085c8653f6",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formdeck-0.39.0-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.39.0/formdeck-0.39.0-linux-x64.deb",
-                  "bytes": 128868592,
-                  "sha256": "51148bf682659b0edde4de9659137f06f3ad417c905043672134ec09d557c6fe",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.39.0-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.39.0/formdeck-0.39.0-linux-x64.rpm",
-                  "bytes": 128869383,
-                  "sha256": "d0284bdea12e9de60d98e4575ebbe6acb0692a069d308ac96f94ced0ca01991e",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.39.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.39.0/formdeck-0.39.0-macos-arm64.dmg",
-                  "bytes": 104436046,
-                  "sha256": "16396ce45f8dab7ae0834c5276d1749c01c1797a417fb2fc053322a400044c48",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.39.0-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.39.0/formdeck-0.39.0-macos-x64.dmg",
-                  "bytes": 106842280,
-                  "sha256": "e6a42f1516c6a16fb30dee8b8516f76be610e08831988d91396772ba499dc6a4",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formdeck-0.39.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formdeck/0.39.0/formdeck-0.39.0-windows-x64-setup.exe",
-                  "bytes": 102813936,
-                  "sha256": "c13616bace8a0bcea29b1258c098599dc38c2d42d6b2ac5c866e85f6dba43a5c",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formdeck-0.39.0-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formdeck/0.39.0/formdeck-0.39.0-windows-x64.msi",
-                  "bytes": 103522304,
-                  "sha256": "4c99eb6a857245f1bdf44ccd5b1966917789b4d264c8fff853c69fd2bfc60981",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "d26fc829e6a0ce02efbc0c02036e994f7046faf6",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formdeck/0.39.0/form-app.json",
-                  "bytes": 2816,
-                  "sha256": "ab1b112a785e6c2c5ae752bf2869d8de913eaf064a0157740b1699e5a74e7b79"
-                },
-                "skills": {
-                  "file": "formdeck-skills-v0.39.0.zip",
-                  "url": "https://dl.formai.studio/formdeck/0.39.0/formdeck-skills-v0.39.0.zip",
-                  "bytes": 150157,
-                  "sha256": "eea32be79861f2eb88aa160bd0f96fc148a251bbdfb4f43eac28c802e38a3bca"
-                }
-              }
-            },
-            {
-              "version": "0.38.0",
-              "published": "2026-11-11T11:48:19Z",
-              "notes": "New\n\n- The restore toast says when ids were repaired.\n- Fit pasted content to the slide size, and Paste with Source Formatting.\n- Copy and paste slides between open decks and windows.\n\nFixed\n\n- A deck opened at start keeps its tab title.\n- Reload never strands the window; arrows follow the pane.\n- Hidden and unused masters keep their shapes; master themes from a file are cleaned.\n- Text in a flipped shape is never mirrored.\n- A failed views chunk recovers, and Reload brings the tabs back.\n- Copy, cut, delete and duplicate follow the pane you are in.\n- Several masters survive an ODP round trip.\n- Panes act on the deck in front; duplicates move with their children.\n- Renaming yourself reaches peers and mentions at once.\n- Only the outline of an outward-cropped picture moves to the frame.\n- A window does not start a tool call the engine gave up on.\n- Source formatting is recognised by content and survives export.\n- A drifting finger keeps its drop.\n- One native menu build per reason.\n- Away holds until Home closes.\n- Say how much of a big table or PDF was kept.\n- A transform's scale reaches the imported frame.\n- Restore repair keeps diagrams whole; failover notices closed and Home windows.\n- The counter counts what is left after slides are deleted.\n- Peers leave when they leave, stay while idle, and have names.\n- A thumbnail drag cancels outside the strip and on Escape.\n- Views load once, Home clears presence, attach is idempotent.\n- The status bar and the new-tab button hold still.\n- The macOS app menu follows the key window.\n- An outward-cropped picture keeps its border on the frame.\n- Read matrix and skew transforms; rotate/translate order confirmed.\n- Restoring an old version repairs its duplicate ids.\n- Read-only tools fail over in proportional slices.\n- An outward crop imports at the size it is drawn.\n- A failed upload cleans up after itself, and paging past the end says so.\n- Packages and zip uploads are bounded, and package media ids remap by structure.\n- Extra columns and items continue on (cont.) slides instead of being dropped.\n- Agent commands name their deck, and window tools fail over only when it is safe.\n- A stale range or custom show says what plays, and deletions keep the show in its list.\n- Duplicate Slide keeps animations, and copied diagrams stay diagrams.\n- Filmstrip drags end with their strip.\n- Tabs keep their view and collaborators, windows keep unsaved edits, a deck keeps one slide.\n- Edits survive a dropped connection exactly once, refused steps stop, the window resyncs.\n- Steps apply once, keep the deck whole, undo per target, deleted decks stay deleted.\n- Files opened from the system reach a deck window after main closes.\n- Each deck window gets its own audience window.\n- Clipboard stamp, notes saved on slide change, deleted decks close at once.\n- Switching template keeps every preserved layout.\n- Overflow slides keep one section, and picture bullets keep their picture.\n- Rotated groups import as drawn, and videos keep their attributes on export.\n- OpenDocument tables, notes, control characters and slide names.\n- Non-Latin titles download, exports read a copy, packages are size-checked.\n- Autosave never marks an unwritten edit saved, and a malformed op is refused.\n- Each show reaches its own audience window.\n- Move Deck to New Window keeps the tab when the browser blocks the window.\n- Deleting slides keeps sections, comments and custom shows whole.\n\nUnder the hood\n\n- Complete both tables of contents.\n- Bring the manual from 0.6.0 up to 0.38.0.\n- Copying slides between decks, tabs and windows.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.38.0-linux-arm64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.38.0/formdeck-0.38.0-linux-arm64.AppImage",
-                  "bytes": 213178888,
-                  "sha256": "bc89f0203b2829a5a09dd75fcacc3a971e717121de012a5295d2e2f5070e75a8",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "deb",
-                  "file": "formdeck-0.38.0-linux-arm64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.38.0/formdeck-0.38.0-linux-arm64.deb",
-                  "bytes": 126460572,
-                  "sha256": "86a673c35106d12f8a9a69ce3757926adc2fb246bd05d46e2e6a345469be40c1",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.38.0-linux-arm64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.38.0/formdeck-0.38.0-linux-arm64.rpm",
-                  "bytes": 126462696,
-                  "sha256": "fdf484098d24ed6cae8edd85685e41f1546a22ecabce845a2924891d89ecc81c",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.38.0-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.38.0/formdeck-0.38.0-linux-x64.AppImage",
-                  "bytes": 217926136,
-                  "sha256": "4797fc3b6fc0efcc1ffdf605cbaf46b3adc314267a9ef43192330be690b3c4bb",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formdeck-0.38.0-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.38.0/formdeck-0.38.0-linux-x64.deb",
-                  "bytes": 128840764,
-                  "sha256": "fc2b74a88938ea0fd78a9d060dd6aedfa79cef68683111fb6a85ef81fcf42054",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.38.0-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.38.0/formdeck-0.38.0-linux-x64.rpm",
-                  "bytes": 128844486,
-                  "sha256": "8486e9cc0ddad1788336fc74e830f81420b438d408dae640322887c8fa105189",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.38.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.38.0/formdeck-0.38.0-macos-arm64.dmg",
-                  "bytes": 104391550,
-                  "sha256": "4391638a34c6ef8b02842bd4e123ffc611546301ce932e28e431ad5494c76af2",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.38.0-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.38.0/formdeck-0.38.0-macos-x64.dmg",
-                  "bytes": 104811974,
-                  "sha256": "52bd479edadc7d7cd599de21e6bc0fbe642dccffdb1730640a31bc0fe539eb2f",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formdeck-0.38.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formdeck/0.38.0/formdeck-0.38.0-windows-x64-setup.exe",
-                  "bytes": 102780944,
-                  "sha256": "4081909e36a44fc360f991261e667aaf51744ea99e0847aa30b1bfb233be0534",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formdeck-0.38.0-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formdeck/0.38.0/formdeck-0.38.0-windows-x64.msi",
-                  "bytes": 103489536,
-                  "sha256": "e15667d21fcc3736b59cb07b5ff06bda5f8641f7acd9f89e99c00bea36eed567",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "02cbcfbf217cd4dd00d8160f5a68d12e3de2afc8",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formdeck/0.38.0/form-app.json",
-                  "bytes": 2816,
-                  "sha256": "7a16257de45b9dc08621b68de6b3a6432660102fcc4783463a08f5c4d8a8f9e1"
-                },
-                "skills": {
-                  "file": "formdeck-skills-v0.38.0.zip",
-                  "url": "https://dl.formai.studio/formdeck/0.38.0/formdeck-skills-v0.38.0.zip",
-                  "bytes": 149622,
-                  "sha256": "4fc9b2236adc164d0d1b9170198ae565ef6aee340c0f42c33a1d68a21ebb78dd"
-                }
-              }
-            },
-            {
-              "version": "0.34.0",
-              "published": "2026-11-09T11:31:52Z",
-              "notes": "New\n\n- Deck tabs and New Window, and edits stay in their own deck.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.34.0-linux-arm64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.34.0/formdeck-0.34.0-linux-arm64.AppImage",
-                  "bytes": 213023240,
-                  "sha256": "74348bf56aea93d93a5415b2d16ad65435781cf48e4b842005154898f5fefc4f",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "deb",
-                  "file": "formdeck-0.34.0-linux-arm64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.34.0/formdeck-0.34.0-linux-arm64.deb",
-                  "bytes": 126340626,
-                  "sha256": "264f0c0a793d757df408fb7960d709af3af4e21b12b5a39e279a0ed5f96d8662",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.34.0-linux-arm64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.34.0/formdeck-0.34.0-linux-arm64.rpm",
-                  "bytes": 126341976,
-                  "sha256": "aa4ffd3c2309b4ed40e42138fa3f921e598639dd7c171005e4fed1c5308e274a",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.34.0-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.34.0/formdeck-0.34.0-linux-x64.AppImage",
-                  "bytes": 217795064,
-                  "sha256": "1b26527514a0bfd621463ee2df40c76a3fb1a11eaadced99a4bb7b2b4b2e2a50",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formdeck-0.34.0-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.34.0/formdeck-0.34.0-linux-x64.deb",
-                  "bytes": 128725658,
-                  "sha256": "07cc838035d46115fdf8ed8987296a347a711249135ec3bc1543c316eb8784df",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.34.0-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.34.0/formdeck-0.34.0-linux-x64.rpm",
-                  "bytes": 128726036,
-                  "sha256": "6129aad9d4864dfd2c65266535220e5ecee157703dbee8fe9dec582ba667740c",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.34.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.34.0/formdeck-0.34.0-macos-arm64.dmg",
-                  "bytes": 104254803,
-                  "sha256": "b4300b70daf23ab66f0d54fe7ce2002c00334812413b1912dc78646765aafcaf",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.34.0-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.34.0/formdeck-0.34.0-macos-x64.dmg",
-                  "bytes": 104687834,
-                  "sha256": "015ca1f33671e4a29ba2eb8f05bb8c3b3a27f6254627737dbf73ff0e6f872325",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formdeck-0.34.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formdeck/0.34.0/formdeck-0.34.0-windows-x64-setup.exe",
-                  "bytes": 102668256,
-                  "sha256": "7aaedc11a5d10358b3b689ed45501dfc4ecdc7a81adff6ac2129de685942e667",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formdeck-0.34.0-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formdeck/0.34.0/formdeck-0.34.0-windows-x64.msi",
-                  "bytes": 103374848,
-                  "sha256": "00c4ca5d020b688c822ce8e1332723adbf0396a1d85f3165f308ee6b70c2ee60",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "29786a4defb49f0ccb0304b53e5ff19cab8f8579",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formdeck/0.34.0/form-app.json",
-                  "bytes": 2816,
-                  "sha256": "1ed298b1101f1603126d689ad4fb95bfb57b91d4a06cbe8015ad5515207acd5c"
-                },
-                "skills": {
-                  "file": "formdeck-skills-v0.34.0.zip",
-                  "url": "https://dl.formai.studio/formdeck/0.34.0/formdeck-skills-v0.34.0.zip",
-                  "bytes": 149622,
-                  "sha256": "4fc9b2236adc164d0d1b9170198ae565ef6aee340c0f42c33a1d68a21ebb78dd"
-                }
-              }
-            },
-            {
-              "version": "0.33.0",
-              "published": "2026-11-09T09:23:15Z",
-              "notes": "New\n\n- FormDeck opens its three demos inside the app.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.33.0-linux-arm64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.33.0/formdeck-0.33.0-linux-arm64.AppImage",
-                  "bytes": 212990472,
-                  "sha256": "80b5da0358e644df249b6246763dfd7eed02f20a2f3fd2e75c9b37460811f4c6",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "deb",
-                  "file": "formdeck-0.33.0-linux-arm64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.33.0/formdeck-0.33.0-linux-arm64.deb",
-                  "bytes": 126308856,
-                  "sha256": "b4f9e412de008f0c14f1522dbd62e6eed12aed450ac305602c0668ddc4b64cc0",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.33.0-linux-arm64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.33.0/formdeck-0.33.0-linux-arm64.rpm",
-                  "bytes": 126315999,
-                  "sha256": "035d3d7c4e4eb80479dc52fdff66962cb34c008287881f0aaf2b3e507dae0583",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.33.0-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.33.0/formdeck-0.33.0-linux-x64.AppImage",
-                  "bytes": 217770488,
-                  "sha256": "ace3ad22655501041150dc7b10584a6486d640b461fd0527cc89277cbf5d2596",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formdeck-0.33.0-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.33.0/formdeck-0.33.0-linux-x64.deb",
-                  "bytes": 128698524,
-                  "sha256": "313e643b4948cf061842f10d715575cb00905230e549db5cdb1c28b57be5bb35",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.33.0-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.33.0/formdeck-0.33.0-linux-x64.rpm",
-                  "bytes": 128701098,
-                  "sha256": "f3481b6c0e3d0cda11404cf8bceb2fb6782a524c47c1c1579e28d981c356b995",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.33.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.33.0/formdeck-0.33.0-macos-arm64.dmg",
-                  "bytes": 104236674,
-                  "sha256": "cfcd8c0548aa3a21bee3739adff72dc8b2c6d29f94f97e77e6e42d87d1155e0e",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.33.0-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.33.0/formdeck-0.33.0-macos-x64.dmg",
-                  "bytes": 104659364,
-                  "sha256": "f8cee911d1ead1c9f8c64915e76bfe9d7e80cdfdb639b6246865968c1154d0ef",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formdeck-0.33.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formdeck/0.33.0/formdeck-0.33.0-windows-x64-setup.exe",
-                  "bytes": 102644680,
-                  "sha256": "0cfcd49e641f3b9a17108aff33f9d90a53563dcb991edf2af647766ab65494f8",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formdeck-0.33.0-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formdeck/0.33.0/formdeck-0.33.0-windows-x64.msi",
-                  "bytes": 103350272,
-                  "sha256": "e40a7b5db2f42dbc0104fcef99b9e3899d47e7cc7347b8bb4b690db2c3f7e266",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "a57463e1bb7472f2f9c051370fd8e7a62bf4a1d8",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formdeck/0.33.0/form-app.json",
-                  "bytes": 2816,
-                  "sha256": "89fa82208bd11dc5db13d5a05933ce1dae83b995e0ea9d46bc28f63dd2c65ea2"
-                },
-                "skills": {
-                  "file": "formdeck-skills-v0.33.0.zip",
-                  "url": "https://dl.formai.studio/formdeck/0.33.0/formdeck-skills-v0.33.0.zip",
-                  "bytes": 149622,
-                  "sha256": "4fc9b2236adc164d0d1b9170198ae565ef6aee340c0f42c33a1d68a21ebb78dd"
-                }
-              }
-            },
-            {
-              "version": "0.32.0",
-              "published": "2026-11-09T01:16:43Z",
-              "notes": "A release that brings the app in line with the rest of the family.\n\nNew\n\n- The app can host Form extensions. None is installed to begin with, and extensions come from the Form extension registry only.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.32.0-linux-arm64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.32.0/formdeck-0.32.0-linux-arm64.AppImage",
-                  "bytes": 207637000,
-                  "sha256": "54ef20da39f62629306f95bce7a06304006fb69d4ddea2f0b6d8b9d0b0218257",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "deb",
-                  "file": "formdeck-0.32.0-linux-arm64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.32.0/formdeck-0.32.0-linux-arm64.deb",
-                  "bytes": 120932200,
-                  "sha256": "ff4c6373b204dce86bf62500b81de5901ee30f9055e74fb1bb7a3bb948b165bf",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.32.0-linux-arm64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.32.0/formdeck-0.32.0-linux-arm64.rpm",
-                  "bytes": 120940472,
-                  "sha256": "91dfd2bfc5b6055a6252e872b95d7c1646b0bc90166abb1a92557f78e177751f",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.32.0-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.32.0/formdeck-0.32.0-linux-x64.AppImage",
-                  "bytes": 212400632,
-                  "sha256": "3c104a41c889d76b100dc55dff298cc27d9874c54ecb067bf4e830f2764ea6bc",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formdeck-0.32.0-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.32.0/formdeck-0.32.0-linux-x64.deb",
-                  "bytes": 123321368,
-                  "sha256": "48617d9486194a86519e7418c61960c555b5d5d77b20dd79bb7dce36e56e2972",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.32.0-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.32.0/formdeck-0.32.0-linux-x64.rpm",
-                  "bytes": 123324089,
-                  "sha256": "6a708caf29fc5fb5a55fe93baddee52f231b5b54849369f3616f71e08e2bccfd",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.32.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.32.0/formdeck-0.32.0-macos-arm64.dmg",
-                  "bytes": 98846625,
-                  "sha256": "043e009599894717ef665261ab76bc0de7fede4332bf0b820bf14b667e81fc4f",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.32.0-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.32.0/formdeck-0.32.0-macos-x64.dmg",
-                  "bytes": 99242310,
-                  "sha256": "0e20e315404dd158383c9642f8d0fe1dcafedff7a3cec017d03a766781db1f31",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formdeck-0.32.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formdeck/0.32.0/formdeck-0.32.0-windows-x64-setup.exe",
-                  "bytes": 97194648,
-                  "sha256": "60b813152c21481138be987ef2fc397bd78431d081c0257e6ab564efdab335ca",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formdeck-0.32.0-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formdeck/0.32.0/formdeck-0.32.0-windows-x64.msi",
-                  "bytes": 97964032,
-                  "sha256": "2d454ad7e4f0eeffdbaa6ef5116288a059781f5f7c43764765b2f3442da37726",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "f0bfb2d38844a4b9a1b7b079164746eecfc98106",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formdeck/0.32.0/form-app.json",
-                  "bytes": 2816,
-                  "sha256": "c6fe37643914f5c13be7188274b887bfe1c17ce71bc2bb17b8c0c6e943cc5261"
-                },
-                "skills": {
-                  "file": "formdeck-skills-v0.32.0.zip",
-                  "url": "https://dl.formai.studio/formdeck/0.32.0/formdeck-skills-v0.32.0.zip",
-                  "bytes": 149286,
-                  "sha256": "8b089ea7396683d71055fbbd3b9c7a5c115ebb000be3c1a51a095a14f55a1323"
-                }
-              }
-            },
-            {
-              "version": "0.30.8",
-              "published": "2026-11-07T01:32:19Z",
-              "notes": "Fixed\n\n- No Bonjour lookup of this computer's name.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.30.8-linux-arm64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.30.8/formdeck-0.30.8-linux-arm64.AppImage",
-                  "bytes": 207571464,
-                  "sha256": "e80cde56f01a277be3ebbd8bed9e7afea6fc7baf7c7ad03feeb2966c25c85632",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "deb",
-                  "file": "formdeck-0.30.8-linux-arm64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.30.8/formdeck-0.30.8-linux-arm64.deb",
-                  "bytes": 120852996,
-                  "sha256": "5634593c5341ccfe15c8da3edb1d2c4edc868061ad6802ae7c4811f50e4078ba",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.30.8-linux-arm64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.30.8/formdeck-0.30.8-linux-arm64.rpm",
-                  "bytes": 120857907,
-                  "sha256": "4a2b3e39c1f7e559bbb2f4030d2eabb8bce21465498c7f4b27195900b5bfa2c1",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formdeck-0.30.8-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formdeck/0.30.8/formdeck-0.30.8-linux-x64.AppImage",
-                  "bytes": 212318712,
-                  "sha256": "e3df581d2b26602564f381f7cd4e1ca8d16ae468aa6c5712d057f078edd118c9",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formdeck-0.30.8-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formdeck/0.30.8/formdeck-0.30.8-linux-x64.deb",
-                  "bytes": 123238644,
-                  "sha256": "423c9dbf55a7dbc3fd59cbde35a77b5ba01d757a4db63aea1488660ceed183ef",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formdeck-0.30.8-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formdeck/0.30.8/formdeck-0.30.8-linux-x64.rpm",
-                  "bytes": 123236939,
-                  "sha256": "ff938443de290459538e3de2eba03636de961fbe0de8b469ebf03624b406a8f9",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.30.8-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.30.8/formdeck-0.30.8-macos-arm64.dmg",
-                  "bytes": 98766458,
-                  "sha256": "486da0676a4421ed203613810ac3f1f3cb8efe377b129d402e9f06afc7077dbe",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formdeck-0.30.8-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formdeck/0.30.8/formdeck-0.30.8-macos-x64.dmg",
-                  "bytes": 99159479,
-                  "sha256": "cc66fea73465b22412c9282426060b5ee5e65282ff770f7de629745c9d417183",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formdeck-0.30.8-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formdeck/0.30.8/formdeck-0.30.8-windows-x64-setup.exe",
-                  "bytes": 97108032,
-                  "sha256": "84f453bbf421dc5d3912adb025832bf04ef31450f526d6f0bd45d81ded154487",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formdeck-0.30.8-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formdeck/0.30.8/formdeck-0.30.8-windows-x64.msi",
-                  "bytes": 97886208,
-                  "sha256": "5e5c3c0e931f5756a793607dea2f5732eb3de0703fb7030ef6778e10a20eaa7f",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "8ab05b93884650969acd04b05bf350e97ca50450",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formdeck/0.30.8/form-app.json",
-                  "bytes": 2816,
-                  "sha256": "dba896af3d01b12b258b3edcab8deff165cb0a680e0b313f6b1778cfac701eb5"
-                },
-                "skills": {
-                  "file": "formdeck-skills-v0.30.8.zip",
-                  "url": "https://dl.formai.studio/formdeck/0.30.8/formdeck-skills-v0.30.8.zip",
-                  "bytes": 148435,
-                  "sha256": "891dd5fbaaa670680974b811ae737fcf19c2f24f75cf32ea4371a1d82fa513fb"
                 }
               }
             }
