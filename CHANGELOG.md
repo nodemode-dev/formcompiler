@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.35.4 · 2026-12-18
+
+- Linux builds no longer fail when an Ubuntu mirror cannot be reached over IPv6. The Linux package steps fetch over IPv4, retry each download, and try the whole install three times. Release run #754 (FormLit 0.63.0) failed this way on desktop / linux-x64.
+- The 550 tests pass.
+
 ## v0.35.3 · 2026-12-18
 
 - FormDeck is listed under the id `formdeck`, its own name, instead of the legacy `formslide`, in the catalogue and in each new release's form-app.json. FormPortal 0.86.0 reads either id and moves FormDeck installs kept under `formslide`; publish it before this reaches the catalogue.
