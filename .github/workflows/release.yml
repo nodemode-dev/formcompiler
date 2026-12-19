@@ -179,9 +179,14 @@ jobs:
           PACKAGES: ${{ matrix.linux_packages }}
         run: |
           case "$PACKAGES" in *[!a-z0-9.+:\ -]*) echo "::error::linux_packages may hold only package names"; exit 1 ;; esac
-          sudo apt-get update
           read -r -a list <<< "$PACKAGES"
-          sudo apt-get install -y --no-install-recommends "${list[@]}"
+          apt=(sudo apt-get -o Acquire::ForceIPv4=true -o Acquire::Retries=5)
+          for try in 1 2 3; do
+            "${apt[@]}" update && "${apt[@]}" install -y --no-install-recommends "${list[@]}" && break
+            [ "$try" = 3 ] && exit 1
+            echo "::warning::apt could not fetch every package (try $try of 3); trying again in 30 s"
+            sleep 30
+          done
       - name: Android release key
         if: matrix.android
         env:
@@ -310,8 +315,13 @@ jobs:
             echo "::notice::the desktop build made no .deb for this platform, so there is no Flatpak to make from it"
             exit 0
           fi
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends flatpak flatpak-builder
+          apt=(sudo apt-get -o Acquire::ForceIPv4=true -o Acquire::Retries=5)
+          for try in 1 2 3; do
+            "${apt[@]}" update && "${apt[@]}" install -y --no-install-recommends flatpak flatpak-builder && break
+            [ "$try" = 3 ] && exit 1
+            echo "::warning::apt could not fetch flatpak (try $try of 3); trying again in 30 s"
+            sleep 30
+          done
           flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
           python3 -I scripts/flatpak.py --deb "$deb" --app "$APP" --version "$VERSION" --identifier "$IDENTIFIER" \
             --arch "$BUNDLE_ARCH" --runtime "$RUNTIME" --runtime-version "$RUNTIME_VERSION" --finish-args "$FINISH_ARGS" \
