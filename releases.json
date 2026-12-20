@@ -1,7 +1,7 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2026-12-20T06:36:24Z",
+  "generated": "2026-12-20T21:03:05Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
@@ -5350,98 +5350,191 @@
       },
       "channels": {
         "stable": {
-          "version": "2.37.1",
-          "published": "2026-12-16T21:26:09Z",
-          "notes": "This release carries 2.37.0 as well, which was never published on its own. FormCut comes to Android, and gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormCut's own titlebar on Linux and Windows.\n\nNew\n- Android: FormCut for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: the timeline, effects, grade, captions, import and export work on the device, with effects and blending on the graphics processor through WebGPU where the device has it. The app carries its own FFmpeg.\n- Android: exports and projects are saved where you choose through Android's save sheet, and videos, sounds, pictures and projects shared to FormCut open in it, up to 4 GB each.\n- Android: Claude Code, Codex, OpenCode and Grok Build run inside Termux from the terminal panel, which lists the ones Termux has and shows the two setup steps when it is not ready. Ollama is reached by its address.\n- Providers in Settings, AI providers, Language models: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address.\n- An Assistant in the terminal panel that runs FormCut's own commands with the provider you chose. It is off until you turn it on.\n- OpenCode and Ollama join the terminal panel, and ./formcut agents install sets OpenCode up too.\n- Linux and Windows: FormCut draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n- A Window menu with minimise, maximise, full screen, the terminal panel and Settings.\n\nChanged\n- Keys are kept in the system keychain, or where there is none in an encrypted file only you can read, with its key kept apart from it.\n- Settings, Connections says when FormPortal installed this FormCut, and where.\n- macOS: the menus are only in the menu bar at the top of the screen.\n- Grok is now named Grok Build, xAI's name for it.\n- The phone companion that only opened a computer's FormCut is gone; the Android app replaces it.\n- The third-party notices name the FFmpeg release FormCut now uses, 7.1.5-3.\n\nFixed\n- A release no longer fails when one of its files, such as the Android app, is missing.",
+          "version": "2.37.2",
+          "published": "2026-12-20T20:38:12Z",
+          "notes": "A fix release for an engine crash on Windows.\n\nFixed\n- Windows: the engine could stop with an access violation a few seconds after the first-run \"How do you want to edit?\" card, while the effect browser drew its cards. The cards are now drawn one at a time.\n- An engine that stops while FormCut is open is started again and the window reopens, up to twice a run. Before, a dialog said to open FormCut again and the app closed.\n- A crash inside the engine's native code now writes every thread's stack to the engine's log, so the log names the call that crashed.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formcut-2.37.1-android-arm64.apk",
-              "url": "https://dl.formai.studio/formcut/2.37.1/formcut-2.37.1-android-arm64.apk",
-              "bytes": 181930709,
-              "sha256": "d080f547bede3fc728c186e4589a1b21715c86c1c5320661ff439a3c60199c74",
+              "file": "formcut-2.37.2-android-arm64.apk",
+              "url": "https://dl.formai.studio/formcut/2.37.2/formcut-2.37.2-android-arm64.apk",
+              "bytes": 181930153,
+              "sha256": "a5124936935c304eb87ecddef52177b5ac0b41a48aebac778f886eb294dea014",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formcut-2.37.1-linux-x64.deb",
-              "url": "https://dl.formai.studio/formcut/2.37.1/formcut-2.37.1-linux-x64.deb",
-              "bytes": 356859086,
-              "sha256": "5f4ea0ffe730e0ae6c4efc15b5b2123517a8e0e3c3aba22718e94e474a191244",
+              "file": "formcut-2.37.2-linux-x64.deb",
+              "url": "https://dl.formai.studio/formcut/2.37.2/formcut-2.37.2-linux-x64.deb",
+              "bytes": 356875892,
+              "sha256": "21a7dff77b9cb7bd7bc03d9710ac53da7d1d8c7520df93c4d4fddfc65ed4e33b",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formcut-2.37.1-linux-x64.zip",
-              "url": "https://dl.formai.studio/formcut/2.37.1/formcut-2.37.1-linux-x64.zip",
-              "bytes": 443607544,
-              "sha256": "6b2071c8ef9c43110b408372dd096b20b1a3056f4d0263120143837554d9edff",
+              "file": "formcut-2.37.2-linux-x64.zip",
+              "url": "https://dl.formai.studio/formcut/2.37.2/formcut-2.37.2-linux-x64.zip",
+              "bytes": 443620877,
+              "sha256": "3e2023c2d8bab50fbd891c1dd4b7c5402a52667ab378a27f82053696f489008f",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "zip",
-              "file": "formcut-2.37.1-macos-arm64.zip",
-              "url": "https://dl.formai.studio/formcut/2.37.1/formcut-2.37.1-macos-arm64.zip",
-              "bytes": 306762267,
-              "sha256": "443edc41c1ad09e4e633728dd7e957f1a854e1e654d4455ac7fc7f95440a8c1e",
+              "file": "formcut-2.37.2-macos-arm64.zip",
+              "url": "https://dl.formai.studio/formcut/2.37.2/formcut-2.37.2-macos-arm64.zip",
+              "bytes": 306781375,
+              "sha256": "790b6b2e3d594ba89bfdaaae8142a275feb23fc9e605919d31447960da60937b",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formcut-2.37.1-macos-x64.zip",
-              "url": "https://dl.formai.studio/formcut/2.37.1/formcut-2.37.1-macos-x64.zip",
-              "bytes": 319762605,
-              "sha256": "7103b7b5e1e29d28dc68d2b20d45809e657df1ec708d7870f1592c8d907ee28a",
+              "file": "formcut-2.37.2-macos-x64.zip",
+              "url": "https://dl.formai.studio/formcut/2.37.2/formcut-2.37.2-macos-x64.zip",
+              "bytes": 319787078,
+              "sha256": "8f647d2644707ba07609ae575aaf954638c219f9cc3328c188af4ed744309421",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formcut-2.37.1-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formcut/2.37.1/formcut-2.37.1-windows-x64-setup.exe",
-              "bytes": 311430136,
-              "sha256": "11a536bfef92291c0f9fe0c0ae4cbe02b686a4c3f5f74c6cd47a5be1237de61b",
+              "file": "formcut-2.37.2-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formcut/2.37.2/formcut-2.37.2-windows-x64-setup.exe",
+              "bytes": 311467216,
+              "sha256": "d873b50bc1972568f8255edbb1fa1742d1dfc5e0a2b0cc2c121d1475170575f0",
               "minimum_os": "Windows 10"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formcut-2.37.1-windows-x64.zip",
-              "url": "https://dl.formai.studio/formcut/2.37.1/formcut-2.37.1-windows-x64.zip",
-              "bytes": 329331097,
-              "sha256": "14df8690d06789044a16893e4675165989311e3442938e7bc6ad2530a617b432",
+              "file": "formcut-2.37.2-windows-x64.zip",
+              "url": "https://dl.formai.studio/formcut/2.37.2/formcut-2.37.2-windows-x64.zip",
+              "bytes": 329371330,
+              "sha256": "3ed4d930245783e359aa0e56993c02d471c9bf2a1792d5e5060184ad80093e13",
               "minimum_os": "Windows 10"
             }
           ],
-          "commit": "cef4fff3a597834fa18074fd50c5405e60c5ff4c",
+          "commit": "c802e70edda1f7710c7d42c95bd6dd0b19aeca3c",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formcut/2.37.1/form-app.json",
+              "url": "https://dl.formai.studio/formcut/2.37.2/form-app.json",
               "bytes": 2738,
-              "sha256": "def6f5287df93df9d6dc383f035c826e8ff5d87478abd7bf5d80d12dd755458c"
+              "sha256": "5b4f3e68726844b9730bfb751c9d88e7fb1c32d868f1d7be17270a4d5bca8700"
             },
             "skills": {
-              "file": "formcut-skills-v2.37.1.zip",
-              "url": "https://dl.formai.studio/formcut/2.37.1/formcut-skills-v2.37.1.zip",
+              "file": "formcut-skills-v2.37.2.zip",
+              "url": "https://dl.formai.studio/formcut/2.37.2/formcut-skills-v2.37.2.zip",
               "bytes": 65675,
               "sha256": "1fb3e70a44ef22e0a3f94d204cb65a4e21bdcdc76333da5ce36bc538d639a2ac"
             }
           },
           "history": [
+            {
+              "version": "2.37.1",
+              "published": "2026-12-16T21:26:09Z",
+              "notes": "This release carries 2.37.0 as well, which was never published on its own. FormCut comes to Android, and gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormCut's own titlebar on Linux and Windows.\n\nNew\n- Android: FormCut for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: the timeline, effects, grade, captions, import and export work on the device, with effects and blending on the graphics processor through WebGPU where the device has it. The app carries its own FFmpeg.\n- Android: exports and projects are saved where you choose through Android's save sheet, and videos, sounds, pictures and projects shared to FormCut open in it, up to 4 GB each.\n- Android: Claude Code, Codex, OpenCode and Grok Build run inside Termux from the terminal panel, which lists the ones Termux has and shows the two setup steps when it is not ready. Ollama is reached by its address.\n- Providers in Settings, AI providers, Language models: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address.\n- An Assistant in the terminal panel that runs FormCut's own commands with the provider you chose. It is off until you turn it on.\n- OpenCode and Ollama join the terminal panel, and ./formcut agents install sets OpenCode up too.\n- Linux and Windows: FormCut draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n- A Window menu with minimise, maximise, full screen, the terminal panel and Settings.\n\nChanged\n- Keys are kept in the system keychain, or where there is none in an encrypted file only you can read, with its key kept apart from it.\n- Settings, Connections says when FormPortal installed this FormCut, and where.\n- macOS: the menus are only in the menu bar at the top of the screen.\n- Grok is now named Grok Build, xAI's name for it.\n- The phone companion that only opened a computer's FormCut is gone; the Android app replaces it.\n- The third-party notices name the FFmpeg release FormCut now uses, 7.1.5-3.\n\nFixed\n- A release no longer fails when one of its files, such as the Android app, is missing.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formcut-2.37.1-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formcut/2.37.1/formcut-2.37.1-android-arm64.apk",
+                  "bytes": 181930709,
+                  "sha256": "d080f547bede3fc728c186e4589a1b21715c86c1c5320661ff439a3c60199c74",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formcut-2.37.1-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formcut/2.37.1/formcut-2.37.1-linux-x64.deb",
+                  "bytes": 356859086,
+                  "sha256": "5f4ea0ffe730e0ae6c4efc15b5b2123517a8e0e3c3aba22718e94e474a191244",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formcut-2.37.1-linux-x64.zip",
+                  "url": "https://dl.formai.studio/formcut/2.37.1/formcut-2.37.1-linux-x64.zip",
+                  "bytes": 443607544,
+                  "sha256": "6b2071c8ef9c43110b408372dd096b20b1a3056f4d0263120143837554d9edff",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "zip",
+                  "file": "formcut-2.37.1-macos-arm64.zip",
+                  "url": "https://dl.formai.studio/formcut/2.37.1/formcut-2.37.1-macos-arm64.zip",
+                  "bytes": 306762267,
+                  "sha256": "443edc41c1ad09e4e633728dd7e957f1a854e1e654d4455ac7fc7f95440a8c1e",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formcut-2.37.1-macos-x64.zip",
+                  "url": "https://dl.formai.studio/formcut/2.37.1/formcut-2.37.1-macos-x64.zip",
+                  "bytes": 319762605,
+                  "sha256": "7103b7b5e1e29d28dc68d2b20d45809e657df1ec708d7870f1592c8d907ee28a",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formcut-2.37.1-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formcut/2.37.1/formcut-2.37.1-windows-x64-setup.exe",
+                  "bytes": 311430136,
+                  "sha256": "11a536bfef92291c0f9fe0c0ae4cbe02b686a4c3f5f74c6cd47a5be1237de61b",
+                  "minimum_os": "Windows 10"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formcut-2.37.1-windows-x64.zip",
+                  "url": "https://dl.formai.studio/formcut/2.37.1/formcut-2.37.1-windows-x64.zip",
+                  "bytes": 329331097,
+                  "sha256": "14df8690d06789044a16893e4675165989311e3442938e7bc6ad2530a617b432",
+                  "minimum_os": "Windows 10"
+                }
+              ],
+              "commit": "cef4fff3a597834fa18074fd50c5405e60c5ff4c",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formcut/2.37.1/form-app.json",
+                  "bytes": 2738,
+                  "sha256": "def6f5287df93df9d6dc383f035c826e8ff5d87478abd7bf5d80d12dd755458c"
+                },
+                "skills": {
+                  "file": "formcut-skills-v2.37.1.zip",
+                  "url": "https://dl.formai.studio/formcut/2.37.1/formcut-skills-v2.37.1.zip",
+                  "bytes": 65675,
+                  "sha256": "1fb3e70a44ef22e0a3f94d204cb65a4e21bdcdc76333da5ce36bc538d639a2ac"
+                }
+              }
+            },
             {
               "version": "2.36.0",
               "published": "2026-12-13T03:21:30Z",
@@ -5746,99 +5839,6 @@
                 "skills": {
                   "file": "formcut-skills-v2.34.1.zip",
                   "url": "https://dl.formai.studio/formcut/2.34.1/formcut-skills-v2.34.1.zip",
-                  "bytes": 62993,
-                  "sha256": "525719efc2758070c1475e214b2807f0c0bb5b927c8a8a9165b671facbefc9af"
-                }
-              }
-            },
-            {
-              "version": "2.34.0",
-              "published": "2026-12-08T23:19:29Z",
-              "notes": "Import, drag and drop and the menus work properly on Linux, plus a round of editing tools: ripple trims, fit to fill, markers, an effects tree and a render queue.\n\nNew\n- Pro tab: Ripple In and Ripple Out beside roll, slip and slide, and a one-sample step for audio clips.\n- Pro tab: Insert and Overwrite place a clip by any three of the source and timeline In and Out marks, and Fit to fill retimes the source's range to fill the timeline's.\n- Editor: a tools column, coloured markers you can move, keyboard shortcuts shown on the menus, the bin as a list, an effects tree, effects dragged onto clips, audio scrubbing and a render queue.\n- Plug-ins: a plug-in folder for each format in Settings, scanned first.\n- Agents: new MCP tools for trims and for exporting and importing a timeline.\n\nFixed\n- Linux: the file dialog opens. Before, it failed and FormCut treated that as a cancel.\n- Linux: Import works, and files dragged from the file manager land in the media pane or straight on a track.\n- Windows and Linux: there is one menu bar, FormCut's own. Before, a second one sat above it.\n- Right-click no longer shows the web view's Back, Forward and Reload.\n- Plug-ins: VST3 and CLAP effects with a sidechain or extra outputs now load. Some, made with JUCE, refused before.\n- Audio: a clip whose source In was only a few samples in now plays and exports. Before, its sound failed to decode.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "android",
-                  "arch": "arm64",
-                  "kind": "apk",
-                  "file": "formcut-2.34.0-android-arm64.apk",
-                  "url": "https://dl.formai.studio/formcut/2.34.0/formcut-2.34.0-android-arm64.apk",
-                  "bytes": 128713377,
-                  "sha256": "5b9edc2d70f5b80babc1d1308d6c55bb800cf8907345becf96bcb74c71fdd8ae",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "ios",
-                  "arch": "arm64",
-                  "kind": "ipa",
-                  "file": "formcut-2.34.0-ios-arm64.ipa",
-                  "url": "https://dl.formai.studio/formcut/2.34.0/formcut-2.34.0-ios-arm64.ipa",
-                  "bytes": 3520723,
-                  "sha256": "34eeafeba09d4531a9dec3f9d1c2b4c9f6108e5fa61d1bd1e9ea2cb5aa6a5dc7",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formcut-2.34.0-linux-x64.zip",
-                  "url": "https://dl.formai.studio/formcut/2.34.0/formcut-2.34.0-linux-x64.zip",
-                  "bytes": 432487640,
-                  "sha256": "f0ab07939c478314ee9ffd18d029453cd4c832c2d32b253c909b82b1d80f151c",
-                  "minimum_os": "glibc 2.35"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "zip",
-                  "file": "formcut-2.34.0-macos-arm64.zip",
-                  "url": "https://dl.formai.studio/formcut/2.34.0/formcut-2.34.0-macos-arm64.zip",
-                  "bytes": 295880407,
-                  "sha256": "bc37056614a44844a0ce6453ddf71b8e00449507ccc16b17bfb7d017128fe17e",
-                  "minimum_os": "macOS 14"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formcut-2.34.0-macos-x64.zip",
-                  "url": "https://dl.formai.studio/formcut/2.34.0/formcut-2.34.0-macos-x64.zip",
-                  "bytes": 308740731,
-                  "sha256": "09d5faa787c980dda2de51097f92319d308a4d9d16c86a98e32ccc3c8d4353b6",
-                  "minimum_os": "macOS 14"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formcut-2.34.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formcut/2.34.0/formcut-2.34.0-windows-x64-setup.exe",
-                  "bytes": 299821784,
-                  "sha256": "35cfd3a3619798ccce4e3b19055e6f4d599869c82eaed641034f9842c2be08a5",
-                  "minimum_os": "Windows 10"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formcut-2.34.0-windows-x64.zip",
-                  "url": "https://dl.formai.studio/formcut/2.34.0/formcut-2.34.0-windows-x64.zip",
-                  "bytes": 317761260,
-                  "sha256": "1059651040eaa021a34c01b3e6f1a715047c2fe25196ead6a247a98bb3bfdfb8",
-                  "minimum_os": "Windows 10"
-                }
-              ],
-              "commit": "b952dbffe438cd2d2fe303ad9880f06c04e723b7",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formcut/2.34.0/form-app.json",
-                  "bytes": 2738,
-                  "sha256": "af2fe2f49984004a6c91e27fd1635c19a684cc1287d5230fe3e590ac9d77b4c5"
-                },
-                "skills": {
-                  "file": "formcut-skills-v2.34.0.zip",
-                  "url": "https://dl.formai.studio/formcut/2.34.0/formcut-skills-v2.34.0.zip",
                   "bytes": 62993,
                   "sha256": "525719efc2758070c1475e214b2807f0c0bb5b927c8a8a9165b671facbefc9af"
                 }
@@ -14169,118 +14169,231 @@
       },
       "channels": {
         "stable": {
-          "version": "0.75.0",
-          "published": "2026-12-20T06:19:42Z",
-          "notes": "FormPath and FormMorpheus now share one vector UI and the same vector tools, with Fill, Close Gap, the Stroke Eraser and the Brush Strokes panel new in FormPath, and every string of the interface translated in all 25 languages.\n\nNew\n- Fill Tool (Shift+Y): click a closed area between lines to paint it, or Shift-drag a lasso to fill every closed area in it. Close Gap Tool (Shift+U) draws an invisible line across a wider opening so Fill can close it.\n- Stroke Eraser Tool (Shift+Z, in the Eraser slot) cuts brush strokes and fills along the drag; Erase chooses what is cut.\n- Brush Strokes panel (Window > Brush Strokes, Alt+Ctrl+K): smooth, thicken, thin, weld, split and merge brush strokes, and turn them into paths and back.\n- Snap reach on the Vector Brush joins a new stroke's ends to nearby strokes, and Falloff on Direct Selection lets nearby points follow the ones you drag.\n- The tool rail floats into a panel and docks back (drag its grip, right-click it, or Window > Float Tools), and scrolls when it holds more tools than fit.\n\nChanged\n- The rail, options bar, canvas, text editor, colour and swatch panels, Layers, dialogs and Color Picker come from formvector 0.3.2, the library FormPath and FormMorpheus share, and look and work as before.\n- Shortcuts are written the same way everywhere, in your language's key names (Strg+Umschalt+Z in German) and as symbols on a Mac.\n- Brush strokes are their own kind of object; documents from 0.74.0 open with their brush strokes as before.\n\nFixed\n- Every export (SVG, PDF, .ai, EPS, DXF, DWG, separations, GIF, PNG-8, BMP, PSD) writes brush strokes and styled lines as the shapes they draw.\n- Translations are complete: counted messages, history steps, object kinds, canvas readouts, dimmed tool hints and the DWG reader's errors are in your language, and 162 missing rows are filled in every language.\n- Labels fit in long languages: menu names stay on one line and overflow into a More menu, panel labels no longer run into their fields, and Gradients no longer wraps in Japanese.",
+          "version": "0.75.1",
+          "published": "2026-12-20T20:38:13Z",
+          "notes": "A small fix release for menus and lists in panels.\n\nFixed\n- Menus and lists open above the panel they come from. In a panel opened from the icon column, the Character panel's font list, the Appearance panel's effect menu and the lists in Stroke, Graphic Styles and the swatch libraries opened under the panel and could not be used.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formpath-0.75.0-android-arm64.apk",
-              "url": "https://dl.formai.studio/formpath/0.75.0/formpath-0.75.0-android-arm64.apk",
-              "bytes": 54475264,
-              "sha256": "4acb852123cc484c12e58af5e89ddeb17bc0baf8f5280085b81c35655ccf0cfb",
+              "file": "formpath-0.75.1-android-arm64.apk",
+              "url": "https://dl.formai.studio/formpath/0.75.1/formpath-0.75.1-android-arm64.apk",
+              "bytes": 54475596,
+              "sha256": "a9d931958350fab7e646c2fdd3d0e834810f5ac0bd5c8873b97832ddfd9489d4",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formpath-0.75.0-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formpath/0.75.0/formpath-0.75.0-linux-x64.AppImage",
-              "bytes": 167918072,
-              "sha256": "29cebea1aa8136117b02e1e4b3a33b976c81fceb048e8a4e63a9175a2c27aee3",
+              "file": "formpath-0.75.1-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formpath/0.75.1/formpath-0.75.1-linux-x64.AppImage",
+              "bytes": 167930360,
+              "sha256": "f12a5b66affeb8e38ba9ddd1cce9378dafbdf0e71512e455395b7f51156c2b81",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formpath-0.75.0-linux-x64.deb",
-              "url": "https://dl.formai.studio/formpath/0.75.0/formpath-0.75.0-linux-x64.deb",
-              "bytes": 89714760,
-              "sha256": "67ae62b31eabb9e694e5559a83310dec305551ce590064a992b7dd482b72ce9f",
+              "file": "formpath-0.75.1-linux-x64.deb",
+              "url": "https://dl.formai.studio/formpath/0.75.1/formpath-0.75.1-linux-x64.deb",
+              "bytes": 89719230,
+              "sha256": "8c13f4d112de112da746d75e1396bf40af4f6ff7e17c0abc687f4dc698129277",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formpath-0.75.0-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formpath/0.75.0/formpath-0.75.0-linux-x64.rpm",
-              "bytes": 89717572,
-              "sha256": "787210faf36974cebb02f3a772065a51e1494d5f58fa3f740cb45900b9dedea7",
+              "file": "formpath-0.75.1-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formpath/0.75.1/formpath-0.75.1-linux-x64.rpm",
+              "bytes": 89720549,
+              "sha256": "85b2d39e24dc43c9465e5a80a9378b6c4effe439b47ecb543fbe8f344d79b95f",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formpath-0.75.0-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formpath/0.75.0/formpath-0.75.0-macos-arm64.dmg",
-              "bytes": 65639981,
-              "sha256": "1d18576b0f7ee334dfc12bbdbc90ead73cf26e32da3ddb628fab4b1202aab54d",
+              "file": "formpath-0.75.1-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formpath/0.75.1/formpath-0.75.1-macos-arm64.dmg",
+              "bytes": 65639212,
+              "sha256": "ffe2424e4887235d6afb570fbb2181bcfd1f19a43fd611ee6e56804a3fc50e48",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formpath-0.75.0-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formpath/0.75.0/formpath-0.75.0-macos-x64.dmg",
-              "bytes": 67229890,
-              "sha256": "f4ddef502325659ecaaea4d6db0e08d9610aad8d685e4a9e2b0afd3d85a29f78",
+              "file": "formpath-0.75.1-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formpath/0.75.1/formpath-0.75.1-macos-x64.dmg",
+              "bytes": 67230064,
+              "sha256": "647df3d8313b91ba41399763784df8885636c69de18423819d83d23416a60276",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formpath-0.75.0-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formpath/0.75.0/formpath-0.75.0-windows-x64-portable.zip",
-              "bytes": 65560313,
-              "sha256": "bd90271227e48a43ff5b733fcd71ba5f89f165d6baaff790f6a860eaefc82494",
+              "file": "formpath-0.75.1-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formpath/0.75.1/formpath-0.75.1-windows-x64-portable.zip",
+              "bytes": 65560438,
+              "sha256": "36dbed34b3e1d05b4e91062aca1e574e188e84d1367ca20a10b6aeecc979ac35",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formpath-0.75.0-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formpath/0.75.0/formpath-0.75.0-windows-x64-setup.exe",
-              "bytes": 65069096,
-              "sha256": "20080ce23b1629aac830acf434e0fc88513f19ebf2e03402be0a7b29ad71d46a",
+              "file": "formpath-0.75.1-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formpath/0.75.1/formpath-0.75.1-windows-x64-setup.exe",
+              "bytes": 65069296,
+              "sha256": "03a9d76acfe4c22678eb146aee0e008403d8856aa511d7e96ff82dc02f25904f",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formpath-0.75.0-windows-x64.msi",
-              "url": "https://dl.formai.studio/formpath/0.75.0/formpath-0.75.0-windows-x64.msi",
-              "bytes": 65998848,
-              "sha256": "79276c7b3b5643082c38150cef4477d2e25e6fde125acf6d33e859e73931a1f8",
+              "file": "formpath-0.75.1-windows-x64.msi",
+              "url": "https://dl.formai.studio/formpath/0.75.1/formpath-0.75.1-windows-x64.msi",
+              "bytes": 66002944,
+              "sha256": "0bac620af2f999b7a23e28299d5bd2012b01475467eeb17264173c19ebc94b31",
               "minimum_os": ""
             }
           ],
-          "commit": "ae4a930566eab70b95d610ee6fc7fc65bc4dfb3d",
+          "commit": "8f57de892b66643457e2bca85f39c0448ae7c702",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formpath/0.75.0/form-app.json",
+              "url": "https://dl.formai.studio/formpath/0.75.1/form-app.json",
               "bytes": 2204,
-              "sha256": "2c727055aac357ad3dedf68c075cc216d42ea3c988ba2d53cdb0b23ceff52a0d"
+              "sha256": "f05eb0fcfa898d6817ba63581ee9a5a18c2d67e2cf41bff239bfbf59e3da9573"
             },
             "skills": {
-              "file": "formpath-skills-v0.75.0.zip",
-              "url": "https://dl.formai.studio/formpath/0.75.0/formpath-skills-v0.75.0.zip",
+              "file": "formpath-skills-v0.75.1.zip",
+              "url": "https://dl.formai.studio/formpath/0.75.1/formpath-skills-v0.75.1.zip",
               "bytes": 99557,
               "sha256": "0ba2172e48b352259931837d07c2fc8c6bb068d8a529b14475e60a667de7f53e"
             }
           },
           "history": [
+            {
+              "version": "0.75.0",
+              "published": "2026-12-20T06:19:42Z",
+              "notes": "FormPath and FormMorpheus now share one vector UI and the same vector tools, with Fill, Close Gap, the Stroke Eraser and the Brush Strokes panel new in FormPath, and every string of the interface translated in all 25 languages.\n\nNew\n- Fill Tool (Shift+Y): click a closed area between lines to paint it, or Shift-drag a lasso to fill every closed area in it. Close Gap Tool (Shift+U) draws an invisible line across a wider opening so Fill can close it.\n- Stroke Eraser Tool (Shift+Z, in the Eraser slot) cuts brush strokes and fills along the drag; Erase chooses what is cut.\n- Brush Strokes panel (Window > Brush Strokes, Alt+Ctrl+K): smooth, thicken, thin, weld, split and merge brush strokes, and turn them into paths and back.\n- Snap reach on the Vector Brush joins a new stroke's ends to nearby strokes, and Falloff on Direct Selection lets nearby points follow the ones you drag.\n- The tool rail floats into a panel and docks back (drag its grip, right-click it, or Window > Float Tools), and scrolls when it holds more tools than fit.\n\nChanged\n- The rail, options bar, canvas, text editor, colour and swatch panels, Layers, dialogs and Color Picker come from formvector 0.3.2, the library FormPath and FormMorpheus share, and look and work as before.\n- Shortcuts are written the same way everywhere, in your language's key names (Strg+Umschalt+Z in German) and as symbols on a Mac.\n- Brush strokes are their own kind of object; documents from 0.74.0 open with their brush strokes as before.\n\nFixed\n- Every export (SVG, PDF, .ai, EPS, DXF, DWG, separations, GIF, PNG-8, BMP, PSD) writes brush strokes and styled lines as the shapes they draw.\n- Translations are complete: counted messages, history steps, object kinds, canvas readouts, dimmed tool hints and the DWG reader's errors are in your language, and 162 missing rows are filled in every language.\n- Labels fit in long languages: menu names stay on one line and overflow into a More menu, panel labels no longer run into their fields, and Gradients no longer wraps in Japanese.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formpath-0.75.0-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formpath/0.75.0/formpath-0.75.0-android-arm64.apk",
+                  "bytes": 54475264,
+                  "sha256": "4acb852123cc484c12e58af5e89ddeb17bc0baf8f5280085b81c35655ccf0cfb",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formpath-0.75.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formpath/0.75.0/formpath-0.75.0-linux-x64.AppImage",
+                  "bytes": 167918072,
+                  "sha256": "29cebea1aa8136117b02e1e4b3a33b976c81fceb048e8a4e63a9175a2c27aee3",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formpath-0.75.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formpath/0.75.0/formpath-0.75.0-linux-x64.deb",
+                  "bytes": 89714760,
+                  "sha256": "67ae62b31eabb9e694e5559a83310dec305551ce590064a992b7dd482b72ce9f",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formpath-0.75.0-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formpath/0.75.0/formpath-0.75.0-linux-x64.rpm",
+                  "bytes": 89717572,
+                  "sha256": "787210faf36974cebb02f3a772065a51e1494d5f58fa3f740cb45900b9dedea7",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formpath-0.75.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formpath/0.75.0/formpath-0.75.0-macos-arm64.dmg",
+                  "bytes": 65639981,
+                  "sha256": "1d18576b0f7ee334dfc12bbdbc90ead73cf26e32da3ddb628fab4b1202aab54d",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formpath-0.75.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formpath/0.75.0/formpath-0.75.0-macos-x64.dmg",
+                  "bytes": 67229890,
+                  "sha256": "f4ddef502325659ecaaea4d6db0e08d9610aad8d685e4a9e2b0afd3d85a29f78",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formpath-0.75.0-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formpath/0.75.0/formpath-0.75.0-windows-x64-portable.zip",
+                  "bytes": 65560313,
+                  "sha256": "bd90271227e48a43ff5b733fcd71ba5f89f165d6baaff790f6a860eaefc82494",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formpath-0.75.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formpath/0.75.0/formpath-0.75.0-windows-x64-setup.exe",
+                  "bytes": 65069096,
+                  "sha256": "20080ce23b1629aac830acf434e0fc88513f19ebf2e03402be0a7b29ad71d46a",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formpath-0.75.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formpath/0.75.0/formpath-0.75.0-windows-x64.msi",
+                  "bytes": 65998848,
+                  "sha256": "79276c7b3b5643082c38150cef4477d2e25e6fde125acf6d33e859e73931a1f8",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "ae4a930566eab70b95d610ee6fc7fc65bc4dfb3d",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formpath/0.75.0/form-app.json",
+                  "bytes": 2204,
+                  "sha256": "2c727055aac357ad3dedf68c075cc216d42ea3c988ba2d53cdb0b23ceff52a0d"
+                },
+                "skills": {
+                  "file": "formpath-skills-v0.75.0.zip",
+                  "url": "https://dl.formai.studio/formpath/0.75.0/formpath-skills-v0.75.0.zip",
+                  "bytes": 99557,
+                  "sha256": "0ba2172e48b352259931837d07c2fc8c6bb068d8a529b14475e60a667de7f53e"
+                }
+              }
+            },
             {
               "version": "0.74.0",
               "published": "2026-12-20T01:00:13Z",
@@ -14605,109 +14718,6 @@
                 "skills": {
                   "file": "formpath-skills-v0.71.1.zip",
                   "url": "https://dl.formai.studio/formpath/0.71.1/formpath-skills-v0.71.1.zip",
-                  "bytes": 96755,
-                  "sha256": "d8a1af68ecf1914764450612ffbe95a3b1bc56bcf9a3be41787313ad8c9c7d97"
-                }
-              }
-            },
-            {
-              "version": "0.71.0",
-              "published": "2026-12-12T02:42:22Z",
-              "notes": "The Form family's suite release: Grok as a fifth agent program, one-click installs, safer starts on Windows, 26 themes, an interface size, and the Linux AppImage on Wayland and in your applications menu.\n\nNew\n- Agents: Grok (xAI's Grok Build) is the fifth agent program, beside Claude Code, Codex, Cursor and Antigravity, with a tab of its own in the dock, connected to FormPath's tools.\n- Agents: a program that is not on this computer gets an Install button in the dock. One click runs its maker's own installer in a new tab, with the command shown, and opens the program when it is done.\n- The dock opens on Claude Code when it is installed.\n- Themes: the Form family's 26, among them FORM-DARK and an AMOLED Black that is true black on every surface. New users start on FORM-DARK with FormPath's own accent; a theme and accent you already chose stay as they were. Text on the accent colour turns black or white, whichever reads better.\n- Interface size: 75, 90, 100, 110, 125 or 150%, or any size from 50 to 200%, with Zoom In, Zoom Out and Actual Size in the View menu.\n- Linux AppImage: FormPath adds itself to your applications menu, with its icon, the first time it starts. A notice says so with a Remove button, and a setting turns it off at any time.\n\nFixed\n- Linux AppImage: FormPath no longer crashes at start on Wayland desktops. It now uses the system's Wayland libraries when there are some; FORMPATH_BUNDLED_WAYLAND=1 keeps its own copies.\n- Windows: Claude Code starts even when the command interpreter would refuse its words, such as a path with a space or a first prompt with &, % or quotes. Its settings and instructions go in private files, and a first prompt that cannot be passed is typed into the tab once it is ready.\n- Windows: the terminal tab starts your shell even when COMSPEC is quoted or names a missing file.\n- Windows: the installer stops a running FormPath engine before it replaces or removes files, so an update no longer stops with a file-in-use error.\n- Chat sends your message to Claude Code on standard input, never on the command line, so quotes, % and line breaks arrive as written.\n- Windows: Cursor's install command is its PowerShell line.\n- \"AMOLED Black\" is translated in every language.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formpath-0.71.0-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formpath/0.71.0/formpath-0.71.0-linux-x64.AppImage",
-                  "bytes": 168151544,
-                  "sha256": "7dead9e22b3819a5e3a4343d95fb8a44f8eb3d285d799d660cab8b325e4d3755",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formpath-0.71.0-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formpath/0.71.0/formpath-0.71.0-linux-x64.deb",
-                  "bytes": 89897152,
-                  "sha256": "6a4737060d807e7e78829841fe69626f1a9db3b2aae78babb969363034e72cdb",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formpath-0.71.0-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formpath/0.71.0/formpath-0.71.0-linux-x64.rpm",
-                  "bytes": 89898047,
-                  "sha256": "f2e43a60ceaf32d7a8d31be6b455ecab8491b852b2140ac907ed7c42b885fb92",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formpath-0.71.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formpath/0.71.0/formpath-0.71.0-macos-arm64.dmg",
-                  "bytes": 61867099,
-                  "sha256": "8b06ed9f79da38cdabc7e3f50674fee56f25ee8503cd9342f003b390dfff153a",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formpath-0.71.0-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formpath/0.71.0/formpath-0.71.0-macos-x64.dmg",
-                  "bytes": 63197240,
-                  "sha256": "9def9197d5a57e0270a01dec65ea658b97240fadcc7aefb109215a829267e9a4",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formpath-0.71.0-windows-x64-portable.zip",
-                  "url": "https://dl.formai.studio/formpath/0.71.0/formpath-0.71.0-windows-x64-portable.zip",
-                  "bytes": 61668560,
-                  "sha256": "fbe24f7a777fe44ec27c1e6b0284633b78fc45de72943981610a6be4dd73700f",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formpath-0.71.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formpath/0.71.0/formpath-0.71.0-windows-x64-setup.exe",
-                  "bytes": 61333512,
-                  "sha256": "936462f087ec2b40b29e32405d4474cf137d1145681417c7b923fba26f0a1f31",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formpath-0.71.0-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formpath/0.71.0/formpath-0.71.0-windows-x64.msi",
-                  "bytes": 62103552,
-                  "sha256": "adbb05c72a34f6af028f2b5938018ff30b360bcd70eaf364da7085e22c2cc42c",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "6c92ed5896be568b67b1a04b8ced15222621a6cb",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formpath/0.71.0/form-app.json",
-                  "bytes": 1973,
-                  "sha256": "c1b7d403cc1bd93b3df8a200a2dc8265c01076917a77d22abaa3f36dc4b28ebc"
-                },
-                "skills": {
-                  "file": "formpath-skills-v0.71.0.zip",
-                  "url": "https://dl.formai.studio/formpath/0.71.0/formpath-skills-v0.71.0.zip",
                   "bytes": 96755,
                   "sha256": "d8a1af68ecf1914764450612ffbe95a3b1bc56bcf9a3be41787313ad8c9c7d97"
                 }
