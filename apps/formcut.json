@@ -55,7 +55,7 @@
   "notes": "cat notes.md",
   "updater": {"tauri": false, "tag_json": false, "files": []},
   "signing": {"macos": "apple", "windows": "certificate"},
-  "agents": {"skills": ".claude/skills", "mcp": true},
+  "agents": {"skills": ".claude/skills", "mcp": true, "mcp_launch": {"binary": "formcut-engine", "args": ["--mcp"]}},
   "catalog": {
     "id": "formcut",
     "name": "FormCut",
