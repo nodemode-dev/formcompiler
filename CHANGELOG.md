@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.36.0 · 2026-12-19
+
+- The catalogue lists each app's current version and the four before it, and nothing older (`scripts/catalog.py`). An older release is downloaded from the app repository's own release page. Publishing reads, checks and copies only the listed releases, so a run has fewer to go through. The newest release of every earlier major version is no longer kept beside them (it was added in v0.4.2). Releases already in the download store stay there.
+- The 550 tests pass.
+
 ## v0.35.4 · 2026-12-18
 
 - Linux builds no longer fail when an Ubuntu mirror cannot be reached over IPv6. The Linux package steps fetch over IPv4, retry each download, and try the whole install three times. Release run #754 (FormLit 0.63.0) failed this way on desktop / linux-x64.

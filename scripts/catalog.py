@@ -14,7 +14,7 @@ import versions
 import yank
 from registry import all_entries
 
-HISTORY = 5
+HISTORY = 4
 ORIGIN = "nodemode-dev/formcompiler"
 ARCH_TOKENS = [
     (re.compile(r"(?<![a-z0-9])(aarch64|arm64)(?![a-z0-9])", re.I), "arm64"),
@@ -28,20 +28,8 @@ def version_key(version):
     return versions.semver_key(version)
 
 
-def line_of(key):
-    return (key[0], key[1]) if key[0] == 0 else (key[0],)
-
-
 def kept_history(stable):
-    recent = stable[1:1 + HISTORY]
-    seen = {line_of(stable[0][0])} | {line_of(item[0]) for item in recent}
-    older = []
-    for item in stable[1 + HISTORY:]:
-        line = line_of(item[0])
-        if line not in seen:
-            seen.add(line)
-            older.append(item)
-    return recent + older
+    return stable[1:1 + HISTORY]
 
 
 def arches(name):
