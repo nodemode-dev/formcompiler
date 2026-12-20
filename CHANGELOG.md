@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.36.1 · 2026-12-20
+
+- FormCut's `form-app.json` names the program that serves its MCP tools, `formcut-engine` with `--mcp`, so FormPortal and FormMCP can start them (nodemode-dev/formcut#75). Every FormCut release so far said only that it has an MCP server; a FormCut built after this one carries the program.
+- An app can say how to start its MCP server in its own repository: `agents/manifest.json` `mcp.launch`, the same `binary` or `command` and `args` as the registry's `agents.mcp_launch`, which wins where both are set (`scripts/agents.py`, `docs/REGISTRY.md`).
+- A release whose app says it has an MCP server and names no program to start it gets a warning annotation. 34 more enabled apps are in that state today.
+- The 550 tests pass.
+
 ## v0.36.0 · 2026-12-19
 
 - The catalogue lists each app's current version and the four before it, and nothing older (`scripts/catalog.py`). An older release is downloaded from the app repository's own release page. Publishing reads, checks and copies only the listed releases, so a run has fewer to go through. The newest release of every earlier major version is no longer kept beside them (it was added in v0.4.2). Releases already in the download store stay there.

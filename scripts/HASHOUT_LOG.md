@@ -2,7 +2,8 @@
 
 Living log of all comment content, explainers, rationale, TODOs and removed code for the pipeline (the scripts, the workflows and the caller template). The source files stay comment-free per dev-rules `sub-skills/hashout-log/SUB-SKILL.md`; everything they would have said lives here, indexed. Read this first, then edit code surgically.
 
-Current build version: v0.36.0
+Current build version: v0.36.1
+Last updated: 2026-12-20 · v0.36.1: FormCut's form-app.json names its MCP program, and an app can name its own (#mcp-launch-own)
 Last updated: 2026-12-19 · v0.36.0: a stable channel's history is its four newest earlier releases and nothing older (#history-four)
 Last updated: 2026-12-18 · v0.35.4: apt fetches over IPv4, retries, and tries the whole install three times (#apt-ipv4-retry)
 Last updated: 2026-12-18 · v0.35.3: FormDeck's catalogue id is formdeck (#formdeck-id)
