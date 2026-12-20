@@ -9,7 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from plan import SEMVER
-from registry import load
+from registry import load, mcp_launch_problems
 
 MANIFEST = "form-app.json"
 FORMAT = "form-app"
@@ -107,6 +107,23 @@ def write_zip(target, skills_dir, skills):
                 archive.writestr(info, path.read_bytes())
 
 
+def own_launch(app_dir):
+    """The MCP launch line an app declares in its own repository, agents/manifest.json mcp.launch, or None."""
+    path = app_dir / "agents" / "manifest.json"
+    if not path.is_file():
+        return None
+    try:
+        launch = (json.loads(path.read_text(encoding="utf-8")).get("mcp") or {}).get("launch")
+    except (OSError, ValueError, AttributeError):
+        fail(f"{path} is not a JSON object")
+    if launch is None:
+        return None
+    problems = mcp_launch_problems(f"{path.relative_to(app_dir).as_posix()} mcp.launch", launch)
+    if problems:
+        fail("; ".join(problems))
+    return launch
+
+
 def build(args):
     entry = load(args.app)
     agents = entry.get("agents") or {"skills": "", "mcp": False}
@@ -116,8 +133,10 @@ def build(args):
     dist = Path(args.dist)
     dist.mkdir(parents=True, exist_ok=True)
     mcp = {"available": bool(agents.get("mcp"))}
-    if agents.get("mcp_launch"):
-        launch = agents["mcp_launch"]
+    launch = agents.get("mcp_launch") or (own_launch(app_dir) if mcp["available"] else None)
+    if mcp["available"] and not launch:
+        print(f"::warning title=MCP launch::{entry['app']} says it has an MCP server but names no program to start it: give the registry agents.mcp_launch, or the app's agents/manifest.json mcp.launch. FormPortal and FormMCP cannot start its tools until then.")
+    if launch:
         if launch.get("binary"):
             mcp["binary"] = launch["binary"]
         else:
