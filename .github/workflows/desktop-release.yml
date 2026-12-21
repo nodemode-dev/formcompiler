@@ -420,7 +420,7 @@ jobs:
           WINDOWS_CERTIFICATE: ${{ secrets.WINDOWS_CERTIFICATE }}
           WINDOWS_CERTIFICATE_PASSWORD: ${{ secrets.WINDOWS_CERTIFICATE_PASSWORD }}
         run: |
-          if (-not $env:WINDOWS_CERTIFICATE) { Write-Output "no WINDOWS_CERTIFICATE secret: the Windows build is unsigned"; exit 0 }
+          if (-not $env:WINDOWS_CERTIFICATE) { Write-Output "::error::Windows signing is not set up (no ARTIFACT_SIGNING_ACCOUNT variable and no WINDOWS_CERTIFICATE secret), so this Windows release would go out unsigned and Windows would block it"; exit 1 }
           $pfx = Join-Path $env:RUNNER_TEMP 'formcompiler-signing.pfx'
           [IO.File]::WriteAllBytes($pfx, [Convert]::FromBase64String($env:WINDOWS_CERTIFICATE))
           $password = ConvertTo-SecureString $env:WINDOWS_CERTIFICATE_PASSWORD -AsPlainText -Force

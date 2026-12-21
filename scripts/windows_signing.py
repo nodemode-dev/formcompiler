@@ -32,7 +32,9 @@ CREDENTIALS = ("AZURE_CLIENT_ID", "AZURE_CLIENT_SECRET", "AZURE_TENANT_ID")
 TIMESTAMP = "http://timestamp.acs.microsoft.com"
 TAURI_CLI = "@tauri-apps/cli@2.12.3"
 SKIP_DIRS = {"node_modules", "target", ".git", ".formcompiler", "dist", "build"}
-SIGNABLE = (".exe", ".msi", ".dll")
+SIGNABLE = (".exe", ".msi", ".dll", ".pyd")
+EXTENSIONS_DONE = "extensions-signed.txt"
+SIGN_AT_ONCE = 40
 EXCLUDED_CREDENTIALS = [
     "ManagedIdentityCredential", "WorkloadIdentityCredential", "SharedTokenCacheCredential",
     "VisualStudioCredential", "VisualStudioCodeCredential", "AzureCliCredential",
@@ -108,8 +110,7 @@ def merge_windows_config(directory, command):
 def prepare(args):
     env = os.environ
     if not configured(env):
-        print("Artifact Signing not set: the Windows build is unsigned")
-        return
+        fail("Artifact Signing is not set up, so this Windows release would go out unsigned and Windows would block it. Set ARTIFACT_SIGNING_ENDPOINT, ARTIFACT_SIGNING_ACCOUNT, ARTIFACT_SIGNING_PROFILE and the three AZURE_ secrets")
     tools = Path(args.tools).resolve()
     for name, spec in PACKAGES.items():
         fetch(name, spec, tools)
@@ -120,10 +121,9 @@ def prepare(args):
         "ExcludeCredentials": EXCLUDED_CREDENTIALS,
     }
     (tools / "metadata.json").write_text(json.dumps(metadata, indent=2), encoding="utf-8")
-    command = " ".join(sign_args(tools) + ["%1"])
     dirs = tauri_dirs(Path(args.app_dir).resolve())
     for directory in dirs:
-        merge_windows_config(directory, command)
+        merge_windows_config(directory, " ".join([sys.executable, "-I", str(Path(__file__).resolve()), "one", "--tools", str(tools), "--tauri-dir", str(directory), "%1"]))
     if not dirs:
         print("no Tauri app found: the files are signed after the build")
     github_env = env.get("GITHUB_ENV")
@@ -142,6 +142,48 @@ def sign_file(args_list, path):
         print(run.stdout[-2000:])
         print(run.stderr[-2000:])
         fail(f"signing {path.name} failed")
+
+
+def bundled_folders(directory):
+    folders = [directory]
+    for name in ("tauri.conf.json", "tauri.windows.conf.json"):
+        try:
+            resources = (json.loads((directory / name).read_text(encoding="utf-8")).get("bundle") or {}).get("resources") or []
+        except (OSError, ValueError):
+            continue
+        for source in resources:
+            folder = (directory / source.split("*")[0]).resolve()
+            if folder.is_dir() and not folder.is_relative_to(directory):
+                folders.append(folder)
+    return folders
+
+
+def python_extensions(directory):
+    found = set()
+    for folder in bundled_folders(directory):
+        for root, dirs, files in os.walk(folder):
+            dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
+            found.update(Path(root) / name for name in files if name.lower().endswith(".pyd"))
+    return sorted(found)
+
+
+def one(args):
+    tools = Path(args.tools)
+    signtool = tools / "signtool" / "signtool.exe"
+    args_list = sign_args(tools)
+    done = tools / EXTENSIONS_DONE
+    if not done.is_file():
+        unsigned = [p for p in python_extensions(Path(args.tauri_dir)) if not is_signed(signtool, p)]
+        for start in range(0, len(unsigned), SIGN_AT_ONCE):
+            batch = unsigned[start:start + SIGN_AT_ONCE]
+            run = subprocess.run(args_list + [str(p) for p in batch], capture_output=True, text=True)
+            if run.returncode != 0:
+                print(run.stdout[-2000:])
+                print(run.stderr[-2000:])
+                fail(f"signing {len(batch)} Python extension files failed, the first of them {batch[0].name}")
+        done.write_text(f"{len(unsigned)}\n", encoding="utf-8")
+        print(f"signed {len(unsigned)} Python extension files the app is bundled with")
+    sign_file(args_list, Path(args.file))
 
 
 def resign_updater(path):
@@ -226,8 +268,12 @@ def main():
     p.add_argument("--tools", required=True)
     s = sub.add_parser("sign")
     s.add_argument("--artifacts", default="")
+    o = sub.add_parser("one")
+    o.add_argument("--tools", required=True)
+    o.add_argument("--tauri-dir", required=True)
+    o.add_argument("file")
     args = parser.parse_args()
-    {"prepare": prepare, "sign": sign}[args.command](args)
+    {"prepare": prepare, "sign": sign, "one": one}[args.command](args)
 
 
 if __name__ == "__main__":
