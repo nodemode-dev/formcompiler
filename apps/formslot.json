@@ -59,7 +59,7 @@
   "notes": "",
   "updater": {"tauri": false, "tag_json": false, "files": []},
   "signing": {"macos": "apple", "windows": "certificate"},
-  "agents": {"skills": "plugin/formslot/skills", "mcp": true},
+  "agents": {"skills": "plugin/formslot/skills", "mcp": true, "mcp_launch": {"binary": "formslot", "args": ["mcp"]}},
   "windows_start_check": "off",
   "catalog": {
     "id": "formslot",

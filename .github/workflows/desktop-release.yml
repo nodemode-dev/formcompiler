@@ -678,6 +678,12 @@ jobs:
               sleep $((attempt * 20))
             done
           done 4< "$submitted"
+      - name: MCP server
+        timeout-minutes: 6
+        env:
+          APP: ${{ inputs.app-name }}
+          RUNNER_KIND: ${{ matrix.os }}
+        run: python -I .formcompiler/scripts/mcp_smoke.py --app="$APP" --os="$RUNNER_KIND"
       - name: Windows start check
         id: startcheck
         if: runner.os == 'Windows' && inputs.windows-start-check != 'off'

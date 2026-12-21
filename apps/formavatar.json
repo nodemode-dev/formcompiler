@@ -66,7 +66,8 @@
   },
   "agents": {
     "skills": ".claude/skills",
-    "mcp": true
+    "mcp": true,
+    "mcp_launch": {"binary": "formavatar-engine", "args": ["mcp"]}
   },
   "catalog": {
     "id": "formavatar",

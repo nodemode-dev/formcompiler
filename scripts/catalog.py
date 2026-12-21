@@ -233,6 +233,8 @@ def build(entries, releases_by_repo, base="", yanked=frozenset(), origin=ORIGIN,
         product["state"] = catalog["state"]
         agents = entry.get("agents") or {"skills": "", "mcp": False}
         product["agents"] = {"mcp": bool(agents.get("mcp")), "skills": bool(agents.get("skills"))}
+        if agents.get("mcp") and agents.get("mcp_launch"):
+            product["agents"]["mcp_launch"] = agents["mcp_launch"]
         product["channels"] = channels
         products.append(product)
     return {
