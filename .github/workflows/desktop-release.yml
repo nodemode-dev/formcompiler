@@ -271,16 +271,6 @@ jobs:
       run:
         shell: bash
     steps:
-      - name: Apt mirror fallback
-        if: runner.os == 'Linux'
-        shell: bash
-        run: |
-          if [ -f /etc/apt/apt-mirrors.txt ]; then
-            sudo sed -i '/azure\.archive\.ubuntu\.com/d' /etc/apt/apt-mirrors.txt
-            grep -q mirrors.edge.kernel.org /etc/apt/apt-mirrors.txt || printf 'http://mirrors.edge.kernel.org/ubuntu/\tpriority:1\n' | sudo tee -a /etc/apt/apt-mirrors.txt >/dev/null
-            grep -q '//archive.ubuntu.com' /etc/apt/apt-mirrors.txt || printf 'http://archive.ubuntu.com/ubuntu/\tpriority:2\n' | sudo tee -a /etc/apt/apt-mirrors.txt >/dev/null
-          fi
-          printf 'Acquire::Retries "3";\n' | sudo tee /etc/apt/apt.conf.d/80-ci-retries >/dev/null
       - name: Mask the signing names
         env:
           APPLE_SIGNING_IDENTITY: ${{ secrets.APPLE_SIGNING_IDENTITY }}
@@ -357,19 +347,12 @@ jobs:
           key: formcompiler-${{ inputs.app-name }}-${{ matrix.platform }}
           cache-on-failure: true
       - name: Linux packages
-        if: runner.os == 'Linux' && inputs.linux-packages != ''
-        env:
-          PACKAGES: ${{ inputs.linux-packages }}
-        run: |
-          case "$PACKAGES" in *[!a-z0-9.+:\ -]*) echo "::error::linux-packages may hold only package names"; exit 1 ;; esac
-          read -r -a list <<< "$PACKAGES"
-          apt=(sudo apt-get -o Acquire::ForceIPv4=true -o Acquire::Retries=5)
-          for try in 1 2 3; do
-            "${apt[@]}" update && "${apt[@]}" install -y --no-install-recommends "${list[@]}" && break
-            [ "$try" = 3 ] && exit 1
-            echo "::warning::apt could not fetch every package (try $try of 3); trying again in 30 s"
-            sleep 30
-          done
+        if: runner.os == 'Linux'
+        timeout-minutes: 15
+        uses: ./.formcompiler/actions/linux-packages
+        with:
+          packages: ${{ inputs.linux-packages }}
+          keep: "false"
       - name: Intel Mac wheels
         if: matrix.platform == 'macos-x64'
         working-directory: .formcompiler
