@@ -1,7 +1,7 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2026-12-21T01:27:52Z",
+  "generated": "2026-12-21T03:53:53Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
@@ -5350,98 +5350,191 @@
       },
       "channels": {
         "stable": {
-          "version": "2.37.2",
-          "published": "2026-12-20T20:38:12Z",
-          "notes": "A fix release for an engine crash on Windows.\n\nFixed\n- Windows: the engine could stop with an access violation a few seconds after the first-run \"How do you want to edit?\" card, while the effect browser drew its cards. The cards are now drawn one at a time.\n- An engine that stops while FormCut is open is started again and the window reopens, up to twice a run. Before, a dialog said to open FormCut again and the app closed.\n- A crash inside the engine's native code now writes every thread's stack to the engine's log, so the log names the call that crashed.",
+          "version": "2.37.3",
+          "published": "2026-12-21T03:37:32Z",
+          "notes": "A fix release for agents connecting through FormPortal.\n\nFixed\n- FormMCP can load FormCut's tools again (issue 75). FormCut's release said it had an MCP server but not which program to start, so FormMCP stopped with \"the app's server exited while answering initialize\". This release names formcut-engine --mcp. Update FormCut in FormPortal to get it.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formcut-2.37.2-android-arm64.apk",
-              "url": "https://dl.formai.studio/formcut/2.37.2/formcut-2.37.2-android-arm64.apk",
-              "bytes": 181930153,
-              "sha256": "a5124936935c304eb87ecddef52177b5ac0b41a48aebac778f886eb294dea014",
+              "file": "formcut-2.37.3-android-arm64.apk",
+              "url": "https://dl.formai.studio/formcut/2.37.3/formcut-2.37.3-android-arm64.apk",
+              "bytes": 181929601,
+              "sha256": "58562a42bf89052f2f145476eaff7e829f033a9f7fb3a4e8e235a9ae2653997b",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formcut-2.37.2-linux-x64.deb",
-              "url": "https://dl.formai.studio/formcut/2.37.2/formcut-2.37.2-linux-x64.deb",
-              "bytes": 356875892,
-              "sha256": "21a7dff77b9cb7bd7bc03d9710ac53da7d1d8c7520df93c4d4fddfc65ed4e33b",
+              "file": "formcut-2.37.3-linux-x64.deb",
+              "url": "https://dl.formai.studio/formcut/2.37.3/formcut-2.37.3-linux-x64.deb",
+              "bytes": 356875908,
+              "sha256": "751e35c5868a03d7dc814eb2c6189b93fed0f051ce68dc5e5c3f865414e068e9",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formcut-2.37.2-linux-x64.zip",
-              "url": "https://dl.formai.studio/formcut/2.37.2/formcut-2.37.2-linux-x64.zip",
-              "bytes": 443620877,
-              "sha256": "3e2023c2d8bab50fbd891c1dd4b7c5402a52667ab378a27f82053696f489008f",
+              "file": "formcut-2.37.3-linux-x64.zip",
+              "url": "https://dl.formai.studio/formcut/2.37.3/formcut-2.37.3-linux-x64.zip",
+              "bytes": 443612789,
+              "sha256": "20b34ad9ab8c846fa1bf90abd4d6b7c569d5deadf9e5493e9b1ec104f8a7286a",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "zip",
-              "file": "formcut-2.37.2-macos-arm64.zip",
-              "url": "https://dl.formai.studio/formcut/2.37.2/formcut-2.37.2-macos-arm64.zip",
-              "bytes": 306781375,
-              "sha256": "790b6b2e3d594ba89bfdaaae8142a275feb23fc9e605919d31447960da60937b",
+              "file": "formcut-2.37.3-macos-arm64.zip",
+              "url": "https://dl.formai.studio/formcut/2.37.3/formcut-2.37.3-macos-arm64.zip",
+              "bytes": 306781786,
+              "sha256": "5ad591c2096c07bff63559e55c98218a654390ae79e4187b73e6930ca95f5b0e",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formcut-2.37.2-macos-x64.zip",
-              "url": "https://dl.formai.studio/formcut/2.37.2/formcut-2.37.2-macos-x64.zip",
-              "bytes": 319787078,
-              "sha256": "8f647d2644707ba07609ae575aaf954638c219f9cc3328c188af4ed744309421",
+              "file": "formcut-2.37.3-macos-x64.zip",
+              "url": "https://dl.formai.studio/formcut/2.37.3/formcut-2.37.3-macos-x64.zip",
+              "bytes": 319785195,
+              "sha256": "d38bc97ffdfbdab46a9e344e29807b797e8908b2b88586a660264b9bbb6b0220",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formcut-2.37.2-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formcut/2.37.2/formcut-2.37.2-windows-x64-setup.exe",
-              "bytes": 311467216,
-              "sha256": "d873b50bc1972568f8255edbb1fa1742d1dfc5e0a2b0cc2c121d1475170575f0",
+              "file": "formcut-2.37.3-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formcut/2.37.3/formcut-2.37.3-windows-x64-setup.exe",
+              "bytes": 311442320,
+              "sha256": "f2e904980f92b3df3288fde7e4bfa7fdb688dd09c84b89c9beb95fa75fc4badd",
               "minimum_os": "Windows 10"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formcut-2.37.2-windows-x64.zip",
-              "url": "https://dl.formai.studio/formcut/2.37.2/formcut-2.37.2-windows-x64.zip",
-              "bytes": 329371330,
-              "sha256": "3ed4d930245783e359aa0e56993c02d471c9bf2a1792d5e5060184ad80093e13",
+              "file": "formcut-2.37.3-windows-x64.zip",
+              "url": "https://dl.formai.studio/formcut/2.37.3/formcut-2.37.3-windows-x64.zip",
+              "bytes": 329371551,
+              "sha256": "30ab76102c833c8b0c0c063548bdc74707ef802f655ab0fbf3797f3def81bff5",
               "minimum_os": "Windows 10"
             }
           ],
-          "commit": "c802e70edda1f7710c7d42c95bd6dd0b19aeca3c",
+          "commit": "dbed754b1de09e9dc65041be6f59d91be711bd9d",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formcut/2.37.2/form-app.json",
-              "bytes": 2738,
-              "sha256": "5b4f3e68726844b9730bfb751c9d88e7fb1c32d868f1d7be17270a4d5bca8700"
+              "url": "https://dl.formai.studio/formcut/2.37.3/form-app.json",
+              "bytes": 2813,
+              "sha256": "e7339fd0a167f3d5979c6dc66a60a56193fbf193572367d6934765ab421f190d"
             },
             "skills": {
-              "file": "formcut-skills-v2.37.2.zip",
-              "url": "https://dl.formai.studio/formcut/2.37.2/formcut-skills-v2.37.2.zip",
-              "bytes": 65675,
-              "sha256": "1fb3e70a44ef22e0a3f94d204cb65a4e21bdcdc76333da5ce36bc538d639a2ac"
+              "file": "formcut-skills-v2.37.3.zip",
+              "url": "https://dl.formai.studio/formcut/2.37.3/formcut-skills-v2.37.3.zip",
+              "bytes": 65874,
+              "sha256": "59c80bf0b065f39a9c4733d7076460ec7f538642ab4edba0abeecc967062f018"
             }
           },
           "history": [
+            {
+              "version": "2.37.2",
+              "published": "2026-12-20T20:38:12Z",
+              "notes": "A fix release for an engine crash on Windows.\n\nFixed\n- Windows: the engine could stop with an access violation a few seconds after the first-run \"How do you want to edit?\" card, while the effect browser drew its cards. The cards are now drawn one at a time.\n- An engine that stops while FormCut is open is started again and the window reopens, up to twice a run. Before, a dialog said to open FormCut again and the app closed.\n- A crash inside the engine's native code now writes every thread's stack to the engine's log, so the log names the call that crashed.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formcut-2.37.2-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formcut/2.37.2/formcut-2.37.2-android-arm64.apk",
+                  "bytes": 181930153,
+                  "sha256": "a5124936935c304eb87ecddef52177b5ac0b41a48aebac778f886eb294dea014",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formcut-2.37.2-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formcut/2.37.2/formcut-2.37.2-linux-x64.deb",
+                  "bytes": 356875892,
+                  "sha256": "21a7dff77b9cb7bd7bc03d9710ac53da7d1d8c7520df93c4d4fddfc65ed4e33b",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formcut-2.37.2-linux-x64.zip",
+                  "url": "https://dl.formai.studio/formcut/2.37.2/formcut-2.37.2-linux-x64.zip",
+                  "bytes": 443620877,
+                  "sha256": "3e2023c2d8bab50fbd891c1dd4b7c5402a52667ab378a27f82053696f489008f",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "zip",
+                  "file": "formcut-2.37.2-macos-arm64.zip",
+                  "url": "https://dl.formai.studio/formcut/2.37.2/formcut-2.37.2-macos-arm64.zip",
+                  "bytes": 306781375,
+                  "sha256": "790b6b2e3d594ba89bfdaaae8142a275feb23fc9e605919d31447960da60937b",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formcut-2.37.2-macos-x64.zip",
+                  "url": "https://dl.formai.studio/formcut/2.37.2/formcut-2.37.2-macos-x64.zip",
+                  "bytes": 319787078,
+                  "sha256": "8f647d2644707ba07609ae575aaf954638c219f9cc3328c188af4ed744309421",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formcut-2.37.2-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formcut/2.37.2/formcut-2.37.2-windows-x64-setup.exe",
+                  "bytes": 311467216,
+                  "sha256": "d873b50bc1972568f8255edbb1fa1742d1dfc5e0a2b0cc2c121d1475170575f0",
+                  "minimum_os": "Windows 10"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formcut-2.37.2-windows-x64.zip",
+                  "url": "https://dl.formai.studio/formcut/2.37.2/formcut-2.37.2-windows-x64.zip",
+                  "bytes": 329371330,
+                  "sha256": "3ed4d930245783e359aa0e56993c02d471c9bf2a1792d5e5060184ad80093e13",
+                  "minimum_os": "Windows 10"
+                }
+              ],
+              "commit": "c802e70edda1f7710c7d42c95bd6dd0b19aeca3c",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formcut/2.37.2/form-app.json",
+                  "bytes": 2738,
+                  "sha256": "5b4f3e68726844b9730bfb751c9d88e7fb1c32d868f1d7be17270a4d5bca8700"
+                },
+                "skills": {
+                  "file": "formcut-skills-v2.37.2.zip",
+                  "url": "https://dl.formai.studio/formcut/2.37.2/formcut-skills-v2.37.2.zip",
+                  "bytes": 65675,
+                  "sha256": "1fb3e70a44ef22e0a3f94d204cb65a4e21bdcdc76333da5ce36bc538d639a2ac"
+                }
+              }
+            },
             {
               "version": "2.37.1",
               "published": "2026-12-16T21:26:09Z",
@@ -5738,109 +5831,6 @@
                   "url": "https://dl.formai.studio/formcut/2.35.0/formcut-skills-v2.35.0.zip",
                   "bytes": 63005,
                   "sha256": "cccaa8a8a6d15ce47ccab30e43544bdac0f0d62ac492601116deb42c2d6fd92a"
-                }
-              }
-            },
-            {
-              "version": "2.34.1",
-              "published": "2026-12-09T05:09:15Z",
-              "notes": "A small release for Linux.\n\nNew\n- Linux: FormCut now also comes as a .deb package for Debian, Ubuntu, Linux Mint and Pop!_OS.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "android",
-                  "arch": "arm64",
-                  "kind": "apk",
-                  "file": "formcut-2.34.1-android-arm64.apk",
-                  "url": "https://dl.formai.studio/formcut/2.34.1/formcut-2.34.1-android-arm64.apk",
-                  "bytes": 128722177,
-                  "sha256": "e1f8c6666eb412d55d09a82a2bbcc8494454f3958f6b0eabffb6998b44b21ecf",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "ios",
-                  "arch": "arm64",
-                  "kind": "ipa",
-                  "file": "formcut-2.34.1-ios-arm64.ipa",
-                  "url": "https://dl.formai.studio/formcut/2.34.1/formcut-2.34.1-ios-arm64.ipa",
-                  "bytes": 3520580,
-                  "sha256": "68ae06a85420424b02cda2c17dd9ce047d86bfc14730e5db14061fa543b4eb78",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formcut-2.34.1-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formcut/2.34.1/formcut-2.34.1-linux-x64.deb",
-                  "bytes": 345908424,
-                  "sha256": "d6b002237f882bb50e16f5436814e451bb20dc0b81663fc8d178076041ffbb5a",
-                  "minimum_os": "glibc 2.35"
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formcut-2.34.1-linux-x64.zip",
-                  "url": "https://dl.formai.studio/formcut/2.34.1/formcut-2.34.1-linux-x64.zip",
-                  "bytes": 432484648,
-                  "sha256": "2bc1c069a7f44e8bde8a5a084386f9dfed4c2591e7267972d314aadcff4fc3ef",
-                  "minimum_os": "glibc 2.35"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "zip",
-                  "file": "formcut-2.34.1-macos-arm64.zip",
-                  "url": "https://dl.formai.studio/formcut/2.34.1/formcut-2.34.1-macos-arm64.zip",
-                  "bytes": 295879951,
-                  "sha256": "a878435b0b7a034282d148d31974435787b5ed2d657d26434965b31c54f563b4",
-                  "minimum_os": "macOS 14"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formcut-2.34.1-macos-x64.zip",
-                  "url": "https://dl.formai.studio/formcut/2.34.1/formcut-2.34.1-macos-x64.zip",
-                  "bytes": 308740874,
-                  "sha256": "76b3bd5fd2fe447f8438be0d589eedd1516bcf158905bbb80608ea48014bc968",
-                  "minimum_os": "macOS 14"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formcut-2.34.1-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formcut/2.34.1/formcut-2.34.1-windows-x64-setup.exe",
-                  "bytes": 299810520,
-                  "sha256": "d4ac86a551b6386b616f969b41fa4f08519e4e8f66c0e44b459e40017fb68e2b",
-                  "minimum_os": "Windows 10"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formcut-2.34.1-windows-x64.zip",
-                  "url": "https://dl.formai.studio/formcut/2.34.1/formcut-2.34.1-windows-x64.zip",
-                  "bytes": 317760569,
-                  "sha256": "da01342e9815330bdfc6ff0e2984391801938b2dc728b0b03a7a57c7e4142a8c",
-                  "minimum_os": "Windows 10"
-                }
-              ],
-              "commit": "772981c7244b6b57ddb62365513a519d28982dcc",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formcut/2.34.1/form-app.json",
-                  "bytes": 2738,
-                  "sha256": "586b1580ec4759802366e958f57f2e8715f688cbdef9e21dc8dd98ba6fbf4506"
-                },
-                "skills": {
-                  "file": "formcut-skills-v2.34.1.zip",
-                  "url": "https://dl.formai.studio/formcut/2.34.1/formcut-skills-v2.34.1.zip",
-                  "bytes": 62993,
-                  "sha256": "525719efc2758070c1475e214b2807f0c0bb5b927c8a8a9165b671facbefc9af"
                 }
               }
             }
