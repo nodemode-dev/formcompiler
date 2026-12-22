@@ -1,0 +1,59 @@
+name: Linux packages
+description: >-
+  Orders apt's mirrors by the speed measured from the runner, installs packages through the fastest one or from the
+  repository's own cache, and keeps Playwright's browsers between runs. Does nothing to apt on macOS and Windows.
+
+inputs:
+  packages:
+    description: "Package names to install, separated by spaces or lines. Empty: only the mirrors are set"
+    default: ""
+  recommends:
+    description: "true to install recommended packages too"
+    default: "false"
+  keep:
+    description: "false to fetch the packages every time instead of keeping them in the repository's cache"
+    default: "true"
+  playwright:
+    description: "The Playwright version whose browsers are kept between runs, for example 1.63.0. Empty: none"
+    default: ""
+
+runs:
+  using: composite
+  steps:
+    - name: Order the mirrors by speed
+      if: runner.os == 'Linux'
+      shell: bash
+      run: bash "$GITHUB_ACTION_PATH/mirrors.sh"
+    - name: Cache key
+      id: key
+      if: runner.os == 'Linux'
+      shell: bash
+      env:
+        PACKAGES: ${{ inputs.packages }}
+        RECOMMENDS: ${{ inputs.recommends }}
+      run: |
+        names="$(printf '%s' "$PACKAGES" | tr -s ' \n' '\n\n' | sed '/^$/d' | LC_ALL=C sort -u | tr '\n' ' ')"
+        hash="$(printf '%s|%s' "$names" "$RECOMMENDS" | sha256sum | cut -c1-16)"
+        echo "apt=${names:+formai-apt-1-${ImageOS:-linux}-${ImageVersion:-0}-$(uname -m)-$hash}" >> "$GITHUB_OUTPUT"
+        echo "browsers=$HOME/.cache/ms-playwright" >> "$GITHUB_OUTPUT"
+    - name: Packages kept from an earlier run
+      id: kept
+      if: runner.os == 'Linux' && steps.key.outputs.apt != '' && inputs.keep == 'true'
+      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: ${{ runner.temp }}/formai-apt
+        key: ${{ steps.key.outputs.apt }}
+    - name: Install the packages
+      if: runner.os == 'Linux' && steps.key.outputs.apt != ''
+      shell: bash
+      env:
+        PACKAGES: ${{ inputs.packages }}
+        RECOMMENDS: ${{ inputs.recommends }}
+        CACHE_HIT: ${{ steps.kept.outputs.cache-hit }}
+      run: bash "$GITHUB_ACTION_PATH/install.sh"
+    - name: Playwright's browsers kept from an earlier run
+      if: runner.os == 'Linux' && inputs.playwright != ''
+      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: ${{ steps.key.outputs.browsers }}
+        key: formai-playwright-1-${{ runner.os }}-${{ runner.arch }}-${{ inputs.playwright }}-${{ github.job }}

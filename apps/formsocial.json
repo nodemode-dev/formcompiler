@@ -58,7 +58,7 @@
   "notes": "",
   "updater": {"tauri": false, "tag_json": false, "files": []},
   "signing": {"macos": "apple", "windows": "certificate"},
-  "agents": {"skills": ".claude/skills", "mcp": true},
+  "agents": {"skills": ".claude/skills", "mcp": true, "mcp_launch": {"binary": "formsocial-server", "args": ["mcp"]}},
   "catalog": {
     "id": "formsocial",
     "name": "FormSocial",

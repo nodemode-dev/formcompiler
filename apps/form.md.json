@@ -80,7 +80,7 @@
   "notes": "",
   "updater": {"tauri": false, "tag_json": true, "files": ["install.sh"]},
   "signing": {"macos": "apple", "windows": "certificate"},
-  "agents": {"skills": ".claude/skills", "mcp": true},
+  "agents": {"skills": ".claude/skills", "mcp": true, "mcp_launch": {"binary": "form-md-server", "args": ["mcp"]}},
   "catalog": {
     "id": "formmd",
     "name": "Form.md",

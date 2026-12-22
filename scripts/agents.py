@@ -134,6 +134,8 @@ def build(args):
     dist.mkdir(parents=True, exist_ok=True)
     mcp = {"available": bool(agents.get("mcp"))}
     launch = agents.get("mcp_launch") or (own_launch(app_dir) if mcp["available"] else None)
+    if mcp["available"] and not launch and agents.get("mcp_contract"):
+        fail(f"{entry['app']} keeps the MCP launch contract (agents.mcp_contract), but neither the registry nor its agents/manifest.json names the program that serves MCP")
     if mcp["available"] and not launch:
         print(f"::warning title=MCP launch::{entry['app']} says it has an MCP server but names no program to start it: give the registry agents.mcp_launch, or the app's agents/manifest.json mcp.launch. FormPortal and FormMCP cannot start its tools until then.")
     if launch:

@@ -18,6 +18,7 @@ from stage import DEFAULT_ARTIFACTS
 INSTALL_LIMIT = 150
 WINDOW_LIMIT = 90
 AFTER_EXIT_WAIT = 10
+ENGINE_LIMIT = 100
 STAY_OPEN = 15
 EXIT_LIMIT = 30
 ENGINE_WAIT = 20
@@ -225,6 +226,15 @@ def dialog_text(parts, most=DIALOG_TEXT):
 def is_engine(name):
     stem = program_stem(name.replace("/", "\\").rsplit("\\", 1)[-1])
     return bool(stem) and stem.endswith(HELPER_ENDINGS) and not is_uninstaller(stem)
+
+
+def listening(text):
+    found = {}
+    for line in text.splitlines():
+        words = line.split()
+        if len(words) == 5 and words[0] == "TCP" and words[2] == "0.0.0.0:0" and words[4].isdigit():
+            found.setdefault(int(words[4]), words[1])
+    return found
 
 
 def console_windows(windows, pids, before):
@@ -455,6 +465,10 @@ class Desktop:
             self.kernel.CloseHandle(handle)
         return rows
 
+    def addresses(self):
+        done = subprocess.run(["netstat", "-ano", "-p", "TCP"], stdin=subprocess.DEVNULL, capture_output=True, text=True, errors="replace", timeout=30)
+        return listening(done.stdout)
+
     def image(self, pid):
         handle = self.kernel.OpenProcess(0x1000, False, pid)
         if not handle:
@@ -566,6 +580,17 @@ class Session:
             waited_out = now - began >= limit or (gone is not None and now - gone >= AFTER_EXIT_WAIT)
             if found or (alone and self.dialogs) or (gone is not None and not rows) or waited_out:
                 return child, rows, found, now - began
+            time.sleep(POLL)
+
+    def engine(self, limit):
+        began = time.monotonic()
+        while True:
+            rows, _ = self.look()
+            engines = [row for row in rows if is_engine(row["name"])]
+            open_at = self.desktop.addresses()
+            served = [f"{row['name']} listens on {open_at[row['pid']]}" for row in engines if row["pid"] in open_at]
+            if served or not rows or time.monotonic() - began >= limit:
+                return served, engines, time.monotonic() - began
             time.sleep(POLL)
 
     def stay(self, seconds):
@@ -687,6 +712,19 @@ def one_start(session, program, label, report, left):
          f"the program left with code {child.poll()} and no window showed" + (f"; still running: {', '.join(process_words(rows))}" if rows else "")]
     dialogs, more = note(report, name, session)
     steps.append(step(name, bool(found) and not dialogs, seconds, ". ".join(seen + more), process_words(rows)))
+    name = f"{label} start: the engine opens its address"
+    limit = left(ENGINE_LIMIT)
+    if not found:
+        steps.append(step(name, None, 0, "no window to watch"))
+    elif not any(is_engine(row["name"]) for row in report["programs"]):
+        steps.append(step(name, None, 0, "no engine program in the install folder"))
+    elif limit < SHORTEST_WAIT:
+        steps.append(step(name, None, 0, "the check's time ran out"))
+    else:
+        served, engines, seconds = session.engine(limit)
+        seen = served or ["the window shows, but its engine " + (f"opened no address within {limit:.0f} s; running: {', '.join(process_words(engines))}" if engines else "is not running")]
+        dialogs, more = note(report, name, session)
+        steps.append(step(name, bool(served) and not dialogs, seconds, ". ".join(seen + more), process_words(engines)))
     name = f"{label} start: stays open"
     if found:
         rows, found, seconds = session.stay(left(STAY_OPEN))
@@ -837,7 +875,7 @@ def main():
         "format": "formcompiler-windows-start-check", "format_version": 1, "app": args.app, "version": args.version,
         "platform": args.platform, "mode": args.mode, "started": time.time(), "installer": {}, "folder": "",
         "program": None, "webview2": "", "programs": [], "steps": [], "dialogs": [], "log_tails": [], "stopped_by_the_check": [],
-        "limits": {"install": INSTALL_LIMIT, "window": WINDOW_LIMIT, "stay open": STAY_OPEN, "exit": EXIT_LIMIT,
+        "limits": {"install": INSTALL_LIMIT, "window": WINDOW_LIMIT, "the engine's address": ENGINE_LIMIT, "stay open": STAY_OPEN, "exit": EXIT_LIMIT,
                    "engine alone": ENGINE_WAIT, "uninstall": UNINSTALL_LIMIT, "everything before the uninstall": BEFORE_UNINSTALL_LIMIT},
     }
     try:

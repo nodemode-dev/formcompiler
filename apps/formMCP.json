@@ -60,7 +60,7 @@
   "notes": "",
   "updater": {"tauri": false, "tag_json": false, "files": []},
   "signing": {"macos": "apple", "windows": "certificate"},
-  "agents": {"skills": ".claude/skills", "mcp": true},
+  "agents": {"skills": ".claude/skills", "mcp": true, "mcp_launch": {"binary": "formmcp", "args": ["mcp"]}},
   "catalog": {
     "id": "formmcp",
     "name": "FormMCP",

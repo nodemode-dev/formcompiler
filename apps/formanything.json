@@ -65,7 +65,8 @@
   },
   "agents": {
     "skills": ".claude/skills",
-    "mcp": true
+    "mcp": true,
+    "mcp_launch": {"binary": "formanything-engine", "args": ["mcp"]}
   },
   "catalog": {
     "id": "formanything",

@@ -43,7 +43,7 @@ FLATPAK_FINISH_ARGS = [
 ]
 FLATPAK_RUNNERS = {"linux-x64": ("ubuntu-24.04", "x86_64"), "linux-arm64": ("ubuntu-24.04-arm", "aarch64")}
 WINDOWS_START_CHECK = ("report", "gate", "off")
-AGENTS = {"skills": (STR, True), "mcp": (BOOL, True), "mcp_launch": (OBJ, False)}
+AGENTS = {"skills": (STR, True), "mcp": (BOOL, True), "mcp_launch": (OBJ, False), "mcp_contract": (BOOL, False)}
 MCP_LAUNCH = {"command": (STR, False), "binary": (STR, False), "args": (LIST, False)}
 
 
@@ -245,6 +245,9 @@ def validate(entry, filename):
             problems.extend(mcp_launch_problems("agents.mcp_launch", agents["mcp_launch"]))
             if not agents.get("mcp"):
                 problems.append("agents.mcp_launch needs agents.mcp true")
+        if isinstance(agents, dict) and "mcp_contract" in agents:
+            if agents["mcp_contract"] is not True or not agents.get("mcp"):
+                problems.append("agents.mcp_contract is true or left out, and needs agents.mcp true")
     if "portable" in entry:
         fields("portable", entry["portable"], PORTABLE, problems)
         if isinstance(entry["portable"], dict) and entry["portable"].get("windows") and not any(str(p).rstrip("?").startswith("windows-") for p in entry.get("platforms", [])):
