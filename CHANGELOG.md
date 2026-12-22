@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.37.0 · 2026-12-21
+
+- Linux jobs no longer wait on one slow Ubuntu mirror. A new action, `actions/linux-packages`, measures every mirror from the runner, uses the fastest and keeps the rest as fallbacks; a silent mirror costs seconds. Release builds use it, and the app repositories can: `uses: nodemode-dev/formcompiler/actions/linux-packages@main`. It can also keep the fetched packages and Playwright's browsers between runs. FormPath 0.76.0 had needed three attempts because two jobs ran into their time limits on package installs.
+- One command starts any Form app's MCP server: `<program> run mcp` (`docs/REGISTRY.md`, The MCP launch contract). 22 more apps name the program that serves theirs, and the catalogue carries that line, so FormPortal 0.89.0 can start the tools of copies that are already installed.
+- Every desktop build starts the app's MCP server from the package it just made and counts its tools (`scripts/mcp_smoke.py`). A fault is a warning, or stops the release once the app's entry says `mcp_contract`.
+- Windows: the Python extension files (`.pyd`) in an app's engine folder are signed too, so Smart App Control has no unsigned library to refuse.
+- Windows: a release that asks for signing and finds none set up stops, instead of shipping a build Windows blocks.
+- Windows: the check that installs and starts each build on its runner now also waits for the app's engine to open its address. A splash window counted as a start before, so FormWav 2.48.5, whose engine could stop behind its splash, had nothing to fail. The result is still a report and stops no release.
+- The 550 tests pass.
+
 ## v0.36.2 · 2026-12-21
 
 - FormSlot has an `android` extra: from FormSlot 0.21.0 each release carries its command line program for Termux on Android, 64-bit Arm, as a `.tar.gz` (`apps/formslot.json`). It is not an APK, so the catalogue leaves it out and FormPortal does not offer it.
