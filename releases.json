@@ -1,7 +1,7 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2026-12-21T03:53:53Z",
+  "generated": "2026-12-22T01:44:31Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
@@ -12910,118 +12910,231 @@
       },
       "channels": {
         "stable": {
-          "version": "0.94.0",
-          "published": "2026-12-21T01:09:16Z",
-          "notes": "Fixes for every report from the 0.93.0 testing round, one Objects panel for vector drawings, the Style Palette and a Canvas Only workspace.\n\nNew\n- Style Palette in the Vector Studio: brush, stamp and pattern styles as thumbnails. A stamp style runs along a line or covers a fill, with size variation, spacing, scatter, angle, hue and brightness drift, and Line boil, which moves the stamps every few frames as the movie plays. Editing a style repaints everything that uses it.\n- Properties and Stroke in the Vector Studio, as in FormPath: position, size, rotation, Fill and Stroke, and a stroke's weight, caps, corners, dashes, arrowheads and width profiles. Before, a stroke's weight could not be changed in the Studio.\n- An icon column beside the drawing panels: each icon scrolls to its panel, or opens it as a popup when the panels are hidden.\n- Canvas Only (Window, Workspace, or Tab on the Stage) gives the Stage the whole window, and Save Workspace keeps a layout of your own.\n- Masks and arrangement in the Studio: Ctrl+7 makes a clipping mask and Alt+Ctrl+7 releases it, with Group, Ungroup, compound paths and Arrange on their shortcuts and on the canvas's right-click menu.\n- Form Patterns are back under Swatch Libraries, Patterns: Checker, Stripes, Dots and Noise.\n\nChanged\n- One Objects panel: a vector drawing's layers, groups, masks, locks and order are in the Vector Studio's Objects panel. Layers and Properties shows Edit Objects in the Vector Studio instead.\n- One double-click opens a vector drawing in the Studio, also inside a group.\n\nFixed\n- Done in the light themes shows light text on its dark button, and menus open above floating panels.\n- Every string is in your language in all 27 languages, starter scene names follow the language, and changing the language updates the Build panel, Frames, the terminal panel and the screen reader summary at once.\n- Panel labels stay on one line in every language.",
+          "version": "0.98.0",
+          "published": "2026-12-22T01:27:12Z",
+          "notes": "This release carries 0.95.0 to 0.97.0 as well, which were never published on their own. Line boil on the Timeline, Mesh lines on Warp and Distort, clipping masks that work as in Rive, and fixes for every report from the 0.94.0 testing round.\n\nNew\n- Line boil plays in the open Vector Studio: press play with a drawing open and it boils there, as on the Stage. A change to the Style Palette shows at once, also while the movie plays.\n- Boil Start and Boil Stop in the Vector Studio's animation bar set keys at the Playhead. A Start keeps the whole Style Palette as it is at that moment, so the same drawing can boil one way and then another further along.\n- All of it sits on one Line boil channel of the drawing, a filled square for a Start and a hollow one for a Stop. Keys move, copy, paste and delete like any others, and the Stage and exports show them.\n- Mesh lines on the Warp and Distort cards: a grid in the colour you pick, 16, 32 or 64 cells across, drawn on the picture before the bend so the lines follow it like contour lines. The Stage, the preview and every export show it.\n- The Bones card has a swatch for the skeleton's colour on the Stage, for drawings in the accent's colour. It is kept for the next session and is not part of the movie.\n\nChanged\n- Clipping masks work as in Rive: the bottom object clips the objects above it, which show only inside it, over its fill and under its stroke. Ctrl+7, the canvas menu, the shape bar's Clip and the Objects panel's button all make the same clip.\n- Release gives everything back: the clipping object keeps its own fill and stroke, so after Alt+Ctrl+7 it shows again. A clip made in 0.94.0 or earlier keeps its old look.\n- A vector drawing on a hidden or locked layer does not open: Edit Drawing and Edit Objects are greyed out, a double-click says to show or unlock the layer, and hiding or locking the layer of an open drawing closes the Studio.\n- Warp and Distort open their card and Stage handles from every Timeline view: Channels, Graph and Schematic too.\n\nFixed\n- A warped, distorted or posed picture draws in one piece; a strong squeeze no longer leaves thin white lines along the mesh.\n- Canvas Only, Default and saved workspaces leave the Vector Studio's drawing panels open or closed as you left them.\n- Close Movie closes the Vector Studio, so a new movie no longer brings back the old drawing's objects.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formmorpheus-0.94.0-android-arm64.apk",
-              "url": "https://dl.formai.studio/formmorpheus/0.94.0/formmorpheus-0.94.0-android-arm64.apk",
-              "bytes": 85915024,
-              "sha256": "c25bdff96a89dd101f093583d459bd59a6ba1dda1fa57f483a5d0df50d128af3",
+              "file": "formmorpheus-0.98.0-android-arm64.apk",
+              "url": "https://dl.formai.studio/formmorpheus/0.98.0/formmorpheus-0.98.0-android-arm64.apk",
+              "bytes": 85964364,
+              "sha256": "76bc9f2ac7c25034d1f424ff7dee1ea8020c684dc9a4bc874e3cc4ed4e3ea772",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formmorpheus-0.94.0-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formmorpheus/0.94.0/formmorpheus-0.94.0-linux-x64.AppImage",
-              "bytes": 234453496,
-              "sha256": "488c3a5c514572c14583c3fe817a73ec38bbf8a56b64637113e58bda2793ae95",
+              "file": "formmorpheus-0.98.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formmorpheus/0.98.0/formmorpheus-0.98.0-linux-x64.AppImage",
+              "bytes": 234514936,
+              "sha256": "9f63bbcca0c7cecd594e2e51d99cf416797a4c06728d9749c00cf1969ddda51c",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formmorpheus-0.94.0-linux-x64.deb",
-              "url": "https://dl.formai.studio/formmorpheus/0.94.0/formmorpheus-0.94.0-linux-x64.deb",
-              "bytes": 146053864,
-              "sha256": "e22a7f84a0d465bb0b1d85708b33a29df0867eda66890dc8cf874e5e792cc924",
+              "file": "formmorpheus-0.98.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formmorpheus/0.98.0/formmorpheus-0.98.0-linux-x64.deb",
+              "bytes": 146118500,
+              "sha256": "d217cfb7cfd17097b34ad6944ca91eb133064388a8de1cbbfe885503f0909443",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formmorpheus-0.94.0-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formmorpheus/0.94.0/formmorpheus-0.94.0-linux-x64.rpm",
-              "bytes": 155059449,
-              "sha256": "db9a93b064da25039df7fc7fb0308e9ba83591f1c3674dbd36b43cb0920d8bc1",
+              "file": "formmorpheus-0.98.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formmorpheus/0.98.0/formmorpheus-0.98.0-linux-x64.rpm",
+              "bytes": 155144313,
+              "sha256": "6e3a192f28d07d874721fd48493e337d39d1149766e40e3935a83959b3b91145",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formmorpheus-0.94.0-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formmorpheus/0.94.0/formmorpheus-0.94.0-macos-arm64.dmg",
-              "bytes": 127785362,
-              "sha256": "c22ce8601ae3f030d8325a96671d5cb492dfc74a90b7858e262281dae575ae63",
+              "file": "formmorpheus-0.98.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formmorpheus/0.98.0/formmorpheus-0.98.0-macos-arm64.dmg",
+              "bytes": 127853728,
+              "sha256": "b4634cbf694d0bc5f954208f097f74642fd0f5517519bff397e17e3cb2406388",
               "minimum_os": "macOS 11"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formmorpheus-0.94.0-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formmorpheus/0.94.0/formmorpheus-0.94.0-macos-x64.dmg",
-              "bytes": 129495259,
-              "sha256": "be38cea19d89b52ce4a406ddab0a83ba63a8face7e66d950b02e135fcaa93584",
+              "file": "formmorpheus-0.98.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formmorpheus/0.98.0/formmorpheus-0.98.0-macos-x64.dmg",
+              "bytes": 129620542,
+              "sha256": "a5eb2f8e3e873768584408ca502cc5100f5c9fc64185f5dc83d2da03beb6bbbe",
               "minimum_os": "macOS 11"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formmorpheus-0.94.0-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formmorpheus/0.94.0/formmorpheus-0.94.0-windows-x64-portable.zip",
-              "bytes": 127903153,
-              "sha256": "477b33387be01e483dd2b5d8bf49736ad9403b37035f2c89c7da59a2ce09a189",
+              "file": "formmorpheus-0.98.0-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formmorpheus/0.98.0/formmorpheus-0.98.0-windows-x64-portable.zip",
+              "bytes": 127988005,
+              "sha256": "3d269faf663602fec7df7d6ba811f998bf57610304c4cbda0637cb17870c3c25",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formmorpheus-0.94.0-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formmorpheus/0.94.0/formmorpheus-0.94.0-windows-x64-setup.exe",
-              "bytes": 117575224,
-              "sha256": "19150800a801cb4174359c9c1b0001ed4efd5b0e6538e109d7c8c80401b29af9",
+              "file": "formmorpheus-0.98.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formmorpheus/0.98.0/formmorpheus-0.98.0-windows-x64-setup.exe",
+              "bytes": 117623232,
+              "sha256": "10f72b980e85963f8919fe52a34ce22a1833bb82e9f50e4af7c34a2303479a1a",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formmorpheus-0.94.0-windows-x64.msi",
-              "url": "https://dl.formai.studio/formmorpheus/0.94.0/formmorpheus-0.94.0-windows-x64.msi",
-              "bytes": 128536576,
-              "sha256": "eaaa6df8ead4315b6e9bdc0dfafcc5115aceffa7af6c4569c1205fd0f86d80af",
+              "file": "formmorpheus-0.98.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/formmorpheus/0.98.0/formmorpheus-0.98.0-windows-x64.msi",
+              "bytes": 128622592,
+              "sha256": "1475375cb3fd27ccf9c05a63575f2cb61984b0bdee1c6d6f0db21e5835c7ea06",
               "minimum_os": ""
             }
           ],
-          "commit": "215b585cea434614a208776e32acaaf0762f95d8",
+          "commit": "d1f3dc09807fb5d039f1b66d09fc612c4c1ffe57",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formmorpheus/0.94.0/form-app.json",
+              "url": "https://dl.formai.studio/formmorpheus/0.98.0/form-app.json",
               "bytes": 1801,
-              "sha256": "5295a9120a3c1f95152ad7fae1840f8ae7fc8ce4281fed73e09c210bd976bf0e"
+              "sha256": "ba78f58b7240b7b2b0d98afc96b6a9eb8a8e3e2926f3d449a4568969ba7dfe62"
             },
             "skills": {
-              "file": "formmorpheus-skills-v0.94.0.zip",
-              "url": "https://dl.formai.studio/formmorpheus/0.94.0/formmorpheus-skills-v0.94.0.zip",
-              "bytes": 28021,
-              "sha256": "0c9882a94bbd6acb5082a8111fa346b6ecbde210be6ef04f57ac915bbfef743a"
+              "file": "formmorpheus-skills-v0.98.0.zip",
+              "url": "https://dl.formai.studio/formmorpheus/0.98.0/formmorpheus-skills-v0.98.0.zip",
+              "bytes": 28233,
+              "sha256": "80ac4fa21379896bd18d0ed60b66bb4c9554d4f427f75d7adca337a5d3591f5e"
             }
           },
           "history": [
+            {
+              "version": "0.94.0",
+              "published": "2026-12-21T01:09:16Z",
+              "notes": "Fixes for every report from the 0.93.0 testing round, one Objects panel for vector drawings, the Style Palette and a Canvas Only workspace.\n\nNew\n- Style Palette in the Vector Studio: brush, stamp and pattern styles as thumbnails. A stamp style runs along a line or covers a fill, with size variation, spacing, scatter, angle, hue and brightness drift, and Line boil, which moves the stamps every few frames as the movie plays. Editing a style repaints everything that uses it.\n- Properties and Stroke in the Vector Studio, as in FormPath: position, size, rotation, Fill and Stroke, and a stroke's weight, caps, corners, dashes, arrowheads and width profiles. Before, a stroke's weight could not be changed in the Studio.\n- An icon column beside the drawing panels: each icon scrolls to its panel, or opens it as a popup when the panels are hidden.\n- Canvas Only (Window, Workspace, or Tab on the Stage) gives the Stage the whole window, and Save Workspace keeps a layout of your own.\n- Masks and arrangement in the Studio: Ctrl+7 makes a clipping mask and Alt+Ctrl+7 releases it, with Group, Ungroup, compound paths and Arrange on their shortcuts and on the canvas's right-click menu.\n- Form Patterns are back under Swatch Libraries, Patterns: Checker, Stripes, Dots and Noise.\n\nChanged\n- One Objects panel: a vector drawing's layers, groups, masks, locks and order are in the Vector Studio's Objects panel. Layers and Properties shows Edit Objects in the Vector Studio instead.\n- One double-click opens a vector drawing in the Studio, also inside a group.\n\nFixed\n- Done in the light themes shows light text on its dark button, and menus open above floating panels.\n- Every string is in your language in all 27 languages, starter scene names follow the language, and changing the language updates the Build panel, Frames, the terminal panel and the screen reader summary at once.\n- Panel labels stay on one line in every language.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formmorpheus-0.94.0-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formmorpheus/0.94.0/formmorpheus-0.94.0-android-arm64.apk",
+                  "bytes": 85915024,
+                  "sha256": "c25bdff96a89dd101f093583d459bd59a6ba1dda1fa57f483a5d0df50d128af3",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formmorpheus-0.94.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formmorpheus/0.94.0/formmorpheus-0.94.0-linux-x64.AppImage",
+                  "bytes": 234453496,
+                  "sha256": "488c3a5c514572c14583c3fe817a73ec38bbf8a56b64637113e58bda2793ae95",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formmorpheus-0.94.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formmorpheus/0.94.0/formmorpheus-0.94.0-linux-x64.deb",
+                  "bytes": 146053864,
+                  "sha256": "e22a7f84a0d465bb0b1d85708b33a29df0867eda66890dc8cf874e5e792cc924",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formmorpheus-0.94.0-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formmorpheus/0.94.0/formmorpheus-0.94.0-linux-x64.rpm",
+                  "bytes": 155059449,
+                  "sha256": "db9a93b064da25039df7fc7fb0308e9ba83591f1c3674dbd36b43cb0920d8bc1",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formmorpheus-0.94.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formmorpheus/0.94.0/formmorpheus-0.94.0-macos-arm64.dmg",
+                  "bytes": 127785362,
+                  "sha256": "c22ce8601ae3f030d8325a96671d5cb492dfc74a90b7858e262281dae575ae63",
+                  "minimum_os": "macOS 11"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formmorpheus-0.94.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formmorpheus/0.94.0/formmorpheus-0.94.0-macos-x64.dmg",
+                  "bytes": 129495259,
+                  "sha256": "be38cea19d89b52ce4a406ddab0a83ba63a8face7e66d950b02e135fcaa93584",
+                  "minimum_os": "macOS 11"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formmorpheus-0.94.0-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formmorpheus/0.94.0/formmorpheus-0.94.0-windows-x64-portable.zip",
+                  "bytes": 127903153,
+                  "sha256": "477b33387be01e483dd2b5d8bf49736ad9403b37035f2c89c7da59a2ce09a189",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formmorpheus-0.94.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formmorpheus/0.94.0/formmorpheus-0.94.0-windows-x64-setup.exe",
+                  "bytes": 117575224,
+                  "sha256": "19150800a801cb4174359c9c1b0001ed4efd5b0e6538e109d7c8c80401b29af9",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formmorpheus-0.94.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formmorpheus/0.94.0/formmorpheus-0.94.0-windows-x64.msi",
+                  "bytes": 128536576,
+                  "sha256": "eaaa6df8ead4315b6e9bdc0dfafcc5115aceffa7af6c4569c1205fd0f86d80af",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "215b585cea434614a208776e32acaaf0762f95d8",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formmorpheus/0.94.0/form-app.json",
+                  "bytes": 1801,
+                  "sha256": "5295a9120a3c1f95152ad7fae1840f8ae7fc8ce4281fed73e09c210bd976bf0e"
+                },
+                "skills": {
+                  "file": "formmorpheus-skills-v0.94.0.zip",
+                  "url": "https://dl.formai.studio/formmorpheus/0.94.0/formmorpheus-skills-v0.94.0.zip",
+                  "bytes": 28021,
+                  "sha256": "0c9882a94bbd6acb5082a8111fa346b6ecbde210be6ef04f57ac915bbfef743a"
+                }
+              }
+            },
             {
               "version": "0.93.0",
               "published": "2026-12-20T05:37:08Z",
@@ -13356,119 +13469,6 @@
                 "skills": {
                   "file": "formmorpheus-skills-v0.90.1.zip",
                   "url": "https://dl.formai.studio/formmorpheus/0.90.1/formmorpheus-skills-v0.90.1.zip",
-                  "bytes": 27737,
-                  "sha256": "40c288747276c5c414f7003fd4705bdf9275ad55e76b48e5314757fbd6626aed"
-                }
-              }
-            },
-            {
-              "version": "0.90.0",
-              "published": "2026-12-18T09:03:46Z",
-              "notes": "This release carries 0.87.1 to 0.89.0 as well, which were never published on their own. Palette styles, gradients and patterns for vector drawings, a full Vector studio, an Objects panel you can drag with a pen or a finger, and Warp, Distort and Bones as effects. Much of it comes from issues 99 and 103 and the FormAI Discord bug reports.\n\nNew\n- Palette styles for vector drawings: numbered swatches in a Palette panel. Editing a swatch recolours every stroke and fill that uses it across the block in one step, and a swatch's colour can be keyed.\n- Custom fills, strokes and styles: linear and radial gradients, checker, stripe, dot and noise patterns, tapered, rough, dashed, zigzag, wavy and calligraphic strokes, and stamps repeated along a line, the same in SVG, PNG and video exports.\n- Gradient points you can edit: a stop bar, and handles on the Stage for a linear gradient's ends and a radial gradient's centre, radius and focus.\n- The Vector studio is a full workspace: Palette, Style, Stroke, Shapes, Arrange, Drawings, Onion Skin, In-betweens and Objects panels dock beside the Stage.\n- A colour picker in the app, from FormVis, for every colour field, so Linux no longer opens GNOME's Select Color dialog.\n- Warp, Distort and Bones are effects, in a Deform group first in every Add Effect list, and every Add Effect list uses the same groups.\n- The Build panel's Effects tab has Movie FX and Layer FX: tap a card to add a layer effect at the Playhead, with no right-click, so it works on a tablet.\n- Objects panel: drag and drop with a mouse, a pen or a finger, folding layers and groups, a Delete button, and double-click to pick everything in a layer or group.\n- For pens and fingers: draggable scrollbars, a pen slide on the Timeline's ruler to zoom time, a strip to change track height, and widening the right column in Frames.\n- The Board's pen has smoothing, the Board has line, rectangle, ellipse, polygon and star tools, and Duplicate Panel copies the picked panels.\n- Folders show in the timeline with a tinted row, the folder's colour band and a Folder Color menu.\n- Refresh From Drawing on a drawing stamp copies the shapes again from its drawing.\n\nFixed\n- Fill (K) inside shapes drawn with the Line tool reaches every corner (issue 99), and Fill with Large gaps finds narrow areas.\n- Group and Group Picked in the Objects panel take whatever you picked instead of making empty groups, and the base layer has its Eye and Lock.\n- Ctrl-click and Shift-click in the Layers panel select those layers' contents on the Stage too, and Duplicate Layer copies every picked layer.\n- Add, Subtract, Clip, Merge, Blend and Weld act on a picked Vector drawing's shapes on the main Stage in Frames.\n- Pressing Done without drawing no longer leaves an empty Vector Drawing layer that blocked picking under it.\n- Animated point keys on the Frames timeline can be picked together, moved, stretched, eased, copied and deleted (Bug 2.2).\n- A hidden channel comes back when you add that effect again, and Hide Channel says how to show it again (Bug 2.1).\n- Warp and Distort on the Main Stage sit on the drawing's own box, and Show Weights covers only the drawing.\n- Pasting or duplicating a vector block keeps its object layers and base layer switches.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "android",
-                  "arch": "arm64",
-                  "kind": "apk",
-                  "file": "formmorpheus-0.90.0-android-arm64.apk",
-                  "url": "https://dl.formai.studio/formmorpheus/0.90.0/formmorpheus-0.90.0-android-arm64.apk",
-                  "bytes": 83850788,
-                  "sha256": "8fa13f30eea0c54463aa007a7488ac8f9d6689c23130cdc8bef3692a4a6ee33f",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formmorpheus-0.90.0-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formmorpheus/0.90.0/formmorpheus-0.90.0-linux-x64.AppImage",
-                  "bytes": 230554104,
-                  "sha256": "81b4129876c97acd00f958aaa1aab1c4b7947e58b698dfbb9d87e589b657ee11",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formmorpheus-0.90.0-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formmorpheus/0.90.0/formmorpheus-0.90.0-linux-x64.deb",
-                  "bytes": 142163212,
-                  "sha256": "48bea94b4361ed4f4b4e96f6bdd50d29c100262fb44c6a5f4735bf734c2bc63a",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formmorpheus-0.90.0-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formmorpheus/0.90.0/formmorpheus-0.90.0-linux-x64.rpm",
-                  "bytes": 151127453,
-                  "sha256": "8328abb0d5f10a1b96b978cf6ec94be7f21af6afbdd18e10663f7d1361e6b905",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formmorpheus-0.90.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formmorpheus/0.90.0/formmorpheus-0.90.0-macos-arm64.dmg",
-                  "bytes": 123755670,
-                  "sha256": "0d1d08773a65606111d0a9220e601d9a15b52b21fc7fbc63e5965ec94f037fe3",
-                  "minimum_os": "macOS 11"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formmorpheus-0.90.0-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formmorpheus/0.90.0/formmorpheus-0.90.0-macos-x64.dmg",
-                  "bytes": 125459763,
-                  "sha256": "56f66e671d576a2e781578339cb0196e3afd86b9813c8a66bcefc768bcfc0b8e",
-                  "minimum_os": "macOS 11"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formmorpheus-0.90.0-windows-x64-portable.zip",
-                  "url": "https://dl.formai.studio/formmorpheus/0.90.0/formmorpheus-0.90.0-windows-x64-portable.zip",
-                  "bytes": 123960957,
-                  "sha256": "f1f4e874de447993e0992b6a26fc5b3e8e9430b7cfa2ea6ab7e3349856fe4841",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formmorpheus-0.90.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formmorpheus/0.90.0/formmorpheus-0.90.0-windows-x64-setup.exe",
-                  "bytes": 114631328,
-                  "sha256": "9a26e6aca8f6e7f03e2e3dac09b43773fe904bb22855f355518cc50cf5590e8d",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formmorpheus-0.90.0-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formmorpheus/0.90.0/formmorpheus-0.90.0-windows-x64.msi",
-                  "bytes": 124497920,
-                  "sha256": "01bd1fdaafd588fcf5c9c190edfe08dd371cf2481378b404d90a73b5b5812d1d",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "d0ea58d6feeaa94b7ac4668d3c835f34703513e4",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formmorpheus/0.90.0/form-app.json",
-                  "bytes": 1801,
-                  "sha256": "78c8f3c1e7f0a2aa4f21043fbb36c999835f1000993e0c9313f32803b331693b"
-                },
-                "skills": {
-                  "file": "formmorpheus-skills-v0.90.0.zip",
-                  "url": "https://dl.formai.studio/formmorpheus/0.90.0/formmorpheus-skills-v0.90.0.zip",
                   "bytes": 27737,
                   "sha256": "40c288747276c5c414f7003fd4705bdf9275ad55e76b48e5314757fbd6626aed"
                 }
