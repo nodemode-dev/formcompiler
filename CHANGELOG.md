@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.37.1 · 2026-12-22
+
+- Windows: the portable zips of FormSubstrate and FormWeb carry their engine. Both apps name it on their build's command line and in no config file, so the zip was made without it, and a copy installed by FormPortal closed at once with exit code 1 (nodemode-dev/formsubstrate#29). `portable.bundle` in an app's entry now names such files.
+- Windows: a portable zip is released whole or not at all. FormEncoder 0.17.2's stopped halfway, at a file dated 1970, and went out without its FFmpeg libraries and delivery tools.
+- Windows: a portable zip well under the size of the installer from the same build is refused with a warning, and FormPortal takes the installer.
+- The 550 tests pass.
+
 ## v0.37.0 · 2026-12-21
 
 - Linux jobs no longer wait on one slow Ubuntu mirror. A new action, `actions/linux-packages`, measures every mirror from the runner, uses the fastest and keeps the rest as fallbacks; a silent mirror costs seconds. Release builds use it, and the app repositories can: `uses: nodemode-dev/formcompiler/actions/linux-packages@main`. It can also keep the fetched packages and Playwright's browsers between runs. FormPath 0.76.0 had needed three attempts because two jobs ran into their time limits on package installs.

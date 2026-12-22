@@ -31,7 +31,8 @@ TOP = {
     "tag_trigger": (BOOL, False), "file_names": (STR, False), "windows_start_check": (STR, False),
     "flatpak": (OBJ, False), "portable": (OBJ, False),
 }
-PORTABLE = {"windows": (BOOL, False)}
+PORTABLE = {"windows": (BOOL, False), "bundle": (OBJ, False)}
+PORTABLE_BUNDLE = {"externalBin": (LIST, False), "resources": (OBJ, False)}
 PORTABLE_GLOB = "portable/*-portable-windows-*.zip"
 FLATPAK = {"enabled": (BOOL, False), "runtime": (STR, False), "runtime_version": (STR, False), "finish_args": (LIST, False)}
 FLATPAK_RUNTIME = "org.gnome.Platform"
@@ -252,6 +253,8 @@ def validate(entry, filename):
         fields("portable", entry["portable"], PORTABLE, problems)
         if isinstance(entry["portable"], dict) and entry["portable"].get("windows") and not any(str(p).rstrip("?").startswith("windows-") for p in entry.get("platforms", [])):
             problems.append("portable.windows needs a windows platform")
+        if isinstance(entry["portable"], dict) and "bundle" in entry["portable"]:
+            fields("portable.bundle", entry["portable"]["bundle"], PORTABLE_BUNDLE, problems)
     if "flatpak" in entry:
         flatpak = entry["flatpak"]
         fields("flatpak", flatpak, FLATPAK, problems)

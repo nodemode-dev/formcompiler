@@ -5,8 +5,11 @@ import os
 import re
 import shutil
 import sys
+import zipfile
 from pathlib import Path
 
+APPS = Path(__file__).resolve().parent.parent / "apps"
+SMALLEST_SHARE = 0.9
 SKIP_DIRS = {"node_modules", "target", "dist", "build", ".git", "venv", ".venv"}
 ARCHES = {"x64": "x86_64-pc-windows-msvc", "arm64": "aarch64-pc-windows-msvc", "x86": "i686-pc-windows-msvc"}
 OPTIONAL = []
@@ -45,11 +48,14 @@ def tauri_dir(app_dir, given):
     return sorted(found, key=lambda p: (len(p.parts), str(p)))[0]
 
 
-def config_of(directory):
+def config_of(directory, app):
     config = json.loads((directory / "tauri.conf.json").read_text(encoding="utf-8"))
     windows = directory / "tauri.windows.conf.json"
     if windows.is_file():
         config = merge(config, json.loads(windows.read_text(encoding="utf-8")))
+    entry = APPS / f"{app}.json"
+    if entry.is_file():
+        config = merge(config, {"bundle": json.loads(entry.read_text(encoding="utf-8")).get("portable", {}).get("bundle", {})})
     return config
 
 
@@ -126,6 +132,24 @@ def copy_sidecars(directory, external, triple, folder):
     return len(external or [])
 
 
+def smallest_installer(release):
+    kinds = [list(release.glob(pattern)) for pattern in ("bundle/nsis/*.exe", "bundle/msi/*.msi")]
+    newest = [max(files, key=lambda p: p.stat().st_mtime) for files in kinds if files]
+    return min(newest, key=lambda p: p.stat().st_size, default=None)
+
+
+def write_zip(archive, stage, installer, app):
+    partial = archive.with_name(f"{archive.name}.partial")
+    with zipfile.ZipFile(partial, "w", zipfile.ZIP_DEFLATED, strict_timestamps=False) as bundle:
+        for path in sorted(stage.rglob("*")):
+            bundle.write(path, path.relative_to(stage))
+    size = partial.stat().st_size
+    if installer and size < installer.stat().st_size * SMALLEST_SHARE:
+        fail(f"the zip has {size} bytes and {installer.name} has {installer.stat().st_size}, so it lacks something the installer carries; name what the app hands to tauri build --config under portable.bundle in apps/{app}.json")
+    os.replace(partial, archive)
+    return size
+
+
 def main():
     parser = argparse.ArgumentParser(description="Makes a portable Windows zip from a Tauri release build: the program, its sidecars and its resources in one folder, laid out as the installer lays them out.")
     parser.add_argument("--app", required=True)
@@ -143,7 +167,7 @@ def main():
     triple = ARCHES[arch]
     app_dir = Path(args.app_dir).resolve()
     directory = tauri_dir(app_dir, args.tauri_dir)
-    config = config_of(directory)
+    config = config_of(directory, args.app)
     title = config.get("productName") or args.app
     program = find_program(directory, config, triple)
     out = Path(args.out)
@@ -157,11 +181,10 @@ def main():
     bundle = config.get("bundle", {})
     sidecars = copy_sidecars(directory, bundle.get("externalBin"), triple, folder)
     resources = copy_resources(directory, bundle.get("resources"), folder)
-    archive = out / f"{args.app}-portable-windows-{arch}"
-    made = shutil.make_archive(str(archive), "zip", stage, title)
+    archive = out / f"{args.app}-portable-windows-{arch}.zip"
+    size = write_zip(archive, stage, smallest_installer(program.parent), args.app)
     shutil.rmtree(stage)
-    size = Path(made).stat().st_size
-    print(f"portable: {made} ({size} bytes): {name}.exe from {program}, {sidecars} sidecar(s), {resources} resource item(s)")
+    print(f"portable: {archive} ({size} bytes): {name}.exe from {program}, {sidecars} sidecar(s), {resources} resource item(s)")
 
 
 if __name__ == "__main__":
