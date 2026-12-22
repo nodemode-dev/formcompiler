@@ -38,7 +38,23 @@
     "dist/formslot-v*-linux-*.zip",
     "dist/formslot-v*-windows-*.zip"
   ],
-  "extras": [],
+  "extras": [
+    {
+      "name": "android",
+      "runner": "ubuntu-24.04",
+      "experimental": true,
+      "node": "",
+      "python": "",
+      "java": "17",
+      "go": "",
+      "android": true,
+      "rust_targets": "aarch64-linux-android",
+      "rust": true,
+      "linux_packages": "",
+      "run": "setup/build_release --android",
+      "artifacts": ["dist/formslot-v*-android-arm64.tar.gz"]
+    }
+  ],
   "assets": "",
   "notes": "",
   "updater": {"tauri": false, "tag_json": false, "files": []},
@@ -56,5 +72,5 @@
     "project_extensions": [],
     "minimum_os": {"macos": "", "windows": "", "linux": ""}
   },
-  "notes_for_owner": "Written from formslot 0.18.3. The first formcompiler build of formslot. FormSlot is a command line program with no window and no Tauri bundle: the version is the workspace version in Cargo.toml, and setup/build_release (setup\\build_release.bat on Windows) builds the release binary and packs it with its plugin and data into a .tar.gz on macOS and Linux and a .zip on Windows, which are the release files. windows_start_check is off, because there is no window to wait for. formcompiler signs the .exe inside the Windows .zip after the build and publishes its own checksums, so the Windows build passes --no-sums and the zip carries no checksum file of its own. formcompiler signs and notarizes disk images only, so the macOS build passes --dmg: the script signs the program and also packs the folder into a disk image, which is notarized and stapled; the .tar.gz beside it holds the same signed program. pkg-config stays in linux_packages: the SQLite build crate asks for it, though SQLite itself is compiled in. minimum_os.macos is empty until it is read from the first built program (otool -l formslot, LC_BUILD_VERSION, minos). From formslot 0.18.4 the Linux build also leaves a .zip of the same folder, and it is a release file: the catalogue and FormPortal read a Linux .zip and leave a .tar.gz out, so the .zip is what FormPortal installs on Linux and the .tar.gz stays for a download by hand. A formslot older than 0.18.4 leaves no Linux .zip and its build still passes, because the other patterns match. Before its first build: ci.yml must have passed on the compile commit and the read token must be able to read nodemode-dev/formslot (the feed plan fails naming any enabled repository it cannot read)."
+  "notes_for_owner": "Written from formslot 0.18.3. The first formcompiler build of formslot. FormSlot is a command line program with no window and no Tauri bundle: the version is the workspace version in Cargo.toml, and setup/build_release (setup\\build_release.bat on Windows) builds the release binary and packs it with its plugin and data into a .tar.gz on macOS and Linux and a .zip on Windows, which are the release files. windows_start_check is off, because there is no window to wait for. formcompiler signs the .exe inside the Windows .zip after the build and publishes its own checksums, so the Windows build passes --no-sums and the zip carries no checksum file of its own. formcompiler signs and notarizes disk images only, so the macOS build passes --dmg: the script signs the program and also packs the folder into a disk image, which is notarized and stapled; the .tar.gz beside it holds the same signed program. pkg-config stays in linux_packages: the SQLite build crate asks for it, though SQLite itself is compiled in. minimum_os.macos is empty until it is read from the first built program (otool -l formslot, LC_BUILD_VERSION, minos). From formslot 0.18.4 the Linux build also leaves a .zip of the same folder, and it is a release file: the catalogue and FormPortal read a Linux .zip and leave a .tar.gz out, so the .zip is what FormPortal installs on Linux and the .tar.gz stays for a download by hand. A formslot older than 0.18.4 leaves no Linux .zip and its build still passes, because the other patterns match. From formslot 0.21.0 the android extra builds the command line program for Termux (setup/build_release --android) and attaches it as a .tar.gz; it is not an APK, so the catalogue leaves it out and FormPortal does not offer it, and it is downloaded from the release page. An older formslot has no --android option and that extra fails without failing the release. Before its first build: ci.yml must have passed on the compile commit and the read token must be able to read nodemode-dev/formslot (the feed plan fails naming any enabled repository it cannot read)."
 }
