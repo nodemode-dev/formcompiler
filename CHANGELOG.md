@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.36.2 · 2026-12-21
+
+- FormSlot has an `android` extra: from FormSlot 0.21.0 each release carries its command line program for Termux on Android, 64-bit Arm, as a `.tar.gz` (`apps/formslot.json`). It is not an APK, so the catalogue leaves it out and FormPortal does not offer it.
+- The 550 tests pass.
+
 ## v0.36.1 · 2026-12-20
 
 - FormCut's `form-app.json` names the program that serves its MCP tools, `formcut-engine` with `--mcp`, so FormPortal and FormMCP can start them (nodemode-dev/formcut#75). Every FormCut release so far said only that it has an MCP server; a FormCut built after this one carries the program.
