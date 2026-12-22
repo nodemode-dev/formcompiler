@@ -32,6 +32,7 @@
   "setup": {"macos": "", "linux": "", "windows": ""},
   "post_build": {"macos": "", "linux": "", "windows": ""},
   "artifacts": [],
+  "portable": {"bundle": {"resources": {"engine": "engine"}}},
   "extras": [
     {
       "name": "android",
@@ -65,5 +66,5 @@
     "project_extensions": [],
     "minimum_os": {"macos": "macOS 11", "windows": "", "linux": ""}
   },
-  "notes_for_owner": "Written from formsubstrate 0.25.3. The first formcompiler build of formsubstrate; the application is Substrate (Substrate.app) and its program is formsubstrate, with the engine beside it as formsubstrate-engine. It builds in commands mode: ./build_app and build_app.bat take no --config, so formcompiler's Tauri settings reach the build through the tauri.<os>.conf.json it merges before every build. Each build freezes the Python engine into one folder with PyInstaller. Linux builds deb, AppImage and rpm, with rpm compression off as FormVis does. updater.tauri is false: the app has no updater of its own and is updated through FormPortal. The engine also runs as an MCP server (formsubstrate-engine --mcp); mcp_launch names that program by its file name (binary formsubstrate-engine, args [\"--mcp\"]), which FormPortal finds inside the installed app and starts from an installed copy. Before its first build: main must hold the version being released, ci.yml must have passed on the compile commit, and the read token must be able to read nodemode-dev/formsubstrate (the feed plan fails naming any enabled repository it cannot read)."
+  "notes_for_owner": "Written from formsubstrate 0.25.3. The first formcompiler build of formsubstrate; the application is Substrate (Substrate.app) and its program is formsubstrate, with the engine beside it as formsubstrate-engine. It builds in commands mode: ./build_app and build_app.bat take no --config, so formcompiler's Tauri settings reach the build through the tauri.<os>.conf.json it merges before every build. Each build freezes the Python engine into one folder with PyInstaller. build_app.bat names that folder (src-tauri/engine) only on its own tauri build --config line, so portable.bundle repeats it for the portable Windows zip. Linux builds deb, AppImage and rpm, with rpm compression off as FormVis does.updater.tauri is false: the app has no updater of its own and is updated through FormPortal. The engine also runs as an MCP server (formsubstrate-engine --mcp); mcp_launch names that program by its file name (binary formsubstrate-engine, args [\"--mcp\"]), which FormPortal finds inside the installed app and starts from an installed copy. Before its first build: main must hold the version being released, ci.yml must have passed on the compile commit, and the read token must be able to read nodemode-dev/formsubstrate (the feed plan fails naming any enabled repository it cannot read)."
 }
