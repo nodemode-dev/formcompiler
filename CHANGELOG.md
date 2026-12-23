@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.37.2 · 2026-12-23
+
+- The binaries workflow builds FormCAD's third worker, `bim` (IfcOpenShell, GPL, a separate program the app downloads). Its archives are named `bim-gpl-<release>-<triple>` and its release `bim-<release>`; the signed program also runs its own check, which writes, meshes and clashes two boxes, before it is recorded. Kernel and mesher are unchanged.
+
 ## v0.37.1 · 2026-12-22
 
 - Windows: the portable zips of FormSubstrate and FormWeb carry their engine. Both apps name it on their build's command line and in no config file, so the zip was made without it, and a copy installed by FormPortal closed at once with exit code 1 (nodemode-dev/formsubstrate#29). `portable.bundle` in an app's entry now names such files.
