@@ -1,7 +1,7 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2026-12-23T06:39:34Z",
+  "generated": "2026-12-23T08:37:29Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
@@ -11355,118 +11355,231 @@
       },
       "channels": {
         "stable": {
-          "version": "0.20.0",
-          "published": "2026-12-18T09:03:44Z",
-          "notes": "Moving a whole contour from its selection box, Match Measurements while dragging, angles and thickness in Quick Measurements, and standard stems with stem suggestions. This finishes issue 25.\n\nNew\n- Move from the box: press anywhere inside a selected contour's box and drag to move the whole selection, with snapping, Shift to keep to one axis and one undo step.\n- Match Measurements: while you drag a point, a handle or contours, FormMark offers what is already in the glyph: the same stem width, the same angle as another edge, the same gap between contours, or a line-up with another contour.\n- Angles in Quick Measurements: the Measure tool gives the line's angle and slant, and every stem the line crosses gets its true thickness. Shift keeps the line at 0, 45, 90 or 135 degrees.\n- Thickness under the pointer: with the Measure tool, or holding Alt in any tool, point inside the fill to read the thickness between the two nearest sides, its angle and the stroke's slant.\n- Standard stems: each master keeps named vertical and horizontal stem widths, listed and edited in the inspector's Stems section, and Auto Stems learns the most common widths.\n- Stem suggestions (View, Stem Suggestions): stems that match a standard stem get a green mark, stems within 8 percent get a label that fits them with a click, and Glyph, Fit Stems to Standard Stems fits them all.\n- Built OTF fonts take the standard stems as their CFF stem snap values when Font Info has none.\n\nFixed\n- Pressing inside a selected contour's box no longer clears the selection and starts a new marquee.\n- The Measure tool's line and labels no longer drift on zoom or pan, stay on screen after release, or label the gaps between stems as stems.\n- Editing a master's stems no longer freezes its alignment zones at the values measured then.\n\nKnown issues\n- When the measuring line's end is off the canvas, its main label sits at the canvas edge and can be under the readout panel.\n- View, Match Measurements and View, Stem Suggestions report their state with a notice; the menu shows no check mark yet.\n- Fit glyph measures every stem before the first fit, so two stems that share an edge point fit only once.",
+          "version": "0.22.0",
+          "published": "2026-12-23T08:18:36Z",
+          "notes": "This release carries 0.21.0 as well, which was never published on its own. Quick transformations, which finish issue 28: flip the selection with one key, and turn, scale or slant it while a key is held. The window also works the way the other Form apps do, and one command starts the MCP server.\n\nNew\n- Quick Mirror: select a contour or points and press W to flip them left to right, or E to flip them top to bottom, about their own centre. The same key again flips them back.\n- Turn, scale and slant: hold T, S or L and drag anywhere on the canvas. The angle or percentage shows beside the pointer, Shift goes in steps (15 degrees, 5 percent, 5 degrees), Escape drops it, and each drag is one undo step.\n- The Path menu has Flip Horizontal, Flip Vertical, Rotate 90 Degrees Left and Rotate 90 Degrees Right, also in Search Commands. With nothing selected they change the whole glyph, its components and anchors included.\n- With Match Moves on, a flip, turn, scale or slant is done in every master whose points match, each about its own centre.\n- The side panel's edge can be dragged to make it wider or narrower, and FormMark remembers it; double-click the edge for the first width. Its new Agents row opens the agent dock.\n- ./formmark run mcp starts the MCP server, the same words in every Form app, and ./formmark run mcp --check says in one line how many tools it offers. ./formmark mcp still works.\n\nChanged\n- With something selected in the Select tool, E flips instead of taking the Ellipse tool. Shift+E, or E with nothing selected, is the Ellipse tool.\n- Every list you pick from is FormMark's own, in the theme's colours, and long ones, such as the library's categories, have a search field.\n- Snap Suggestions, Quick Measurements and Follow Agents show a tick when they are on, and the kerning pair's right-click menu opens at the pointer and takes the arrow keys.\n- Preferences opens from a gear at the end of the top bar, opens where you left it, and moves through its sections with Up, Down, Home and End. Opening it no longer reads your saved keys from the system keychain, so no password question comes up.\n- The agent dock's tour comes by itself only the first time you open the dock; Show Agent Dock Tour Again brings it back.\n\nFixed\n- The right side of the inspector is no longer cut off.\n- Flipping a contour chosen by its points or segments no longer fills in its counter, and with Match Moves on it no longer bends the contour in the other masters.\n- Flip, Rotate, Scale and Skew in the inspector work on a glyph made of components; before, nothing happened.\n- Help, Keyboard Shortcuts shows the keys again.\n- The theme, the side panel's width and other window choices stay when FormMark starts on another port.\n- Windows: two ways a start could hang are closed, neither reported for FormMark, and a start that takes longer than 30 seconds says in the log at which step.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formmark-0.20.0-android-arm64.apk",
-              "url": "https://dl.formai.studio/formmark/0.20.0/formmark-0.20.0-android-arm64.apk",
-              "bytes": 35948377,
-              "sha256": "5f44203ee8095bcd723490af931c6a79d7acec0e6f1046813d75fe36b6740642",
+              "file": "formmark-0.22.0-android-arm64.apk",
+              "url": "https://dl.formai.studio/formmark/0.22.0/formmark-0.22.0-android-arm64.apk",
+              "bytes": 35977441,
+              "sha256": "54afd36044adc1018b61438476bdf2d3274d99391efea6e8a9525cd01b953d07",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formmark-0.20.0-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formmark/0.20.0/formmark-0.20.0-linux-x64.AppImage",
-              "bytes": 157850104,
-              "sha256": "9d7f8c779e7c52ec6f7a11d6a3a5c13c26531de1e9bae3877f5141bbdfb6c9d2",
+              "file": "formmark-0.22.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formmark/0.22.0/formmark-0.22.0-linux-x64.AppImage",
+              "bytes": 157936120,
+              "sha256": "a1e2bb17bd228ab0e5f24f0b8eb3c687cb32dcabe723c1c06a3c7d2642792641",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formmark-0.20.0-linux-x64.deb",
-              "url": "https://dl.formai.studio/formmark/0.20.0/formmark-0.20.0-linux-x64.deb",
-              "bytes": 90395974,
-              "sha256": "4e243e1d6c450a3ae6a97d784dc72394cbad12b4dddcbb8f4e391e187f356efa",
+              "file": "formmark-0.22.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formmark/0.22.0/formmark-0.22.0-linux-x64.deb",
+              "bytes": 90475014,
+              "sha256": "f723762a3ac259420df495508301d879bd2b0290319abdfb7f1c9cbb83da0712",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formmark-0.20.0-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formmark/0.20.0/formmark-0.20.0-linux-x64.rpm",
-              "bytes": 90395704,
-              "sha256": "b3e44f9e070cd7b293e69c88ec6443f8f2653f23726dbb2108386f0343d3659e",
+              "file": "formmark-0.22.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formmark/0.22.0/formmark-0.22.0-linux-x64.rpm",
+              "bytes": 90473348,
+              "sha256": "e1691e9b3808215ed93242d98863b2616929a1d40593f82a8848fb0022775be8",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formmark-0.20.0-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formmark/0.20.0/formmark-0.20.0-macos-arm64.dmg",
-              "bytes": 57601741,
-              "sha256": "0d31a17514c54b2147562cf2be4249492ab1b16a02814a6f0e7146cc34d9c047",
+              "file": "formmark-0.22.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formmark/0.22.0/formmark-0.22.0-macos-arm64.dmg",
+              "bytes": 57695487,
+              "sha256": "3d199438300d85857a0c53981d403b66f722384a778b33350c746e39a11a0bb0",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formmark-0.20.0-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formmark/0.20.0/formmark-0.20.0-macos-x64.dmg",
-              "bytes": 60633610,
-              "sha256": "b3d5526c726cfc3cb4adeea0a491915f117e15e6b4fa63502a2c9ff308d3ad69",
+              "file": "formmark-0.22.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formmark/0.22.0/formmark-0.22.0-macos-x64.dmg",
+              "bytes": 60740735,
+              "sha256": "77dc6cc207c5fb13ecefaee4a2f11caf2c419a3a4c8011e691e55edff9302dee",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formmark-0.20.0-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formmark/0.20.0/formmark-0.20.0-windows-x64-portable.zip",
-              "bytes": 53267244,
-              "sha256": "28140272414eb41252a44708b3b8aadb1b4f9498706d7c810b64f81cfe59009a",
+              "file": "formmark-0.22.0-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formmark/0.22.0/formmark-0.22.0-windows-x64-portable.zip",
+              "bytes": 53712404,
+              "sha256": "b0ba642890f1dbfc5bc2079e1b59e008237af72c4f9b65e6856eb952f5c73c9b",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formmark-0.20.0-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formmark/0.20.0/formmark-0.20.0-windows-x64-setup.exe",
-              "bytes": 40461240,
-              "sha256": "6d996f42b7e638b0f048f19d66bf7632b0694f4d38c051e5491c58d38c4aa109",
+              "file": "formmark-0.22.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formmark/0.22.0/formmark-0.22.0-windows-x64-setup.exe",
+              "bytes": 40583112,
+              "sha256": "70c8ad23dc4890ce4c6c45733b5642b446e277fc2c258b89ff83ebf14ef8891a",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formmark-0.20.0-windows-x64.msi",
-              "url": "https://dl.formai.studio/formmark/0.20.0/formmark-0.20.0-windows-x64.msi",
-              "bytes": 53329920,
-              "sha256": "36162a164cb88afe0725669562e75d13dc0eb2b9e95a1a1ed1fb326115849771",
+              "file": "formmark-0.22.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/formmark/0.22.0/formmark-0.22.0-windows-x64.msi",
+              "bytes": 53768192,
+              "sha256": "df6832b381cac3a2d83a7fedf3f2beca7b26f04b92e7e962bcd7ca83cf8fff40",
               "minimum_os": ""
             }
           ],
-          "commit": "0ae989f6540225243ce133692288de1f83ad1a08",
+          "commit": "f5bc590ae2fef33b08aa11b2eef4d7b062ff71ad",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formmark/0.20.0/form-app.json",
-              "bytes": 4293,
-              "sha256": "3abdf8763f5879f42515279f90fcc4370fef5d6924ffa506843e6e6e88d30a38"
+              "url": "https://dl.formai.studio/formmark/0.22.0/form-app.json",
+              "bytes": 4381,
+              "sha256": "1e9d9473ed30c4fef8c64a247031b77992745577c1df4a929d7f0d7cc45463c5"
             },
             "skills": {
-              "file": "formmark-skills-v0.20.0.zip",
-              "url": "https://dl.formai.studio/formmark/0.20.0/formmark-skills-v0.20.0.zip",
-              "bytes": 119831,
-              "sha256": "4c2ece4a85479f1d2d51de9ab1fcdf1c00c7aee8db89b7c04ff578086d5b46e9"
+              "file": "formmark-skills-v0.22.0.zip",
+              "url": "https://dl.formai.studio/formmark/0.22.0/formmark-skills-v0.22.0.zip",
+              "bytes": 120786,
+              "sha256": "14139150bf4234d3f3c0805e88983cde44de53b6623f0a97ac6d1a7dd872adc7"
             }
           },
           "history": [
+            {
+              "version": "0.20.0",
+              "published": "2026-12-18T09:03:44Z",
+              "notes": "Moving a whole contour from its selection box, Match Measurements while dragging, angles and thickness in Quick Measurements, and standard stems with stem suggestions. This finishes issue 25.\n\nNew\n- Move from the box: press anywhere inside a selected contour's box and drag to move the whole selection, with snapping, Shift to keep to one axis and one undo step.\n- Match Measurements: while you drag a point, a handle or contours, FormMark offers what is already in the glyph: the same stem width, the same angle as another edge, the same gap between contours, or a line-up with another contour.\n- Angles in Quick Measurements: the Measure tool gives the line's angle and slant, and every stem the line crosses gets its true thickness. Shift keeps the line at 0, 45, 90 or 135 degrees.\n- Thickness under the pointer: with the Measure tool, or holding Alt in any tool, point inside the fill to read the thickness between the two nearest sides, its angle and the stroke's slant.\n- Standard stems: each master keeps named vertical and horizontal stem widths, listed and edited in the inspector's Stems section, and Auto Stems learns the most common widths.\n- Stem suggestions (View, Stem Suggestions): stems that match a standard stem get a green mark, stems within 8 percent get a label that fits them with a click, and Glyph, Fit Stems to Standard Stems fits them all.\n- Built OTF fonts take the standard stems as their CFF stem snap values when Font Info has none.\n\nFixed\n- Pressing inside a selected contour's box no longer clears the selection and starts a new marquee.\n- The Measure tool's line and labels no longer drift on zoom or pan, stay on screen after release, or label the gaps between stems as stems.\n- Editing a master's stems no longer freezes its alignment zones at the values measured then.\n\nKnown issues\n- When the measuring line's end is off the canvas, its main label sits at the canvas edge and can be under the readout panel.\n- View, Match Measurements and View, Stem Suggestions report their state with a notice; the menu shows no check mark yet.\n- Fit glyph measures every stem before the first fit, so two stems that share an edge point fit only once.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formmark-0.20.0-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formmark/0.20.0/formmark-0.20.0-android-arm64.apk",
+                  "bytes": 35948377,
+                  "sha256": "5f44203ee8095bcd723490af931c6a79d7acec0e6f1046813d75fe36b6740642",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formmark-0.20.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formmark/0.20.0/formmark-0.20.0-linux-x64.AppImage",
+                  "bytes": 157850104,
+                  "sha256": "9d7f8c779e7c52ec6f7a11d6a3a5c13c26531de1e9bae3877f5141bbdfb6c9d2",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formmark-0.20.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formmark/0.20.0/formmark-0.20.0-linux-x64.deb",
+                  "bytes": 90395974,
+                  "sha256": "4e243e1d6c450a3ae6a97d784dc72394cbad12b4dddcbb8f4e391e187f356efa",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formmark-0.20.0-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formmark/0.20.0/formmark-0.20.0-linux-x64.rpm",
+                  "bytes": 90395704,
+                  "sha256": "b3e44f9e070cd7b293e69c88ec6443f8f2653f23726dbb2108386f0343d3659e",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formmark-0.20.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formmark/0.20.0/formmark-0.20.0-macos-arm64.dmg",
+                  "bytes": 57601741,
+                  "sha256": "0d31a17514c54b2147562cf2be4249492ab1b16a02814a6f0e7146cc34d9c047",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formmark-0.20.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formmark/0.20.0/formmark-0.20.0-macos-x64.dmg",
+                  "bytes": 60633610,
+                  "sha256": "b3d5526c726cfc3cb4adeea0a491915f117e15e6b4fa63502a2c9ff308d3ad69",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formmark-0.20.0-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formmark/0.20.0/formmark-0.20.0-windows-x64-portable.zip",
+                  "bytes": 53267244,
+                  "sha256": "28140272414eb41252a44708b3b8aadb1b4f9498706d7c810b64f81cfe59009a",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formmark-0.20.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formmark/0.20.0/formmark-0.20.0-windows-x64-setup.exe",
+                  "bytes": 40461240,
+                  "sha256": "6d996f42b7e638b0f048f19d66bf7632b0694f4d38c051e5491c58d38c4aa109",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formmark-0.20.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formmark/0.20.0/formmark-0.20.0-windows-x64.msi",
+                  "bytes": 53329920,
+                  "sha256": "36162a164cb88afe0725669562e75d13dc0eb2b9e95a1a1ed1fb326115849771",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "0ae989f6540225243ce133692288de1f83ad1a08",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formmark/0.20.0/form-app.json",
+                  "bytes": 4293,
+                  "sha256": "3abdf8763f5879f42515279f90fcc4370fef5d6924ffa506843e6e6e88d30a38"
+                },
+                "skills": {
+                  "file": "formmark-skills-v0.20.0.zip",
+                  "url": "https://dl.formai.studio/formmark/0.20.0/formmark-skills-v0.20.0.zip",
+                  "bytes": 119831,
+                  "sha256": "4c2ece4a85479f1d2d51de9ab1fcdf1c00c7aee8db89b7c04ff578086d5b46e9"
+                }
+              }
+            },
             {
               "version": "0.19.0",
               "published": "2026-12-16T18:19:30Z",
@@ -16905,118 +17018,231 @@
       },
       "channels": {
         "stable": {
-          "version": "0.49.0",
-          "published": "2026-12-16T18:11:07Z",
-          "notes": "FormRef comes to Android, the Agent panel works with model providers, OpenCode and Ollama join the agent programs, and FormRef draws its own titlebar on Linux and Windows.\n\nNew\n- Android: FormRef for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: PDF Pages to Images, PDF text search, Remove Background, cutouts, SVG pictures in PNG exports, palettes and colour sampling all work on the device.\n- Android: Claude Code, Codex, OpenCode and Grok Build run inside Termux from the terminal panel, which lists the ones Termux has and shows the two setup steps when it is not ready. Ollama is reached by its address.\n- Model providers in the Agent panel: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address.\n- OpenCode and Ollama join the terminal panel, with Install buttons. An OpenCode tab is connected to FormRef's tools, and an Ollama tab runs the model you chose.\n- Linux and Windows: FormRef draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- The Agent panel's Ollama runner is now Model provider, with Ollama as one provider; your Ollama address and model carry over.\n- Keys and sign-ins are kept in the system's password store, or where there is none in an encrypted file only your account can read.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n\nKnown issues\n- Android: PDF export and Click to select need parts that have no Android version yet, and the terminal and Claude Code's Chat are left out.",
+          "version": "0.50.1",
+          "published": "2026-12-23T08:18:37Z",
+          "notes": "No more blank console windows on Windows (issue 26). This release carries 0.50.0 as well, which was never published on its own, with the family's look in Preferences, menus and Home and a safer start on Windows.\n\nNew\n- Five new themes (Graphite, Dusk, Fjord, Aurora and Cocoa), and eight that were hidden, so all 26 of the family are in the list, with 13 more looks after them.\n- Lists open as a glass card, and long ones can be searched.\n- Show agent dock tour again, in Preferences, General.\n- Home's side panel can be resized with the keyboard, and a double-click on its edge puts it back.\n\nChanged\n- The settings button shows a gear, and the menus have the family's glass look.\n- Windows: the engine is installed as a folder beside the app instead of unpacking itself at every start.\n- The Agent panel and cloud storage say what is kept without opening your computer's password store.\n- The engine's log says when the board engine had ended and is started again, with its exit code.\n\nFixed\n- Windows: a blank console window no longer opens when you work on a board, and no longer comes back after you close it; the board engine runs with no window at all (issue 26).\n- Windows: looking for agent programs, sending a Chat message, running an Agent panel turn and opening the first Terminal tab no longer flash a console window.\n- Windows: two ways a start could hang are closed. Neither was reported for FormRef.\n- The MCP server told agents the version of its toolkit; it now says FormRef's.\n- The agent dock's tour shows once, and no longer comes back after you skip it, restart or update.\n- The theme, the layout and other window settings are kept when the engine starts on another port, and an open terminal takes a new theme's colours at once.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formref-0.49.0-android-arm64.apk",
-              "url": "https://dl.formai.studio/formref/0.49.0/formref-0.49.0-android-arm64.apk",
-              "bytes": 64579986,
-              "sha256": "695bfce7acacb42269911ab8ce05930b0c75cebacacc87605773492ce0af32ab",
+              "file": "formref-0.50.1-android-arm64.apk",
+              "url": "https://dl.formai.studio/formref/0.50.1/formref-0.50.1-android-arm64.apk",
+              "bytes": 64604706,
+              "sha256": "f4d3ee2d99d721852e5666a27be5998590f96721c94bfdaaad7290146f23e7db",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formref-0.49.0-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formref/0.49.0/formref-0.49.0-linux-x64.AppImage",
-              "bytes": 194791928,
-              "sha256": "14e7964a0a631be81f0394087ef128edf2e19257fccb7d8e4cca67dfc708b6ef",
+              "file": "formref-0.50.1-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formref/0.50.1/formref-0.50.1-linux-x64.AppImage",
+              "bytes": 193042936,
+              "sha256": "7eac2b579a7b70559f2712842732c90f97781ba86238d17456d737e8c3ed98d0",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formref-0.49.0-linux-x64.deb",
-              "url": "https://dl.formai.studio/formref/0.49.0/formref-0.49.0-linux-x64.deb",
-              "bytes": 105694502,
-              "sha256": "458dfe0ea122874433035aab2e32b291ef57762545fefd1f045ab01ac6a149f1",
+              "file": "formref-0.50.1-linux-x64.deb",
+              "url": "https://dl.formai.studio/formref/0.50.1/formref-0.50.1-linux-x64.deb",
+              "bytes": 103939492,
+              "sha256": "388e9d4fdd384d6ca8d847e225bed13186ed3d0a6e05a20c609065019eaca5a4",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formref-0.49.0-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formref/0.49.0/formref-0.49.0-linux-x64.rpm",
-              "bytes": 105699619,
-              "sha256": "b973ada739a117f13980ff4afbaf7c6780a2baa4f8a450c9eb4eaecf5bdb8dc8",
+              "file": "formref-0.50.1-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formref/0.50.1/formref-0.50.1-linux-x64.rpm",
+              "bytes": 103948688,
+              "sha256": "30a2f78d2a19c8d20760153c78441073bb3b999840337e8312dd4e3c6b4d247d",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formref-0.49.0-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formref/0.49.0/formref-0.49.0-macos-arm64.dmg",
-              "bytes": 85785230,
-              "sha256": "8f26e551016e16ec787936b810a6d53bea27f9a3e70d6592f04abffc9f678e72",
+              "file": "formref-0.50.1-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formref/0.50.1/formref-0.50.1-macos-arm64.dmg",
+              "bytes": 84177335,
+              "sha256": "503de6a8095a48225f6987788b28ea17672eb47e770a9817a1ff7a36f4b10bcd",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formref-0.49.0-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formref/0.49.0/formref-0.49.0-macos-x64.dmg",
-              "bytes": 85094085,
-              "sha256": "7937ff5642233797e813082b4296f981ab54f007d74604716be04821cf3c621c",
+              "file": "formref-0.50.1-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formref/0.50.1/formref-0.50.1-macos-x64.dmg",
+              "bytes": 83557350,
+              "sha256": "7139a3f7ec8814e9bd0afe7f355ea73b92ea9413b45cb78b657c2ba59c8ddf02",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formref-0.49.0-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formref/0.49.0/formref-0.49.0-windows-x64-portable.zip",
-              "bytes": 88140632,
-              "sha256": "82de8a9d633eed8ced39f1eca860af24ab50f03c0c69217b7b15d1f28228e70e",
+              "file": "formref-0.50.1-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formref/0.50.1/formref-0.50.1-windows-x64-portable.zip",
+              "bytes": 87339519,
+              "sha256": "d5207a46838c9bd9c2dc88038d48c5df92c2f8c3d013140263bd4a7ff80f93a5",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formref-0.49.0-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formref/0.49.0/formref-0.49.0-windows-x64-setup.exe",
-              "bytes": 83893280,
-              "sha256": "76f7fa2d86ff11dcf1cb17477371a39b70c8921a5527a1d67c9eb8f983e67035",
+              "file": "formref-0.50.1-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formref/0.50.1/formref-0.50.1-windows-x64-setup.exe",
+              "bytes": 63854976,
+              "sha256": "c17df28f6f5e3a8ffb79ba356e312bbe7de8252c22c0b471da27bb9e1c244e37",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formref-0.49.0-windows-x64.msi",
-              "url": "https://dl.formai.studio/formref/0.49.0/formref-0.49.0-windows-x64.msi",
-              "bytes": 88510464,
-              "sha256": "8e4ba3e32e7c6edc52f68cd9b6e6a985a4b3a18b174d2e85a24bbe4047a63d7e",
+              "file": "formref-0.50.1-windows-x64.msi",
+              "url": "https://dl.formai.studio/formref/0.50.1/formref-0.50.1-windows-x64.msi",
+              "bytes": 86929408,
+              "sha256": "bd9b06072773852e0d3952a750a5f75bff3cbd019d52d30eee399e4aad8172ed",
               "minimum_os": ""
             }
           ],
-          "commit": "b1f1789dd17ca87125b68097115a751e636b2c9c",
+          "commit": "fd6c6bc5009a0c6e76cb7bc3195c8a658610eaae",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formref/0.49.0/form-app.json",
-              "bytes": 1527,
-              "sha256": "7f413ae28a77f6b755bd94f90e1d5db6cefd2f81d98c6d902948c898221ac16d"
+              "url": "https://dl.formai.studio/formref/0.50.1/form-app.json",
+              "bytes": 1600,
+              "sha256": "5a93955ffd39ccef1efd1bbf5c386a44381af9b406a4adcd75f125b197277b84"
             },
             "skills": {
-              "file": "formref-skills-v0.49.0.zip",
-              "url": "https://dl.formai.studio/formref/0.49.0/formref-skills-v0.49.0.zip",
-              "bytes": 33609,
-              "sha256": "e79983973399d6928c76fe0e35a20500c0f29a42a09ce8cd00d55d7a7b95aa58"
+              "file": "formref-skills-v0.50.1.zip",
+              "url": "https://dl.formai.studio/formref/0.50.1/formref-skills-v0.50.1.zip",
+              "bytes": 34461,
+              "sha256": "64a7b2c3a085c7b201073ec60afd3fef12641812dfa4d7350696dc5a1aff7786"
             }
           },
           "history": [
+            {
+              "version": "0.49.0",
+              "published": "2026-12-16T18:11:07Z",
+              "notes": "FormRef comes to Android, the Agent panel works with model providers, OpenCode and Ollama join the agent programs, and FormRef draws its own titlebar on Linux and Windows.\n\nNew\n- Android: FormRef for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: PDF Pages to Images, PDF text search, Remove Background, cutouts, SVG pictures in PNG exports, palettes and colour sampling all work on the device.\n- Android: Claude Code, Codex, OpenCode and Grok Build run inside Termux from the terminal panel, which lists the ones Termux has and shows the two setup steps when it is not ready. Ollama is reached by its address.\n- Model providers in the Agent panel: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address.\n- OpenCode and Ollama join the terminal panel, with Install buttons. An OpenCode tab is connected to FormRef's tools, and an Ollama tab runs the model you chose.\n- Linux and Windows: FormRef draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- The Agent panel's Ollama runner is now Model provider, with Ollama as one provider; your Ollama address and model carry over.\n- Keys and sign-ins are kept in the system's password store, or where there is none in an encrypted file only your account can read.\n- macOS: the menus are only in the menu bar at the top of the screen; Menus in Window is gone.\n\nKnown issues\n- Android: PDF export and Click to select need parts that have no Android version yet, and the terminal and Claude Code's Chat are left out.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formref-0.49.0-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formref/0.49.0/formref-0.49.0-android-arm64.apk",
+                  "bytes": 64579986,
+                  "sha256": "695bfce7acacb42269911ab8ce05930b0c75cebacacc87605773492ce0af32ab",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formref-0.49.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formref/0.49.0/formref-0.49.0-linux-x64.AppImage",
+                  "bytes": 194791928,
+                  "sha256": "14e7964a0a631be81f0394087ef128edf2e19257fccb7d8e4cca67dfc708b6ef",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formref-0.49.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formref/0.49.0/formref-0.49.0-linux-x64.deb",
+                  "bytes": 105694502,
+                  "sha256": "458dfe0ea122874433035aab2e32b291ef57762545fefd1f045ab01ac6a149f1",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formref-0.49.0-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formref/0.49.0/formref-0.49.0-linux-x64.rpm",
+                  "bytes": 105699619,
+                  "sha256": "b973ada739a117f13980ff4afbaf7c6780a2baa4f8a450c9eb4eaecf5bdb8dc8",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formref-0.49.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formref/0.49.0/formref-0.49.0-macos-arm64.dmg",
+                  "bytes": 85785230,
+                  "sha256": "8f26e551016e16ec787936b810a6d53bea27f9a3e70d6592f04abffc9f678e72",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formref-0.49.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formref/0.49.0/formref-0.49.0-macos-x64.dmg",
+                  "bytes": 85094085,
+                  "sha256": "7937ff5642233797e813082b4296f981ab54f007d74604716be04821cf3c621c",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formref-0.49.0-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formref/0.49.0/formref-0.49.0-windows-x64-portable.zip",
+                  "bytes": 88140632,
+                  "sha256": "82de8a9d633eed8ced39f1eca860af24ab50f03c0c69217b7b15d1f28228e70e",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formref-0.49.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formref/0.49.0/formref-0.49.0-windows-x64-setup.exe",
+                  "bytes": 83893280,
+                  "sha256": "76f7fa2d86ff11dcf1cb17477371a39b70c8921a5527a1d67c9eb8f983e67035",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formref-0.49.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formref/0.49.0/formref-0.49.0-windows-x64.msi",
+                  "bytes": 88510464,
+                  "sha256": "8e4ba3e32e7c6edc52f68cd9b6e6a985a4b3a18b174d2e85a24bbe4047a63d7e",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "b1f1789dd17ca87125b68097115a751e636b2c9c",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formref/0.49.0/form-app.json",
+                  "bytes": 1527,
+                  "sha256": "7f413ae28a77f6b755bd94f90e1d5db6cefd2f81d98c6d902948c898221ac16d"
+                },
+                "skills": {
+                  "file": "formref-skills-v0.49.0.zip",
+                  "url": "https://dl.formai.studio/formref/0.49.0/formref-skills-v0.49.0.zip",
+                  "bytes": 33609,
+                  "sha256": "e79983973399d6928c76fe0e35a20500c0f29a42a09ce8cd00d55d7a7b95aa58"
+                }
+              }
+            },
             {
               "version": "0.48.1",
               "published": "2026-12-13T03:21:21Z",
@@ -17311,99 +17537,6 @@
                 "skills": {
                   "file": "formref-skills-v0.47.1.zip",
                   "url": "https://dl.formai.studio/formref/0.47.1/formref-skills-v0.47.1.zip",
-                  "bytes": 30012,
-                  "sha256": "227886ad025d131d49d2b1ac701bb1afa3a55987f97ec84e79b6e448d68d13d0"
-                }
-              }
-            },
-            {
-              "version": "0.46.1",
-              "published": "2026-11-21T05:17:26Z",
-              "notes": "A small fix release.\n\nFixed\n\n- A picture's caption is now easy to read in every theme: light text on its dark strip, in the light themes too.\n\nUnder the hood\n\n- Notes that sat inside the desktop shell's source moved to its log. Nothing changes in how the app works.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formref-0.46.1-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formref/0.46.1/formref-0.46.1-linux-x64.AppImage",
-                  "bytes": 193993208,
-                  "sha256": "0b86e7dd96edebfa5363ea8254da1b740be76adfe36bb5250698ad2fea2c8694",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formref-0.46.1-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formref/0.46.1/formref-0.46.1-linux-x64.deb",
-                  "bytes": 104886930,
-                  "sha256": "9c4e65613ad455805fd9aa569270620588ba532c1a6273db456668628c45b86e",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formref-0.46.1-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formref/0.46.1/formref-0.46.1-linux-x64.rpm",
-                  "bytes": 104880833,
-                  "sha256": "05c2862e25c45c8d712a16434cd08167b50111c5e94b59e0f5678c7dc157cfc0",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formref-0.46.1-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formref/0.46.1/formref-0.46.1-macos-arm64.dmg",
-                  "bytes": 84866772,
-                  "sha256": "b5f4bfd75aea4cd78c8b8ecd18e45fe09a3c3d016dc32cdbd9f3f7b2c2a26d20",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formref-0.46.1-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formref/0.46.1/formref-0.46.1-macos-x64.dmg",
-                  "bytes": 85898712,
-                  "sha256": "bb07755c9e6306048293d88391589dd47bb357a2da853c32037899b41a03afeb",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formref-0.46.1-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formref/0.46.1/formref-0.46.1-windows-x64-setup.exe",
-                  "bytes": 83133544,
-                  "sha256": "c0685f29fa91c3a32509fe8d5152a8b1becf8b8efcc230eecae36b119bfcda00",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formref-0.46.1-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formref/0.46.1/formref-0.46.1-windows-x64.msi",
-                  "bytes": 87564288,
-                  "sha256": "d51e927b2d3e78911ac970729ac50c5dcb8c6ffb57114093fe897efacdbc742d",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "5799bc99d3c8622ebe2a767faadc272b72d56ff6",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formref/0.46.1/form-app.json",
-                  "bytes": 1399,
-                  "sha256": "d3ae1963319ca8c35ed0704ac0633e6c249480ee4bf0a062329585388e9973f2"
-                },
-                "skills": {
-                  "file": "formref-skills-v0.46.1.zip",
-                  "url": "https://dl.formai.studio/formref/0.46.1/formref-skills-v0.46.1.zip",
                   "bytes": 30012,
                   "sha256": "227886ad025d131d49d2b1ac701bb1afa3a55987f97ec84e79b6e448d68d13d0"
                 }
