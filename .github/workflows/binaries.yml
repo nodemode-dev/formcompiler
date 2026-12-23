@@ -6,12 +6,12 @@ on:
   workflow_dispatch:
     inputs:
       kind:
-        description: "Which FormCAD worker to build: kernel (OpenCascade) or mesher (Netgen)"
+        description: "Which FormCAD worker to build: kernel (OpenCascade), mesher (Netgen) or bim (IfcOpenShell)"
         type: choice
-        options: [kernel, mesher]
+        options: [kernel, mesher, bim]
         default: kernel
       release:
-        description: "Release number, e.g. 8.0.1 or 8.0.1-2 (kernel), 6.2.2608 (mesher)"
+        description: "Release number, e.g. 8.0.1 or 8.0.1-2 (kernel), 6.2.2608 (mesher), 0.9.0 (bim)"
         type: string
         required: true
       publish:
@@ -108,7 +108,7 @@ jobs:
           GH_TOKEN: ${{ steps.app-token.outputs.token || secrets.FORMCOMPILER_WRITE_TOKEN }}
           GH_REPO: nodemode-dev/formai-binaries
         run: |
-          case "$KIND" in kernel) tag="occt-$RELEASE" ;; mesher) tag="mesher-$RELEASE" ;; esac
+          case "$KIND" in kernel) tag="occt-$RELEASE" ;; mesher) tag="mesher-$RELEASE" ;; bim) tag="bim-$RELEASE" ;; esac
           if gh release view "$tag" > /dev/null 2>&1; then
             echo "::error::$GH_REPO already has a release $tag; a release is never replaced, pick a new release number; nothing was built"
             exit 1
@@ -171,8 +171,8 @@ jobs:
           "setup/freeze_$KIND"
       - name: Stage the archive folder
         run: |
-          case "$KIND" in kernel) tag=occt; prog=formcad-kernel ;; mesher) tag=mesher; prog=formcad-mesher ;; esac
-          folder="$tag-lgpl-$RELEASE-$TRIPLE"
+          case "$KIND" in kernel) tag=occt-lgpl; prog=formcad-kernel ;; mesher) tag=mesher-lgpl; prog=formcad-mesher ;; bim) tag=bim-gpl; prog=formcad-bim ;; esac
+          folder="$tag-$RELEASE-$TRIPLE"
           mkdir -p "$RUNNER_TEMP/stage" "$RUNNER_TEMP/out"
           cp -a "$KIND/dist/$prog" "$RUNNER_TEMP/stage/$folder"
           echo "FOLDER=$folder" >> "$GITHUB_ENV"
@@ -261,16 +261,19 @@ jobs:
           }
       - name: The staged worker still answers
         run: |
-          case "$KIND" in kernel) prog=formcad-kernel ;; mesher) prog=formcad-mesher ;; esac
+          case "$KIND" in kernel) prog=formcad-kernel ;; mesher) prog=formcad-mesher ;; bim) prog=formcad-bim ;; esac
           if [ "$RUNNER_OS" = Windows ]; then prog="$prog.exe"; fi
           out="$(printf '{"id":1,"method":"hello","params":{}}\n{"id":2,"method":"shutdown","params":{}}\n' | "$RUNNER_TEMP/stage/$FOLDER/$prog" || true)"
           reply="$(printf '%s\n' "$out" | head -n 1)"
           if ! printf '%s\n' "$reply" | grep -q '"result"'; then echo "::error::the staged worker did not answer hello: $reply"; exit 1; fi
           echo "the staged worker answers hello"
+          if [ "$KIND" = bim ]; then
+            if ! "$RUNNER_TEMP/stage/$FOLDER/$prog" --selfcheck; then echo "::error::the staged BIM worker did not pass its own check"; exit 1; fi
+          fi
       - name: Notices, lock, record and archive
         run: |
           T=release/formCAD-binaries/tools
-          case "$KIND" in kernel) rec=occt-licence.json ;; mesher) rec=mesher-licence.json ;; esac
+          case "$KIND" in kernel) rec=occt-licence.json ;; mesher) rec=mesher-licence.json ;; bim) rec=bim-licence.json ;; esac
           python "$T/stage_notices.py" --kind "$KIND" --stage "$RUNNER_TEMP/stage/$FOLDER" --release "$RELEASE" --triple "$TRIPLE"
           cp "$KIND/requirements_$KIND.lock" "$RUNNER_TEMP/out/requirements.lock"
           mkdir -p "$RUNNER_TEMP/rec"
@@ -320,7 +323,7 @@ jobs:
       - name: Merge, check and write the release files
         run: |
           T=release/formCAD-binaries/tools
-          case "$KIND" in kernel) rec=occt-licence.json ;; mesher) rec=mesher-licence.json ;; esac
+          case "$KIND" in kernel) rec=occt-licence.json ;; mesher) rec=mesher-licence.json ;; bim) rec=bim-licence.json ;; esac
           mkdir -p dist
           mv parts/*.tar.gz parts/*.cdx.json dist/
           python "$T/merge_records.py" --out "dist/$rec" parts/*.record.json
@@ -375,7 +378,7 @@ jobs:
           GH_TOKEN: ${{ steps.app-token.outputs.token || secrets.FORMCOMPILER_WRITE_TOKEN }}
           GH_REPO: nodemode-dev/formai-binaries
         run: |
-          case "$KIND" in kernel) tag="occt-$RELEASE" ;; mesher) tag="mesher-$RELEASE" ;; esac
+          case "$KIND" in kernel) tag="occt-$RELEASE" ;; mesher) tag="mesher-$RELEASE" ;; bim) tag="bim-$RELEASE" ;; esac
           if gh release view "$tag" > /dev/null 2>&1; then
             echo "::error::$GH_REPO already has a release $tag; a release is never replaced. The release files are kept with this run as an artifact"
             exit 1
