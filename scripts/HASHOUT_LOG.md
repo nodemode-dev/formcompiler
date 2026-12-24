@@ -2,7 +2,8 @@
 
 Living log of all comment content, explainers, rationale, TODOs and removed code for the pipeline (the scripts, the workflows and the caller template). The source files stay comment-free per dev-rules `sub-skills/hashout-log/SUB-SKILL.md`; everything they would have said lives here, indexed. Read this first, then edit code surgically.
 
-Current build version: v0.37.2
+Current build version: v0.38.0
+Last updated: 2026-12-24 · v0.38.0: the APK of a release is run on an emulated Android device, as a report (#android-check)
 Last updated: 2026-12-23 · v0.37.2: the binaries workflow builds FormCAD's BIM worker too (#binaries-bim)
 Last updated: 2026-12-22 · v0.37.1: the portable Windows zip carries an engine named only on an app's build line, is whole or not there, and is refused when it is well under the installer's size (#portable-engine)
 Last updated: 2026-12-21 · v0.37.0 releases the three entries logged "after v0.36.1" (left as written; v0.36.2 came in between) and the one logged "after v0.36.2"
