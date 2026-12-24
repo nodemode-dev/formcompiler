@@ -1,7 +1,7 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2026-12-24T20:29:39Z",
+  "generated": "2026-12-24T23:29:06Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
@@ -25,138 +25,271 @@
       },
       "channels": {
         "stable": {
-          "version": "0.89.1",
-          "published": "2026-12-24T09:13:43Z",
-          "notes": "This release carries 0.89.0 as well, which was never published on its own. The Form family's 26 themes, a check for each app's MCP server, keyboard menus, and right-click that belongs to FormPortal.\n\nNew\n- The Form family's 26 themes, six of them light, in Preferences, Interface, Appearance or the View menu. Match the system, Dark, Light and AMOLED Black are still there, and FormPortal still starts in Dark.\n- Check the MCP server, on an app's page beside its agent options: FormPortal starts the app's server, asks for its tools and tells you its name, version and number of tools, or what is wrong and what to do. formportal-cli mcp-check does the same for one app or all.\n- FormPortal starts its own MCP server with run mcp, the same words every Form app uses.\n- The menus work from the keyboard: Alt or F10 reaches the menu bar, Alt with a first letter opens a menu, and the arrows and typed letters work inside.\n\nChanged\n- Agents can use the MCP server of apps whose installed release does not say which program to start: FormPortal takes the missing line from its signed catalogue, or names the newer release to update to.\n- A long menu stays inside a small window and scrolls.\n- Where the system has no keychain, the keys you save are encrypted in FormPortal's own file.\n\nFixed\n- Right-clicking the window no longer opens the browser's menu (Back, Refresh, Save as, Print). Text fields keep Cut, Copy and Paste, and the demos and the start-up window follow the same rule.\n- Linux: an agent that started the MCP server of an AppImage app could get the app's window instead; FormPortal now starts the server program inside the AppImage.",
+          "version": "0.89.2",
+          "published": "2026-12-24T23:14:11Z",
+          "notes": "A fix release for updates that failed now and then.\n\nFixed\n- Updates no longer fail now and then with \"does not match the catalogue\" or \"No such file or directory\", only to work when tried again. The automatic updates and Update all (or Update on one app) could download the same app at the same time into the same file; each app is now downloaded once, and whichever comes second uses that install.\n- When a download is cut off, the server does not answer, or a file or the catalogue does not check out, FormPortal tries again up to three times, three seconds apart, before it says anything. A message now means it kept failing, and a download that stops moving is picked up again where it was instead of waiting for ever.\n- Linux: FormCut installs and updates again after FormPortal has updated itself. Until FormPortal was closed and opened by hand, it said dpkg-deb could not unpack the package. Apps opened from FormPortal in that state no longer get its older libraries either.\n- Update all no longer downloads an app a second time when the automatic updates finished it a moment before.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formportal-0.89.1-android-arm64.apk",
-              "url": "https://dl.formai.studio/formportal/0.89.1/formportal-0.89.1-android-arm64.apk",
-              "bytes": 38690401,
-              "sha256": "cf352515aa339606a71e23c5c7d5a39a82b8d7e7b9eeb45957dcb4b4c4ed82d6",
+              "file": "formportal-0.89.2-android-arm64.apk",
+              "url": "https://dl.formai.studio/formportal/0.89.2/formportal-0.89.2-android-arm64.apk",
+              "bytes": 38695293,
+              "sha256": "8ed2eeda5888faeeb125da60c16e3bde76dc1a3afda805287be561f5d3ce1189",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "arm64",
               "kind": "appimage",
-              "file": "formportal-0.89.1-linux-arm64.AppImage",
-              "url": "https://dl.formai.studio/formportal/0.89.1/formportal-0.89.1-linux-arm64.AppImage",
-              "bytes": 109959688,
-              "sha256": "d656ae9bbde06752c05f8bd4bfc998314ab77f7d2bb99041b19bc14251eb5751",
+              "file": "formportal-0.89.2-linux-arm64.AppImage",
+              "url": "https://dl.formai.studio/formportal/0.89.2/formportal-0.89.2-linux-arm64.AppImage",
+              "bytes": 109992456,
+              "sha256": "28337832d691755001ff815444cc60f0abcc5c574eb401e508478ab23378e215",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "arm64",
               "kind": "deb",
-              "file": "formportal-0.89.1-linux-arm64.deb",
-              "url": "https://dl.formai.studio/formportal/0.89.1/formportal-0.89.1-linux-arm64.deb",
-              "bytes": 34161380,
-              "sha256": "04920753cefaa500cf8c8c24c3ffa061ab2b4b5284d9eefa55e3e5205be16328",
+              "file": "formportal-0.89.2-linux-arm64.deb",
+              "url": "https://dl.formai.studio/formportal/0.89.2/formportal-0.89.2-linux-arm64.deb",
+              "bytes": 34175662,
+              "sha256": "50951c4b3015bf2f838bc9d3ef8cdadd086c54944c79e4fc71f891a666df8f21",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "arm64",
               "kind": "rpm",
-              "file": "formportal-0.89.1-linux-arm64.rpm",
-              "url": "https://dl.formai.studio/formportal/0.89.1/formportal-0.89.1-linux-arm64.rpm",
-              "bytes": 34163291,
-              "sha256": "bb3c0fb79f12730588d034b8d2452899f927e1f8bb83a10792b8c45ee3bf79ab",
+              "file": "formportal-0.89.2-linux-arm64.rpm",
+              "url": "https://dl.formai.studio/formportal/0.89.2/formportal-0.89.2-linux-arm64.rpm",
+              "bytes": 34181347,
+              "sha256": "d6664beb70d4102ae4663afb2439c9b04e718e51a5ebb8f4e7e88005b778766d",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formportal-0.89.1-linux-x86_64.AppImage",
-              "url": "https://dl.formai.studio/formportal/0.89.1/formportal-0.89.1-linux-x86_64.AppImage",
-              "bytes": 112433656,
-              "sha256": "13b5aa37049ea0a3d3dfd44f8a0011d480ca0084d4bec5f63c4221c1440fcbca",
+              "file": "formportal-0.89.2-linux-x86_64.AppImage",
+              "url": "https://dl.formai.studio/formportal/0.89.2/formportal-0.89.2-linux-x86_64.AppImage",
+              "bytes": 112454136,
+              "sha256": "0a0b87fc31415d2ea838509dc1998a5d6cf1dcdf7f3d8e7ac1f2082fedb2eb3d",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formportal-0.89.1-linux-x86_64.deb",
-              "url": "https://dl.formai.studio/formportal/0.89.1/formportal-0.89.1-linux-x86_64.deb",
-              "bytes": 34731804,
-              "sha256": "54c6ef1f45185ae12132ce7db1bc5e3e34489187ebe06585d4e0b5a72b29339f",
+              "file": "formportal-0.89.2-linux-x86_64.deb",
+              "url": "https://dl.formai.studio/formportal/0.89.2/formportal-0.89.2-linux-x86_64.deb",
+              "bytes": 34754208,
+              "sha256": "67327d00e50c3f741b7baa519c8455cf729ce0c9ff4b50860a629f464758acae",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formportal-0.89.1-linux-x86_64.rpm",
-              "url": "https://dl.formai.studio/formportal/0.89.1/formportal-0.89.1-linux-x86_64.rpm",
-              "bytes": 34737093,
-              "sha256": "45a85fd6c623ee296cc43c1c8c73c76e729ff442a198010b3fb067a47fc71742",
+              "file": "formportal-0.89.2-linux-x86_64.rpm",
+              "url": "https://dl.formai.studio/formportal/0.89.2/formportal-0.89.2-linux-x86_64.rpm",
+              "bytes": 34760007,
+              "sha256": "58de5fd9ce0e360ca9689a6bbeb9e647252fb062df5ee7ab14a58f2605e7d428",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formportal-0.89.1-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formportal/0.89.1/formportal-0.89.1-macos-arm64.dmg",
-              "bytes": 33852900,
-              "sha256": "d63307b977bf2bd084f18688312eaf9ac175e8813c6952d06e19e6b5b5f48843",
+              "file": "formportal-0.89.2-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formportal/0.89.2/formportal-0.89.2-macos-arm64.dmg",
+              "bytes": 33809462,
+              "sha256": "c3dff97f3f54d91104074e0a84a3af047445dbf46095ce1b4b8a3d797505fcfc",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formportal-0.89.1-macos-x86_64.dmg",
-              "url": "https://dl.formai.studio/formportal/0.89.1/formportal-0.89.1-macos-x86_64.dmg",
-              "bytes": 34641541,
-              "sha256": "7207ff99855f6dc33692297ea6ede427f03d52cfe52b97d809008593379e8f67",
+              "file": "formportal-0.89.2-macos-x86_64.dmg",
+              "url": "https://dl.formai.studio/formportal/0.89.2/formportal-0.89.2-macos-x86_64.dmg",
+              "bytes": 34612943,
+              "sha256": "e774030247bee74024cbfcc7fda39ad5cf66ff728f60eaffb60e300ac8894a83",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "windows",
               "arch": "arm64",
               "kind": "nsis",
-              "file": "formportal-0.89.1-windows-arm64-setup.exe",
-              "url": "https://dl.formai.studio/formportal/0.89.1/formportal-0.89.1-windows-arm64-setup.exe",
-              "bytes": 29588256,
-              "sha256": "d9ba8260d01712581293948dac6eba6ac39de4f50f56cb7b41d0cc31bed65755",
+              "file": "formportal-0.89.2-windows-arm64-setup.exe",
+              "url": "https://dl.formai.studio/formportal/0.89.2/formportal-0.89.2-windows-arm64-setup.exe",
+              "bytes": 29665640,
+              "sha256": "8a0403f190fea2e32444b60f3d462eff8b48151db35b1c163ca430ee1c6e0e51",
               "minimum_os": "Windows 10"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formportal-0.89.1-windows-x86_64-setup.exe",
-              "url": "https://dl.formai.studio/formportal/0.89.1/formportal-0.89.1-windows-x86_64-setup.exe",
-              "bytes": 30355920,
-              "sha256": "b5bf1beafbca3d3dd336ae8674b3c4ae1cfb43891d275f1e80549735aec02514",
+              "file": "formportal-0.89.2-windows-x86_64-setup.exe",
+              "url": "https://dl.formai.studio/formportal/0.89.2/formportal-0.89.2-windows-x86_64-setup.exe",
+              "bytes": 30360480,
+              "sha256": "1a7c12a12be0476b1cc00ffaa617e83058cba31b7f089e941ed033d3e41503c9",
               "minimum_os": "Windows 10"
             }
           ],
-          "commit": "e37590eb83476b85c97e60b8098d9d73b7f44b6f",
+          "commit": "a0ca9643db8f29905872cb5caaa7c69946ec9729",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formportal/0.89.1/form-app.json",
+              "url": "https://dl.formai.studio/formportal/0.89.2/form-app.json",
               "bytes": 2912,
-              "sha256": "535110e7c282256f7c435b80450417beb4b72b941a04d009e6a87b5c8de8c4fb"
+              "sha256": "de20e485d54cee4343dc292c64864cbd478a9b90f71a36d41a3d64e353ea74ce"
             },
             "skills": {
-              "file": "formportal-skills-v0.89.1.zip",
-              "url": "https://dl.formai.studio/formportal/0.89.1/formportal-skills-v0.89.1.zip",
-              "bytes": 47448,
-              "sha256": "de908f9b60012908386cc09a0f7a2515435c5878322aa124600f4c90a4f85713"
+              "file": "formportal-skills-v0.89.2.zip",
+              "url": "https://dl.formai.studio/formportal/0.89.2/formportal-skills-v0.89.2.zip",
+              "bytes": 47555,
+              "sha256": "d652729e4d1a80eb17f0041f009b5211ff3d50f3b716a64ae9764732e646becb"
             }
           },
           "history": [
+            {
+              "version": "0.89.1",
+              "published": "2026-12-24T09:13:43Z",
+              "notes": "This release carries 0.89.0 as well, which was never published on its own. The Form family's 26 themes, a check for each app's MCP server, keyboard menus, and right-click that belongs to FormPortal.\n\nNew\n- The Form family's 26 themes, six of them light, in Preferences, Interface, Appearance or the View menu. Match the system, Dark, Light and AMOLED Black are still there, and FormPortal still starts in Dark.\n- Check the MCP server, on an app's page beside its agent options: FormPortal starts the app's server, asks for its tools and tells you its name, version and number of tools, or what is wrong and what to do. formportal-cli mcp-check does the same for one app or all.\n- FormPortal starts its own MCP server with run mcp, the same words every Form app uses.\n- The menus work from the keyboard: Alt or F10 reaches the menu bar, Alt with a first letter opens a menu, and the arrows and typed letters work inside.\n\nChanged\n- Agents can use the MCP server of apps whose installed release does not say which program to start: FormPortal takes the missing line from its signed catalogue, or names the newer release to update to.\n- A long menu stays inside a small window and scrolls.\n- Where the system has no keychain, the keys you save are encrypted in FormPortal's own file.\n\nFixed\n- Right-clicking the window no longer opens the browser's menu (Back, Refresh, Save as, Print). Text fields keep Cut, Copy and Paste, and the demos and the start-up window follow the same rule.\n- Linux: an agent that started the MCP server of an AppImage app could get the app's window instead; FormPortal now starts the server program inside the AppImage.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formportal-0.89.1-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formportal/0.89.1/formportal-0.89.1-android-arm64.apk",
+                  "bytes": 38690401,
+                  "sha256": "cf352515aa339606a71e23c5c7d5a39a82b8d7e7b9eeb45957dcb4b4c4ed82d6",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "appimage",
+                  "file": "formportal-0.89.1-linux-arm64.AppImage",
+                  "url": "https://dl.formai.studio/formportal/0.89.1/formportal-0.89.1-linux-arm64.AppImage",
+                  "bytes": 109959688,
+                  "sha256": "d656ae9bbde06752c05f8bd4bfc998314ab77f7d2bb99041b19bc14251eb5751",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "deb",
+                  "file": "formportal-0.89.1-linux-arm64.deb",
+                  "url": "https://dl.formai.studio/formportal/0.89.1/formportal-0.89.1-linux-arm64.deb",
+                  "bytes": 34161380,
+                  "sha256": "04920753cefaa500cf8c8c24c3ffa061ab2b4b5284d9eefa55e3e5205be16328",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "arm64",
+                  "kind": "rpm",
+                  "file": "formportal-0.89.1-linux-arm64.rpm",
+                  "url": "https://dl.formai.studio/formportal/0.89.1/formportal-0.89.1-linux-arm64.rpm",
+                  "bytes": 34163291,
+                  "sha256": "bb3c0fb79f12730588d034b8d2452899f927e1f8bb83a10792b8c45ee3bf79ab",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formportal-0.89.1-linux-x86_64.AppImage",
+                  "url": "https://dl.formai.studio/formportal/0.89.1/formportal-0.89.1-linux-x86_64.AppImage",
+                  "bytes": 112433656,
+                  "sha256": "13b5aa37049ea0a3d3dfd44f8a0011d480ca0084d4bec5f63c4221c1440fcbca",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formportal-0.89.1-linux-x86_64.deb",
+                  "url": "https://dl.formai.studio/formportal/0.89.1/formportal-0.89.1-linux-x86_64.deb",
+                  "bytes": 34731804,
+                  "sha256": "54c6ef1f45185ae12132ce7db1bc5e3e34489187ebe06585d4e0b5a72b29339f",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formportal-0.89.1-linux-x86_64.rpm",
+                  "url": "https://dl.formai.studio/formportal/0.89.1/formportal-0.89.1-linux-x86_64.rpm",
+                  "bytes": 34737093,
+                  "sha256": "45a85fd6c623ee296cc43c1c8c73c76e729ff442a198010b3fb067a47fc71742",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formportal-0.89.1-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formportal/0.89.1/formportal-0.89.1-macos-arm64.dmg",
+                  "bytes": 33852900,
+                  "sha256": "d63307b977bf2bd084f18688312eaf9ac175e8813c6952d06e19e6b5b5f48843",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formportal-0.89.1-macos-x86_64.dmg",
+                  "url": "https://dl.formai.studio/formportal/0.89.1/formportal-0.89.1-macos-x86_64.dmg",
+                  "bytes": 34641541,
+                  "sha256": "7207ff99855f6dc33692297ea6ede427f03d52cfe52b97d809008593379e8f67",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "arm64",
+                  "kind": "nsis",
+                  "file": "formportal-0.89.1-windows-arm64-setup.exe",
+                  "url": "https://dl.formai.studio/formportal/0.89.1/formportal-0.89.1-windows-arm64-setup.exe",
+                  "bytes": 29588256,
+                  "sha256": "d9ba8260d01712581293948dac6eba6ac39de4f50f56cb7b41d0cc31bed65755",
+                  "minimum_os": "Windows 10"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formportal-0.89.1-windows-x86_64-setup.exe",
+                  "url": "https://dl.formai.studio/formportal/0.89.1/formportal-0.89.1-windows-x86_64-setup.exe",
+                  "bytes": 30355920,
+                  "sha256": "b5bf1beafbca3d3dd336ae8674b3c4ae1cfb43891d275f1e80549735aec02514",
+                  "minimum_os": "Windows 10"
+                }
+              ],
+              "commit": "e37590eb83476b85c97e60b8098d9d73b7f44b6f",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formportal/0.89.1/form-app.json",
+                  "bytes": 2912,
+                  "sha256": "535110e7c282256f7c435b80450417beb4b72b941a04d009e6a87b5c8de8c4fb"
+                },
+                "skills": {
+                  "file": "formportal-skills-v0.89.1.zip",
+                  "url": "https://dl.formai.studio/formportal/0.89.1/formportal-skills-v0.89.1.zip",
+                  "bytes": 47448,
+                  "sha256": "de908f9b60012908386cc09a0f7a2515435c5878322aa124600f4c90a4f85713"
+                }
+              }
+            },
             {
               "version": "0.88.0",
               "published": "2026-12-20T05:37:12Z",
@@ -551,139 +684,6 @@
                 "skills": {
                   "file": "formportal-skills-v0.86.1.zip",
                   "url": "https://dl.formai.studio/formportal/0.86.1/formportal-skills-v0.86.1.zip",
-                  "bytes": 47397,
-                  "sha256": "cabad25cbed912a2f5cedc637003c794ae237f0935964b40cff46514d3b67187"
-                }
-              }
-            },
-            {
-              "version": "0.86.0",
-              "published": "2026-12-19T00:45:58Z",
-              "notes": "FormDeck opens on Windows again, and FormPortal calls it by its own name.\n\nChanged\n- FormDeck is called formdeck everywhere in FormPortal instead of the old formslide. An installed FormDeck moves over by itself the first time this FormPortal starts, with its update settings and shortcut; if FormDeck is open then, it moves at a later start. formslide still works on the command line.\n\nFixed\n- Windows: FormDeck opens. After FormDeck 0.51.0 was installed, Open said there was nothing to open, because FormPortal did not look inside the folder FormDeck's Windows download unpacks to. It also knows an app's program by the name the app's release gives it.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "android",
-                  "arch": "arm64",
-                  "kind": "apk",
-                  "file": "formportal-0.86.0-android-arm64.apk",
-                  "url": "https://dl.formai.studio/formportal/0.86.0/formportal-0.86.0-android-arm64.apk",
-                  "bytes": 38554701,
-                  "sha256": "8d2d5efed90b8c7395bbca156101bc184cb4f8bfa54e3051a17bab6392282037",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "appimage",
-                  "file": "formportal-0.86.0-linux-arm64.AppImage",
-                  "url": "https://dl.formai.studio/formportal/0.86.0/formportal-0.86.0-linux-arm64.AppImage",
-                  "bytes": 109857288,
-                  "sha256": "2e19c059dd186340aa39725dd2186b42f49ce76cf3c431cfd6f33a84a04a1510",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "deb",
-                  "file": "formportal-0.86.0-linux-arm64.deb",
-                  "url": "https://dl.formai.studio/formportal/0.86.0/formportal-0.86.0-linux-arm64.deb",
-                  "bytes": 34055824,
-                  "sha256": "07f170dab5cddce8365b313fc4fcc3523a272a0d4f5a4b4098aa4fc06159aa17",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "arm64",
-                  "kind": "rpm",
-                  "file": "formportal-0.86.0-linux-arm64.rpm",
-                  "url": "https://dl.formai.studio/formportal/0.86.0/formportal-0.86.0-linux-arm64.rpm",
-                  "bytes": 34061241,
-                  "sha256": "170b461a16aac88b6878845aba319cb396604afdda26313fdab6d8867d80848c",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formportal-0.86.0-linux-x86_64.AppImage",
-                  "url": "https://dl.formai.studio/formportal/0.86.0/formportal-0.86.0-linux-x86_64.AppImage",
-                  "bytes": 112318968,
-                  "sha256": "a67d91e7d71b7fbc196d350c9dd79ebf82bf1929fa87f0632b24fc42cd83516d",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formportal-0.86.0-linux-x86_64.deb",
-                  "url": "https://dl.formai.studio/formportal/0.86.0/formportal-0.86.0-linux-x86_64.deb",
-                  "bytes": 34608878,
-                  "sha256": "734b82d2fc0aac14cc289af9ec4bb072fc1247f40ca01193a9c12aa0c6fb29ca",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formportal-0.86.0-linux-x86_64.rpm",
-                  "url": "https://dl.formai.studio/formportal/0.86.0/formportal-0.86.0-linux-x86_64.rpm",
-                  "bytes": 34612005,
-                  "sha256": "19c6eb30802ce77eb4737ce84628ca26073f702482cdbdc41fbb14b1db184725",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formportal-0.86.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formportal/0.86.0/formportal-0.86.0-macos-arm64.dmg",
-                  "bytes": 33645397,
-                  "sha256": "b7016385916d985e4ab0183c8099c0a6f69f3c97273c9f061c2d3e945ebc81cc",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formportal-0.86.0-macos-x86_64.dmg",
-                  "url": "https://dl.formai.studio/formportal/0.86.0/formportal-0.86.0-macos-x86_64.dmg",
-                  "bytes": 34447387,
-                  "sha256": "5320c551fdee447cc3e8eca2ddab38fef15e3c9125ced7fb370c58266682311c",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "arm64",
-                  "kind": "nsis",
-                  "file": "formportal-0.86.0-windows-arm64-setup.exe",
-                  "url": "https://dl.formai.studio/formportal/0.86.0/formportal-0.86.0-windows-arm64-setup.exe",
-                  "bytes": 29536144,
-                  "sha256": "2918fd6bb28117b052d39c57cf444a2c14d459d88c0c8ecc30f10ae316896dad",
-                  "minimum_os": "Windows 10"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formportal-0.86.0-windows-x86_64-setup.exe",
-                  "url": "https://dl.formai.studio/formportal/0.86.0/formportal-0.86.0-windows-x86_64-setup.exe",
-                  "bytes": 30266672,
-                  "sha256": "004fcdcba3ad69534ebfe1df0e1c0fcfdf23ca2f1acb75244d5dcdaacc4055a1",
-                  "minimum_os": "Windows 10"
-                }
-              ],
-              "commit": "122fd2356b25aae47f0da30b1501db0b88931512",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formportal/0.86.0/form-app.json",
-                  "bytes": 2843,
-                  "sha256": "70036f277c8bf5f47fb6cfd3f8b83170d8be26dc13bcca4e73a519eb67a2c241"
-                },
-                "skills": {
-                  "file": "formportal-skills-v0.86.0.zip",
-                  "url": "https://dl.formai.studio/formportal/0.86.0/formportal-skills-v0.86.0.zip",
                   "bytes": 47397,
                   "sha256": "cabad25cbed912a2f5cedc637003c794ae237f0935964b40cff46514d3b67187"
                 }
@@ -2895,118 +2895,231 @@
       },
       "channels": {
         "stable": {
-          "version": "0.84.1",
-          "published": "2026-12-24T09:14:02Z",
-          "notes": "This release carries 0.69.0 to 0.84.0 as well, which were never published on their own. FormCAD opens files from SolidWorks, Revit, Parasolid, ACIS, SketchUp, JT and Grasshopper, lets several people work in one document, models by push and pull, adds roads, parcels and survey, buildings with named types and services, takeoff and review, sheet sets, and a much faster DWG. The interface is in 29 languages.\n\nNew\n- Files from other programs: SolidWorks parts, assemblies and drawings, Parasolid and ACIS solids, SketchUp 6 to 21, Revit projects and families, JT 8 to 10 and Grasshopper definitions open. Simple SolidWorks parts (extrusions, cuts, revolves, holes, chamfers and patterns) open with their feature list ready to edit; 19 of 31 sample parts do, and the rest open as finished solids with notes on why.\n- Revit projects open as BIM projects, with walls, doors, windows, floors, roofs, columns, beams, storeys, grids, rooms, views and schedules as editable elements where the shape agrees within 3 mm.\n- Work together: several people in one drawing, part or project on your own server, with names, pointers and selections, held edits, Undo of only your own changes, work that waits when the network drops, and a history with authors where any version can be named, compared or restored.\n- Model by dragging: push and pull any flat face, drag a round face's radius or an edge into a fillet or chamfer, draw on a face or the ground, freehand strokes that become lines and arcs, several bodies in one part, and groups and components whose copies follow an edit.\n- Assemblies: make a mate by dragging one face onto another, exploded steps by dragging or suggested, flexible sub-assemblies, mirrored components and parts that follow a neighbour's holes. Lofts through closed rings, face fillets, full rounds and variable fillets.\n- Buildings: named types for walls, slabs, roofs, doors, windows, stairs and more; doors in curved walls, hipped roofs, dormers, rooms, linked models, dimensions and notes placed on sheets, and Make Building from Bodies. A whole storey can be copied to several storeys at once.\n- Services and energy: ducts and pipes that join by themselves with bends and branches, flows and pressure, routing round the structure, a clash check, electrical panels, circuits, load schedules and voltage drop, and heat loss for each room.\n- Site and civil: roads drawn in the view with profiles, junctions, ground cut and fill, parcels and lots, parking layouts, plan and profile sheets, storm water, detention ponds, water supply, survey points with traverse adjustment, 191 map grids, GeoJSON, shapefiles, GeoTIFF, and LAZ and E57 point clouds.\n- Price and review: price a job from a PDF with clicks that snap to its lines, see what a new issue changes in quantity and cost, search boxed symbols on a sheet, read text on scanned and plotted sheets offline, and review plan sets together. Send a review opens a filled-in GitHub issue in your browser; FormCAD sends nothing itself.\n- Steel and concrete: strength checks for every connection type, bars the concrete design asks for placed in one step, bar drawings, BS 8666 shape codes and your own size tables from CSV or Excel.\n- Sheet sets: collect, order and number layouts from many drawings, publish them to one PDF with an index and bookmarks, and package them with every linked file. A PDF page can be imported as real lines, arcs and text, and attached PDFs can be snapped to.\n- Materials and pictures on single faces, in the 3D view, assemblies, renders and GLB, OBJ and 3MF.\n- Outside agents ask before they act: Decline, Allow once, Allow until FormCAD closes or Always allow. Writing files is asked apart, one folder at a time, and Preferences, Agents lists and takes back every permission.\n- Named tools in every workspace, two guided first sessions on Home, six ways to orbit, pan and zoom, arrow keys in the 3D view and 3D mouse support.\n...",
+          "version": "0.85.1",
+          "published": "2026-12-24T23:14:09Z",
+          "notes": "This release carries 0.85.0 as well, which was never published on its own. The installed app opens IFC files, and FormCAD offers the new build of its 3D kernel.\n\nNew\n- IFC in the installed app: Install BIM worker, in the BIM models panel, downloads the worker, release 0.9.0, on macOS, Windows and Linux. With it the installed app opens, links, edits and saves IFC files and runs IDS checks, clash checks, model checks and comparisons. Before, no worker was published, so an installed app could not open IFC files.\n\nChanged\n- Install kernel downloads build 8.0.1-2, and FormCAD offers it to everyone who has an older one. It cuts holes into parts with many of them faster and keeps the colours of single faces in STEP and IGES.\n\nFixed\n- Colours of whole bodies in STEP and IGES look the same in FormCAD and in other programs. Before, files went out lighter and came in darker.\n- A solid that was shown before no longer stops the kernel when it goes to 3DM or to a tool that bends it.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formCAD-0.84.1-android-arm64.apk",
-              "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-android-arm64.apk",
-              "bytes": 74843224,
-              "sha256": "9498e5078f9b0d365dfa4b0bcdb83a11297b6522719358071478ea5b901b83e7",
+              "file": "formCAD-0.85.1-android-arm64.apk",
+              "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-android-arm64.apk",
+              "bytes": 75066680,
+              "sha256": "a3dffe5a298d48ccbcfdb2bc718dc6a818bf0dc5a4b45850d46bba20ac0b4263",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formCAD-0.84.1-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-linux-x64.AppImage",
-              "bytes": 235854328,
-              "sha256": "5bbce52d18607c5650a925b3908432d35896d779ca6a7d8796bb81207175b211",
+              "file": "formCAD-0.85.1-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-linux-x64.AppImage",
+              "bytes": 236055032,
+              "sha256": "9a4a59ac13e9802bb76111e2c21226dde0b345bcb7b2e6d7582b2c854cf85025",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formCAD-0.84.1-linux-x64.deb",
-              "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-linux-x64.deb",
-              "bytes": 191527368,
-              "sha256": "2a8babefb4eb70a9a485357887d57c4b411cf0c9130a5043790988c03d08011e",
+              "file": "formCAD-0.85.1-linux-x64.deb",
+              "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-linux-x64.deb",
+              "bytes": 191744886,
+              "sha256": "dc7328146ccf62430fc62ce9bc000747b1ab422da13cefead3e893bd7c002a8a",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formCAD-0.84.1-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-linux-x64.rpm",
-              "bytes": 476395729,
-              "sha256": "5dc45eaab45ad505a8184d747a88856a25438f68056df7439890804e7226385f",
+              "file": "formCAD-0.85.1-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-linux-x64.rpm",
+              "bytes": 477443505,
+              "sha256": "8237f528afa13189f257791e55d05472bb4e31e8f157a8eeeb7d1ce54f69d934",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formCAD-0.84.1-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-macos-arm64.dmg",
-              "bytes": 116759009,
-              "sha256": "3ff9635b1f3fe490c7aa4b25c28b565f021883517efe12ed17d40d97cc68168d",
+              "file": "formCAD-0.85.1-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-macos-arm64.dmg",
+              "bytes": 116998127,
+              "sha256": "ea0db6796293003e2e1bcc9d1de9fdcf25a29b6cfa773c819dbf41ca6e7cb1ad",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formCAD-0.84.1-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-macos-x64.dmg",
-              "bytes": 112384749,
-              "sha256": "08cdaf4ddd2358aafd3c1efb0596056c2c4ad189651ee55f484cf29ced0e6661",
+              "file": "formCAD-0.85.1-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-macos-x64.dmg",
+              "bytes": 112606843,
+              "sha256": "d86808ba6b2689dd570d2a89764855c68a3e3e13bfa625f8aa37ddfa68c315f5",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formCAD-0.84.1-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-windows-x64-portable.zip",
-              "bytes": 136191110,
-              "sha256": "40d2a84cdf63815e2828f034cd93c5916a2541f414d3fd691ccda72f13d58cbe",
+              "file": "formCAD-0.85.1-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-windows-x64-portable.zip",
+              "bytes": 136424423,
+              "sha256": "3bcc873afff7bdb3958a125df242a5bdd4b930a6c38f06fbead395600c9b8cb9",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formCAD-0.84.1-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-windows-x64-setup.exe",
-              "bytes": 101648320,
-              "sha256": "4406bbe5bd73f288edb03a1b0d30817b93f874f22ba9fe4abedb5db48145e134",
+              "file": "formCAD-0.85.1-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-windows-x64-setup.exe",
+              "bytes": 101735160,
+              "sha256": "2af20faab3f8ac8f0664301869c007228d76566d740ebf8594124928198dff3d",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formCAD-0.84.1-windows-x64.msi",
-              "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-windows-x64.msi",
-              "bytes": 135757824,
-              "sha256": "a0d52404247995545548e905eba7711299c4c78a9aa08930ed1730acbee42f29",
+              "file": "formCAD-0.85.1-windows-x64.msi",
+              "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-windows-x64.msi",
+              "bytes": 136003584,
+              "sha256": "4475ac4f8157dc3fa1202e123d438ae9853dee323c1a4c1b80b294c02bcb2524",
               "minimum_os": ""
             }
           ],
-          "commit": "b8a817d637b3c8cf3267640be8e9a30dc294ecd1",
+          "commit": "efd8f6715230be403b1e7a8dcba391e13227df03",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formCAD/0.84.1/form-app.json",
+              "url": "https://dl.formai.studio/formCAD/0.85.1/form-app.json",
               "bytes": 2247,
-              "sha256": "d8589000ae2feecaf018eb05aec4d678e1dd9dfd2c1988c470bb3431877de640"
+              "sha256": "27d13381f9368ae30929746c9ed1678bcf290949c27e417b3c7e883ea808e204"
             },
             "skills": {
-              "file": "formCAD-skills-v0.84.1.zip",
-              "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-skills-v0.84.1.zip",
+              "file": "formCAD-skills-v0.85.1.zip",
+              "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-skills-v0.85.1.zip",
               "bytes": 71453,
-              "sha256": "22188d83941c74aabdf6b2a78a0962397c16e1f3934f4aab7e4c83a63b46ea22"
+              "sha256": "6638eb2e2171c53a741e20fafe5a7f544a82e7bbb42446b2769fff9cd6984f97"
             }
           },
           "history": [
+            {
+              "version": "0.84.1",
+              "published": "2026-12-24T09:14:02Z",
+              "notes": "This release carries 0.69.0 to 0.84.0 as well, which were never published on their own. FormCAD opens files from SolidWorks, Revit, Parasolid, ACIS, SketchUp, JT and Grasshopper, lets several people work in one document, models by push and pull, adds roads, parcels and survey, buildings with named types and services, takeoff and review, sheet sets, and a much faster DWG. The interface is in 29 languages.\n\nNew\n- Files from other programs: SolidWorks parts, assemblies and drawings, Parasolid and ACIS solids, SketchUp 6 to 21, Revit projects and families, JT 8 to 10 and Grasshopper definitions open. Simple SolidWorks parts (extrusions, cuts, revolves, holes, chamfers and patterns) open with their feature list ready to edit; 19 of 31 sample parts do, and the rest open as finished solids with notes on why.\n- Revit projects open as BIM projects, with walls, doors, windows, floors, roofs, columns, beams, storeys, grids, rooms, views and schedules as editable elements where the shape agrees within 3 mm.\n- Work together: several people in one drawing, part or project on your own server, with names, pointers and selections, held edits, Undo of only your own changes, work that waits when the network drops, and a history with authors where any version can be named, compared or restored.\n- Model by dragging: push and pull any flat face, drag a round face's radius or an edge into a fillet or chamfer, draw on a face or the ground, freehand strokes that become lines and arcs, several bodies in one part, and groups and components whose copies follow an edit.\n- Assemblies: make a mate by dragging one face onto another, exploded steps by dragging or suggested, flexible sub-assemblies, mirrored components and parts that follow a neighbour's holes. Lofts through closed rings, face fillets, full rounds and variable fillets.\n- Buildings: named types for walls, slabs, roofs, doors, windows, stairs and more; doors in curved walls, hipped roofs, dormers, rooms, linked models, dimensions and notes placed on sheets, and Make Building from Bodies. A whole storey can be copied to several storeys at once.\n- Services and energy: ducts and pipes that join by themselves with bends and branches, flows and pressure, routing round the structure, a clash check, electrical panels, circuits, load schedules and voltage drop, and heat loss for each room.\n- Site and civil: roads drawn in the view with profiles, junctions, ground cut and fill, parcels and lots, parking layouts, plan and profile sheets, storm water, detention ponds, water supply, survey points with traverse adjustment, 191 map grids, GeoJSON, shapefiles, GeoTIFF, and LAZ and E57 point clouds.\n- Price and review: price a job from a PDF with clicks that snap to its lines, see what a new issue changes in quantity and cost, search boxed symbols on a sheet, read text on scanned and plotted sheets offline, and review plan sets together. Send a review opens a filled-in GitHub issue in your browser; FormCAD sends nothing itself.\n- Steel and concrete: strength checks for every connection type, bars the concrete design asks for placed in one step, bar drawings, BS 8666 shape codes and your own size tables from CSV or Excel.\n- Sheet sets: collect, order and number layouts from many drawings, publish them to one PDF with an index and bookmarks, and package them with every linked file. A PDF page can be imported as real lines, arcs and text, and attached PDFs can be snapped to.\n- Materials and pictures on single faces, in the 3D view, assemblies, renders and GLB, OBJ and 3MF.\n- Outside agents ask before they act: Decline, Allow once, Allow until FormCAD closes or Always allow. Writing files is asked apart, one folder at a time, and Preferences, Agents lists and takes back every permission.\n- Named tools in every workspace, two guided first sessions on Home, six ways to orbit, pan and zoom, arrow keys in the 3D view and 3D mouse support.\n...",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formCAD-0.84.1-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-android-arm64.apk",
+                  "bytes": 74843224,
+                  "sha256": "9498e5078f9b0d365dfa4b0bcdb83a11297b6522719358071478ea5b901b83e7",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formCAD-0.84.1-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-linux-x64.AppImage",
+                  "bytes": 235854328,
+                  "sha256": "5bbce52d18607c5650a925b3908432d35896d779ca6a7d8796bb81207175b211",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formCAD-0.84.1-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-linux-x64.deb",
+                  "bytes": 191527368,
+                  "sha256": "2a8babefb4eb70a9a485357887d57c4b411cf0c9130a5043790988c03d08011e",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formCAD-0.84.1-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-linux-x64.rpm",
+                  "bytes": 476395729,
+                  "sha256": "5dc45eaab45ad505a8184d747a88856a25438f68056df7439890804e7226385f",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formCAD-0.84.1-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-macos-arm64.dmg",
+                  "bytes": 116759009,
+                  "sha256": "3ff9635b1f3fe490c7aa4b25c28b565f021883517efe12ed17d40d97cc68168d",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formCAD-0.84.1-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-macos-x64.dmg",
+                  "bytes": 112384749,
+                  "sha256": "08cdaf4ddd2358aafd3c1efb0596056c2c4ad189651ee55f484cf29ced0e6661",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formCAD-0.84.1-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-windows-x64-portable.zip",
+                  "bytes": 136191110,
+                  "sha256": "40d2a84cdf63815e2828f034cd93c5916a2541f414d3fd691ccda72f13d58cbe",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formCAD-0.84.1-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-windows-x64-setup.exe",
+                  "bytes": 101648320,
+                  "sha256": "4406bbe5bd73f288edb03a1b0d30817b93f874f22ba9fe4abedb5db48145e134",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formCAD-0.84.1-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-windows-x64.msi",
+                  "bytes": 135757824,
+                  "sha256": "a0d52404247995545548e905eba7711299c4c78a9aa08930ed1730acbee42f29",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "b8a817d637b3c8cf3267640be8e9a30dc294ecd1",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formCAD/0.84.1/form-app.json",
+                  "bytes": 2247,
+                  "sha256": "d8589000ae2feecaf018eb05aec4d678e1dd9dfd2c1988c470bb3431877de640"
+                },
+                "skills": {
+                  "file": "formCAD-skills-v0.84.1.zip",
+                  "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-skills-v0.84.1.zip",
+                  "bytes": 71453,
+                  "sha256": "22188d83941c74aabdf6b2a78a0962397c16e1f3934f4aab7e4c83a63b46ea22"
+                }
+              }
+            },
             {
               "version": "0.68.0",
               "published": "2026-12-16T18:10:58Z",
@@ -3323,109 +3436,6 @@
                   "url": "https://dl.formai.studio/formCAD/0.65.0/formCAD-skills-v0.65.0.zip",
                   "bytes": 51930,
                   "sha256": "e8cf9694910b38ece474140931e1d0ee23326c6ba252309b53b072e07404e715"
-                }
-              }
-            },
-            {
-              "version": "0.64.0",
-              "published": "2026-12-14T05:07:10Z",
-              "notes": "This release carries 0.35.0 to 0.63.1 as well, which were never published on their own. FormCAD gains a whole BIM studio, reads and writes DWG on its own, and runs in a browser tab.\n\nNew\n- The BIM studio: open, federate and check IFC models with IDS and BCF, and author a building in FormCAD itself, with storeys, grids, walls, slabs, roofs, stairs, doors, windows and parametric objects, exported as IFC2X3, IFC4 or IFC4X3.\n- Sheets: plans, sections and elevations drawn from the model that follow every change, sheets with title blocks, and the whole set published as one PDF or as DXF or DWG files.\n- Concept, Site and Systems: masses that become buildings, sun studies, terrain, alignments, corridors, grading and drainage with LandXML, and ducts and pipes sized by rule.\n- Steel and reinforcement: catalogue profiles, connections placed by rule, NC1 files and shop drawings, bending schedules, and structural analysis with steel checked to EN 1993-1-1.\n- Review, Takeoff and Coordinate: drawing sets with markups and stamps, quantities with costs, clash sets, punch lists, and BCF 2.1 and 3.0 with a BCF API server.\n- Perform: thermal zones, gbXML, EnergyPlus runs and embodied carbon from a bundled library of 481 ÖKOBAUDAT datasets.\n- Teamwork: host a project on your own network over https, with live edits, reserved elements and shared review sessions. Knowledge spaces let the assistant search your practice's own documents.\n- DWG: FormCAD reads R13 to 2018 drawings and writes DWG 2000 to 2018 with its own code, no converter needed, keeping multileaders, tables, regions, 3D solids and more.\n- Parts and manufacture: tolerance stack-up, a part sized from a described load, motion studies, Rebuild and Unroll Surface, and posts for Fanuc, Haas, Mach3, Mach4, Sinumerik and Heidenhain controllers.\n- Fields in text and block attributes show live values such as the file name, the date or an object's area.\n- formCAD runs in a browser tab with nothing installed, opening and saving files on your own disk.\n\nChanged\n- Security: every /api route needs the FormCAD window's key, so an outside agent always meets the permission question.\n\nFixed\n- FormCAD opens again after it has been closed (issue 44, seen on Windows 11). A lock left behind by the engine could make the next start think FormCAD was still running.\n- Windows: the engine started again, after failing on a missing time zone database.\n- Solids in R14 drawings, and regions and 3D solids in DXF saves, are no longer lost.\n- Hollow, channel, tee and angle sections were analysed as solid rectangles.\n- A dozen fixes from 0.35.0, among them FROM offsets, arc areas, R12 DXF polylines, mesh detail and pocket corners.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formCAD-0.64.0-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formCAD/0.64.0/formCAD-0.64.0-linux-x64.AppImage",
-                  "bytes": 214411768,
-                  "sha256": "bcfa55af25e624e6045a868ee1cbc3b447838801ef1df4eb622467c85999cda4",
-                  "minimum_os": "glibc 2.35"
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formCAD-0.64.0-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formCAD/0.64.0/formCAD-0.64.0-linux-x64.deb",
-                  "bytes": 168907382,
-                  "sha256": "8aac9fd3d285f117003ab03553552d11fed9286efac05f7d694571dc8d7f4a33",
-                  "minimum_os": "glibc 2.35"
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formCAD-0.64.0-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formCAD/0.64.0/formCAD-0.64.0-linux-x64.rpm",
-                  "bytes": 431649669,
-                  "sha256": "a90e8465d453b6e0557cf84e2015155983dbb684dd087aa3db0b830256f36645",
-                  "minimum_os": "glibc 2.35"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formCAD-0.64.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formCAD/0.64.0/formCAD-0.64.0-macos-arm64.dmg",
-                  "bytes": 89942384,
-                  "sha256": "ad219cbd3e268d24b6f3025265e473461bd20afc3a465298f2577e3a02c71300",
-                  "minimum_os": "macOS 14"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formCAD-0.64.0-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formCAD/0.64.0/formCAD-0.64.0-macos-x64.dmg",
-                  "bytes": 87138258,
-                  "sha256": "d5230c25fb2f4d0dc4b68d84faaded5770f9b372561b627bbdbc186ea059bd3b",
-                  "minimum_os": "macOS 14"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formCAD-0.64.0-windows-x64-portable.zip",
-                  "url": "https://dl.formai.studio/formCAD/0.64.0/formCAD-0.64.0-windows-x64-portable.zip",
-                  "bytes": 108440680,
-                  "sha256": "87ff538708b56b4fbf51628aeb4194b7d2e55dad9050642acf707a8e24e5b912",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formCAD-0.64.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formCAD/0.64.0/formCAD-0.64.0-windows-x64-setup.exe",
-                  "bytes": 80482400,
-                  "sha256": "6722cf6e44d62ae0d573efbcf819b8c2e18c9c8e09e6c9b7015000849fb6406c",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formCAD-0.64.0-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formCAD/0.64.0/formCAD-0.64.0-windows-x64.msi",
-                  "bytes": 108048384,
-                  "sha256": "914aa8bce9cd17c58c607c8d6db3af255dba36f11579784d3d01c0f84f234523",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "79a34026df2faf68c94e3df971f275b1c53f3d6f",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formCAD/0.64.0/form-app.json",
-                  "bytes": 2047,
-                  "sha256": "08f6439444976c6478cbbb34284247ff0f0869a864d942c9d10ef0a0d82eb73b"
-                },
-                "skills": {
-                  "file": "formCAD-skills-v0.64.0.zip",
-                  "url": "https://dl.formai.studio/formCAD/0.64.0/formCAD-skills-v0.64.0.zip",
-                  "bytes": 51930,
-                  "sha256": "dd8e15c4aaaab9810e68b673557cf5673e6950093730a3fad083ad09329dc337"
                 }
               }
             }
