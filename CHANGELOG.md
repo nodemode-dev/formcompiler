@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.38.0 · 2026-12-24
+
+- Android: the APK a release builds is now also run. A new job, `android check`, installs it unchanged on an emulated Android 14 tablet with formai-binaries' `android-emulation-engine` and reports whether it starts, whether its exports reach the person's storage, whether settings survive a restart, and more. The result is a table in the job summary, with screenshots in the artifact `android-report-<app>`. It is a report: a fault is a warning and no release waits for it. FormBlocks is the first app with a profile; any other app is skipped with a notice until it has one.
+- The 550 tests pass.
+
 ## v0.37.2 · 2026-12-23
 
 - The binaries workflow builds FormCAD's third worker, `bim` (IfcOpenShell, GPL, a separate program the app downloads). Its archives are named `bim-gpl-<release>-<triple>` and its release `bim-<release>`; the signed program also runs its own check, which writes, meshes and clashes two boxes, before it is recorded. Kernel and mesher are unchanged.

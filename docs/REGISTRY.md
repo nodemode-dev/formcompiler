@@ -72,6 +72,8 @@ Each extra is a job on its own runner with the app checked out at the compile co
 
 Every app with an Android build has one extra named `android`: `ubuntu-24.04`, `experimental` true, Node 22, Java 17, the Android SDK, Rust with `aarch64-linux-android`, Python 3.13 for a Python engine or `go` for a Go server, `run` `setup/build_android "$FORMCOMPILER_VERSION"` and `artifacts` `release-dist/*.apk`. The app's own script installs the NDK it pins, builds `<app>-<version>-android-arm64.apk` with `minSdk` 34, and fetches FFmpeg and the other formai-binaries programs for `aarch64-linux-android` at build time. An extra stays `experimental` until its APK builds well, then the entry sets it to `false`.
 
+After the extras, the `android check` job runs that APK on an emulated Android 14 tablet with formai-binaries' [`android-emulation-engine`](https://github.com/nodemode-dev/formai-binaries/tree/main/android-emulation-engine) when the engine has a profile for the app (`apps/<app>.json` there, named as the entry here). The report is in the job summary and in the artifact `android-report-<app>`. A fault is a warning: no release waits for this job or fails on it.
+
 | Field | Type | Meaning |
 | --- | --- | --- |
 | `name` | string | Short name, `[a-z0-9-]+`, unique in the app. |
