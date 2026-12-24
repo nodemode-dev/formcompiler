@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.38.1 · 2026-12-24
+
+- Android: an optional extra whose build stops on a download or network fault tries again by itself, up to three times, after one minute and then four, each time from a clean checkout. FormMorpheus 1.1.1 went out without its APK because Maven Central answered 429 for some minutes. A fault in the app's own code is not tried again, the job never runs into its time limit for a retry, and the last try's own error stays the last thing in the log.
+- A release made without an optional file now says so: a new last job, `optional files`, puts a warning on the run and writes in its summary which job to run again, with a link and the exact command. Only that job and the ones after it run, the desktop builds stay, and the draft gets the file with new checksums. A published release is still never changed.
+- The 550 tests pass.
+
 ## v0.38.0 · 2026-12-24
 
 - Android: the APK a release builds is now also run. A new job, `android check`, installs it unchanged on an emulated Android 14 tablet with formai-binaries' `android-emulation-engine` and reports whether it starts, whether its exports reach the person's storage, whether settings survive a restart, and more. The result is a table in the job summary, with screenshots in the artifact `android-report-<app>`. It is a report: a fault is a warning and no release waits for it. FormBlocks is the first app with a profile; any other app is skipped with a notice until it has one.
