@@ -1,7 +1,7 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2026-12-25T02:55:34Z",
+  "generated": "2026-12-25T04:14:41Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
@@ -2895,118 +2895,231 @@
       },
       "channels": {
         "stable": {
-          "version": "0.85.1",
-          "published": "2026-12-24T23:14:09Z",
-          "notes": "This release carries 0.85.0 as well, which was never published on its own. The installed app opens IFC files, and FormCAD offers the new build of its 3D kernel.\n\nNew\n- IFC in the installed app: Install BIM worker, in the BIM models panel, downloads the worker, release 0.9.0, on macOS, Windows and Linux. With it the installed app opens, links, edits and saves IFC files and runs IDS checks, clash checks, model checks and comparisons. Before, no worker was published, so an installed app could not open IFC files.\n\nChanged\n- Install kernel downloads build 8.0.1-2, and FormCAD offers it to everyone who has an older one. It cuts holes into parts with many of them faster and keeps the colours of single faces in STEP and IGES.\n\nFixed\n- Colours of whole bodies in STEP and IGES look the same in FormCAD and in other programs. Before, files went out lighter and came in darker.\n- A solid that was shown before no longer stops the kernel when it goes to 3DM or to a tool that bends it.",
+          "version": "0.85.2",
+          "published": "2026-12-25T03:56:43Z",
+          "notes": "A small release about the licence details of the optional downloads. The app works as in 0.85.1.\n\nFixed\n- The parts lists published with the 3D kernel, the mesher and the BIM worker name the licence of the whole download and of every part in it.\n- The README no longer names DWG tools to install: FormCAD reads and writes DWG itself.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formCAD-0.85.1-android-arm64.apk",
-              "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-android-arm64.apk",
-              "bytes": 75066680,
-              "sha256": "a3dffe5a298d48ccbcfdb2bc718dc6a818bf0dc5a4b45850d46bba20ac0b4263",
+              "file": "formCAD-0.85.2-android-arm64.apk",
+              "url": "https://dl.formai.studio/formCAD/0.85.2/formCAD-0.85.2-android-arm64.apk",
+              "bytes": 75069072,
+              "sha256": "704c4d58c5961d5f02ebd6257205974265d25227ccb29702ef52583abe78b5f3",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formCAD-0.85.1-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-linux-x64.AppImage",
-              "bytes": 236055032,
-              "sha256": "9a4a59ac13e9802bb76111e2c21226dde0b345bcb7b2e6d7582b2c854cf85025",
+              "file": "formCAD-0.85.2-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formCAD/0.85.2/formCAD-0.85.2-linux-x64.AppImage",
+              "bytes": 236050936,
+              "sha256": "e853b0bd613ef5764054c49a31ce20d2ff71e43b1e77f857cdd8ccc350510c7d",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formCAD-0.85.1-linux-x64.deb",
-              "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-linux-x64.deb",
-              "bytes": 191744886,
-              "sha256": "dc7328146ccf62430fc62ce9bc000747b1ab422da13cefead3e893bd7c002a8a",
+              "file": "formCAD-0.85.2-linux-x64.deb",
+              "url": "https://dl.formai.studio/formCAD/0.85.2/formCAD-0.85.2-linux-x64.deb",
+              "bytes": 191742742,
+              "sha256": "02bb728d8d169d53442b89a6731659c00249b4aae4b9912088a15bedbe6363a1",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formCAD-0.85.1-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-linux-x64.rpm",
-              "bytes": 477443505,
-              "sha256": "8237f528afa13189f257791e55d05472bb4e31e8f157a8eeeb7d1ce54f69d934",
+              "file": "formCAD-0.85.2-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formCAD/0.85.2/formCAD-0.85.2-linux-x64.rpm",
+              "bytes": 477443649,
+              "sha256": "45850ac5d63fd68f0fe97cbbe1ae37c2ebe0f21b5472351df54c61813375eca3",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formCAD-0.85.1-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-macos-arm64.dmg",
-              "bytes": 116998127,
-              "sha256": "ea0db6796293003e2e1bcc9d1de9fdcf25a29b6cfa773c819dbf41ca6e7cb1ad",
+              "file": "formCAD-0.85.2-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formCAD/0.85.2/formCAD-0.85.2-macos-arm64.dmg",
+              "bytes": 116990991,
+              "sha256": "8db8789cb37d02131a5225d019355381191025753dfeefc8e2630a4ddca6f832",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formCAD-0.85.1-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-macos-x64.dmg",
-              "bytes": 112606843,
-              "sha256": "d86808ba6b2689dd570d2a89764855c68a3e3e13bfa625f8aa37ddfa68c315f5",
+              "file": "formCAD-0.85.2-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formCAD/0.85.2/formCAD-0.85.2-macos-x64.dmg",
+              "bytes": 112612675,
+              "sha256": "1e84691c10fe7cfaabd9a58fcdbd8cf2ba291b9dac148432b16e81bb4428bc2e",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formCAD-0.85.1-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-windows-x64-portable.zip",
-              "bytes": 136424423,
-              "sha256": "3bcc873afff7bdb3958a125df242a5bdd4b930a6c38f06fbead395600c9b8cb9",
+              "file": "formCAD-0.85.2-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formCAD/0.85.2/formCAD-0.85.2-windows-x64-portable.zip",
+              "bytes": 136424270,
+              "sha256": "a088be74d90b13feed898bbac203edad80e2136b06e22243dfa1c8c89921bd91",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formCAD-0.85.1-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-windows-x64-setup.exe",
-              "bytes": 101735160,
-              "sha256": "2af20faab3f8ac8f0664301869c007228d76566d740ebf8594124928198dff3d",
+              "file": "formCAD-0.85.2-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formCAD/0.85.2/formCAD-0.85.2-windows-x64-setup.exe",
+              "bytes": 101746760,
+              "sha256": "584bd6da83140885ab9bd6082b3e55dfe8d393559ea70cf95b13dc3d52227d84",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formCAD-0.85.1-windows-x64.msi",
-              "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-windows-x64.msi",
-              "bytes": 136003584,
-              "sha256": "4475ac4f8157dc3fa1202e123d438ae9853dee323c1a4c1b80b294c02bcb2524",
+              "file": "formCAD-0.85.2-windows-x64.msi",
+              "url": "https://dl.formai.studio/formCAD/0.85.2/formCAD-0.85.2-windows-x64.msi",
+              "bytes": 135987200,
+              "sha256": "e48a84242d9cd4baaaf95fdbc5c60a5f8cdcfb354b659cbd19d666dfade5dc3b",
               "minimum_os": ""
             }
           ],
-          "commit": "efd8f6715230be403b1e7a8dcba391e13227df03",
+          "commit": "fca5652d04a2c68722e1575093f2459a26d71300",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formCAD/0.85.1/form-app.json",
+              "url": "https://dl.formai.studio/formCAD/0.85.2/form-app.json",
               "bytes": 2247,
-              "sha256": "27d13381f9368ae30929746c9ed1678bcf290949c27e417b3c7e883ea808e204"
+              "sha256": "e455d9199cc8059c85bf08d6bf2603026eada49234c6d8f50a219ec04c8210db"
             },
             "skills": {
-              "file": "formCAD-skills-v0.85.1.zip",
-              "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-skills-v0.85.1.zip",
+              "file": "formCAD-skills-v0.85.2.zip",
+              "url": "https://dl.formai.studio/formCAD/0.85.2/formCAD-skills-v0.85.2.zip",
               "bytes": 71453,
-              "sha256": "6638eb2e2171c53a741e20fafe5a7f544a82e7bbb42446b2769fff9cd6984f97"
+              "sha256": "55081b28b279d06f7014cc8468320359624bd097352880bfd04b2962e90e402d"
             }
           },
           "history": [
+            {
+              "version": "0.85.1",
+              "published": "2026-12-24T23:14:09Z",
+              "notes": "This release carries 0.85.0 as well, which was never published on its own. The installed app opens IFC files, and FormCAD offers the new build of its 3D kernel.\n\nNew\n- IFC in the installed app: Install BIM worker, in the BIM models panel, downloads the worker, release 0.9.0, on macOS, Windows and Linux. With it the installed app opens, links, edits and saves IFC files and runs IDS checks, clash checks, model checks and comparisons. Before, no worker was published, so an installed app could not open IFC files.\n\nChanged\n- Install kernel downloads build 8.0.1-2, and FormCAD offers it to everyone who has an older one. It cuts holes into parts with many of them faster and keeps the colours of single faces in STEP and IGES.\n\nFixed\n- Colours of whole bodies in STEP and IGES look the same in FormCAD and in other programs. Before, files went out lighter and came in darker.\n- A solid that was shown before no longer stops the kernel when it goes to 3DM or to a tool that bends it.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formCAD-0.85.1-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-android-arm64.apk",
+                  "bytes": 75066680,
+                  "sha256": "a3dffe5a298d48ccbcfdb2bc718dc6a818bf0dc5a4b45850d46bba20ac0b4263",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formCAD-0.85.1-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-linux-x64.AppImage",
+                  "bytes": 236055032,
+                  "sha256": "9a4a59ac13e9802bb76111e2c21226dde0b345bcb7b2e6d7582b2c854cf85025",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formCAD-0.85.1-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-linux-x64.deb",
+                  "bytes": 191744886,
+                  "sha256": "dc7328146ccf62430fc62ce9bc000747b1ab422da13cefead3e893bd7c002a8a",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formCAD-0.85.1-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-linux-x64.rpm",
+                  "bytes": 477443505,
+                  "sha256": "8237f528afa13189f257791e55d05472bb4e31e8f157a8eeeb7d1ce54f69d934",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formCAD-0.85.1-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-macos-arm64.dmg",
+                  "bytes": 116998127,
+                  "sha256": "ea0db6796293003e2e1bcc9d1de9fdcf25a29b6cfa773c819dbf41ca6e7cb1ad",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formCAD-0.85.1-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-macos-x64.dmg",
+                  "bytes": 112606843,
+                  "sha256": "d86808ba6b2689dd570d2a89764855c68a3e3e13bfa625f8aa37ddfa68c315f5",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formCAD-0.85.1-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-windows-x64-portable.zip",
+                  "bytes": 136424423,
+                  "sha256": "3bcc873afff7bdb3958a125df242a5bdd4b930a6c38f06fbead395600c9b8cb9",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formCAD-0.85.1-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-windows-x64-setup.exe",
+                  "bytes": 101735160,
+                  "sha256": "2af20faab3f8ac8f0664301869c007228d76566d740ebf8594124928198dff3d",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formCAD-0.85.1-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-0.85.1-windows-x64.msi",
+                  "bytes": 136003584,
+                  "sha256": "4475ac4f8157dc3fa1202e123d438ae9853dee323c1a4c1b80b294c02bcb2524",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "efd8f6715230be403b1e7a8dcba391e13227df03",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formCAD/0.85.1/form-app.json",
+                  "bytes": 2247,
+                  "sha256": "27d13381f9368ae30929746c9ed1678bcf290949c27e417b3c7e883ea808e204"
+                },
+                "skills": {
+                  "file": "formCAD-skills-v0.85.1.zip",
+                  "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-skills-v0.85.1.zip",
+                  "bytes": 71453,
+                  "sha256": "6638eb2e2171c53a741e20fafe5a7f544a82e7bbb42446b2769fff9cd6984f97"
+                }
+              }
+            },
             {
               "version": "0.84.1",
               "published": "2026-12-24T09:14:02Z",
@@ -3333,109 +3446,6 @@
                   "url": "https://dl.formai.studio/formCAD/0.66.0/formCAD-skills-v0.66.0.zip",
                   "bytes": 51930,
                   "sha256": "258e758211dd4fb6f231780061972327005331f222c9dc5403fb726e2063fe67"
-                }
-              }
-            },
-            {
-              "version": "0.65.0",
-              "published": "2026-12-14T12:54:50Z",
-              "notes": "Structural analysis grows up: second order, buckling, plates, and concrete and timber design. DWG goes back to release 2.\n\nNew\n- Structural analysis: second order (P-Delta) per case and combination, and buckling with critical load factors and each mode shape in the 3D view.\n- Slabs and walls can be analysed as plates with the columns and beams, with deflection, moments, stresses and required reinforcement coloured on the building.\n- Member design for concrete to EN 1992-1-1 or ACI 318-19, and timber to EN 1995-1-1 or NDS 2018, including glulam.\n- EnergyPlus 26.2.0 installs from the Perform panel, checked file by file, when the computer has none.\n- DWG: drawings from release 2 to R12 open with the built-in reader, and lights, cameras and OLE objects come in, are drawn as symbols and are kept in saves.\n\nImproved\n- DWG 2004 to 2010 saves keep every solid, and blends, sweeps with laws and thread flanks are drawn as surfaces.\n\nFixed\n- Solids stored as text in DWG 2004 and later were dropped on opening.\n- Re-saved DWG files with lights could not be read by some other programs.\n- The DWG writer dropped OLE objects, and a tab in a solid's data broke it in a DXF R2000 save.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formCAD-0.65.0-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formCAD/0.65.0/formCAD-0.65.0-linux-x64.AppImage",
-                  "bytes": 214850040,
-                  "sha256": "aa4ed96a879f3b4347949b9a053e07c7ebf7590d4ffc1748cacfa7f34197ad22",
-                  "minimum_os": "glibc 2.35"
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formCAD-0.65.0-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formCAD/0.65.0/formCAD-0.65.0-linux-x64.deb",
-                  "bytes": 169414592,
-                  "sha256": "c554656778dd12429b502931290bff62cbf193db83072bf7688238b468bafd78",
-                  "minimum_os": "glibc 2.35"
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formCAD-0.65.0-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formCAD/0.65.0/formCAD-0.65.0-linux-x64.rpm",
-                  "bytes": 432428941,
-                  "sha256": "09b617c7646d1c4cc6f01c2d9b9d3e8fbf73c0cd2bf0d6cc20de690fb8f65155",
-                  "minimum_os": "glibc 2.35"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formCAD-0.65.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formCAD/0.65.0/formCAD-0.65.0-macos-arm64.dmg",
-                  "bytes": 90451846,
-                  "sha256": "65322876b9a562b3d4a567eda07df624c2977141b3980c481fe57a8d268e44eb",
-                  "minimum_os": "macOS 14"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formCAD-0.65.0-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formCAD/0.65.0/formCAD-0.65.0-macos-x64.dmg",
-                  "bytes": 87617383,
-                  "sha256": "a1d10eb311bfec9ad40c8452d687a48a70d8f4ca62351f158402ac6bcf0e8a76",
-                  "minimum_os": "macOS 14"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formCAD-0.65.0-windows-x64-portable.zip",
-                  "url": "https://dl.formai.studio/formCAD/0.65.0/formCAD-0.65.0-windows-x64-portable.zip",
-                  "bytes": 108931733,
-                  "sha256": "b53a12ceb724052765b33a320cbcb96f4d0d0220efa11689528ae56f7e9b2421",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formCAD-0.65.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formCAD/0.65.0/formCAD-0.65.0-windows-x64-setup.exe",
-                  "bytes": 80937192,
-                  "sha256": "cb4c752b43db716a38b8d87ee2aa95e56a72df9ccb03a75d89bb5f7339436e99",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formCAD-0.65.0-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formCAD/0.65.0/formCAD-0.65.0-windows-x64.msi",
-                  "bytes": 108519424,
-                  "sha256": "0af156f73624e7f7760aaa85a20244bebcd63a3cb488383967a6508afb10b57b",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "04458429686218d547249bd3e1f3ac19e9746ec2",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formCAD/0.65.0/form-app.json",
-                  "bytes": 2047,
-                  "sha256": "76ce92a7006d4a873af924cca32d82bb5ec6b5b0ca5075c119caa28709426d10"
-                },
-                "skills": {
-                  "file": "formCAD-skills-v0.65.0.zip",
-                  "url": "https://dl.formai.studio/formCAD/0.65.0/formCAD-skills-v0.65.0.zip",
-                  "bytes": 51930,
-                  "sha256": "e8cf9694910b38ece474140931e1d0ee23326c6ba252309b53b072e07404e715"
                 }
               }
             }
@@ -11847,118 +11857,231 @@
       },
       "channels": {
         "stable": {
-          "version": "0.23.1",
-          "published": "2026-12-25T02:37:03Z",
-          "notes": "This release carries 0.23.0 as well, which was never published on its own. Handles come out of any point, outlines are checked while you draw, the pencil redraws what is there, a variable font starts from a style name (issue 31), and imported OTF and TTF fonts build as they come in.\n\nNew\n- Pull handles out of a point: hold Alt and drag a corner or any point without handles, and they come out with the pointer; Shift keeps 45 degree steps. Add handles, Remove handles and Balance are in the inspector and the Path menu, and double-clicking a corner between two lines makes it smooth.\n- Slide a point: hold Alt and Shift and drag a point along its outline. The shape stays.\n- Tunni Lines: a dashed line joins the two handles of a selected curve. Drag it to make the curve tighter or softer, hold Shift to even the handles, double-click it to balance them.\n- Outline check: FormMark rings what may be wrong as you draw, from missing extremes to handles that are too long, and Fix repairs one problem or all of them. Font, Outline Audit does it for the whole font.\n- Pencil: draw over an outline to redraw that part, or from the end of an open contour to carry it on. Freehand strokes come out smoother, with fewer points.\n- Guides that hold points: double-click a guide and it holds every point and handle on it, so dragging the guide moves them all.\n- Line Measurements: select a point to read the length and angle of the straight lines beside it and the point's position.\n- Adaptive and Sidebearings, two switches over the canvas: neighbouring smooth points move part of the way with the one you move, and a glyph keeps its sidebearings while its outline changes.\n- Variable fonts: Add variation makes a master from a style name such as Condensed or Bold, with a first sketch of every glyph, and Add as master takes another font file of the family. Match masters gives every glyph the same points in all masters, and Make from stops makes the instances.\n- While you edit: a map of the design space, axes that play back and forth, places beyond the masters, and a strip with your text in seven steps, all following the point you drag.\n\nChanged\n- Holding Alt before you drag a point without handles now pulls handles. To measure the drag, press Alt once it has started.\n\nFixed\n- Fonts with small capitals or alternates, such as Work Sans, Arsenal SC and Big Shoulders, build after you import them. Before, the build stopped with \"Already defined substitution\" when two glyphs claimed the same letter; each letter now gets one replacement. Icon sets where two icons share a ligature word build too.\n- Fonts with TrueType curves build as OTF and TTF, and the hinting preview shows their glyphs. Before, both stopped with an error unless you converted the curves first.\n- Contours with TrueType curves that overlap nothing keep all their points in the built font, so hints you set by hand stay on them. When one glyph's overlaps cannot be merged, the font is built with that glyph as drawn, and the note names it.\n- Correct Path Direction no longer turns a part that only overlaps another, which cut a hole in letters such as an H drawn in three pieces.\n- Check Compatibility no longer reports contours in another order when they are in order.\n- Built variable fonts carry the names of the places on their axes, such as Condensed and Bold, so apps can show them.",
+          "version": "0.24.0",
+          "published": "2026-12-25T03:56:44Z",
+          "notes": "This release carries 0.23.2 as well, which was never published on its own. FormMark starts on Android (issue 32), and there projects and exports are saved where you choose and show up in the Files app, with no permission needed. A project can now also be one packed file on every system.\n\nNew\n- A project can be one .fmark file: File, Save Packed Copy, on every system. FormMark opens it like any project, on a computer, a tablet or a phone.\n- Android: Save As asks where to put the project and writes one .fmark file there, and Save writes to that file again. Projects also open from the Files app and from other apps, and FormMark asks first when the open project has unsaved changes.\n- Android: after any export, a list shows the files with Save, Share and Save All. This covers Build Font, icon fonts, Export Icons, Batch Export, UFO, VFJ, SFD, BDF and EOT, library icons, scripts and action sets.\n\nFixed\n- Android: FormMark opens. Every earlier Android release stopped at \"FormMark could not start its engine\", because two libraries it needs were left out of the app.\n- Android: saved projects and most exports went into FormMark's own folder, which the Files app cannot see, and Save All on exported icons saved nothing.\n- Android: FormMark no longer says a file is saved before it is, or when you cancel.\n- Android: icons export as WebP, and a glyph added by name, such as A or aacute, gets its Unicode value, as on a computer.\n- Android: the theme, language, layout and other settings are still there after a restart, and after a while in the background the window shows the project as it is now.\n- Android: a list with a search field stays open when the keyboard comes, and points, handles, guides and buttons are easier to catch with a finger. A mouse or trackpad is as exact as before.\n- Phones: Undo, Redo, search and Preferences are back on screen, and the glyph editor has room to draw, with the inspector under it.\n- Your own change shows at once even when the window lost touch with the engine, and long builds and exports are no longer reported as \"did not answer in time\".\n- Build Font no longer shows a \"Save All to This Device\" button on computers, where it did nothing.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formmark-0.23.1-android-arm64.apk",
-              "url": "https://dl.formai.studio/formmark/0.23.1/formmark-0.23.1-android-arm64.apk",
-              "bytes": 36124605,
-              "sha256": "75cd09026f0287a9657e43bb29acb3db34f30283c69ac8aadcf2b355ebc3bf7e",
+              "file": "formmark-0.24.0-android-arm64.apk",
+              "url": "https://dl.formai.studio/formmark/0.24.0/formmark-0.24.0-android-arm64.apk",
+              "bytes": 36351857,
+              "sha256": "e12adb8822295308a4901bf5684c01bd8297eb36ce514fb8a7cf24975dc69564",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formmark-0.23.1-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formmark/0.23.1/formmark-0.23.1-linux-x64.AppImage",
-              "bytes": 158153208,
-              "sha256": "930c31a7b33f667c044150eef570f4d44a0a2b14492586dff4befe89c28f3a2b",
+              "file": "formmark-0.24.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formmark/0.24.0/formmark-0.24.0-linux-x64.AppImage",
+              "bytes": 158198264,
+              "sha256": "0c245af96c319652aaeecb0561a9352b23c14ad461cc399775f1024096466f0c",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formmark-0.23.1-linux-x64.deb",
-              "url": "https://dl.formai.studio/formmark/0.23.1/formmark-0.23.1-linux-x64.deb",
-              "bytes": 90698592,
-              "sha256": "0efa0178fee8b930d7fc52d7327b5217fc99ce9fefd848d23fb61322028d0e3b",
+              "file": "formmark-0.24.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formmark/0.24.0/formmark-0.24.0-linux-x64.deb",
+              "bytes": 90756696,
+              "sha256": "84e7a9c1208b69012402e3eebbb308699e993eddeceb87dc335b083c1c320036",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formmark-0.23.1-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formmark/0.23.1/formmark-0.23.1-linux-x64.rpm",
-              "bytes": 90702231,
-              "sha256": "c2f8176b79ec78b61d24a62185b280719b46ec0e4451c6d69905769b378e6138",
+              "file": "formmark-0.24.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formmark/0.24.0/formmark-0.24.0-linux-x64.rpm",
+              "bytes": 90756929,
+              "sha256": "1d429dd49bff23a00ebae39e18854bbea86041ce9d11216ec2ae70db249a0862",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formmark-0.23.1-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formmark/0.23.1/formmark-0.23.1-macos-arm64.dmg",
-              "bytes": 57943253,
-              "sha256": "9d19c7744ee8375a1abf17f56b50d7e0aa3e991e40d5d3caaf57c6634ec5dbc3",
+              "file": "formmark-0.24.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formmark/0.24.0/formmark-0.24.0-macos-arm64.dmg",
+              "bytes": 58009347,
+              "sha256": "1298e3b8cec804bc170d9fd3d5dca28a7aa8c162ae5e59506398463d07473ec5",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formmark-0.23.1-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formmark/0.23.1/formmark-0.23.1-macos-x64.dmg",
-              "bytes": 60959457,
-              "sha256": "f9cad35638d7ea896574a41a975350ae341be4f8669afc63b73f0e135d096784",
+              "file": "formmark-0.24.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formmark/0.24.0/formmark-0.24.0-macos-x64.dmg",
+              "bytes": 61010755,
+              "sha256": "7ebad0033737e12cbb6d512a6980485a6b1e9e807cf9c939e189aa3598847fee",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formmark-0.23.1-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formmark/0.23.1/formmark-0.23.1-windows-x64-portable.zip",
-              "bytes": 53938854,
-              "sha256": "b77185154832c8cce4c19ec3659f20cc6986dcd8e9e7a187b0f6cefdb41f42e5",
+              "file": "formmark-0.24.0-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formmark/0.24.0/formmark-0.24.0-windows-x64-portable.zip",
+              "bytes": 53993025,
+              "sha256": "2e444949829e0fc4a7fd0829dbe3ca424d8ae41c0bc0c2ead6955c93b1957e89",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formmark-0.23.1-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formmark/0.23.1/formmark-0.23.1-windows-x64-setup.exe",
-              "bytes": 40800224,
-              "sha256": "5dddb88d7d2ad8aef586de0c6afee05967fe3d2fb884e7c343df425842d160fc",
+              "file": "formmark-0.24.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formmark/0.24.0/formmark-0.24.0-windows-x64-setup.exe",
+              "bytes": 40850088,
+              "sha256": "9385d68575f2363ea9b6d6903e48331c6e517dd07c96084e40c46a06f5790d42",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formmark-0.23.1-windows-x64.msi",
-              "url": "https://dl.formai.studio/formmark/0.23.1/formmark-0.23.1-windows-x64.msi",
-              "bytes": 53989376,
-              "sha256": "92bc9ede39a742b82dda1f846857dddcbc50f0232d0c9e999e668d8e6596f8a4",
+              "file": "formmark-0.24.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/formmark/0.24.0/formmark-0.24.0-windows-x64.msi",
+              "bytes": 54042624,
+              "sha256": "41371cc43a29a36e3ae63bc774042e9c8040e5617ce7bf24224d7d3350373447",
               "minimum_os": ""
             }
           ],
-          "commit": "293e3a70041469b927c2161fbb92606a2e643c62",
+          "commit": "0ab8b3202d6a42952af2df25ff9bc8e9a0441768",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formmark/0.23.1/form-app.json",
+              "url": "https://dl.formai.studio/formmark/0.24.0/form-app.json",
               "bytes": 4381,
-              "sha256": "3d24d6cc5475039c169d7b208303325a9fc008a09eeafef98df76ee8498905eb"
+              "sha256": "561355f5ee9287fc4b83c765554bd7cbd77fcbea423af753f17151e8a9a1ff3e"
             },
             "skills": {
-              "file": "formmark-skills-v0.23.1.zip",
-              "url": "https://dl.formai.studio/formmark/0.23.1/formmark-skills-v0.23.1.zip",
-              "bytes": 125820,
-              "sha256": "f63f624766b4d0144679ad61581474f64720e2cefffe09f6fc9e166a3035cbee"
+              "file": "formmark-skills-v0.24.0.zip",
+              "url": "https://dl.formai.studio/formmark/0.24.0/formmark-skills-v0.24.0.zip",
+              "bytes": 126739,
+              "sha256": "461e08180f48af974d42f26d1c09df84ae88d6e5ee20a5f60257362d9b0ef0d7"
             }
           },
           "history": [
+            {
+              "version": "0.23.1",
+              "published": "2026-12-25T02:37:03Z",
+              "notes": "This release carries 0.23.0 as well, which was never published on its own. Handles come out of any point, outlines are checked while you draw, the pencil redraws what is there, a variable font starts from a style name (issue 31), and imported OTF and TTF fonts build as they come in.\n\nNew\n- Pull handles out of a point: hold Alt and drag a corner or any point without handles, and they come out with the pointer; Shift keeps 45 degree steps. Add handles, Remove handles and Balance are in the inspector and the Path menu, and double-clicking a corner between two lines makes it smooth.\n- Slide a point: hold Alt and Shift and drag a point along its outline. The shape stays.\n- Tunni Lines: a dashed line joins the two handles of a selected curve. Drag it to make the curve tighter or softer, hold Shift to even the handles, double-click it to balance them.\n- Outline check: FormMark rings what may be wrong as you draw, from missing extremes to handles that are too long, and Fix repairs one problem or all of them. Font, Outline Audit does it for the whole font.\n- Pencil: draw over an outline to redraw that part, or from the end of an open contour to carry it on. Freehand strokes come out smoother, with fewer points.\n- Guides that hold points: double-click a guide and it holds every point and handle on it, so dragging the guide moves them all.\n- Line Measurements: select a point to read the length and angle of the straight lines beside it and the point's position.\n- Adaptive and Sidebearings, two switches over the canvas: neighbouring smooth points move part of the way with the one you move, and a glyph keeps its sidebearings while its outline changes.\n- Variable fonts: Add variation makes a master from a style name such as Condensed or Bold, with a first sketch of every glyph, and Add as master takes another font file of the family. Match masters gives every glyph the same points in all masters, and Make from stops makes the instances.\n- While you edit: a map of the design space, axes that play back and forth, places beyond the masters, and a strip with your text in seven steps, all following the point you drag.\n\nChanged\n- Holding Alt before you drag a point without handles now pulls handles. To measure the drag, press Alt once it has started.\n\nFixed\n- Fonts with small capitals or alternates, such as Work Sans, Arsenal SC and Big Shoulders, build after you import them. Before, the build stopped with \"Already defined substitution\" when two glyphs claimed the same letter; each letter now gets one replacement. Icon sets where two icons share a ligature word build too.\n- Fonts with TrueType curves build as OTF and TTF, and the hinting preview shows their glyphs. Before, both stopped with an error unless you converted the curves first.\n- Contours with TrueType curves that overlap nothing keep all their points in the built font, so hints you set by hand stay on them. When one glyph's overlaps cannot be merged, the font is built with that glyph as drawn, and the note names it.\n- Correct Path Direction no longer turns a part that only overlaps another, which cut a hole in letters such as an H drawn in three pieces.\n- Check Compatibility no longer reports contours in another order when they are in order.\n- Built variable fonts carry the names of the places on their axes, such as Condensed and Bold, so apps can show them.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formmark-0.23.1-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formmark/0.23.1/formmark-0.23.1-android-arm64.apk",
+                  "bytes": 36124605,
+                  "sha256": "75cd09026f0287a9657e43bb29acb3db34f30283c69ac8aadcf2b355ebc3bf7e",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formmark-0.23.1-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formmark/0.23.1/formmark-0.23.1-linux-x64.AppImage",
+                  "bytes": 158153208,
+                  "sha256": "930c31a7b33f667c044150eef570f4d44a0a2b14492586dff4befe89c28f3a2b",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formmark-0.23.1-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formmark/0.23.1/formmark-0.23.1-linux-x64.deb",
+                  "bytes": 90698592,
+                  "sha256": "0efa0178fee8b930d7fc52d7327b5217fc99ce9fefd848d23fb61322028d0e3b",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formmark-0.23.1-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formmark/0.23.1/formmark-0.23.1-linux-x64.rpm",
+                  "bytes": 90702231,
+                  "sha256": "c2f8176b79ec78b61d24a62185b280719b46ec0e4451c6d69905769b378e6138",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formmark-0.23.1-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formmark/0.23.1/formmark-0.23.1-macos-arm64.dmg",
+                  "bytes": 57943253,
+                  "sha256": "9d19c7744ee8375a1abf17f56b50d7e0aa3e991e40d5d3caaf57c6634ec5dbc3",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formmark-0.23.1-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formmark/0.23.1/formmark-0.23.1-macos-x64.dmg",
+                  "bytes": 60959457,
+                  "sha256": "f9cad35638d7ea896574a41a975350ae341be4f8669afc63b73f0e135d096784",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formmark-0.23.1-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formmark/0.23.1/formmark-0.23.1-windows-x64-portable.zip",
+                  "bytes": 53938854,
+                  "sha256": "b77185154832c8cce4c19ec3659f20cc6986dcd8e9e7a187b0f6cefdb41f42e5",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formmark-0.23.1-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formmark/0.23.1/formmark-0.23.1-windows-x64-setup.exe",
+                  "bytes": 40800224,
+                  "sha256": "5dddb88d7d2ad8aef586de0c6afee05967fe3d2fb884e7c343df425842d160fc",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formmark-0.23.1-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formmark/0.23.1/formmark-0.23.1-windows-x64.msi",
+                  "bytes": 53989376,
+                  "sha256": "92bc9ede39a742b82dda1f846857dddcbc50f0232d0c9e999e668d8e6596f8a4",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "293e3a70041469b927c2161fbb92606a2e643c62",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formmark/0.23.1/form-app.json",
+                  "bytes": 4381,
+                  "sha256": "3d24d6cc5475039c169d7b208303325a9fc008a09eeafef98df76ee8498905eb"
+                },
+                "skills": {
+                  "file": "formmark-skills-v0.23.1.zip",
+                  "url": "https://dl.formai.studio/formmark/0.23.1/formmark-skills-v0.23.1.zip",
+                  "bytes": 125820,
+                  "sha256": "f63f624766b4d0144679ad61581474f64720e2cefffe09f6fc9e166a3035cbee"
+                }
+              }
+            },
             {
               "version": "0.22.1",
               "published": "2026-12-24T09:13:37Z",
@@ -12295,119 +12418,6 @@
                   "url": "https://dl.formai.studio/formmark/0.20.0/formmark-skills-v0.20.0.zip",
                   "bytes": 119831,
                   "sha256": "4c2ece4a85479f1d2d51de9ab1fcdf1c00c7aee8db89b7c04ff578086d5b46e9"
-                }
-              }
-            },
-            {
-              "version": "0.19.0",
-              "published": "2026-12-16T18:19:30Z",
-              "notes": "This release carries 0.17.0 to 0.18.0 as well, which were never published on their own. FormMark comes to Android, and gets TrueType hinting by hand with its own autohinter and preview, variable components and skins, drawing and tracing tools, Python scripting, colour fonts in depth, new exports and a kerning audit. It also gets the Form family's Android suite release: language model providers with an Assistant, OpenCode and Ollama beside the other agent programs, and FormMark's own titlebar on Linux and Windows.\n\nNew\n- Android: FormMark for Android 14 or newer on 64-bit Arm, on tablets, Samsung DeX, Chromebooks and phones. The same window and engine run inside the app: the desktop layout on a wide window with a mouse, touch-sized controls on tablets and a compact layout on phones.\n- Android: the app carries ttfautohint, so TrueType hinting works there too.\n- TrueType hinting by hand: hint each glyph per master with zones, links, interpolate, shift, anchor, round and deltas, on both axes. FormMark's own autohinter turns a glyph or the whole font into editable hints, and Build Font chooses no hinting, ttfautohint or FormMark's hints.\n- Hinting preview: the inspector shows the hinted glyph at 6 to 72 pixels per em beside the unhinted one, drawn by FormMark's own TrueType interpreter.\n- Variable components, glyph axes and glyph layers: a component sits at its own place on its base glyph's axes or the font's, with a full transform, and builds keep them as outlines or in a VARC table.\n- Skins: reusable stroke styles turn skeleton paths into filled outlines live, with widths per master, and Expand Skin turns them into plain outlines.\n- Pencil (N), Brush (B) and Polygon (F) tools, background images behind a glyph, and tracing an image into clean outlines with a live preview.\n- Python scripting over the open project, named action sets you record and run on selections, and Batch Export with saved export profiles.\n- Live booleans between a glyph's contours and components that stay editable, and Delta Transform for small caps, superiors, condensed and slanted variants that keep their stems.\n- Snap Suggestions and Quick Measurements on the canvas, with a Canvas section in Preferences to tune them.\n- Colour fonts in depth: gradients written as COLRv1, colour that changes between masters, bitmap colour glyphs (sbix, CBDT/CBLC) and SVG colour glyphs, in fonts as well as icon sets.\n- Exports as UFO 3 with a .designspace, .glyphs, VFJ, SFD, BDF and EOT. Each export says what its format cannot keep.\n- A Kerning Audit tab, right-to-left kerning in reading order, metrics expressions such as =n or =o+10, saved selections, Generate Glyphs, Compare Fonts, Check Glyph Set (36 languages), Match Moves and Stem Analytics.\n- Providers in Preferences, Providers: OpenCode, OpenCode Go, Anthropic, OpenAI, xAI, Google, OpenRouter, Ollama, LM Studio or a provider of your own at any OpenAI-compatible address, each with its model and key.\n- The Assistant, a tab in the agent dock (Window, Assistant), off until you turn it on in Preferences, Providers: it runs FormMark's own commands on the open project, where you see each change and can undo it.\n- OpenCode and Ollama join Claude Code, Codex, Cursor and Antigravity in the agent dock, and ./formmark agents install opencode registers FormMark with OpenCode.\n- Linux and Windows: FormMark draws its own titlebar with the menus, the title and the window buttons, and resizes from every edge. On Linux you can keep the desktop's titlebar instead, with the menus in a row under it.\n\nChanged\n- Grok is now named Grok Build, xAI's name for it.\n- Help holds What FormMark Sends and What the Person Sees, and Edit no longer collects about sixty commands that are not edits.\n- Commands that write files or run code ask you every time an agent calls them.\n\nFixed\n- TrueType hinting works: FormMark downloads ttfautohint 1.8.4 the first time a hinted TrueType font is built, and checks every file against its record.\n...",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "android",
-                  "arch": "arm64",
-                  "kind": "apk",
-                  "file": "formmark-0.19.0-android-arm64.apk",
-                  "url": "https://dl.formai.studio/formmark/0.19.0/formmark-0.19.0-android-arm64.apk",
-                  "bytes": 35925445,
-                  "sha256": "e8fb2ecc523a7c00eb7c56bcdee3de2bbfb2782c525a6c6d7952ec1cae16681c",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formmark-0.19.0-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formmark/0.19.0/formmark-0.19.0-linux-x64.AppImage",
-                  "bytes": 157747704,
-                  "sha256": "3b45d631554d28082b023980987f2aea8b92f8bc327f18d9fa219c7fec9d912e",
-                  "minimum_os": "glibc 2.35"
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formmark-0.19.0-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formmark/0.19.0/formmark-0.19.0-linux-x64.deb",
-                  "bytes": 90289718,
-                  "sha256": "ceb2e53db39619a58a08a92286e60e08c8a0b904e00c0a3f8ab1c9363cc24023",
-                  "minimum_os": "glibc 2.35"
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formmark-0.19.0-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formmark/0.19.0/formmark-0.19.0-linux-x64.rpm",
-                  "bytes": 90287719,
-                  "sha256": "eeaa43e0b75247137ebf099a9f882749f0086a7c186a3c173149aaf05ccab624",
-                  "minimum_os": "glibc 2.35"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formmark-0.19.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formmark/0.19.0/formmark-0.19.0-macos-arm64.dmg",
-                  "bytes": 57490260,
-                  "sha256": "b52b0af5f12675a1ae838a55f2aa836e7a8e1927f69477e68a4f8835bc3ee92a",
-                  "minimum_os": "macOS 14"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formmark-0.19.0-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formmark/0.19.0/formmark-0.19.0-macos-x64.dmg",
-                  "bytes": 60523110,
-                  "sha256": "e783456440228effbf76f9b0d6efe21e5c02c02346ac9259d4d397d44b4053c4",
-                  "minimum_os": "macOS 14"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formmark-0.19.0-windows-x64-portable.zip",
-                  "url": "https://dl.formai.studio/formmark/0.19.0/formmark-0.19.0-windows-x64-portable.zip",
-                  "bytes": 53155829,
-                  "sha256": "52f0105e0fc1c466760c4bb03b55d20545887c8e01f62317e3e8cd5e189d632e",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formmark-0.19.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formmark/0.19.0/formmark-0.19.0-windows-x64-setup.exe",
-                  "bytes": 40364304,
-                  "sha256": "eeb28d24543d4a95453cda69ec7307397329c494956e88a3567cae5ee28153da",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formmark-0.19.0-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formmark/0.19.0/formmark-0.19.0-windows-x64.msi",
-                  "bytes": 53215232,
-                  "sha256": "4e46ecc1b05ec98d2dc84c0eddba1ef7abf1f20527e34e79a82e922530f9eb39",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "d3bc966c8ca30f613ac630dfc6753d46b2e39555",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formmark/0.19.0/form-app.json",
-                  "bytes": 4293,
-                  "sha256": "840d45477addf6fb82bb521e7f414f24a612e1920654c87d0a08d82839d7b061"
-                },
-                "skills": {
-                  "file": "formmark-skills-v0.19.0.zip",
-                  "url": "https://dl.formai.studio/formmark/0.19.0/formmark-skills-v0.19.0.zip",
-                  "bytes": 118851,
-                  "sha256": "55f864f6f38f6fa491bffcda40c181eb578f317f8053a33e9ae61d202211c307"
                 }
               }
             }
