@@ -198,6 +198,11 @@ def run_title(app, version, sha):
     return f"{app} {version} at {sha}"
 
 
+def gate_passed(repo, run):
+    jobs = get(f"/repos/{repo}/actions/runs/{run.get('id')}/jobs?per_page=100").get("jobs", [])
+    return any(job.get("name") == "gate" and job.get("conclusion") == "success" for job in jobs)
+
+
 def dispatch(repo, ref, inputs):
     request("POST", f"/repos/{repo}/actions/workflows/release.yml/dispatches", {"ref": ref, "inputs": inputs})
 

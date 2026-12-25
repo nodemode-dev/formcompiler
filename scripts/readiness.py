@@ -43,7 +43,7 @@ def named_by_a_run(app, version, existing):
                 continue
             if words[-1] == existing and words[1:-2] not in ([], [version]):
                 continue
-            if run.get("status") == "completed" and not gh.gate_refused(repo, run):
+            if run.get("status") == "completed" and gh.gate_passed(repo, run):
                 return True
     except (gh.ApiError, OSError, ValueError):
         return False
