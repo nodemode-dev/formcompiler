@@ -329,7 +329,7 @@ jobs:
         timeout-minutes: 15
         uses: ./actions/linux-packages
         with:
-          packages: flatpak flatpak-builder
+          packages: flatpak flatpak-builder elfutils
           keep: "false"
       - name: Bundle
         id: bundle

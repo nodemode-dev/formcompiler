@@ -125,6 +125,7 @@ def manifest(app_id, command, runtime, version, finish_args, usr):
         "modules": [{
             "name": "app",
             "buildsystem": "simple",
+            "build-options": {"no-debuginfo": True},
             "build-commands": ["cp -a . /app/"],
             "sources": [{"type": "dir", "path": str(usr)}],
         }],
