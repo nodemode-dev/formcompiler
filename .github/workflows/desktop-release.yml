@@ -718,6 +718,7 @@ jobs:
           NAMES: ${{ inputs.file-names }}
           APP: ${{ inputs.app-name }}
           VERSION: ${{ needs.plan.outputs.version }}
+          UPDATER_TAURI: ${{ inputs.updater-tauri }}
         run: >-
           python -I .formcompiler/scripts/stage.py --platform="$STAGE_PLATFORM" --os="$RUNNER_KIND"
           --arch="$ARCH" --updater-key="$UPDATER_KEY" --artifacts="$ARTIFACTS" --out=formcompiler-out
