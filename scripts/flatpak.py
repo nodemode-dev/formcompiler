@@ -12,6 +12,11 @@ from pathlib import Path
 FLATHUB = "https://dl.flathub.org/repo/flathub.flatpakrepo"
 APP_ID = re.compile(r"^[A-Za-z_][A-Za-z0-9_-]*(\.[A-Za-z_][A-Za-z0-9_-]*){2,}$")
 ARCHES = {"x86_64": "x64", "aarch64": "arm64"}
+TRAY_LIBRARIES = (
+    "libayatana-appindicator3.so.1", "libayatana-indicator3.so.7", "libayatana-ido3-0.4.so.0",
+    "libdbusmenu-glib.so.4", "libdbusmenu-gtk3.so.4",
+)
+TRAY_FINISH_ARG = "--filesystem=xdg-run/tray-icon:create"
 
 
 def fail(message):
@@ -112,6 +117,23 @@ def stage(deb, out, app_id):
     return usr, command
 
 
+def needs_tray(deb):
+    done = subprocess.run(["dpkg-deb", "-f", str(deb), "Depends"], capture_output=True, text=True)
+    if done.returncode:
+        fail(f"dpkg-deb could not read {deb.name}: {done.stderr.strip()}")
+    return "appindicator" in done.stdout
+
+
+def add_tray_libraries(usr, arch):
+    host = Path("/usr/lib") / f"{arch}-linux-gnu"
+    (usr / "lib").mkdir(parents=True, exist_ok=True)
+    for name in TRAY_LIBRARIES:
+        source = host / name
+        if not source.is_file():
+            fail(f"the package shows a tray icon and {source} is not on this machine (libayatana-appindicator3-1)")
+        shutil.copy2(source, usr / "lib" / name)
+
+
 def manifest(app_id, command, runtime, version, finish_args, usr):
     sdk = runtime.rsplit(".", 1)[0] + ".Sdk" if runtime.endswith(".Platform") else runtime.replace("Platform", "Sdk")
     return {
@@ -149,6 +171,9 @@ def build(args):
     if not all(isinstance(a, str) and a.startswith("--") for a in finish):
         fail("finish_args must be a list of --options")
     usr, command = stage(deb, work / "stage", app_id)
+    if needs_tray(deb):
+        add_tray_libraries(usr, args.arch)
+        finish.append(TRAY_FINISH_ARG)
     spec = manifest(app_id, command, args.runtime, args.runtime_version, finish, usr)
     path = work / f"{app_id}.json"
     path.write_text(json.dumps(spec, indent=2) + "\n", encoding="utf-8")

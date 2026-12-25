@@ -329,7 +329,7 @@ jobs:
         timeout-minutes: 15
         uses: ./actions/linux-packages
         with:
-          packages: flatpak flatpak-builder elfutils
+          packages: flatpak flatpak-builder elfutils libayatana-appindicator3-1
           keep: "false"
       - name: Bundle
         id: bundle
