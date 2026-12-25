@@ -1,5 +1,26 @@
 # Changelog
 
+## v0.38.2 · 2026-12-25
+
+- Linux: the Flatpak step installs `elfutils` and leaves debug information in the files, which should bring the bundle back to Linux releases. No release has confirmed it yet.
+- The gate judges a commit's checks by the run that started last, so re-running an older run no longer hides a newer one that failed or is still running unless the re-run began after it.
+- A draft can be rebuilt from a newer commit when an earlier finished release run of that version passed the gate, also after a hand-started run or more than 100 later releases.
+- A yanked version no longer refreshes the app's update feed, and the version below it can be fed again.
+- Release notes hold the whole `CHANGELOG.md` section of the right version.
+- Only apps that use the updater get its signing key. A platform of such an app with no signed update file raises a warning.
+- The app-plus-FormPortal step wraps installers only and reads the current catalogue.
+- A tick starts no watch while one is already waiting. FormMorpheus and FormWeb name the oldest macOS they run on, and three out-of-date yank rows are gone.
+- macOS: an app that ships zipped (FormCut, FormREC and FormVis's portable zip) is stapled inside its zip when Apple's ticket came late, and checked as Gatekeeper checks it. No Mac run has confirmed it yet.
+- FormChem and FormShot are built with the signed updater. Copies installed earlier need one update by hand or through FormPortal.
+- Linux: the Flatpak of an app with a tray icon carries the appindicator libraries. An app's own Flatpak (FormDeck's) is kept only when the family's one is missing, under the family's file name.
+- FormEncoder's Android build asks for wheels it can install. No release has confirmed the APK yet.
+- A release warns for each package kind the last stable release had and this one lacks.
+- A commit that changed only files a check ignores counts with that check's result on an earlier commit.
+- A Linux package list that names no WebKitGTK package is added to the default list, except for an app without a window.
+- A formadaptor proposal waiting for approval no longer holds up later runs, and its plan is kept 30 days.
+- CONTRIBUTING links the organization's page on credit for your work, and the README's counts match the code.
+- The 550 tests pass.
+
 ## v0.38.1 · 2026-12-24
 
 - Android: an optional extra whose build stops on a download or network fault tries again by itself, up to three times, after one minute and then four, each time from a clean checkout. FormMorpheus 1.1.1 went out without its APK because Maven Central answered 429 for some minutes. A fault in the app's own code is not tried again, the job never runs into its time limit for a retry, and the last try's own error stays the last thing in the log.
