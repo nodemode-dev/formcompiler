@@ -123,7 +123,7 @@ def checks_state(repo, sha, workflows):
         if not mine:
             states[workflow] = "missing"
             continue
-        latest = max(mine, key=lambda r: (r.get("run_attempt", 1), r.get("created_at", "")))
+        latest = max(mine, key=lambda r: (r.get("run_started_at") or r.get("created_at", ""), r.get("run_attempt", 1)))
         if latest.get("status") != "completed":
             states[workflow] = "pending"
         else:
