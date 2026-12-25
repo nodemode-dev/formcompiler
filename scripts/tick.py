@@ -145,11 +145,22 @@ def check_feed(args, now, sleep) -> str:
     return f"feed: {why}; sent {FEED_EVENT} for {item['app']} {item['tag']}"
 
 
+def watch_waiting(repo: str) -> bool:
+    try:
+        runs = gh.get(f"/repos/{repo}/actions/workflows/{WATCH}/runs?per_page=20").get("workflow_runs", [])
+        return any(run.get("status") in ACTIVE - {"in_progress"} for run in runs)
+    except Exception:
+        return False
+
+
 def tick_once(args, now, sleep) -> list:
     lines = []
     try:
-        attempt(f"dispatch of {WATCH}", lambda: gh.request("POST", f"/repos/{args.repo}/actions/workflows/{WATCH}/dispatches", {"ref": args.ref}), sleep)
-        lines.append("watch: started")
+        if watch_waiting(args.repo):
+            lines.append("watch: one is already waiting to run, so none was started")
+        else:
+            attempt(f"dispatch of {WATCH}", lambda: gh.request("POST", f"/repos/{args.repo}/actions/workflows/{WATCH}/dispatches", {"ref": args.ref}), sleep)
+            lines.append("watch: started")
     except Exception as error:
         print(f"::warning::{error}")
         lines.append(f"watch: not started ({error})")
