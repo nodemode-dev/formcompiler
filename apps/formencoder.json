@@ -59,7 +59,7 @@
       "rust_targets": "aarch64-linux-android",
       "rust": true,
       "linux_packages": "",
-      "run": "setup/build_android \"$FORMCOMPILER_VERSION\"",
+      "run": "ANDROID_API_LEVEL=24 setup/build_android \"$FORMCOMPILER_VERSION\"",
       "artifacts": ["release-dist/*.apk"]
     }
   ],
