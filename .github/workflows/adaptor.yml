@@ -13,10 +13,6 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  group: adaptor
-  cancel-in-progress: false
-
 jobs:
   targets:
     # Only here, never in a fork, and only on main.
@@ -100,7 +96,7 @@ jobs:
           name: plan-${{ matrix.name }}
           path: ${{ runner.temp }}/plan
           include-hidden-files: true
-          retention-days: 1
+          retention-days: 30
 
   changed:
     needs: plan
@@ -137,6 +133,9 @@ jobs:
       fail-fast: false
       matrix:
         include: ${{ fromJSON(needs.changed.outputs.matrix) }}
+    concurrency:
+      group: adaptor-${{ matrix.name }}
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
