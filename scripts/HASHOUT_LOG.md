@@ -1904,7 +1904,63 @@ A yanked version does not refresh the update feed and is left out of the newest 
 
 Only a build with `updater-tauri` gets the updater key. An app that turns `createUpdaterArtifacts` on without it now fails for lack of a key; FormBench's config could not be read to confirm it does not. A platform of an updater app with no signed update file is a warning. A tick starts no watch while one is waiting to run; the hourly schedule can still cancel a waiting hand-started one.
 
+### desktop-release.yml · Notarize the macOS disk images also staples zipped apps
+- refers-to: .github/workflows/desktop-release.yml :: Notarize the macOS disk images
+- kind: decision
+- logged: v0.38.2 · 2026-12-25
+
+Under `apple`, every `.zip` the artifact globs match that holds an `.app` is unpacked, must be Developer ID signed, is stapled when it is not, zipped again and checked with `codesign`, `stapler` and `spctl`. It stops rather than rewrite a zip whose `.sig` or `.sha256` was already taken. It covers FormCut, FormREC and FormVis's portable Mac zip. Not run on a Mac: confirm the `spctl` line on the next FormCut or FormREC release.
+
+### apps/formchem.json, apps/formshot.json · the signed updater
+- refers-to: apps/formchem.json, apps/formshot.json :: updater.tauri
+- kind: decision
+- logged: v0.38.2 · 2026-12-25
+
+Both apps had the updater plugin, the store's feed address and an empty public key, and were built without a key. `updater.tauri` is true now, so they need `TAURI_SIGNING_PRIVATE_KEY`, its password and the `TAURI_UPDATER_PUBKEY` variable like the other updater apps. Without the key a release still goes out, with no update files and a warning. Copies installed earlier need one update by hand or through FormPortal.
+
+### readiness.py · earlier_result; path_filter.py
+- refers-to: scripts/readiness.py :: earlier_result, evaluate; scripts/path_filter.py; scripts/github_api.py :: commit_changes
+- kind: decision
+- logged: v0.38.2 · 2026-12-25
+
+A check missing on a commit is looked up on earlier commits, first parent, at most 30, while each commit passed over changed only files the workflow's push path filter ignores. A filter it cannot read, a list of 300 files or more, or an API error leaves the check missing.
+
+### release_assets.py · settle_own_flatpak, warn_missing_kinds
+- refers-to: scripts/release_assets.py; .github/workflows/release.yml :: Checksums and updater feed
+- kind: decision
+- logged: v0.38.2 · 2026-12-25
+
+An app's own `.flatpak` with no chip in its name (FormDeck's) is deleted when the family's x64 bundle is there and renamed to it when it is not. A package kind the last stable release in `releases.json` had and this one lacks is a warning, once, on the first release without it.
+
+### flatpak.py · needs_tray, add_tray_libraries
+- refers-to: scripts/flatpak.py :: needs_tray, add_tray_libraries; .github/workflows/release.yml :: Flatpak's own tools
+- kind: decision
+- logged: v0.38.2 · 2026-12-25
+
+The GNOME runtime has no appindicator library and Tauri's tray stops without it. When the deb depends on one, five libraries are copied from the runner's Ubuntu packages to `/app/lib`. `flatpak-builder` was not run: see on a real release that a tray app installs, starts and shows its icon.
+
+### registry.py · linux_packages
+- refers-to: scripts/registry.py :: linux_packages
+- kind: decision
+- logged: v0.38.2 · 2026-12-25
+
+A list naming no webkit2gtk package is added to the default list. An entry with `windows_start_check` `off` keeps its own list, because FormSlot is a command line program and needs no WebKitGTK.
+
+### adaptor.yml · propose concurrency
+- refers-to: .github/workflows/adaptor.yml :: jobs.propose, Keep the plan
+- kind: decision
+- logged: v0.38.2 · 2026-12-25
+
+The concurrency group is per target on the propose job, so a proposal waiting for approval holds up no plan and no other target. A plan is kept 30 days, the longest an approval can wait. `propose.py apply` pushes nothing when the target's `main` moved since the plan.
+
+### apps/formencoder.json · the Android extra's wheel tag
+- refers-to: apps/formencoder.json :: extras android run
+- kind: decision
+- logged: v0.38.2 · 2026-12-25
+
+FormEncoder's wheels were tagged `android_34`, which its own `pip install` refuses. The extra runs with `ANDROID_API_LEVEL=24`, which maturin takes for the tag. Gradle was not run here, so read the `extra android` job of the next release and look for the APK.
+
 ### Open after v0.38.2
 - logged: v0.38.2 · 2026-12-25
 
-FormCut's and FormREC's `setup/build_release` need to accept the notary API key variables. Check for Updates does not work in FormChem and FormShot until the owner turns the updater on or removes the menu item. FormEncoder's Android failure needs its `extra android` job log. FormPortal's `core/src/releases.rs` is said to name the old catalogue address.
+FormPortal's `core/src/releases.rs` is said to name the old catalogue address. The publishing pipeline must feed the version below after a yank. FormBench's Tauri config could not be read. FormDeck's own Flatpak extra can go once a release shows both family Flatpaks. The Flatpak, the zipped Mac app step and FormEncoder's APK wait for a real release.
