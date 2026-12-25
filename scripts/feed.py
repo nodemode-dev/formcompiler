@@ -8,6 +8,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import github_api as gh
 import public_urls
 import versions
+import yank
 from plan import SEMVER
 from registry import all_entries, write_outputs
 
@@ -65,7 +66,12 @@ def main():
         stable = versions.channel(version) == versions.STABLE and args.prerelease != "true"
         updater = entry["updater"]
         wanted = stable and (updater["tauri"] or updater["tag_json"] or bool(updater["files"]))
-        top = versions.highest_stable(entry["app"], gh.releases(entry["repository"])) if wanted else ""
+        yanked = yank.yanked_set(yank.load()) if wanted else frozenset()
+        if (entry["app"], version) in yanked:
+            print(f"::notice::{entry['app']} {tag} is yanked; the update feed is not refreshed from it")
+            wanted = False
+        top = versions.highest_stable(entry["app"], [r for r in gh.releases(entry["repository"])
+                                                     if (entry["app"], str(r.get("tag_name") or "").removeprefix(versions.TAG_PREFIX)) not in yanked]) if wanted else ""
         if top and versions.semver_key(version) < versions.semver_key(top):
             print(f"::notice::{entry['app']} {tag} is below its newest stable {top}; the update feed is not rolled back to it")
             wanted = False
