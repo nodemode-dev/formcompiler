@@ -7,6 +7,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import github_api as gh
 import versions
+from path_filter import ignores_all, push_filter
 from plan import SEMVER, parse_version
 
 READY, SKIP, WAIT, REFUSE = "ready", "skip", "wait", "refuse"
@@ -48,6 +49,25 @@ def named_by_a_run(app, version, existing):
     except (gh.ApiError, OSError, ValueError):
         return False
     return False
+
+
+def earlier_result(repo, sha, workflow, limit=30):
+    at = sha
+    try:
+        for _ in range(limit):
+            rule = push_filter(gh.file_at(repo, f".github/workflows/{workflow}", at))
+            if not rule:
+                break
+            names, parent = gh.commit_changes(repo, at)
+            if not ignores_all(rule, names):
+                break
+            at = parent
+            state = gh.checks_state(repo, at, [workflow])[workflow]
+            if state != "missing":
+                return state, at
+    except (gh.ApiError, OSError, ValueError, KeyError):
+        pass
+    return "missing", sha
 
 
 def evaluate(entry, ref, sha, all_releases, active_titles, check_runs=True, built=frozenset()):
@@ -94,10 +114,17 @@ def evaluate(entry, ref, sha, all_releases, active_titles, check_runs=True, buil
     if not check_runs:
         return READY, "checks not required for this run", version
     states = gh.checks_state(entry["repository"], sha, entry["checks"])
+    carried = []
+    for name, state in states.items():
+        if state == "missing":
+            states[name], at = earlier_result(entry["repository"], sha, name)
+            if at != sha:
+                carried.append(f"{name} ran at {at[:9]}; later commits changed only files it ignores")
     failed = [f"{name} {state}" for name, state in states.items() if state not in ("success", "pending", "missing")]
+    note = "".join(f" ({line})" for line in carried)
     if failed:
-        return REFUSE, f"checks did not pass at {sha[:9]}: {', '.join(failed)}", version
+        return REFUSE, f"checks did not pass at {sha[:9]}: {', '.join(failed)}{note}", version
     waiting = [f"{name} {state}" for name, state in states.items() if state in ("pending", "missing")]
     if waiting:
-        return WAIT, f"checks not finished at {sha[:9]}: {', '.join(waiting)}", version
-    return READY, f"checks passed at {sha[:9]} ({', '.join(states)})", version
+        return WAIT, f"checks not finished at {sha[:9]}: {', '.join(waiting)}{note}", version
+    return READY, f"checks passed at {sha[:9]} ({', '.join(states)}){note}", version

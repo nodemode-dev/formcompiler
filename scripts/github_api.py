@@ -115,6 +115,15 @@ def file_at(repo, path, sha):
     return base64.b64decode(data["content"]).decode("utf-8")
 
 
+def commit_changes(repo, sha):
+    data = get(f"/repos/{repo}/commits/{sha}", app_side=True)
+    files, parents = data.get("files") or [], data.get("parents") or []
+    if not files or len(files) >= 300 or not parents:
+        raise ApiError(0, f"the changes of {sha[:9]} in {repo} cannot be listed whole")
+    names = [f[key] for f in files for key in ("filename", "previous_filename") if f.get(key)]
+    return names, parents[0]["sha"]
+
+
 def checks_state(repo, sha, workflows):
     runs = paged(f"/repos/{repo}/actions/runs?head_sha={sha}", key="workflow_runs", app_side=True)
     states = {}
