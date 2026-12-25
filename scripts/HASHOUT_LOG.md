@@ -2,7 +2,8 @@
 
 Living log of all comment content, explainers, rationale, TODOs and removed code for the pipeline (the scripts, the workflows and the caller template). The source files stay comment-free per dev-rules `sub-skills/hashout-log/SUB-SKILL.md`; everything they would have said lives here, indexed. Read this first, then edit code surgically.
 
-Current build version: v0.38.1
+Current build version: v0.38.2
+Last updated: 2026-12-25 · v0.38.2: fixes to the gate, the Flatpak bundle, the update feed after a yank, release notes and who gets the updater key (#gate-fixes)
 Last updated: 2026-12-24 · v0.38.1: an optional extra tries again after a download fault, and a release without its file says how to build only that part (#extra-retry)
 Last updated: 2026-12-24 · v0.38.0: the APK of a release is run on an emulated Android device, as a report (#android-check)
 Last updated: 2026-12-23 · v0.37.2: the binaries workflow builds FormCAD's BIM worker too (#binaries-bim)
@@ -1874,3 +1875,36 @@ The Notary check step runs on a Mac runner under `apple`, after the keychain ste
 Why a check before the build and not a second build after a failure: the app's own command runs the notarization inside `tauri build`, so a retry would repeat the whole build inside the step's 40-minute limit (70 on Intel). Why `history`: it sends no file and leaves nothing in the account. It is an assumption that the notary gives `history` the same 403 it gives a submission; it is unproven until a Mac run. If `history` succeeds while submissions are refused, the build fails at "Notarizing" as it does today, which is no worse. Why the disk image step keeps its `if:` and leaves from inside its script, and why the three expressions still begin with `inputs.macos-signing`: `tests/test_registry.py` pins both, and the fallback must not weaken what that test guards (`developer-id` never reaches the notary).
 
 A fallback run ships a Mac build that is signed but not notarized, so macOS does not open it on a plain double-click the first time. The only sign of it is the warning on the run; the draft release and its notes do not say it. The six entries already on `developer-id` (FormCel, FormTxt, FormTools, FormSculpt, FormSurface, FormFabric) are untouched; once a Mac run has shown the check catches the refusal they can go back to `apple`, which then no longer fails while the notary refuses. FormWeb 0.21.2 also failed on Windows for a reason of its own (its `setup\install.bat` lost its folder after the first step), fixed in FormWeb 0.21.3. Checked: actionlint 1.7.12 with shellcheck 0.11.0 on every workflow; the test suite; both step scripts run in bash against a stand-in `xcrun` for an unset identity, a missing keychain, an accepting notary, the 403 text of the failed runs and a 401.
+
+### flatpak.py · manifest; release.yml · flatpak packages
+- refers-to: scripts/flatpak.py :: manifest; .github/workflows/release.yml :: flatpak
+- kind: decision
+- logged: v0.38.2 · 2026-12-25
+
+No app had a Flatpak in the store. The likely cause is that `flatpak-builder` splits debug information with `eu-strip` from `elfutils`, which the job did not install. The job installs it now and the module sets `no-debuginfo`. No run log was read and `flatpak-builder` was not run, so check the next Linux release for both `.flatpak` files and install one. FormDeck keeps its own `flatpak` extra until then.
+
+### github_api.py · checks_state, gate_passed; readiness.py · named_by_a_run
+- refers-to: scripts/github_api.py :: checks_state, gate_passed; scripts/readiness.py :: named_by_a_run, evaluate
+- kind: decision
+- logged: v0.38.2 · 2026-12-25
+
+The newest check is the run that started last (`run_started_at`), then the attempt. A tag at another commit is also accepted when a finished release run of the app, whose gate job succeeded, names the tag's commit or a branch or tag of the version. The publish job still stops when the tag is elsewhere and no draft is at it.
+
+### feed.py · resolve; yanked.json
+- refers-to: scripts/feed.py :: resolve; yanked.json
+- kind: decision
+- logged: v0.38.2 · 2026-12-25
+
+A yanked version does not refresh the update feed and is left out of the newest stable choice; `versions.py` still counts it. The publishing pipeline must feed the version below after a yank, and copies that already updated stay where they are. Three rows that were due to be listed again were removed: formfabric 0.25.1, formsculpt 1.21.0 and formsurface 0.62.1, dated 2026-11-17, reason "Published before its release date of 2026-11-19; the build is sound and is listed again on that date."
+
+### desktop-release.yml · updater key; stage.py · main; tick.py · watch_waiting
+- refers-to: .github/workflows/desktop-release.yml :: Build env, Sign the Windows files, Stage; scripts/stage.py :: main; scripts/tick.py :: watch_waiting, tick_once
+- kind: decision
+- logged: v0.38.2 · 2026-12-25
+
+Only a build with `updater-tauri` gets the updater key. An app that turns `createUpdaterArtifacts` on without it now fails for lack of a key; FormBench's config could not be read to confirm it does not. A platform of an updater app with no signed update file is a warning. A tick starts no watch while one is waiting to run; the hourly schedule can still cancel a waiting hand-started one.
+
+### Open after v0.38.2
+- logged: v0.38.2 · 2026-12-25
+
+FormCut's and FormREC's `setup/build_release` need to accept the notary API key variables. Check for Updates does not work in FormChem and FormShot until the owner turns the updater on or removes the menu item. FormEncoder's Android failure needs its `extra android` job log. FormPortal's `core/src/releases.rs` is said to name the old catalogue address.
