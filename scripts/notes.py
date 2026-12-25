@@ -5,19 +5,26 @@ import sys
 from pathlib import Path
 
 HEADING = re.compile(r"^(#{1,4})\s+(.*)$")
+FENCE = re.compile(r"^ {0,3}(`{3,}|~{3,})")
 
 
 def changelog_section(path, version):
     if not path.is_file():
         return ""
     lines = path.read_text(encoding="utf-8").splitlines()
-    token = re.compile(rf"(?<![0-9A-Za-z.]){re.escape(version)}(?![0-9A-Za-z])")
+    token = re.compile(rf"\[?(?:[A-Za-z][A-Za-z.]*\s+)?\[?v?{re.escape(version)}(?![0-9A-Za-z]|-[0-9A-Za-z])")
     start = level = None
+    fence = ""
     for index, line in enumerate(lines):
-        found = HEADING.match(line)
+        mark = FENCE.match(line)
+        if mark and not fence:
+            fence = mark.group(1)
+        elif mark and mark.group(1).startswith(fence) and not line[mark.end():].strip():
+            fence = ""
+        found = None if fence else HEADING.match(line)
         if not found:
             continue
-        if start is None and token.search(found.group(2).replace("v" + version, version)):
+        if start is None and token.match(found.group(2)):
             start, level = index + 1, len(found.group(1))
         elif start is not None and len(found.group(1)) <= level:
             return "\n".join(lines[start:index]).strip()
