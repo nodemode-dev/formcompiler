@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from catalog import arches
+from catalog import arches, classify
 
 
 def sha256(path):
@@ -28,6 +28,23 @@ def settle_own_flatpak(folder, app, version):
         else:
             own.rename(wanted)
             print(f"::notice::{own.name} is released as {wanted.name}: the Flatpak made from the desktop build is missing")
+
+
+def warn_missing_kinds(folder, app, version, root=Path(__file__).resolve().parent.parent):
+    try:
+        product = json.loads((root / "apps" / f"{app}.json").read_text(encoding="utf-8"))["catalog"]["id"]
+        products = json.loads((root / "releases.json").read_text(encoding="utf-8"))["products"]
+        last = next((p["channels"].get("stable") for p in products if p["id"] == product), None)
+        if not last:
+            return
+        had = {(a["platform"], a["arch"], a["kind"]) for a in [*last["artifacts"], *last.get("packages", [])]}
+        before = last["version"]
+    except (OSError, ValueError, KeyError, TypeError) as error:
+        print(f"::notice::the files of the last release could not be read, so none are compared: {error}")
+        return
+    have = {kind for path in folder.iterdir() if path.is_file() for kind in classify(path.name)}
+    for platform, arch, kind in sorted(had - have):
+        print(f"::warning::{app} {version} has no {kind} file for {platform} {arch}, which {before} had")
 
 
 def main():
@@ -55,6 +72,7 @@ def main():
 
     if args.app:
         settle_own_flatpak(folder, args.app, args.version)
+        warn_missing_kinds(folder, args.app, args.version)
 
     if platforms:
         feed = {
