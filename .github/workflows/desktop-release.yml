@@ -525,8 +525,8 @@ jobs:
           APPLE_API_KEY: ${{ inputs.macos-signing == 'apple' && env.FORMCOMPILER_NOTARY != 'refused' && env.FORMCOMPILER_NOTARY_KEY != '' && secrets.APPLE_API_KEY || '' }}
           APPLE_API_ISSUER: ${{ inputs.macos-signing == 'apple' && env.FORMCOMPILER_NOTARY != 'refused' && env.FORMCOMPILER_NOTARY_KEY != '' && secrets.APPLE_API_ISSUER || '' }}
           APPLE_API_KEY_PATH: ${{ inputs.macos-signing == 'apple' && env.FORMCOMPILER_NOTARY != 'refused' && env.FORMCOMPILER_NOTARY_KEY != '' && env.FORMCOMPILER_NOTARY_KEY || '' }}
-          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
-          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+          TAURI_SIGNING_PRIVATE_KEY: ${{ inputs.updater-tauri && secrets.TAURI_SIGNING_PRIVATE_KEY || '' }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ inputs.updater-tauri && secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD || '' }}
           TAURI_UPDATER_PUBKEY: ${{ vars.TAURI_UPDATER_PUBKEY }}
           AZURE_CLIENT_ID: ${{ runner.os == 'Windows' && inputs.windows-signing == 'certificate' && secrets.AZURE_CLIENT_ID || '' }}
           AZURE_CLIENT_SECRET: ${{ runner.os == 'Windows' && inputs.windows-signing == 'certificate' && secrets.AZURE_CLIENT_SECRET || '' }}
@@ -610,8 +610,8 @@ jobs:
           AZURE_CLIENT_ID: ${{ secrets.AZURE_CLIENT_ID }}
           AZURE_CLIENT_SECRET: ${{ secrets.AZURE_CLIENT_SECRET }}
           AZURE_TENANT_ID: ${{ secrets.AZURE_TENANT_ID }}
-          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
-          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+          TAURI_SIGNING_PRIVATE_KEY: ${{ inputs.updater-tauri && secrets.TAURI_SIGNING_PRIVATE_KEY || '' }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ inputs.updater-tauri && secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD || '' }}
           ARTIFACTS: ${{ inputs.artifacts }}
         run: python -I .formcompiler/scripts/windows_signing.py sign --artifacts="$ARTIFACTS"
       - name: Notarize the macOS disk images
