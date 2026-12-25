@@ -678,6 +678,44 @@ jobs:
               sleep $((attempt * 20))
             done
           done 4< "$submitted"
+          while IFS= read -r -d '' zip <&5; do
+            opened="$(mktemp -d)"
+            ditto -x -k "$zip" "$opened"
+            apps=()
+            while IFS= read -r -d '' app; do apps+=("$app"); done < <(find "$opened" -type d -name '*.app' -prune -print0)
+            if [ "${#apps[@]}" = 0 ]; then rm -rf "$opened"; continue; fi
+            changed=false
+            for app in "${apps[@]}"; do
+              details="$(codesign -dv --verbose=4 "$app" 2>&1 || true)"
+              case "$details" in *"Authority=Developer ID Application:"*) ;; *) echo "::error::$(basename "$app") in $zip is not signed with a Developer ID"; exit 1 ;; esac
+              if ! xcrun stapler validate "$app" >/dev/null 2>&1; then
+                changed=true
+                for attempt in 1 2 3 4 5; do
+                  if xcrun stapler staple "$app" && xcrun stapler validate "$app"; then break; fi
+                  if [ "$attempt" = 5 ]; then echo "::error::stapling $(basename "$app") from $zip failed five times"; exit 1; fi
+                  echo "stapling $(basename "$app") from $zip failed (attempt $attempt); trying again in $((attempt * 20))s"
+                  sleep $((attempt * 20))
+                done
+              fi
+            done
+            if [ "$changed" = true ]; then
+              for taken in "$zip.sig" "$zip.sha256"; do
+                if [ -e "$taken" ]; then echo "::error::$zip holds an unstapled app and $taken was already taken from it"; exit 1; fi
+              done
+              rm "$zip"
+              ditto -c -k "$opened" "$zip"
+              echo "zipped again with the stapled app: $zip"
+            fi
+            downloaded="$(mktemp -d)"
+            ditto -x -k "$zip" "$downloaded"
+            for app in "${apps[@]}"; do
+              got="$downloaded/${app#"$opened"/}"
+              codesign --verify --deep --strict "$got"
+              xcrun stapler validate "$got"
+              spctl --assess --type execute --verbose=2 "$got"
+            done
+            rm -rf "$opened" "$downloaded"
+          done 5< <(python3 -I -c 'import glob, sys; [sys.stdout.write(f + "\0") for p in sys.argv[1].splitlines() if p.strip() for f in sorted(glob.glob(p.strip(), recursive=True)) if f.endswith(".zip")]' "$ARTIFACTS")
       - name: MCP server
         timeout-minutes: 6
         env:
