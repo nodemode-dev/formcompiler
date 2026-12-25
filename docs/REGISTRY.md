@@ -74,11 +74,15 @@ Every app with an Android build has one extra named `android`: `ubuntu-24.04`, `
 
 After the extras, the `android check` job runs that APK on an emulated Android 14 tablet with formai-binaries' [`android-emulation-engine`](https://github.com/nodemode-dev/formai-binaries/tree/main/android-emulation-engine) when the engine has a profile for the app (`apps/<app>.json` there, named as the entry here). The report is in the job summary and in the artifact `android-report-<app>`. A fault is a warning: no release waits for this job or fails on it.
 
+When the `run` of an `experimental` extra fails and its last 200 lines name a download or network fault, the job runs it again, up to three tries in all, after 1 and then 4 minutes. Every try starts from a clean checkout: tracked files are reset and everything else in the app folder is deleted. Another try starts only when it can end within 36 minutes of the first one's start.
+
+When an `experimental` extra still fails, the release is made without its files and the run stays green, so GitHub shows no **Re-run failed jobs**. The last job, `optional files`, then puts a warning on the run and the steps in its summary: once the run has ended, press the re-run icon on that one job, or run `gh run rerun --job <job id> --repo nodemode-dev/formcompiler`. GitHub runs that job again and every job that needs it: `android check`, `release files` and `draft release`. The other builds come from the first attempt's artifacts, and the draft gets all files, `SHA256SUMS.txt`, the attestation and its notes anew. It works for 30 days and only while the release is a draft; for a published one the `draft release` job stops and changes nothing. The re-run builds the same commit, so a fault in the app's own scripts needs a new commit or version.
+
 | Field | Type | Meaning |
 | --- | --- | --- |
 | `name` | string | Short name, `[a-z0-9-]+`, unique in the app. |
 | `runner` | string | For example `ubuntu-24.04` or `macos-latest`. |
-| `experimental` | boolean | May fail without failing the release. |
+| `experimental` | boolean | May fail without failing the release; tried again after a download or network fault. |
 | `node`, `python`, `java`, `go` | string | Versions; empty skips. `java` installs Temurin. |
 | `android` | boolean | Install the Android SDK, and sign with the family's release key when the `FORMAI_ANDROID_*` secrets are set (`FORMAI_ANDROID_KEYSTORE` is then a path to the keystore for the run; the debug key otherwise). |
 | `rust_targets` | string | Rust targets to install, comma-separated (for example `aarch64-linux-android,wasm32-unknown-unknown`); empty with `rust: false` skips Rust. |

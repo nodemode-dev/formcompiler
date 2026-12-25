@@ -223,7 +223,54 @@ jobs:
           FORMAI_ANDROID_KEYSTORE_PASSWORD: ${{ matrix.android && secrets.FORMAI_ANDROID_KEYSTORE_PASSWORD || '' }}
           FORMAI_ANDROID_KEY_ALIAS: ${{ matrix.android && secrets.FORMAI_ANDROID_KEY_ALIAS || '' }}
           FORMAI_ANDROID_KEY_PASSWORD: ${{ matrix.android && secrets.FORMAI_ANDROID_KEY_PASSWORD || '' }}
-        run: bash -eo pipefail -c "$RUN"
+          EXTRA: ${{ matrix.name }}
+          TRIES: ${{ matrix.experimental && 3 || 1 }}
+          FAULTS: >-
+            too many requests|service unavailable|bad gateway|gateway time-?out|internal server error
+            |(http|status|status code|error|response)[ :]+(code )?(408|425|429|5[0-9][0-9])([^0-9]|$)
+            |timed out|etimedout|econnreset|econnrefused|enotfound|eai_again|socket hang up
+            |connection (was )?(reset|refused|aborted|closed|broken)|connection error|remote end closed|network is unreachable
+            |temporary failure in name resolution|name or service not known|could not resolve host|unexpected eof|early eof|incompleteread
+            |curl: \((5|6|7|18|28|35|52|55|56|92)\)|spurious network error
+            |could not (get|head) 'http|(could not|failed to) (download|fetch)|no source served|did not install into
+        run: |
+          log="$RUNNER_TEMP/extra-run.log"
+          faults="${FAULTS// |/|}"
+          budget=2160
+          try=1
+          while :; do
+            begun=$SECONDS
+            code=0
+            limit=()
+            [ "$try" = 1 ] || limit=(timeout -k 30 "$((budget - SECONDS))")
+            "${limit[@]}" bash -eo pipefail -c "$RUN" > >(tee "$log") 2>&1 || code=$?
+            [ "$code" != 0 ] || exit 0
+            [ "$TRIES" != 1 ] || exit "$code"
+            sleep 2
+            took=$((SECONDS - begun))
+            wait=$((try == 1 ? 60 : 240))
+            left=$((budget - SECONDS - wait))
+            said="try $try of $TRIES failed with exit code $code after $took seconds"
+            stop=""
+            if [ "$try" -ge "$TRIES" ]; then
+              stop="that was the last try"
+            elif ! grep -qiE "$faults" <(tail -n 200 "$log"); then
+              stop="its last lines name no download or network fault, so it was not tried again"
+            elif [ "$left" -lt 600 ] || [ "$left" -lt "$took" ]; then
+              stop="this job has no time left for another try"
+            fi
+            if [ -n "$stop" ]; then
+              echo "::error title=Extra $EXTRA::$said; $stop. The lines above this one are its own error"
+              exit "$code"
+            fi
+            echo "::warning title=Extra $EXTRA::$said, on a download or network fault; it starts again from a clean checkout in $wait seconds"
+            sleep "$wait"
+            if ! { git reset -q --hard && git clean -ffdxq -e /.formcompiler; }; then
+              echo "::error title=Extra $EXTRA::$said, and the checkout could not be cleaned for another try"
+              exit "$code"
+            fi
+            try=$((try + 1))
+          done
       - name: Remove the Android release key
         if: always() && matrix.android
         run: rm -f "$RUNNER_TEMP/formai-android-release.jks"
@@ -689,3 +736,61 @@ jobs:
             echo "::warning::Published $TAG on $GH_REPO, but the dispatch to the publishing pipeline failed (is FORMPIPE_DISPATCH_TOKEN expired?); its hourly run picks the release up"
             echo "Published \`$TAG\` on $GH_REPO; the dispatch failed, the publishing pipeline's hourly run picks it up" >> "$GITHUB_STEP_SUMMARY"
           fi
+
+  optional-files:
+    name: optional files
+    needs: [gate, extras, publish]
+    if: >-
+      !cancelled() && needs.publish.result == 'success'
+      && fromJSON(needs.gate.outputs.config).has_extras
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    continue-on-error: true
+    permissions:
+      actions: read
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Say which optional extras are missing and how to build only those
+        env:
+          GH_TOKEN: ${{ github.token }}
+          APP: ${{ inputs.app }}
+          TAG: ${{ needs.gate.outputs.tag }}
+          EXTRAS: ${{ needs.gate.outputs.extras }}
+          PUBLISHED: ${{ needs.gate.outputs.prerelease == 'true' || fromJSON(needs.gate.outputs.config).release == 'publish' }}
+        run: |
+          api="repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          page="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          made="$(gh api --paginate "$api/artifacts?per_page=100" --jq '.artifacts[].name')"
+          jobs="$(gh api --paginate "$api/jobs?filter=latest&per_page=100" --jq '.jobs[] | [.name, .id] | @tsv')"
+          missing=0
+          while IFS= read -r extra; do
+            [ -n "$extra" ] || continue
+            if grep -qxF "formcompiler-$APP-extra-$extra" <<< "$made"; then continue; fi
+            missing=$((missing + 1))
+            id="$(awk -F '\t' -v name="extra $extra" '$1 == name { id = $2 } END { print id }' <<< "$jobs")"
+            {
+              echo "### $TAG was made without its optional part \`$extra\`"
+              echo
+              if [ "$PUBLISHED" = "true" ]; then
+                echo "This run also published $TAG, and a published release is never changed: the file can come only with the next version. [The failed job]($page${id:+/job/$id}) says why it failed."
+              else
+                echo "To build only that part and put it into the draft, do one of these once this run has ended, within 30 days and while $TAG is still the draft this run made:"
+                echo
+                echo "- open [the job \`extra $extra\`]($page${id:+/job/$id}), press its re-run icon, then **Re-run jobs**"
+                [ -z "$id" ] || echo "- or run \`gh run rerun --job $id --repo $GITHUB_REPOSITORY\`"
+                echo
+                echo "GitHub then runs that job and the ones after it (android check, release files, draft release). The desktop builds stay as this run made them; the draft gets the new file, new checksums and its notes written again, so an edit made to the notes by hand is lost."
+                echo
+                echo "It builds the same commit. A fault in the app's own code or scripts needs a new commit or version. Once $TAG is published it is never changed: a re-run then stops at the draft release job, and the file comes with the next version."
+              fi
+              echo
+            } >> "$GITHUB_STEP_SUMMARY"
+            if [ "$PUBLISHED" = "true" ]; then
+              echo "::warning title=$TAG has no $extra file::the optional job extra $extra failed and $TAG is already published, so the file can come only with the next version"
+            else
+              echo "::warning title=$TAG has no $extra file::the optional job extra $extra failed. To build only that part and add it to the draft, use the re-run icon on that job${id:+, or: gh run rerun --job $id --repo $GITHUB_REPOSITORY}"
+            fi
+          done < <(jq -r '.include[] | select(.experimental) | .name' <<< "$EXTRAS")
+          [ "$missing" != 0 ] || echo "- every optional extra of $TAG is in the release" >> "$GITHUB_STEP_SUMMARY"
