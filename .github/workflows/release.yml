@@ -551,12 +551,13 @@ jobs:
         run: python3 -I scripts/with_portal.py --app "$APP" --dir dist --version "$VERSION"
       - name: Checksums and updater feed
         env:
+          APP: ${{ inputs.app }}
           VERSION: ${{ needs.gate.outputs.version }}
           TAG: ${{ needs.gate.outputs.tag }}
           TITLE: ${{ fromJSON(needs.gate.outputs.config).title }}
           REPO: ${{ fromJSON(needs.gate.outputs.config).repository }}
         run: >-
-          python3 -I scripts/release_assets.py --dir=dist --version="$VERSION"
+          python3 -I scripts/release_assets.py --dir=dist --app="$APP" --version="$VERSION"
           --tag="$TAG" --repo="$REPO" --title="$TITLE"
       - name: Release notes
         env:

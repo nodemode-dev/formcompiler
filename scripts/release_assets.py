@@ -5,6 +5,9 @@ import json
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from catalog import arches
+
 
 def sha256(path):
     digest = hashlib.sha256()
@@ -14,8 +17,22 @@ def sha256(path):
     return digest.hexdigest()
 
 
+def settle_own_flatpak(folder, app, version):
+    wanted = folder / f"{app}-{version}-linux-x64.flatpak"
+    for own in sorted(folder.glob("*.flatpak")):
+        if arches(own.name):
+            continue
+        if wanted.exists():
+            own.unlink()
+            print(f"{own.name} left out: the release has {wanted.name}")
+        else:
+            own.rename(wanted)
+            print(f"::notice::{own.name} is released as {wanted.name}: the Flatpak made from the desktop build is missing")
+
+
 def main():
     parser = argparse.ArgumentParser()
+    parser.add_argument("--app", default="")
     parser.add_argument("--dir", default="dist")
     parser.add_argument("--version", required=True)
     parser.add_argument("--tag", required=True)
@@ -35,6 +52,9 @@ def main():
         if update:
             platforms[data["updater_key"]] = {"signature": update["signature"], "url": base + update["file"]}
         manifest.unlink()
+
+    if args.app:
+        settle_own_flatpak(folder, args.app, args.version)
 
     if platforms:
         feed = {
