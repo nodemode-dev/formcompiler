@@ -1,7 +1,7 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2026-12-25T21:25:06Z",
+  "generated": "2026-12-26T06:30:34Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
@@ -714,118 +714,231 @@
       },
       "channels": {
         "stable": {
-          "version": "0.14.1",
-          "published": "2026-12-24T09:13:44Z",
-          "notes": "This release carries 0.14.0 as well, which was never published on its own. Four starter kits to make an app from, provider keys in your computer's password store, the family's side panel, menus and Preferences, and right-click that behaves like an app's.\n\nNew\n- Choose what your app's engine is written in: Python for documents, data, AI and imaging, Go for servers, sync and networking, Rust for speed, large files and graphics, or Web with no engine at all, which also works as a page on a website.\n- New suggests a starter kit from your summary and says why in a sentence; what you pick yourself is kept. Agents and the command line can ask for the same.\n- Every app made from now on has the family's menu bar, Preferences, side panel, splash, a tour that shows once and a safe place for keys. An app made earlier finds the same under Kit fixes.\n- The side panel can be dragged from 180 to 420 pixels wide and hidden with its arrow or Alt+Shift+B.\n\nChanged\n- Provider keys are kept in the computer's password store, or a sealed file where there is none, and under the Android Keystore on Android. Keys saved in 0.13.0 move there at the first start, and the old file is deleted.\n- Preferences can be moved by its head, and long menus show an arrow when there is more below.\n\nFixed\n- Right-clicking the window no longer opens the browser's menu (Back, Refresh, Save as, Print). Text fields and the terminal keep Cut, Copy and Paste, and apps made from now on start with the same fix.\n- An app's summary may hold apostrophes, quotes and backslashes; an apostrophe used to break the new app's build.\n- Windows: two ways a start could hang are closed. The engine no longer asks a Windows service (WMI) that may never answer, and nothing it loads or starts can wait on the pipe to its window, which stopped FormWav on one PC. That holds for apps made with the Python starter kit too, and the engine no longer unpacks itself at every start.",
+          "version": "0.15.0",
+          "published": "2026-12-26T06:08:07Z",
+          "notes": "FormAnything opens on Android, and an app you make there can be saved out of it.\n\nNew\n- Android: File, Save a Copy puts the open app into a folder you choose, so you can build and submit it on a computer.\n- Android: when it cannot start, the screen gives the reason and a Try again button.\n\nChanged\n- Android: New no longer asks for a folder path; apps are kept inside FormAnything.\n- Android: buttons are larger, and on narrow screens the steps and columns can be scrolled.\n- Android: the usage statistics that Google's web view can send are turned off.\n\nFixed\n- Android: the app showed only \"Not Found\" instead of its window.\n- Android: the theme, language, panel sizes and other window settings are kept between starts.\n- Android: apps made there lacked a few files and failed the check.\n- Android: menus and lists stay open when the on-screen keyboard appears, and the field you type in stays in view.\n- The window could stop following changes after a while in the background; it now catches up when you come back.\n\nKnown issues\n- The Android changes were checked on a computer that imitates Android, not on a phone or tablet.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formanything-0.14.1-android-arm64.apk",
-              "url": "https://dl.formai.studio/formanything/0.14.1/formanything-0.14.1-android-arm64.apk",
-              "bytes": 28020856,
-              "sha256": "2645108b72e5a3ca0c4f8d69ef093f09f4e68c4a2bc8928d16b0bae0e5a73d1d",
+              "file": "formanything-0.15.0-android-arm64.apk",
+              "url": "https://dl.formai.studio/formanything/0.15.0/formanything-0.15.0-android-arm64.apk",
+              "bytes": 28046416,
+              "sha256": "e1055069f6e5f0713b3576d80956cc8222088662c9b13620ccae3e643e38291e",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formanything-0.14.1-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formanything/0.14.1/formanything-0.14.1-linux-x64.AppImage",
-              "bytes": 127175160,
-              "sha256": "74e2a3d161dcc402ccf596feafada714184fdee23fe1be38660b21039086c529",
+              "file": "formanything-0.15.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formanything/0.15.0/formanything-0.15.0-linux-x64.AppImage",
+              "bytes": 127162872,
+              "sha256": "8c2179bfb92993e400245218eeee459b7993d0d3038590a314066d7c03867700",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formanything-0.14.1-linux-x64.deb",
-              "url": "https://dl.formai.studio/formanything/0.14.1/formanything-0.14.1-linux-x64.deb",
-              "bytes": 48803612,
-              "sha256": "73433595d3bc02b10edac89fa771b07e648f9053ccb1e41a27ca45767aad2952",
+              "file": "formanything-0.15.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formanything/0.15.0/formanything-0.15.0-linux-x64.deb",
+              "bytes": 48806166,
+              "sha256": "2a8368a5124c27f950bc9ad8fa0e0e104f12424bdc312b89d2d0d6f2f3fd2e05",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formanything-0.14.1-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formanything/0.14.1/formanything-0.14.1-linux-x64.rpm",
-              "bytes": 56320185,
-              "sha256": "b2ce30bc7377f9490c7c5adc791d4f460f912228a063190e1dad8e16e4181bef",
+              "file": "formanything-0.15.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formanything/0.15.0/formanything-0.15.0-linux-x64.rpm",
+              "bytes": 56341901,
+              "sha256": "102e4dbe1bf6640aedacb52c8a6ed98bcb00a113ac03527bb25d827b6d13f15f",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formanything-0.14.1-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formanything/0.14.1/formanything-0.14.1-macos-arm64.dmg",
-              "bytes": 30138599,
-              "sha256": "033869e9fbca1c9918fa612eb8927a4acd425e709e58bb059e85d96f2723dadc",
+              "file": "formanything-0.15.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formanything/0.15.0/formanything-0.15.0-macos-arm64.dmg",
+              "bytes": 30146928,
+              "sha256": "8fe7ba6adf90a831fe89126e1578031b1bc329d1d81d7a7b12e98a029ba40654",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formanything-0.14.1-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formanything/0.14.1/formanything-0.14.1-macos-x64.dmg",
-              "bytes": 29757297,
-              "sha256": "97e396d515884faf5e6f0c8a1d6877471efe724ac41d230904367e54eec99ffd",
+              "file": "formanything-0.15.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formanything/0.15.0/formanything-0.15.0-macos-x64.dmg",
+              "bytes": 29755470,
+              "sha256": "9d65813a65591240a03a85c03b7b2699147aa05393e045c03c3a903be60633a5",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formanything-0.14.1-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formanything/0.14.1/formanything-0.14.1-windows-x64-portable.zip",
-              "bytes": 28802160,
-              "sha256": "b2dec6fd268b337a6ceef1bbd50f4c1435cb404fa4455018f64058fa2ecdaee9",
+              "file": "formanything-0.15.0-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formanything/0.15.0/formanything-0.15.0-windows-x64-portable.zip",
+              "bytes": 28797343,
+              "sha256": "0bca92a9bcb35098b37b9c504328128039de053b1fe7cd4e78b365a6bf0ff9b5",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formanything-0.14.1-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formanything/0.14.1/formanything-0.14.1-windows-x64-setup.exe",
-              "bytes": 22918752,
-              "sha256": "b7952efa6366b74dde51a43c0367319cf92de2acd19a0c01194ca2278301013b",
+              "file": "formanything-0.15.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formanything/0.15.0/formanything-0.15.0-windows-x64-setup.exe",
+              "bytes": 22929064,
+              "sha256": "de1c65a1693e5c5c7c4a7b48804c0abf7e8fed5ee58066bdf09d13f0f452d5bd",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formanything-0.14.1-windows-x64.msi",
-              "url": "https://dl.formai.studio/formanything/0.14.1/formanything-0.14.1-windows-x64.msi",
-              "bytes": 28934144,
-              "sha256": "6dc392f00546f6e4561babdb0e103a16fef13ceba52654a4792eb70ff60a860f",
+              "file": "formanything-0.15.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/formanything/0.15.0/formanything-0.15.0-windows-x64.msi",
+              "bytes": 28942336,
+              "sha256": "965257ac6089d3def227b26af414b441d6bc73ce189d572a888b84d33680bcd0",
               "minimum_os": ""
             }
           ],
-          "commit": "98670ac43a9f56d70542400adbd21b5de4ed5c35",
+          "commit": "6d451ea99312de3eaf5fa7b41539eb6495e0c096",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formanything/0.14.1/form-app.json",
+              "url": "https://dl.formai.studio/formanything/0.15.0/form-app.json",
               "bytes": 4005,
-              "sha256": "b74a1e097dbf0f28542e0591f7ef1cd2b9f314c9e2fa0cc20f359412084772fb"
+              "sha256": "c007255f88118fb0f0bbc3026c582a7781d5d9e5e236338e1d0b32ee02204583"
             },
             "skills": {
-              "file": "formanything-skills-v0.14.1.zip",
-              "url": "https://dl.formai.studio/formanything/0.14.1/formanything-skills-v0.14.1.zip",
-              "bytes": 226283,
-              "sha256": "fde7d9c2a25e43d73cfa91fa29fc1e16db8b63506c41859f90fa9cc0b221b41f"
+              "file": "formanything-skills-v0.15.0.zip",
+              "url": "https://dl.formai.studio/formanything/0.15.0/formanything-skills-v0.15.0.zip",
+              "bytes": 226572,
+              "sha256": "2ed14bd86c330be3218b724f4d086ffddcb3cf579ffbcb032e5047c07c8bbb05"
             }
           },
           "history": [
+            {
+              "version": "0.14.1",
+              "published": "2026-12-24T09:13:44Z",
+              "notes": "This release carries 0.14.0 as well, which was never published on its own. Four starter kits to make an app from, provider keys in your computer's password store, the family's side panel, menus and Preferences, and right-click that behaves like an app's.\n\nNew\n- Choose what your app's engine is written in: Python for documents, data, AI and imaging, Go for servers, sync and networking, Rust for speed, large files and graphics, or Web with no engine at all, which also works as a page on a website.\n- New suggests a starter kit from your summary and says why in a sentence; what you pick yourself is kept. Agents and the command line can ask for the same.\n- Every app made from now on has the family's menu bar, Preferences, side panel, splash, a tour that shows once and a safe place for keys. An app made earlier finds the same under Kit fixes.\n- The side panel can be dragged from 180 to 420 pixels wide and hidden with its arrow or Alt+Shift+B.\n\nChanged\n- Provider keys are kept in the computer's password store, or a sealed file where there is none, and under the Android Keystore on Android. Keys saved in 0.13.0 move there at the first start, and the old file is deleted.\n- Preferences can be moved by its head, and long menus show an arrow when there is more below.\n\nFixed\n- Right-clicking the window no longer opens the browser's menu (Back, Refresh, Save as, Print). Text fields and the terminal keep Cut, Copy and Paste, and apps made from now on start with the same fix.\n- An app's summary may hold apostrophes, quotes and backslashes; an apostrophe used to break the new app's build.\n- Windows: two ways a start could hang are closed. The engine no longer asks a Windows service (WMI) that may never answer, and nothing it loads or starts can wait on the pipe to its window, which stopped FormWav on one PC. That holds for apps made with the Python starter kit too, and the engine no longer unpacks itself at every start.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formanything-0.14.1-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formanything/0.14.1/formanything-0.14.1-android-arm64.apk",
+                  "bytes": 28020856,
+                  "sha256": "2645108b72e5a3ca0c4f8d69ef093f09f4e68c4a2bc8928d16b0bae0e5a73d1d",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formanything-0.14.1-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formanything/0.14.1/formanything-0.14.1-linux-x64.AppImage",
+                  "bytes": 127175160,
+                  "sha256": "74e2a3d161dcc402ccf596feafada714184fdee23fe1be38660b21039086c529",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formanything-0.14.1-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formanything/0.14.1/formanything-0.14.1-linux-x64.deb",
+                  "bytes": 48803612,
+                  "sha256": "73433595d3bc02b10edac89fa771b07e648f9053ccb1e41a27ca45767aad2952",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formanything-0.14.1-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formanything/0.14.1/formanything-0.14.1-linux-x64.rpm",
+                  "bytes": 56320185,
+                  "sha256": "b2ce30bc7377f9490c7c5adc791d4f460f912228a063190e1dad8e16e4181bef",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formanything-0.14.1-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formanything/0.14.1/formanything-0.14.1-macos-arm64.dmg",
+                  "bytes": 30138599,
+                  "sha256": "033869e9fbca1c9918fa612eb8927a4acd425e709e58bb059e85d96f2723dadc",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formanything-0.14.1-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formanything/0.14.1/formanything-0.14.1-macos-x64.dmg",
+                  "bytes": 29757297,
+                  "sha256": "97e396d515884faf5e6f0c8a1d6877471efe724ac41d230904367e54eec99ffd",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formanything-0.14.1-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formanything/0.14.1/formanything-0.14.1-windows-x64-portable.zip",
+                  "bytes": 28802160,
+                  "sha256": "b2dec6fd268b337a6ceef1bbd50f4c1435cb404fa4455018f64058fa2ecdaee9",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formanything-0.14.1-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formanything/0.14.1/formanything-0.14.1-windows-x64-setup.exe",
+                  "bytes": 22918752,
+                  "sha256": "b7952efa6366b74dde51a43c0367319cf92de2acd19a0c01194ca2278301013b",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formanything-0.14.1-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formanything/0.14.1/formanything-0.14.1-windows-x64.msi",
+                  "bytes": 28934144,
+                  "sha256": "6dc392f00546f6e4561babdb0e103a16fef13ceba52654a4792eb70ff60a860f",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "98670ac43a9f56d70542400adbd21b5de4ed5c35",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formanything/0.14.1/form-app.json",
+                  "bytes": 4005,
+                  "sha256": "b74a1e097dbf0f28542e0591f7ef1cd2b9f314c9e2fa0cc20f359412084772fb"
+                },
+                "skills": {
+                  "file": "formanything-skills-v0.14.1.zip",
+                  "url": "https://dl.formai.studio/formanything/0.14.1/formanything-skills-v0.14.1.zip",
+                  "bytes": 226283,
+                  "sha256": "fde7d9c2a25e43d73cfa91fa29fc1e16db8b63506c41859f90fa9cc0b221b41f"
+                }
+              }
+            },
             {
               "version": "0.13.0",
               "published": "2026-12-16T18:11:19Z",
@@ -3978,118 +4091,231 @@
       },
       "channels": {
         "stable": {
-          "version": "0.18.1",
-          "published": "2026-12-24T09:13:35Z",
-          "notes": "This release carries 0.18.0 as well, which was never published on its own. A safer start on Windows, an agent dock tour that shows once, and right-click that belongs to FormChem.\n\nNew\n- Preferences can be moved by its top bar and opens where you left it; Up, Down, Home and End move through its sections. Preferences, Plugins has Show agent dock tour again.\n- The Cocoa theme.\n\nChanged\n- The agent dock's tour shows the first time you open the dock and then never again by itself. Its button says Skip.\n- Opening the Chat settings no longer reads your saved keys from the system's password store; a key is read when its provider is about to be used.\n- Home's side panel goes back to the usual width with a double-click or Enter on its edge.\n- On Windows the engine is installed as a folder, so it no longer unpacks itself at every start.\n\nFixed\n- Right-clicking the window no longer opens the browser's menu (Back, Refresh, Save as, Print). That includes an extension's panel. Text fields and the terminal keep Cut, Copy and Paste.\n- Windows: two ways a start could hang are closed. The engine no longer asks a Windows service (WMI) that may never answer, and nothing it loads or starts can wait on the pipe to its window, which stopped FormWav on one PC. Neither was reported for FormChem.\n- The desktop window keeps its panel sizes when it starts on another port, and Preferences reopens on the section it shows.",
+          "version": "0.19.0",
+          "published": "2026-12-26T06:08:09Z",
+          "notes": "FormChem starts on Android again (issue 19), and exports, settings and touch work there.\n\nNew\n- Android: when it cannot start, the screen gives the reason and a Try again button.\n- Android: molfile and SMILES exports work, made in the window by RDKit.js, and Each structure as its own file asks for one folder and puts every file there.\n- Android: hold a finger still on the canvas to open its menu.\n\nChanged\n- Android: Save As keeps the drawing in FormChem and then offers Android's save sheet; Save keeps it in FormChem only.\n- Android: a tap near an atom, a bond or a handle is enough, and buttons are larger. A mouse works as before.\n- Android: Print is off, as Android gives the window no way to print. Export a PDF and print that.\n- Android: the usage statistics that Google's web view can send are turned off.\n\nFixed\n- Android: FormChem did not start and showed \"No module named 'ptyprocess'\" (issue 19).\n- Android: exports said they were done but no file arrived. Every export now opens Android's save sheet, and the notice names the file after it was written.\n- Android: the theme, language, panel sizes and other window settings are kept between starts.\n- Android: after a while in the background the window catches up when you come back, and an edit made at that moment is not lost.\n- Android: a structure database no longer opens read-only after Android closed the app, integrating a spectrum works, and an agent can write a new file.\n- Android: menus and lists stay open when the on-screen keyboard appears, and the field you type in stays in view. Controls in the periodic table, the 3D view, databases and dialogs no longer lie over each other.\n- One window that stopped answering could hold up every change in the others, on every system.\n\nKnown issues\n- The Android changes were checked on a computer that imitates Android, not on a phone or tablet.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formchem-0.18.1-android-arm64.apk",
-              "url": "https://dl.formai.studio/formchem/0.18.1/formchem-0.18.1-android-arm64.apk",
-              "bytes": 60843024,
-              "sha256": "106fe78df29860bc485cdc426766bd5a036bf7b5b09fc12cc0bc5cb5dae5f2cf",
+              "file": "formchem-0.19.0-android-arm64.apk",
+              "url": "https://dl.formai.studio/formchem/0.19.0/formchem-0.19.0-android-arm64.apk",
+              "bytes": 60880572,
+              "sha256": "ad334dc0579eb78325589f48dca9d667c0da1e4cb8de8ba0f954798b7945f564",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formchem-0.18.1-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formchem/0.18.1/formchem-0.18.1-linux-x64.AppImage",
-              "bytes": 225499640,
-              "sha256": "fa53065f178b83ba45cee4b2dff457d966d74fd29fbfafdc73e5b0806b7ee9a9",
+              "file": "formchem-0.19.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formchem/0.19.0/formchem-0.19.0-linux-x64.AppImage",
+              "bytes": 225516024,
+              "sha256": "9ba4eae806da09638ab5739075c11c811dd67557f4178d795268528797035fd7",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formchem-0.18.1-linux-x64.deb",
-              "url": "https://dl.formai.studio/formchem/0.18.1/formchem-0.18.1-linux-x64.deb",
-              "bytes": 147368502,
-              "sha256": "bb2514d4be2f41efc9f44d8514efada44c59d6c8737e929795077549a04a6ef0",
+              "file": "formchem-0.19.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formchem/0.19.0/formchem-0.19.0-linux-x64.deb",
+              "bytes": 147404262,
+              "sha256": "706f50cbdd31d69f72903b02a4275137576f9188842ccbbfaae07c88ac3e060d",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formchem-0.18.1-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formchem/0.18.1/formchem-0.18.1-linux-x64.rpm",
-              "bytes": 158665501,
-              "sha256": "56ba6f6c021a05a9a010ac6dd147e31e01c5365432bd5767d3b2873a88eb4f26",
+              "file": "formchem-0.19.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formchem/0.19.0/formchem-0.19.0-linux-x64.rpm",
+              "bytes": 158723109,
+              "sha256": "a65d34088333a59ae92b58dcb75981d384c6b49315d6a1bc960e47d32c29fc91",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formchem-0.18.1-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formchem/0.18.1/formchem-0.18.1-macos-arm64.dmg",
-              "bytes": 123175464,
-              "sha256": "07adf7ef380ed3a14f3fb0580f86adc4a72f9a26991e075e9d3e75e3b9918d9c",
+              "file": "formchem-0.19.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formchem/0.19.0/formchem-0.19.0-macos-arm64.dmg",
+              "bytes": 123218486,
+              "sha256": "ae5a7b4a6012f78a6d15c889d7cb9bbf070632c8e3001e8145768c515b2b821f",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formchem-0.18.1-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formchem/0.18.1/formchem-0.18.1-macos-x64.dmg",
-              "bytes": 130838931,
-              "sha256": "33ce33b2fafa202e6cdb1382307363dc8379f4466cba51a4eea7e0405374c8f3",
+              "file": "formchem-0.19.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formchem/0.19.0/formchem-0.19.0-macos-x64.dmg",
+              "bytes": 130911909,
+              "sha256": "693d696fb9365f3b94b55349595a2286a10f6e01ef42d1276d6dc066a8fbb8a3",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formchem-0.18.1-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formchem/0.18.1/formchem-0.18.1-windows-x64-portable.zip",
-              "bytes": 108325996,
-              "sha256": "50e2bee7758ed9705039bc6ae683aaecb51bdbc9562251b6a67ce455daef705c",
+              "file": "formchem-0.19.0-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formchem/0.19.0/formchem-0.19.0-windows-x64-portable.zip",
+              "bytes": 108374564,
+              "sha256": "14fff22956dae2bba39cab1f3abc01f02ec6ad1ee3b7800ef971f78829943259",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formchem-0.18.1-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formchem/0.18.1/formchem-0.18.1-windows-x64-setup.exe",
-              "bytes": 78997464,
-              "sha256": "79fbe4fca9940d9cb312d0154ae1a3d2ba9929e44ffdcfcc776659c689f4eebc",
+              "file": "formchem-0.19.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formchem/0.19.0/formchem-0.19.0-windows-x64-setup.exe",
+              "bytes": 79020528,
+              "sha256": "a03b22f572649e0eae0ca99945ebd5bbe9aa0104ccca6575a8cf1ea5b23970bf",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formchem-0.18.1-windows-x64.msi",
-              "url": "https://dl.formai.studio/formchem/0.18.1/formchem-0.18.1-windows-x64.msi",
-              "bytes": 108204032,
-              "sha256": "92079881de1ea501efce8788ebaf86fa9994569ba3602d6df841e530104086df",
+              "file": "formchem-0.19.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/formchem/0.19.0/formchem-0.19.0-windows-x64.msi",
+              "bytes": 108228608,
+              "sha256": "53a330d52ac925ac817f21d602e284778f4f4a14a8d02aca33d31fcaccdc1ea0",
               "minimum_os": ""
             }
           ],
-          "commit": "41df308747db7e65bba9598f7234de98e4a47905",
+          "commit": "34eaa98658cc877c224dd398236a20548bc2b292",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formchem/0.18.1/form-app.json",
+              "url": "https://dl.formai.studio/formchem/0.19.0/form-app.json",
               "bytes": 2985,
-              "sha256": "0a0e60c5d872402d18324e498a088ddad77750f769fe56b65fc297fc80c0f7f8"
+              "sha256": "79fd2cccab3ccb4aff05fb3e51bad646d06afba1c8c81d23b797161101adabe9"
             },
             "skills": {
-              "file": "formchem-skills-v0.18.1.zip",
-              "url": "https://dl.formai.studio/formchem/0.18.1/formchem-skills-v0.18.1.zip",
-              "bytes": 215005,
-              "sha256": "a52c5a789d420de1385a479372502c110297f919625865c93995b5cb21b00ea1"
+              "file": "formchem-skills-v0.19.0.zip",
+              "url": "https://dl.formai.studio/formchem/0.19.0/formchem-skills-v0.19.0.zip",
+              "bytes": 215453,
+              "sha256": "586f3cac969b3584b1400c3460268b4ec7e992831d30bfa7f7c1b60446c01108"
             }
           },
           "history": [
+            {
+              "version": "0.18.1",
+              "published": "2026-12-24T09:13:35Z",
+              "notes": "This release carries 0.18.0 as well, which was never published on its own. A safer start on Windows, an agent dock tour that shows once, and right-click that belongs to FormChem.\n\nNew\n- Preferences can be moved by its top bar and opens where you left it; Up, Down, Home and End move through its sections. Preferences, Plugins has Show agent dock tour again.\n- The Cocoa theme.\n\nChanged\n- The agent dock's tour shows the first time you open the dock and then never again by itself. Its button says Skip.\n- Opening the Chat settings no longer reads your saved keys from the system's password store; a key is read when its provider is about to be used.\n- Home's side panel goes back to the usual width with a double-click or Enter on its edge.\n- On Windows the engine is installed as a folder, so it no longer unpacks itself at every start.\n\nFixed\n- Right-clicking the window no longer opens the browser's menu (Back, Refresh, Save as, Print). That includes an extension's panel. Text fields and the terminal keep Cut, Copy and Paste.\n- Windows: two ways a start could hang are closed. The engine no longer asks a Windows service (WMI) that may never answer, and nothing it loads or starts can wait on the pipe to its window, which stopped FormWav on one PC. Neither was reported for FormChem.\n- The desktop window keeps its panel sizes when it starts on another port, and Preferences reopens on the section it shows.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formchem-0.18.1-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formchem/0.18.1/formchem-0.18.1-android-arm64.apk",
+                  "bytes": 60843024,
+                  "sha256": "106fe78df29860bc485cdc426766bd5a036bf7b5b09fc12cc0bc5cb5dae5f2cf",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formchem-0.18.1-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formchem/0.18.1/formchem-0.18.1-linux-x64.AppImage",
+                  "bytes": 225499640,
+                  "sha256": "fa53065f178b83ba45cee4b2dff457d966d74fd29fbfafdc73e5b0806b7ee9a9",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formchem-0.18.1-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formchem/0.18.1/formchem-0.18.1-linux-x64.deb",
+                  "bytes": 147368502,
+                  "sha256": "bb2514d4be2f41efc9f44d8514efada44c59d6c8737e929795077549a04a6ef0",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formchem-0.18.1-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formchem/0.18.1/formchem-0.18.1-linux-x64.rpm",
+                  "bytes": 158665501,
+                  "sha256": "56ba6f6c021a05a9a010ac6dd147e31e01c5365432bd5767d3b2873a88eb4f26",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formchem-0.18.1-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formchem/0.18.1/formchem-0.18.1-macos-arm64.dmg",
+                  "bytes": 123175464,
+                  "sha256": "07adf7ef380ed3a14f3fb0580f86adc4a72f9a26991e075e9d3e75e3b9918d9c",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formchem-0.18.1-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formchem/0.18.1/formchem-0.18.1-macos-x64.dmg",
+                  "bytes": 130838931,
+                  "sha256": "33ce33b2fafa202e6cdb1382307363dc8379f4466cba51a4eea7e0405374c8f3",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formchem-0.18.1-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formchem/0.18.1/formchem-0.18.1-windows-x64-portable.zip",
+                  "bytes": 108325996,
+                  "sha256": "50e2bee7758ed9705039bc6ae683aaecb51bdbc9562251b6a67ce455daef705c",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formchem-0.18.1-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formchem/0.18.1/formchem-0.18.1-windows-x64-setup.exe",
+                  "bytes": 78997464,
+                  "sha256": "79fbe4fca9940d9cb312d0154ae1a3d2ba9929e44ffdcfcc776659c689f4eebc",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formchem-0.18.1-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formchem/0.18.1/formchem-0.18.1-windows-x64.msi",
+                  "bytes": 108204032,
+                  "sha256": "92079881de1ea501efce8788ebaf86fa9994569ba3602d6df841e530104086df",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "41df308747db7e65bba9598f7234de98e4a47905",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formchem/0.18.1/form-app.json",
+                  "bytes": 2985,
+                  "sha256": "0a0e60c5d872402d18324e498a088ddad77750f769fe56b65fc297fc80c0f7f8"
+                },
+                "skills": {
+                  "file": "formchem-skills-v0.18.1.zip",
+                  "url": "https://dl.formai.studio/formchem/0.18.1/formchem-skills-v0.18.1.zip",
+                  "bytes": 215005,
+                  "sha256": "a52c5a789d420de1385a479372502c110297f919625865c93995b5cb21b00ea1"
+                }
+              }
+            },
             {
               "version": "0.17.1",
               "published": "2026-12-17T05:44:49Z",
@@ -4416,109 +4642,6 @@
                   "url": "https://dl.formai.studio/formchem/0.16.0/formchem-skills-v0.16.0.zip",
                   "bytes": 211826,
                   "sha256": "d1db5f185e1c73637da4f2ec97126669865802e944aa8f39a667a507fa0d64ad"
-                }
-              }
-            },
-            {
-              "version": "0.15.0",
-              "published": "2026-12-10T08:40:28Z",
-              "notes": "Agents reach FormChem only with your say: the window asks about every change an agent wants to make.\n\nChanged\n- Agents: each change an agent asks for is asked about in the window: Deny, Allow once, or Always for that tool until FormChem restarts. Window and extension commands are asked every time, and with no window open the change is refused.\n- Agents: an agent uses a key FormChem makes fresh at each start, kept in agent-token in its data folder and readable only by you. Agent configs read it from that file.\n- Agents read and write in FormChem's Agent and Drawings folders and the folders you add under Agent folders. Any other file, and any write over an existing file, is asked about every time, with the file named.\n- The window claims its key with a one-time code, so a second window, or a page that only guessed the address, gets nothing.\n\nFixed\n- Every agent tool states what it does, and save, close and run_command are marked as the changes they are.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formchem-0.15.0-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formchem/0.15.0/formchem-0.15.0-linux-x64.AppImage",
-                  "bytes": 220559864,
-                  "sha256": "35898da610f44f125327be9a13a08c46d7eb9e31dac81e47da06957da8afcee6",
-                  "minimum_os": "glibc 2.35"
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formchem-0.15.0-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formchem/0.15.0/formchem-0.15.0-linux-x64.deb",
-                  "bytes": 142422046,
-                  "sha256": "cff997f6748eddb5839f18729fb5e68cea595317ccc3cd192907b2b57287e49b",
-                  "minimum_os": "glibc 2.35"
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formchem-0.15.0-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formchem/0.15.0/formchem-0.15.0-linux-x64.rpm",
-                  "bytes": 153535381,
-                  "sha256": "6aee324a6ee5ed5c362c863d6bf9fb48377710968aca3754477f4364dc8b37f0",
-                  "minimum_os": "glibc 2.35"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formchem-0.15.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formchem/0.15.0/formchem-0.15.0-macos-arm64.dmg",
-                  "bytes": 114179887,
-                  "sha256": "9852460f3159bb4fd9868ff286b2b8ff65a50e36c5c31f304a2e7a67726fe1aa",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formchem-0.15.0-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formchem/0.15.0/formchem-0.15.0-macos-x64.dmg",
-                  "bytes": 123707190,
-                  "sha256": "cff2dfbbd775729d6e93ef4991ec9af6d3fe993deb9197f473839b9347a640b1",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formchem-0.15.0-windows-x64-portable.zip",
-                  "url": "https://dl.formai.studio/formchem/0.15.0/formchem-0.15.0-windows-x64-portable.zip",
-                  "bytes": 95897325,
-                  "sha256": "ed4da1e5f39ed85dea7915f255419a246213c05ef1e3d75d4b0161056b4aa317",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formchem-0.15.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formchem/0.15.0/formchem-0.15.0-windows-x64-setup.exe",
-                  "bytes": 95877752,
-                  "sha256": "16a4ac8ec779c2b3dcd8eeb96a78ddda29d660f77d2952398acbaf1fdc19fd4f",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formchem-0.15.0-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formchem/0.15.0/formchem-0.15.0-windows-x64.msi",
-                  "bytes": 96382976,
-                  "sha256": "340f2eeeb8dfbe7fe1fa5e2fb717ce926b610e53d597d1b27ea0f0ae707c6d11",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "1e3cd8f528107c041845efee0822c2794d8c0ea0",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formchem/0.15.0/form-app.json",
-                  "bytes": 2896,
-                  "sha256": "b618c780ca8ee590e164b3c481d4ed3181623b52e5218b4fd4ff7f4d78e5c441"
-                },
-                "skills": {
-                  "file": "formchem-skills-v0.15.0.zip",
-                  "url": "https://dl.formai.studio/formchem/0.15.0/formchem-skills-v0.15.0.zip",
-                  "bytes": 211744,
-                  "sha256": "2279cd76fdff12dd4d7e4d2aa92b530aacbbee670ea7fde74b5637744180c79c"
                 }
               }
             }
@@ -5103,118 +5226,231 @@
       },
       "channels": {
         "stable": {
-          "version": "0.20.1",
-          "published": "2026-12-24T09:13:49Z",
-          "notes": "This release carries 0.15.0 to 0.20.0 as well, which were never published on their own. FormCraft makes, dresses and animates adult characters in the Scene studio, with hair, eyes, faces, skin, 471 motions and clothes from FormFabric, sends them to FormShot, and gets the Form family's themes and lists.\n\nNew\n- Make characters: New character in the Add menu, on Blender's realistic and stylized adult bodies (the realistic female is the default), the Momentum Human Rig with 72 face shapes, or MakeHuman. Shape the body with 30 sliders for height, age, build and proportions, each change one undo step.\n- The bodies are one optional download of about 137 MB. FormCraft asks first, checks the files and can remove them again in Preferences, Library and Files.\n- Hair in 44 styles with colour, brows and lashes, drawn as strands; eyes in several colours, a mouth with teeth, and on the adjustable bodies a choice of head with new adult faces.\n- A Skin group with eight presets and sliders for tone, undertone, flush, sun, freckles and shine, coloured from a pigment model.\n- A Motion library in Animations: click one of 471 motions, or one of two idles that need no download, and it is made for the character's own body and put on its timeline row.\n- A pose library with full body and hand poses, an amount and a mirrored version, and face, eye and mouth poses on bases with face shapes.\n- A Wearing section: put on and take off garments, which follow the body's sliders, every pose and every motion. Fit a garment in FormFabric for exactly this body; FormFabric has to be open and asks before it acts. Starter shorts and tank tops are made in FormFabric.\n- Ellie from Blender Studio's Sprite Fright as a character, with her own clothes and her credit, and Blender's separate heads, hands, feet, skull and skeleton as base meshes to place.\n- Parts and Face shapes sections for models made of several meshes, and Attached to, which fixes a prop, light, picture or model to any bone. Add accessory picks a model from the library and fixes it to a bone.\n- Export GLB writes a character as one file with its skeleton, clothes, face shapes, looks and clips. Send to FormShot sends a character or the whole scene; FormShot has to be open and asks before the first change.\n- Agents get tools to make, shape, dress, pose and animate characters, list motions and garments, export a character and send the scene to FormShot.\n- All 26 Form themes, with Paper, Mist, Sage, Blossom, Graphite, Dusk, Fjord, Aurora and Cocoa new; Preferences, Agents has Show agent dock tour again.\n\nChanged\n- A garment is a mesh of its own, moved clear of the skin in every pose and frame, and is offered only on a base where it stayed whole in every pose it was tried in. The T-shirt, skirt and dress of 0.17.0 did not pass and are gone.\n- Clothes settle with FormFabric's final step and keep the thickness and facing they were made with, so tight folds no longer show the inside of the cloth.\n- A new character fills most of the view's height, and the view moves aside when the Poses or Animations panel opens over it.\n- A model with a humanoid skeleton becomes a character by itself when you place it, and starter poses and motions work on characters from FormCharacter, FormSculpt and FormRig.\n- Every list to choose from opens as a menu in FormCraft's own look, with a search field when it is long, and Preferences' tabs shrink to icons in a narrow window.\n- On Windows the engine is a folder beside the app and no longer unpacks itself at every start.\n\nFixed\n- Right-clicking the window no longer opens the browser's menu (Back, Refresh, Save as, Print). Text fields and the terminal keep Cut, Copy and Paste.\n- A hat fixed to the head sits on the head, fitted shirts no longer tear at the armpits, and eyes and mouths are no longer blank.\n- Skins that give a point more than four bones no longer lose the extra ones, and deleting a character no longer breaks what it was holding.\n...",
+          "version": "0.21.0",
+          "published": "2026-12-26T06:08:06Z",
+          "notes": "FormCraft starts on Android again, and files you make there can leave the app.\n\nNew\n- Android: every save, export and download opens Android's own save sheet, and several files at once, or all media of a board, open the folder sheet.\n- Android: when it cannot start, the screen gives the reason and a Try again button.\n- Two fingers move and zoom the scene and the board on a touch screen.\n\nChanged\n- A finger takes the nearest handle from further away on the canvas, the board, the crop frame, masks, bones and the 3D gizmo. A mouse works as before.\n- Tablet and phone: larger controls. On a phone the Scene studio shows one side panel at a time, and the panes of Edit swipe sideways.\n- Android: finished results are kept in the library instead of being copied to an output folder no other app could open.\n- Android: the usage statistics that Google's web view can send are turned off.\n\nFixed\n- Android: the app could stop at every start with \"the engine stopped before it served\" after Android had closed it once. It now starts, and your library, projects and keys are kept.\n- Android: saves, exports and downloads stayed inside the app or did nothing while the notice said Saved; they now go where you choose, and the notice comes after the file is there.\n- Android: the theme, language, panel sizes and other window settings are kept between starts.\n- Android: new files and finished jobs show again after the app was in the background.\n- Android: menus and lists stay open when the on-screen keyboard appears, and the field you type in stays in view.\n- Android: a tablet with a pen screen gets the tablet layout, and less common file types such as 3D files are no longer grey in the file chooser.\n- Edit: a touch drag that the system interrupted no longer moves the clip at the next touch.\n\nKnown issues\n- The Android changes were checked with the engine on Android's packages and the window at tablet and phone size, not on a device.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formcraft-0.20.1-android-arm64.apk",
-              "url": "https://dl.formai.studio/formcraft/0.20.1/formcraft-0.20.1-android-arm64.apk",
-              "bytes": 48993849,
-              "sha256": "e71da719e5b2c6fb17ae02cbb90e98c58ae33d98577e2d806f049e2e187f1170",
+              "file": "formcraft-0.21.0-android-arm64.apk",
+              "url": "https://dl.formai.studio/formcraft/0.21.0/formcraft-0.21.0-android-arm64.apk",
+              "bytes": 49025905,
+              "sha256": "26cd19b8b71826b55a65dea72d487234a0cd7137037ed285d79f8261d957a3b9",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formcraft-0.20.1-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formcraft/0.20.1/formcraft-0.20.1-linux-x64.AppImage",
-              "bytes": 261106168,
-              "sha256": "c382ca1f3b4f593e24413b1d9f0cd0a7c0d81c67e75d79b4e7dcd52d4a70ff88",
+              "file": "formcraft-0.21.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formcraft/0.21.0/formcraft-0.21.0-linux-x64.AppImage",
+              "bytes": 261114360,
+              "sha256": "3380b067af4c4546b8d0a5366f118116a38f0b1fc291ad87b0c79a6dc784caf5",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formcraft-0.20.1-linux-x64.deb",
-              "url": "https://dl.formai.studio/formcraft/0.20.1/formcraft-0.20.1-linux-x64.deb",
-              "bytes": 184061734,
-              "sha256": "7e61d97f1a6705ba83fbb69721f09d2459eba974c6f3708d53d5b6e9faccb42f",
+              "file": "formcraft-0.21.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formcraft/0.21.0/formcraft-0.21.0-linux-x64.deb",
+              "bytes": 184062026,
+              "sha256": "18fa045610e200124cc45499e29d39b2ce36add4157b854cfa9f21ca068c5104",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formcraft-0.20.1-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formcraft/0.20.1/formcraft-0.20.1-linux-x64.rpm",
-              "bytes": 184120468,
-              "sha256": "b684ef24d9ce3daf62c63a3deb6341db431faba8814a7cd51773696323453139",
+              "file": "formcraft-0.21.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formcraft/0.21.0/formcraft-0.21.0-linux-x64.rpm",
+              "bytes": 184120912,
+              "sha256": "ddf99192e9d6f435531157ff585cbeaaa8c771a2c082135b271a79e40966891a",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formcraft-0.20.1-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formcraft/0.20.1/formcraft-0.20.1-macos-arm64.dmg",
-              "bytes": 170573380,
-              "sha256": "4990d7a1d6d90f45e35b7ed6f37feaf4ee93f226c3a1c4b3da1ea6fec8247882",
+              "file": "formcraft-0.21.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formcraft/0.21.0/formcraft-0.21.0-macos-arm64.dmg",
+              "bytes": 170615089,
+              "sha256": "ebc2b8b992bf05052c11b4a1d84e23c50023817795197a32fb33268134692a03",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formcraft-0.20.1-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formcraft/0.20.1/formcraft-0.20.1-macos-x64.dmg",
-              "bytes": 173692198,
-              "sha256": "45fba874182daf535047b6b4c789967382ab8d2d2b4c67c8fa4fd8862ec1c068",
+              "file": "formcraft-0.21.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formcraft/0.21.0/formcraft-0.21.0-macos-x64.dmg",
+              "bytes": 173636351,
+              "sha256": "94d5367e0864f488aeb1d75ec4af77e590cfbdbd2a8b5ef58d18627e1ddd6328",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formcraft-0.20.1-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formcraft/0.20.1/formcraft-0.20.1-windows-x64-portable.zip",
-              "bytes": 169753037,
-              "sha256": "b68cdf77bd6595ca6856c59410f007bd2ed2891cc56d2e381cc0db1ef7183e02",
+              "file": "formcraft-0.21.0-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formcraft/0.21.0/formcraft-0.21.0-windows-x64-portable.zip",
+              "bytes": 169752394,
+              "sha256": "337af8f73255c57e9d50bca0ebf6415c3bdb98f99adf2452f1cc974cc2b61b6b",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formcraft-0.20.1-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formcraft/0.20.1/formcraft-0.20.1-windows-x64-setup.exe",
-              "bytes": 150940720,
-              "sha256": "eb7cf6acf84083c8329a78d8d65a577b98d838a320edcf2cd04e23b92152b0ac",
+              "file": "formcraft-0.21.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formcraft/0.21.0/formcraft-0.21.0-windows-x64-setup.exe",
+              "bytes": 150974496,
+              "sha256": "eede1721be932b4e8cbba0afdaabffec34b346c950c66bfa47b732d737fd4097",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formcraft-0.20.1-windows-x64.msi",
-              "url": "https://dl.formai.studio/formcraft/0.20.1/formcraft-0.20.1-windows-x64.msi",
-              "bytes": 170213376,
-              "sha256": "28ed0eadf5f13c612ff31ec25aacf43c63d14c7dfc0c98d415b8c947e14077e4",
+              "file": "formcraft-0.21.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/formcraft/0.21.0/formcraft-0.21.0-windows-x64.msi",
+              "bytes": 170225664,
+              "sha256": "d9ca023ca2473e6ff32d8fe28fa01c03c22ecb494167ecea565aa411eafba349",
               "minimum_os": ""
             }
           ],
-          "commit": "4e3aeeb66753ee1dc4bbd8e16bdb8c5cb9dae004",
+          "commit": "66fd05a1043197516ec1178b2b83137a237ab81b",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formcraft/0.20.1/form-app.json",
+              "url": "https://dl.formai.studio/formcraft/0.21.0/form-app.json",
               "bytes": 1979,
-              "sha256": "b583d060061263da0c8f9e618b3ae977cefbccbdfa184b4f64dbea73c88c8a76"
+              "sha256": "e80208477ff44646df5e597967ab083802e4a0ea6831560506eaf190323c1664"
             },
             "skills": {
-              "file": "formcraft-skills-v0.20.1.zip",
-              "url": "https://dl.formai.studio/formcraft/0.20.1/formcraft-skills-v0.20.1.zip",
-              "bytes": 40458,
-              "sha256": "d95b4967faba3c9507204ae40cd710762558a7287d5b3ab8f4b9212f17342dce"
+              "file": "formcraft-skills-v0.21.0.zip",
+              "url": "https://dl.formai.studio/formcraft/0.21.0/formcraft-skills-v0.21.0.zip",
+              "bytes": 40904,
+              "sha256": "9087c1f35616c5de9d517ab4ceef073e59288350acfa54954d823ee3b7bbfd8f"
             }
           },
           "history": [
+            {
+              "version": "0.20.1",
+              "published": "2026-12-24T09:13:49Z",
+              "notes": "This release carries 0.15.0 to 0.20.0 as well, which were never published on their own. FormCraft makes, dresses and animates adult characters in the Scene studio, with hair, eyes, faces, skin, 471 motions and clothes from FormFabric, sends them to FormShot, and gets the Form family's themes and lists.\n\nNew\n- Make characters: New character in the Add menu, on Blender's realistic and stylized adult bodies (the realistic female is the default), the Momentum Human Rig with 72 face shapes, or MakeHuman. Shape the body with 30 sliders for height, age, build and proportions, each change one undo step.\n- The bodies are one optional download of about 137 MB. FormCraft asks first, checks the files and can remove them again in Preferences, Library and Files.\n- Hair in 44 styles with colour, brows and lashes, drawn as strands; eyes in several colours, a mouth with teeth, and on the adjustable bodies a choice of head with new adult faces.\n- A Skin group with eight presets and sliders for tone, undertone, flush, sun, freckles and shine, coloured from a pigment model.\n- A Motion library in Animations: click one of 471 motions, or one of two idles that need no download, and it is made for the character's own body and put on its timeline row.\n- A pose library with full body and hand poses, an amount and a mirrored version, and face, eye and mouth poses on bases with face shapes.\n- A Wearing section: put on and take off garments, which follow the body's sliders, every pose and every motion. Fit a garment in FormFabric for exactly this body; FormFabric has to be open and asks before it acts. Starter shorts and tank tops are made in FormFabric.\n- Ellie from Blender Studio's Sprite Fright as a character, with her own clothes and her credit, and Blender's separate heads, hands, feet, skull and skeleton as base meshes to place.\n- Parts and Face shapes sections for models made of several meshes, and Attached to, which fixes a prop, light, picture or model to any bone. Add accessory picks a model from the library and fixes it to a bone.\n- Export GLB writes a character as one file with its skeleton, clothes, face shapes, looks and clips. Send to FormShot sends a character or the whole scene; FormShot has to be open and asks before the first change.\n- Agents get tools to make, shape, dress, pose and animate characters, list motions and garments, export a character and send the scene to FormShot.\n- All 26 Form themes, with Paper, Mist, Sage, Blossom, Graphite, Dusk, Fjord, Aurora and Cocoa new; Preferences, Agents has Show agent dock tour again.\n\nChanged\n- A garment is a mesh of its own, moved clear of the skin in every pose and frame, and is offered only on a base where it stayed whole in every pose it was tried in. The T-shirt, skirt and dress of 0.17.0 did not pass and are gone.\n- Clothes settle with FormFabric's final step and keep the thickness and facing they were made with, so tight folds no longer show the inside of the cloth.\n- A new character fills most of the view's height, and the view moves aside when the Poses or Animations panel opens over it.\n- A model with a humanoid skeleton becomes a character by itself when you place it, and starter poses and motions work on characters from FormCharacter, FormSculpt and FormRig.\n- Every list to choose from opens as a menu in FormCraft's own look, with a search field when it is long, and Preferences' tabs shrink to icons in a narrow window.\n- On Windows the engine is a folder beside the app and no longer unpacks itself at every start.\n\nFixed\n- Right-clicking the window no longer opens the browser's menu (Back, Refresh, Save as, Print). Text fields and the terminal keep Cut, Copy and Paste.\n- A hat fixed to the head sits on the head, fitted shirts no longer tear at the armpits, and eyes and mouths are no longer blank.\n- Skins that give a point more than four bones no longer lose the extra ones, and deleting a character no longer breaks what it was holding.\n...",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formcraft-0.20.1-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formcraft/0.20.1/formcraft-0.20.1-android-arm64.apk",
+                  "bytes": 48993849,
+                  "sha256": "e71da719e5b2c6fb17ae02cbb90e98c58ae33d98577e2d806f049e2e187f1170",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formcraft-0.20.1-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formcraft/0.20.1/formcraft-0.20.1-linux-x64.AppImage",
+                  "bytes": 261106168,
+                  "sha256": "c382ca1f3b4f593e24413b1d9f0cd0a7c0d81c67e75d79b4e7dcd52d4a70ff88",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formcraft-0.20.1-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formcraft/0.20.1/formcraft-0.20.1-linux-x64.deb",
+                  "bytes": 184061734,
+                  "sha256": "7e61d97f1a6705ba83fbb69721f09d2459eba974c6f3708d53d5b6e9faccb42f",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formcraft-0.20.1-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formcraft/0.20.1/formcraft-0.20.1-linux-x64.rpm",
+                  "bytes": 184120468,
+                  "sha256": "b684ef24d9ce3daf62c63a3deb6341db431faba8814a7cd51773696323453139",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formcraft-0.20.1-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formcraft/0.20.1/formcraft-0.20.1-macos-arm64.dmg",
+                  "bytes": 170573380,
+                  "sha256": "4990d7a1d6d90f45e35b7ed6f37feaf4ee93f226c3a1c4b3da1ea6fec8247882",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formcraft-0.20.1-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formcraft/0.20.1/formcraft-0.20.1-macos-x64.dmg",
+                  "bytes": 173692198,
+                  "sha256": "45fba874182daf535047b6b4c789967382ab8d2d2b4c67c8fa4fd8862ec1c068",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formcraft-0.20.1-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formcraft/0.20.1/formcraft-0.20.1-windows-x64-portable.zip",
+                  "bytes": 169753037,
+                  "sha256": "b68cdf77bd6595ca6856c59410f007bd2ed2891cc56d2e381cc0db1ef7183e02",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formcraft-0.20.1-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formcraft/0.20.1/formcraft-0.20.1-windows-x64-setup.exe",
+                  "bytes": 150940720,
+                  "sha256": "eb7cf6acf84083c8329a78d8d65a577b98d838a320edcf2cd04e23b92152b0ac",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formcraft-0.20.1-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formcraft/0.20.1/formcraft-0.20.1-windows-x64.msi",
+                  "bytes": 170213376,
+                  "sha256": "28ed0eadf5f13c612ff31ec25aacf43c63d14c7dfc0c98d415b8c947e14077e4",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "4e3aeeb66753ee1dc4bbd8e16bdb8c5cb9dae004",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formcraft/0.20.1/form-app.json",
+                  "bytes": 1979,
+                  "sha256": "b583d060061263da0c8f9e618b3ae977cefbccbdfa184b4f64dbea73c88c8a76"
+                },
+                "skills": {
+                  "file": "formcraft-skills-v0.20.1.zip",
+                  "url": "https://dl.formai.studio/formcraft/0.20.1/formcraft-skills-v0.20.1.zip",
+                  "bytes": 40458,
+                  "sha256": "d95b4967faba3c9507204ae40cd710762558a7287d5b3ab8f4b9212f17342dce"
+                }
+              }
+            },
             {
               "version": "0.14.1",
               "published": "2026-12-16T21:26:04Z",
@@ -5529,109 +5765,6 @@
                 "skills": {
                   "file": "formcraft-skills-v0.13.1.zip",
                   "url": "https://dl.formai.studio/formcraft/0.13.1/formcraft-skills-v0.13.1.zip",
-                  "bytes": 36015,
-                  "sha256": "a408cb133336dd325607b0ae68865d497de13779f43e528ff37d1f26cb9d9ae3"
-                }
-              }
-            },
-            {
-              "version": "0.13.0",
-              "published": "2026-12-12T02:42:30Z",
-              "notes": "The Form family's suite release: Grok as a fifth agent program, one-click installs, safer starts on Windows, 26 themes, an interface size, and the Linux AppImage on Wayland and in your applications menu.\n\nNew\n- Agents: Grok (xAI's Grok Build) is the fifth agent program, beside Claude Code, Codex, Cursor and Antigravity, with a tab of its own in the agent dock, connected to formcraft's tools.\n- Agents: a program that is not on this computer gets an Install button in the agent dock. One click runs its maker's own installer in a new tab, with the command shown, and opens the program when it is done.\n- The agent dock opens on Claude Code when it is installed.\n- Themes: the Form family's 26, among them FORM-DARK and an AMOLED Black that is true black on every surface. New users start on FORM-DARK with formcraft's own accent; a theme and accent you already chose stay as they were. Text on the accent colour turns black or white, whichever reads better.\n- Interface size: 75, 90, 100, 110, 125 or 150%, or any size from 50 to 200%, with Zoom In, Zoom Out and Actual Size in the View menu.\n- Linux AppImage: formcraft adds itself to your applications menu, with its icon, the first time it starts. A notice says so with a Remove button, and a setting turns it off at any time.\n- Home and About read \"formcraft by nodemode.ai\".\n\nChanged\n- Deep Ocean, Rose Noir, Terminal Green and High Contrast leave the theme picker. If one of them is your theme, it keeps applying.\n- Running from source, the window runs on 5400 and the engine on 8400 (were 5290 and 8290), so FormCraft and FormCAD can run at the same time. The desktop app is not affected.\n\nFixed\n- Linux AppImage: formcraft no longer crashes at start on Wayland desktops. It now uses the system's Wayland libraries when there are some; FORMCRAFT_BUNDLED_WAYLAND=1 keeps its own copies.\n- Windows: Claude Code starts even when the command interpreter would refuse its words, such as a path with a space or a first prompt with &, % or quotes. Its settings and instructions go in private files, and a first prompt that cannot be passed is typed into the tab once it is ready.\n- Windows: the terminal tab starts your shell even when COMSPEC is quoted or names a missing file.\n- Windows: the installer stops a running formcraft engine before it replaces or removes files, so an update no longer stops with a file-in-use error.\n- A prompt of several lines sent to a Claude Code tab that is already running arrives whole.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formcraft-0.13.0-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formcraft/0.13.0/formcraft-0.13.0-linux-x64.AppImage",
-                  "bytes": 257092088,
-                  "sha256": "306a8d10526f63c034467f58ce351bfc2c6ac164d00f7d01200dcf6a0e71120c",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formcraft-0.13.0-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formcraft/0.13.0/formcraft-0.13.0-linux-x64.deb",
-                  "bytes": 180067652,
-                  "sha256": "ed2d11ac18b4e69581e99cc274dddb6b0f5e80156d2c6b910340c3d994778cc0",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formcraft-0.13.0-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formcraft/0.13.0/formcraft-0.13.0-linux-x64.rpm",
-                  "bytes": 180112711,
-                  "sha256": "6dc2ea40edbe015d196eb1123341cf07ab613fbdff2c28db2cf0359489d0f4cb",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formcraft-0.13.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formcraft/0.13.0/formcraft-0.13.0-macos-arm64.dmg",
-                  "bytes": 163123467,
-                  "sha256": "6bf9c0e2e1145db2ce39e5a7aaf229f6bb7935d1e5a86b4f4b550d76c63e2489",
-                  "minimum_os": "macOS 14"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formcraft-0.13.0-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formcraft/0.13.0/formcraft-0.13.0-macos-x64.dmg",
-                  "bytes": 165535281,
-                  "sha256": "14ec799427f70971fc4d02fc409224e392d2ae2a3fadac3592566b3ce095799b",
-                  "minimum_os": "macOS 14"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formcraft-0.13.0-windows-x64-portable.zip",
-                  "url": "https://dl.formai.studio/formcraft/0.13.0/formcraft-0.13.0-windows-x64-portable.zip",
-                  "bytes": 161483553,
-                  "sha256": "f43b67f3fbdc6eeb56d83bcdb4445b319e5c7881d9f6a818d6e1bc46f67ab9e7",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formcraft-0.13.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formcraft/0.13.0/formcraft-0.13.0-windows-x64-setup.exe",
-                  "bytes": 156634864,
-                  "sha256": "804ceb3084fb0a471a48b7d0b5ddf2ba00169e136c06cf9674b788d652fe7423",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formcraft-0.13.0-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formcraft/0.13.0/formcraft-0.13.0-windows-x64.msi",
-                  "bytes": 162107392,
-                  "sha256": "7f02090a2b60fb4b3104eb7aee8ce6babf9e29863a4555b3aac47123b474b12a",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "b50133acca65a90b4433f970ac8ab93652148374",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formcraft/0.13.0/form-app.json",
-                  "bytes": 1904,
-                  "sha256": "c0cbc426eb68cc62b643fe0848e97e1a4799fd341ab18af1b83a970c68ef69e3"
-                },
-                "skills": {
-                  "file": "formcraft-skills-v0.13.0.zip",
-                  "url": "https://dl.formai.studio/formcraft/0.13.0/formcraft-skills-v0.13.0.zip",
                   "bytes": 36015,
                   "sha256": "a408cb133336dd325607b0ae68865d497de13779f43e528ff37d1f26cb9d9ae3"
                 }
@@ -10832,118 +10965,231 @@
       },
       "channels": {
         "stable": {
-          "version": "0.16.1",
-          "published": "2026-12-24T09:13:48Z",
-          "notes": "This release carries 0.16.0 as well, which was never published on its own. The window works the way the other Form apps do, the agent dock's tour shows only once, and one command starts the MCP server.\n\nNew\n- Menus: on Linux and Windows, Alt goes to the menu bar, Alt with a letter opens that menu, F10 opens File, and typing jumps to a row.\n- Every list you pick from, languages first of all, is FormLingo's own, in the theme's colours, and long ones have a search field.\n- The side panel's edge drags to make it wider or narrower, and its new Agents row opens the agent dock.\n- Preferences drags by its title and opens where you left it, and a new Agents section has the dock and the outside agents.\n- ./formlingo run mcp starts the MCP server, the same words in every Form app; ./formlingo mcp still works.\n\nChanged\n- The agent dock's tour comes by itself only the first time; Show Agent Dock Tour Again brings it back.\n- Opening Preferences no longer reads your saved keys from the system keychain, so no password question comes up.\n- The splash shows FormLingo's owl, and the theme and side panel width stay when FormLingo starts on another port.\n\nFixed\n- Right-clicking the window no longer opens the browser's menu (Back, Refresh, Save as, Print). Text fields and the terminal keep Cut, Copy and Paste.\n- Windows: two ways a start could hang are closed. The engine no longer asks a Windows service (WMI) that may never answer, and nothing it loads or starts can wait on the pipe to its window, which stopped FormWav on one PC. Neither was reported for FormLingo, and a start that takes longer than 30 seconds says in the log at which step.",
+          "version": "0.17.0",
+          "published": "2026-12-26T06:08:03Z",
+          "notes": "FormLingo opens on Android, and saves files where you choose.\n\nNew\n- Android: when it cannot start, the screen gives the reason and a Try again button.\n- Android: on a phone every panel is a tab, so Path, History, Phrasebook, Progress, Decks and Scenes can be reached.\n\nChanged\n- Android: Export in the Phrasebook, Save in the transcript and Share in Yours open Android's own save sheet, and choosing a file inside FormLingo uses Android's file chooser.\n- Android: buttons and panel edges are larger.\n- Android: the usage statistics that Google's web view can send are turned off.\n\nFixed\n- Android: the app showed only \"Not Found\" instead of its window.\n- Android: saved files stayed inside the app, where nothing else could reach them. \"Saved\" now comes once the file is written, and closing the sheet says nothing.\n- Android: the theme, language, panel sizes and other window settings are kept between starts.\n- Android: menus and lists stay open when the on-screen keyboard appears, and the field you type in stays in view.\n- When the link to the engine goes silent, for example after a long time in the background, FormLingo connects again and shows what it missed, on computers too.\n\nKnown issues\n- The Android changes were checked on a computer that imitates Android, not on a phone or tablet.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formlingo-0.16.1-android-arm64.apk",
-              "url": "https://dl.formai.studio/formlingo/0.16.1/formlingo-0.16.1-android-arm64.apk",
-              "bytes": 28864792,
-              "sha256": "a3bbf86aff68246b8f2fff30a7ca1c2f1c9a163bee4345edb0c8f74eb8e9e846",
+              "file": "formlingo-0.17.0-android-arm64.apk",
+              "url": "https://dl.formai.studio/formlingo/0.17.0/formlingo-0.17.0-android-arm64.apk",
+              "bytes": 28889912,
+              "sha256": "44cadaadedda87577365d3c459f378274a564b10667a32818e4c76f8c5d3c694",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formlingo-0.16.1-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formlingo/0.16.1/formlingo-0.16.1-linux-x64.AppImage",
-              "bytes": 242424312,
-              "sha256": "272397798ef0f3d9b775466542d84cdf5c211e42908bf7dacd6e0c83b38cec3d",
+              "file": "formlingo-0.17.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formlingo/0.17.0/formlingo-0.17.0-linux-x64.AppImage",
+              "bytes": 242485752,
+              "sha256": "a6e5cf53bbc0afb44357a1438f4f78bdb30cee0022f5f9b6e381808e50da5b18",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formlingo-0.16.1-linux-x64.deb",
-              "url": "https://dl.formai.studio/formlingo/0.16.1/formlingo-0.16.1-linux-x64.deb",
-              "bytes": 237786584,
-              "sha256": "ea1e9c75c24c540920d8d713f349ae46cfcf9570778e6ef9fff0555c542e9441",
+              "file": "formlingo-0.17.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formlingo/0.17.0/formlingo-0.17.0-linux-x64.deb",
+              "bytes": 238044962,
+              "sha256": "478351cca95ddaff31cf6c7a83362ded750745f4da78aa4e339a1658849fc0ff",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formlingo-0.16.1-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formlingo/0.16.1/formlingo-0.16.1-linux-x64.rpm",
-              "bytes": 237749122,
-              "sha256": "34ddb8c6dde59131c1b10ea207ebe75723f4e42b3f045cb73ad3800bd790bef7",
+              "file": "formlingo-0.17.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formlingo/0.17.0/formlingo-0.17.0-linux-x64.rpm",
+              "bytes": 238020546,
+              "sha256": "c11a6445a249ffe016b0c78029fa222bb08e40cd227c1646e20f9d4bdafb6ef6",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formlingo-0.16.1-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formlingo/0.16.1/formlingo-0.16.1-macos-arm64.dmg",
-              "bytes": 131305840,
-              "sha256": "b137136181416647eae502cedfaf9e304d832b1783e6552ce0cb22c701e01749",
+              "file": "formlingo-0.17.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formlingo/0.17.0/formlingo-0.17.0-macos-arm64.dmg",
+              "bytes": 131299425,
+              "sha256": "806763dcf428a884e5f0300ff27bf2cd84d126f94ee9343816e5f451bba77608",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formlingo-0.16.1-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formlingo/0.16.1/formlingo-0.16.1-macos-x64.dmg",
-              "bytes": 161269026,
-              "sha256": "566da67fcd811d7fb9dd7c3fcfd551bcb9c19aa81e0fd6804b36f59ed4bb62d2",
+              "file": "formlingo-0.17.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formlingo/0.17.0/formlingo-0.17.0-macos-x64.dmg",
+              "bytes": 161311468,
+              "sha256": "e4664858e227b6d721b6a61b74950ecbcb3efaab8b700f5af064887d2731a1d1",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formlingo-0.16.1-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formlingo/0.16.1/formlingo-0.16.1-windows-x64-portable.zip",
-              "bytes": 133608307,
-              "sha256": "276924b4a942950f9553198445e6da6ba2354ad048592ddf9f3cc365d11b1b7a",
+              "file": "formlingo-0.17.0-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formlingo/0.17.0/formlingo-0.17.0-windows-x64-portable.zip",
+              "bytes": 133638638,
+              "sha256": "39704f4abea5071cf7bcdc4cd4a6b1748b180563ec38958ddb43b356904a5380",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formlingo-0.16.1-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formlingo/0.16.1/formlingo-0.16.1-windows-x64-setup.exe",
-              "bytes": 94142088,
-              "sha256": "aa25141fcc04d01523319ff4f17e68bdb7f06867477a438f24c696219fd4ccb7",
+              "file": "formlingo-0.17.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formlingo/0.17.0/formlingo-0.17.0-windows-x64-setup.exe",
+              "bytes": 94175672,
+              "sha256": "b948c3d4c96d9c07362d69e4d2ce29375f375ac54afbbcad3af9ed5e3dfebb8f",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formlingo-0.16.1-windows-x64.msi",
-              "url": "https://dl.formai.studio/formlingo/0.16.1/formlingo-0.16.1-windows-x64.msi",
-              "bytes": 133627904,
-              "sha256": "c248077c36767fdf15bce732f2c9e40a68ec4e57e96f0cd2206c7e60ab47ef19",
+              "file": "formlingo-0.17.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/formlingo/0.17.0/formlingo-0.17.0-windows-x64.msi",
+              "bytes": 133660672,
+              "sha256": "682e5feb057c575dacc19be051a10af39831cfb6d8c8a659a448e16e52de766f",
               "minimum_os": ""
             }
           ],
-          "commit": "f81d4b2ab7e779a396db217747ef529cd3c365ff",
+          "commit": "46519e37573e0feb5b5d56e5aee73c1b2aeb9e3c",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formlingo/0.16.1/form-app.json",
+              "url": "https://dl.formai.studio/formlingo/0.17.0/form-app.json",
               "bytes": 2786,
-              "sha256": "3c7703c10abbd21c6a2e5524d7112f8a3f0043c7e411059362559f5de50df646"
+              "sha256": "02c73d31f7e9a0e685dee43c1d5b8f4e0c24f0ee0f138eb45bb96384ed864e0c"
             },
             "skills": {
-              "file": "formlingo-skills-v0.16.1.zip",
-              "url": "https://dl.formai.studio/formlingo/0.16.1/formlingo-skills-v0.16.1.zip",
-              "bytes": 53984,
-              "sha256": "16622ff1350e482db8f67e49bc09e9d9ec0a65a09466893ea4a629ecb2cc6510"
+              "file": "formlingo-skills-v0.17.0.zip",
+              "url": "https://dl.formai.studio/formlingo/0.17.0/formlingo-skills-v0.17.0.zip",
+              "bytes": 54241,
+              "sha256": "191c3fc6a7456cd6a6c770047c46028fcf51e379f87a61b099274abe05bbe4cd"
             }
           },
           "history": [
+            {
+              "version": "0.16.1",
+              "published": "2026-12-24T09:13:48Z",
+              "notes": "This release carries 0.16.0 as well, which was never published on its own. The window works the way the other Form apps do, the agent dock's tour shows only once, and one command starts the MCP server.\n\nNew\n- Menus: on Linux and Windows, Alt goes to the menu bar, Alt with a letter opens that menu, F10 opens File, and typing jumps to a row.\n- Every list you pick from, languages first of all, is FormLingo's own, in the theme's colours, and long ones have a search field.\n- The side panel's edge drags to make it wider or narrower, and its new Agents row opens the agent dock.\n- Preferences drags by its title and opens where you left it, and a new Agents section has the dock and the outside agents.\n- ./formlingo run mcp starts the MCP server, the same words in every Form app; ./formlingo mcp still works.\n\nChanged\n- The agent dock's tour comes by itself only the first time; Show Agent Dock Tour Again brings it back.\n- Opening Preferences no longer reads your saved keys from the system keychain, so no password question comes up.\n- The splash shows FormLingo's owl, and the theme and side panel width stay when FormLingo starts on another port.\n\nFixed\n- Right-clicking the window no longer opens the browser's menu (Back, Refresh, Save as, Print). Text fields and the terminal keep Cut, Copy and Paste.\n- Windows: two ways a start could hang are closed. The engine no longer asks a Windows service (WMI) that may never answer, and nothing it loads or starts can wait on the pipe to its window, which stopped FormWav on one PC. Neither was reported for FormLingo, and a start that takes longer than 30 seconds says in the log at which step.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formlingo-0.16.1-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formlingo/0.16.1/formlingo-0.16.1-android-arm64.apk",
+                  "bytes": 28864792,
+                  "sha256": "a3bbf86aff68246b8f2fff30a7ca1c2f1c9a163bee4345edb0c8f74eb8e9e846",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formlingo-0.16.1-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formlingo/0.16.1/formlingo-0.16.1-linux-x64.AppImage",
+                  "bytes": 242424312,
+                  "sha256": "272397798ef0f3d9b775466542d84cdf5c211e42908bf7dacd6e0c83b38cec3d",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formlingo-0.16.1-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formlingo/0.16.1/formlingo-0.16.1-linux-x64.deb",
+                  "bytes": 237786584,
+                  "sha256": "ea1e9c75c24c540920d8d713f349ae46cfcf9570778e6ef9fff0555c542e9441",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formlingo-0.16.1-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formlingo/0.16.1/formlingo-0.16.1-linux-x64.rpm",
+                  "bytes": 237749122,
+                  "sha256": "34ddb8c6dde59131c1b10ea207ebe75723f4e42b3f045cb73ad3800bd790bef7",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formlingo-0.16.1-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formlingo/0.16.1/formlingo-0.16.1-macos-arm64.dmg",
+                  "bytes": 131305840,
+                  "sha256": "b137136181416647eae502cedfaf9e304d832b1783e6552ce0cb22c701e01749",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formlingo-0.16.1-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formlingo/0.16.1/formlingo-0.16.1-macos-x64.dmg",
+                  "bytes": 161269026,
+                  "sha256": "566da67fcd811d7fb9dd7c3fcfd551bcb9c19aa81e0fd6804b36f59ed4bb62d2",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formlingo-0.16.1-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formlingo/0.16.1/formlingo-0.16.1-windows-x64-portable.zip",
+                  "bytes": 133608307,
+                  "sha256": "276924b4a942950f9553198445e6da6ba2354ad048592ddf9f3cc365d11b1b7a",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formlingo-0.16.1-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formlingo/0.16.1/formlingo-0.16.1-windows-x64-setup.exe",
+                  "bytes": 94142088,
+                  "sha256": "aa25141fcc04d01523319ff4f17e68bdb7f06867477a438f24c696219fd4ccb7",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formlingo-0.16.1-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formlingo/0.16.1/formlingo-0.16.1-windows-x64.msi",
+                  "bytes": 133627904,
+                  "sha256": "c248077c36767fdf15bce732f2c9e40a68ec4e57e96f0cd2206c7e60ab47ef19",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "f81d4b2ab7e779a396db217747ef529cd3c365ff",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formlingo/0.16.1/form-app.json",
+                  "bytes": 2786,
+                  "sha256": "3c7703c10abbd21c6a2e5524d7112f8a3f0043c7e411059362559f5de50df646"
+                },
+                "skills": {
+                  "file": "formlingo-skills-v0.16.1.zip",
+                  "url": "https://dl.formai.studio/formlingo/0.16.1/formlingo-skills-v0.16.1.zip",
+                  "bytes": 53984,
+                  "sha256": "16622ff1350e482db8f67e49bc09e9d9ec0a65a09466893ea4a629ecb2cc6510"
+                }
+              }
+            },
             {
               "version": "0.15.0",
               "published": "2026-12-16T18:11:16Z",
@@ -16133,118 +16379,231 @@
       },
       "channels": {
         "stable": {
-          "version": "2.15.1",
-          "published": "2026-12-24T09:14:17Z",
-          "notes": "This release carries 2.15.0 as well, which was never published on its own. A safer start on Windows, an MCP server that answers at once, the family's menus, Preferences and themes, and right-click that belongs to FormPromo.\n\nChanged\n- ./formpromo run mcp starts the MCP server, the same words as in every Form app; mcp still works, and --check prints the version and how many tools it has.\n- Menus work from the keyboard on Windows and Linux: Alt or F10 goes to the menu bar, Alt with a letter opens a menu, and a letter jumps to an item. Value lists look like the rest of the window.\n- The agent dock's tour shows once; Preferences, Workspace brings it back.\n- Preferences drags by its title and stays where you put it, the arrow keys move through it, and Ctrl or Cmd and comma closes it.\n- All 26 Form themes, with Aurora, Cocoa, Dusk, Fjord and Graphite new; FormPromo's other looks are under More looks.\n- Providers no longer asks the system keychain for every key, and shows a stored key's last four characters.\n- The desktop app keeps the window's settings with the app, so they survive a restart and an update.\n\nFixed\n- Right-clicking the window no longer opens the browser's menu (Back, Refresh, Save as, Print). That includes a preview. Text fields and the terminal keep Cut, Copy and Paste.\n- Windows: FormPromo starts without unpacking its engine first, and two ways a start could hang are closed. Neither was reported for FormPromo. If the engine does not start, a dialog says so with its last lines and where its log is.\n- Agents get an answer from FormPromo's MCP server at once, also when FormPromo is not open; the engine starts when a tool is first used.",
+          "version": "2.16.0",
+          "published": "2026-12-26T06:08:08Z",
+          "notes": "FormPromo starts on Android again, and the telemetry package that stopped it is gone on every system.\n\nNew\n- Android: when it cannot start, the screen gives the reason and a Try again button.\n- Android: a rendered film stays on the Outputs page with a Download button, so closing the save sheet does not mean rendering it again.\n- Touch: a finger near the edge of a panel or a timeline step takes hold of it. A mouse works as before.\n\nChanged\n- Privacy: the opentelemetry package is gone on macOS, Windows, Linux and Android. It came with the web framework FormPromo is built on; FormPromo never used it and the packages that send data were never installed. Its checks now fail when a known telemetry package comes in.\n- Android: the usage statistics that Google's web view can send are turned off.\n- Android: pages no longer show paths inside the app's private storage, and media is added with Choose files.\n\nFixed\n- Android: FormPromo did not start and showed \"No module named 'opentelemetry'\".\n- Android: exporting a template opens Android's save sheet, and Saved comes with the name you chose once the file is in place.\n- Android: the theme, language, panel sizes and other window settings are kept between starts.\n- Android: the window shows what changed while the app was in the background.\n- Android: menus and lists stay open when the on-screen keyboard appears, and the field you type in stays in view. Controls no longer overlap or leave the page on phones and upright tablets, and a tablet with a pen or touch screen gets the tablet layout.\n- One window that stopped answering no longer holds up the other windows or the engine, and an interrupted drag of a template step changes nothing.\n\nKnown issues\n- The Android changes were checked on a computer that imitates Android, not on a phone or tablet, and no APK was built for that check.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formpromo-2.15.1-android-arm64.apk",
-              "url": "https://dl.formai.studio/formpromo/2.15.1/formpromo-2.15.1-android-arm64.apk",
-              "bytes": 53613357,
-              "sha256": "5b34e953b68bb4c1370a37bffd5bccadc874caf4e0534674c577f17abbd50e49",
+              "file": "formpromo-2.16.0-android-arm64.apk",
+              "url": "https://dl.formai.studio/formpromo/2.16.0/formpromo-2.16.0-android-arm64.apk",
+              "bytes": 53614053,
+              "sha256": "17e481569b13108ebbeaac0c29ee12d676d261a434a4124fe5804ebf0ee0aef7",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formpromo-2.15.1-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formpromo/2.15.1/formpromo-2.15.1-linux-x64.AppImage",
-              "bytes": 235461112,
-              "sha256": "4a79f4767b3b5c66f8a56b6e044b05e3433170b595e83d3cfb4204b700bab89d",
+              "file": "formpromo-2.16.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formpromo/2.16.0/formpromo-2.16.0-linux-x64.AppImage",
+              "bytes": 235346424,
+              "sha256": "6efedb324fcad2e2a598b99600edb254dad8568812fb28593269b3560d5a52be",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formpromo-2.15.1-linux-x64.deb",
-              "url": "https://dl.formai.studio/formpromo/2.15.1/formpromo-2.15.1-linux-x64.deb",
-              "bytes": 146458058,
-              "sha256": "204ab2a5a8e907fbdfd6be898c596cd678857b05cf8538fc43ae0150715a6801",
+              "file": "formpromo-2.16.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formpromo/2.16.0/formpromo-2.16.0-linux-x64.deb",
+              "bytes": 146341832,
+              "sha256": "7af1c2932b2696cec7f2797b36265820580d0593e84ac6cf0f92e2890640ce27",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formpromo-2.15.1-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formpromo/2.15.1/formpromo-2.15.1-linux-x64.rpm",
-              "bytes": 146464446,
-              "sha256": "1c81f8ff5b53a11b7d68948c5a024e58ac556e733a22717c7efcef236839cc47",
+              "file": "formpromo-2.16.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formpromo/2.16.0/formpromo-2.16.0-linux-x64.rpm",
+              "bytes": 146348503,
+              "sha256": "98bfdb906c558f9ddcdbbf2cd23ccb70b37cc21487257e6f5fc3b9f9156844e3",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formpromo-2.15.1-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formpromo/2.15.1/formpromo-2.15.1-macos-arm64.dmg",
-              "bytes": 111434240,
-              "sha256": "d1ef0c30c8129fa22cad2282f37cd4e2e4b362f4b154b0a1a910b21aaec0d4e7",
+              "file": "formpromo-2.16.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formpromo/2.16.0/formpromo-2.16.0-macos-arm64.dmg",
+              "bytes": 111318951,
+              "sha256": "67d703b4eb6a4e9a4862dc4a1015eabbe167bf734e0e11936f6e3727c7c3f78b",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formpromo-2.15.1-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formpromo/2.15.1/formpromo-2.15.1-macos-x64.dmg",
-              "bytes": 117720697,
-              "sha256": "e37807c13929053c89d5501100e3779a2f9256509ecb5d0eda7d8ba4d7cddf9b",
+              "file": "formpromo-2.16.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formpromo/2.16.0/formpromo-2.16.0-macos-x64.dmg",
+              "bytes": 117601777,
+              "sha256": "898fb55e82b234e5b9295db2b6f263654384075ecc524f64dabcf6d0282a87f4",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formpromo-2.15.1-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formpromo/2.15.1/formpromo-2.15.1-windows-x64-portable.zip",
-              "bytes": 112934919,
-              "sha256": "7106a77335a3637a4c9745d6532783f311ba68c437b0a94686bd5c8683d25579",
+              "file": "formpromo-2.16.0-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formpromo/2.16.0/formpromo-2.16.0-windows-x64-portable.zip",
+              "bytes": 112824533,
+              "sha256": "642fc15bb639771b0a54cd1e0bdfdbc3feb46af279e038edb2ac8bd936c19037",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formpromo-2.15.1-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formpromo/2.15.1/formpromo-2.15.1-windows-x64-setup.exe",
-              "bytes": 84339864,
-              "sha256": "270ed2942038e7bb961960ba42f601d6f8462d9ae900ecc2a6335232675fb323",
+              "file": "formpromo-2.16.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formpromo/2.16.0/formpromo-2.16.0-windows-x64-setup.exe",
+              "bytes": 84259952,
+              "sha256": "dc5403d6ba2b7a58b7cbf8fd544935012349a4452933993f5b40692e052b77dd",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formpromo-2.15.1-windows-x64.msi",
-              "url": "https://dl.formai.studio/formpromo/2.15.1/formpromo-2.15.1-windows-x64.msi",
-              "bytes": 111063040,
-              "sha256": "b14bc9d79a90af8cbe7bc02f7d5a15aa52cbf72ed7111398c2081a3c8a836899",
+              "file": "formpromo-2.16.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/formpromo/2.16.0/formpromo-2.16.0-windows-x64.msi",
+              "bytes": 110972928,
+              "sha256": "e5ec44177360fc01d9d4ce26a9bf164215047f0212a7f55a1eb39c0cf8dd5004",
               "minimum_os": ""
             }
           ],
-          "commit": "f1545e302b3e9469e3749c78ff2e193eeb72a3c1",
+          "commit": "a5ae59e79a6523f93803ae5520e40e78a6fcef3d",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formpromo/2.15.1/form-app.json",
+              "url": "https://dl.formai.studio/formpromo/2.16.0/form-app.json",
               "bytes": 5643,
-              "sha256": "ae98eb108dd613d3e700ccd98ef471c4810684d7cd10942c289753df89810792"
+              "sha256": "b51c3e726d368feced553e3851dcdf87d6adccebb2e9f4dc546e16ff16aa2cbb"
             },
             "skills": {
-              "file": "formpromo-skills-v2.15.1.zip",
-              "url": "https://dl.formai.studio/formpromo/2.15.1/formpromo-skills-v2.15.1.zip",
-              "bytes": 16634413,
-              "sha256": "4dac7501875914d9934c7eb2a5a715b4a47f89f56a39f308876a53dd6879cc18"
+              "file": "formpromo-skills-v2.16.0.zip",
+              "url": "https://dl.formai.studio/formpromo/2.16.0/formpromo-skills-v2.16.0.zip",
+              "bytes": 16634840,
+              "sha256": "549bcd2a229a103d7161c620adce03d4f974ab67b783b14dfd2a9c0f5416e6a3"
             }
           },
           "history": [
+            {
+              "version": "2.15.1",
+              "published": "2026-12-24T09:14:17Z",
+              "notes": "This release carries 2.15.0 as well, which was never published on its own. A safer start on Windows, an MCP server that answers at once, the family's menus, Preferences and themes, and right-click that belongs to FormPromo.\n\nChanged\n- ./formpromo run mcp starts the MCP server, the same words as in every Form app; mcp still works, and --check prints the version and how many tools it has.\n- Menus work from the keyboard on Windows and Linux: Alt or F10 goes to the menu bar, Alt with a letter opens a menu, and a letter jumps to an item. Value lists look like the rest of the window.\n- The agent dock's tour shows once; Preferences, Workspace brings it back.\n- Preferences drags by its title and stays where you put it, the arrow keys move through it, and Ctrl or Cmd and comma closes it.\n- All 26 Form themes, with Aurora, Cocoa, Dusk, Fjord and Graphite new; FormPromo's other looks are under More looks.\n- Providers no longer asks the system keychain for every key, and shows a stored key's last four characters.\n- The desktop app keeps the window's settings with the app, so they survive a restart and an update.\n\nFixed\n- Right-clicking the window no longer opens the browser's menu (Back, Refresh, Save as, Print). That includes a preview. Text fields and the terminal keep Cut, Copy and Paste.\n- Windows: FormPromo starts without unpacking its engine first, and two ways a start could hang are closed. Neither was reported for FormPromo. If the engine does not start, a dialog says so with its last lines and where its log is.\n- Agents get an answer from FormPromo's MCP server at once, also when FormPromo is not open; the engine starts when a tool is first used.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formpromo-2.15.1-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formpromo/2.15.1/formpromo-2.15.1-android-arm64.apk",
+                  "bytes": 53613357,
+                  "sha256": "5b34e953b68bb4c1370a37bffd5bccadc874caf4e0534674c577f17abbd50e49",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formpromo-2.15.1-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formpromo/2.15.1/formpromo-2.15.1-linux-x64.AppImage",
+                  "bytes": 235461112,
+                  "sha256": "4a79f4767b3b5c66f8a56b6e044b05e3433170b595e83d3cfb4204b700bab89d",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formpromo-2.15.1-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formpromo/2.15.1/formpromo-2.15.1-linux-x64.deb",
+                  "bytes": 146458058,
+                  "sha256": "204ab2a5a8e907fbdfd6be898c596cd678857b05cf8538fc43ae0150715a6801",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formpromo-2.15.1-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formpromo/2.15.1/formpromo-2.15.1-linux-x64.rpm",
+                  "bytes": 146464446,
+                  "sha256": "1c81f8ff5b53a11b7d68948c5a024e58ac556e733a22717c7efcef236839cc47",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formpromo-2.15.1-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formpromo/2.15.1/formpromo-2.15.1-macos-arm64.dmg",
+                  "bytes": 111434240,
+                  "sha256": "d1ef0c30c8129fa22cad2282f37cd4e2e4b362f4b154b0a1a910b21aaec0d4e7",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formpromo-2.15.1-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formpromo/2.15.1/formpromo-2.15.1-macos-x64.dmg",
+                  "bytes": 117720697,
+                  "sha256": "e37807c13929053c89d5501100e3779a2f9256509ecb5d0eda7d8ba4d7cddf9b",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formpromo-2.15.1-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formpromo/2.15.1/formpromo-2.15.1-windows-x64-portable.zip",
+                  "bytes": 112934919,
+                  "sha256": "7106a77335a3637a4c9745d6532783f311ba68c437b0a94686bd5c8683d25579",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formpromo-2.15.1-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formpromo/2.15.1/formpromo-2.15.1-windows-x64-setup.exe",
+                  "bytes": 84339864,
+                  "sha256": "270ed2942038e7bb961960ba42f601d6f8462d9ae900ecc2a6335232675fb323",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formpromo-2.15.1-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formpromo/2.15.1/formpromo-2.15.1-windows-x64.msi",
+                  "bytes": 111063040,
+                  "sha256": "b14bc9d79a90af8cbe7bc02f7d5a15aa52cbf72ed7111398c2081a3c8a836899",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "f1545e302b3e9469e3749c78ff2e193eeb72a3c1",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formpromo/2.15.1/form-app.json",
+                  "bytes": 5643,
+                  "sha256": "ae98eb108dd613d3e700ccd98ef471c4810684d7cd10942c289753df89810792"
+                },
+                "skills": {
+                  "file": "formpromo-skills-v2.15.1.zip",
+                  "url": "https://dl.formai.studio/formpromo/2.15.1/formpromo-skills-v2.15.1.zip",
+                  "bytes": 16634413,
+                  "sha256": "4dac7501875914d9934c7eb2a5a715b4a47f89f56a39f308876a53dd6879cc18"
+                }
+              }
+            },
             {
               "version": "2.14.1",
               "published": "2026-12-16T18:11:05Z",
@@ -16561,99 +16920,6 @@
                   "url": "https://dl.formai.studio/formpromo/2.12.0/formpromo-skills-v2.12.0.zip",
                   "bytes": 16631338,
                   "sha256": "e930e716574131a8ea39730d24c5ed011c133fee1429c0fd8227fd0bae158e91"
-                }
-              }
-            },
-            {
-              "version": "2.11.0",
-              "published": "2026-12-01T05:47:42Z",
-              "notes": "This release also carries the changes of v2.10.5, which was never published.\n\nNew\n- A menu that is cut off shows a soft fade and a small down arrow at its bottom while more rows are below. Both fade away at the last row and come back when you scroll up; a menu that fits shows neither.\n- Home and End in a menu move to its first and last row.\n\nFixed\n- Menus from the menu bar always open just under their button and are at most three quarters of the window tall, with the rest scrolling. Before, in a very short window a long menu could open over the menu bar.\n- The kit switch and the menus opened from buttons on the pages still open at their button, and now also stay under the menu bar and take the same height cap.\n- Agents on Windows: an agent installed as a .cmd or .bat program now starts when its path has a space in it. Arguments the Windows command line would treat specially are refused with a message saying to pass such text through standard input or a file. The Claude tab starts the same way.\n- Kits: two edits to the same kit made at the same time no longer overwrite each other. On Windows, adding a file in place from another drive now records it by its full path instead of failing.\n- Renders: a film that is cancelled or fails no longer replaces the film already there. Stopping the engine stops every render it started, including ones an agent started.\n\nUnder the hood\n- Every package carries THIRD-PARTY-NOTICES.txt with the full licence texts of what ships.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formpromo-2.11.0-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formpromo/2.11.0/formpromo-2.11.0-linux-x64.AppImage",
-                  "bytes": 229902840,
-                  "sha256": "b25687550dc6c9211252f95cc78650d6dbcfe86888522919a69a8664dfdf81f5",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formpromo-2.11.0-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formpromo/2.11.0/formpromo-2.11.0-linux-x64.deb",
-                  "bytes": 140881610,
-                  "sha256": "1355ad1e30937037e0f453a476547fe44ed761156ad4c6bbae4792ea29ac643f",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formpromo-2.11.0-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formpromo/2.11.0/formpromo-2.11.0-linux-x64.rpm",
-                  "bytes": 140887362,
-                  "sha256": "7f3bfe2f2d4e6d4d331d509c08c1aa973bc72d2df836022924d454b4f2b10364",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formpromo-2.11.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formpromo/2.11.0/formpromo-2.11.0-macos-arm64.dmg",
-                  "bytes": 106794673,
-                  "sha256": "c20d50d66179d94a54fa61f477df52e1d48dd1a1f19fb33b1dd6ede4f789710b",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formpromo-2.11.0-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formpromo/2.11.0/formpromo-2.11.0-macos-x64.dmg",
-                  "bytes": 112804178,
-                  "sha256": "e6b1351209619a58368bb35cd5289f7c9fad66bf3b7f3c2a4552e91939a373c1",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formpromo-2.11.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formpromo/2.11.0/formpromo-2.11.0-windows-x64-setup.exe",
-                  "bytes": 105103112,
-                  "sha256": "41ce06ee2ea33901ebdcb1a67113e698b82d2a9535d7454d88df4412230fdae6",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formpromo-2.11.0-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formpromo/2.11.0/formpromo-2.11.0-windows-x64.msi",
-                  "bytes": 107380736,
-                  "sha256": "a25b15c68b86ac8ae80f06417ba7b60d65ce8771b806f8d07986047190cf26a7",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "084c57243189ef10157d3f542f191be819b14bff",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formpromo/2.11.0/form-app.json",
-                  "bytes": 5568,
-                  "sha256": "adce0d3aeb2bf6f408d4123aa69a5393937071d4c6199d9673e2c27e8062e246"
-                },
-                "skills": {
-                  "file": "formpromo-skills-v2.11.0.zip",
-                  "url": "https://dl.formai.studio/formpromo/2.11.0/formpromo-skills-v2.11.0.zip",
-                  "bytes": 16629807,
-                  "sha256": "17987faa91ebaa7e9b693745f3b588fe9c498a9e2bc9a3926d1449091e7f5b54"
                 }
               }
             }
@@ -17640,118 +17906,231 @@
       },
       "channels": {
         "stable": {
-          "version": "0.50.2",
-          "published": "2026-12-24T09:14:13Z",
-          "notes": "A small fix release: right-click behaves like a desktop app's.\n\nFixed\n- Right-clicking the window no longer opens the browser's menu (Back, Refresh, Save as, Print). Text fields and the terminal keep Cut, Copy and Paste, and FormRef's own right-click menus work as before.",
+          "version": "0.51.0",
+          "published": "2026-12-26T06:08:05Z",
+          "notes": "FormRef opens on Android (issue 29), and what you make there can leave the app. On Linux and macOS, a library inside FormRef no longer reports usage to Microsoft.\n\nNew\n- Android: two fingers move and zoom the board.\n- Android: when it cannot start, the screen gives the reason and a Try again button.\n\nChanged\n- Privacy: ONNX Runtime, the Microsoft library that makes the cutouts in the desktop app, reported usage to Microsoft by default on Linux and macOS, among it a lasting id for the computer. It is off now. On Windows FormRef makes the library's own call that stops its events. The Android app never carried this library.\n- Privacy: the opentelemetry package is no longer installed (FormRef never used it), and on Android the usage statistics that Google's web view can send are turned off.. A check on every change fails if a package that reports usage would ship with FormRef.\n- Android: Export All Images, and Save Image As or Export Selected with several pictures, ask for one folder and put all the pictures there.\n- Android: a finger takes the nearest handle and a tap that wobbles a little moves nothing; on narrow screens the side panels open over the board.\n\nFixed\n- Android: FormRef showed only a \"Frontend is not built\" message instead of its window (issue 29), and it could not be opened again after it was closed while Android kept it in memory.\n- Android: the notice after a save or export comes once the file is saved, with the name it got.\n- Android: the theme, language, panel sizes and the last open board come back at the next start.\n- Android: the board catches up after the app was in the background, and an agent's turn is no longer lost when its connection breaks.\n- Android: menus and lists stay open when the on-screen keyboard appears, and the field you type in stays in view. PDF Pages to Images works with an older Android System WebView.\n- Preferences no longer runs off the bottom of a low, narrow window, on computers too, and capturing a web page without a connection says that the address could not be reached.\n\nKnown issues\n- The Android changes were checked on a computer that imitates Android, not on a phone or tablet. The Microsoft usage fix was tested on Linux only, and not on Windows.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formref-0.50.2-android-arm64.apk",
-              "url": "https://dl.formai.studio/formref/0.50.2/formref-0.50.2-android-arm64.apk",
-              "bytes": 64604094,
-              "sha256": "4662830240e6121ee08fec771af40595b604185ce28aa0b13fa45936ad7f8063",
+              "file": "formref-0.51.0-android-arm64.apk",
+              "url": "https://dl.formai.studio/formref/0.51.0/formref-0.51.0-android-arm64.apk",
+              "bytes": 64544114,
+              "sha256": "8ade4fe7e360b61a63f2aa34123dc4202a2770c2c78fad4944e0c94815647ccd",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formref-0.50.2-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formref/0.50.2/formref-0.50.2-linux-x64.AppImage",
-              "bytes": 193047032,
-              "sha256": "5b8db84030e3fd85572eda3fc8c7f26be4dfad94fb9edc59f8f4172ec0cf20d8",
+              "file": "formref-0.51.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formref/0.51.0/formref-0.51.0-linux-x64.AppImage",
+              "bytes": 192952824,
+              "sha256": "8a3bcc5e908c4331282edbff9cc1ba4815bc4401e93c6b76d3ec07a25793824e",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formref-0.50.2-linux-x64.deb",
-              "url": "https://dl.formai.studio/formref/0.50.2/formref-0.50.2-linux-x64.deb",
-              "bytes": 103939864,
-              "sha256": "e2185330c9f0eccc655fc33b9ce726ba4e27364d5318bf99a1df6754019fb099",
+              "file": "formref-0.51.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formref/0.51.0/formref-0.51.0-linux-x64.deb",
+              "bytes": 103838300,
+              "sha256": "53c3614828ccc0ea4b8ded0594584a8ba09c195890b357d1c576240d8e1796be",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formref-0.50.2-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formref/0.50.2/formref-0.50.2-linux-x64.rpm",
-              "bytes": 103948611,
-              "sha256": "d49789efca65a8dcbbe43e91dd1b3a56b3ca563a8cd1eb48a4a89cf10ca27206",
+              "file": "formref-0.51.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formref/0.51.0/formref-0.51.0-linux-x64.rpm",
+              "bytes": 103842073,
+              "sha256": "77b95dcf0ce0113cb808faa585fc90b304e74446a6168c2dc30762aa090c72dd",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formref-0.50.2-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formref/0.50.2/formref-0.50.2-macos-arm64.dmg",
-              "bytes": 84229970,
-              "sha256": "3d108debb0a479ca9ba3a5dce102b5de9f4b4fd2ef1088454b5217e63fac4369",
+              "file": "formref-0.51.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formref/0.51.0/formref-0.51.0-macos-arm64.dmg",
+              "bytes": 84124234,
+              "sha256": "7fec29a3a67a7946b99083b4a7e0842d7e02416e68c8833ea79f8f796e9e2e0c",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formref-0.50.2-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formref/0.50.2/formref-0.50.2-macos-x64.dmg",
-              "bytes": 83658342,
-              "sha256": "0ab2745017562584ee226abb10c253bd57119385cc28356f4a0c6a9837926c4d",
+              "file": "formref-0.51.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formref/0.51.0/formref-0.51.0-macos-x64.dmg",
+              "bytes": 83514824,
+              "sha256": "127626c30fee1475b01dfabcc092b0d0afeb7448b48b788e023628e06f7c7efe",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formref-0.50.2-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formref/0.50.2/formref-0.50.2-windows-x64-portable.zip",
-              "bytes": 87340687,
-              "sha256": "a28841c2cb3b09c056d0dc33e559d417c0855219ca119e7b9e17a3809b6bc89a",
+              "file": "formref-0.51.0-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formref/0.51.0/formref-0.51.0-windows-x64-portable.zip",
+              "bytes": 87237121,
+              "sha256": "f745642b1faa1803055bf3883607f4f0a455a1c83ae7e5290cc07585883d6640",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formref-0.50.2-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formref/0.50.2/formref-0.50.2-windows-x64-setup.exe",
-              "bytes": 63861824,
-              "sha256": "68eb6c30feadb0c8353ea785b84d10b5b559daa8e499fa7248ea2843af2cce45",
+              "file": "formref-0.51.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formref/0.51.0/formref-0.51.0-windows-x64-setup.exe",
+              "bytes": 63779672,
+              "sha256": "362041815364d588520270358e1af622b17ade7ca75c077a4027e52836d87880",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formref-0.50.2-windows-x64.msi",
-              "url": "https://dl.formai.studio/formref/0.50.2/formref-0.50.2-windows-x64.msi",
-              "bytes": 86929408,
-              "sha256": "51ef8ccf9690c6bd23b06f830160758a1df1880d9ee2d093af038a249315a0d7",
+              "file": "formref-0.51.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/formref/0.51.0/formref-0.51.0-windows-x64.msi",
+              "bytes": 86851584,
+              "sha256": "09ff4998b8d2edcf695138bff23e7f2b1541a8a9bec7291dbb93ada24c12b745",
               "minimum_os": ""
             }
           ],
-          "commit": "285ac7ce7533808b98f7efb08c8834311325e706",
+          "commit": "7b21e464070590212c0f23a85466842508beed65",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formref/0.50.2/form-app.json",
+              "url": "https://dl.formai.studio/formref/0.51.0/form-app.json",
               "bytes": 1600,
-              "sha256": "6de76e72b96d6cd1e7c7da09164dced05d965ff0ae21af0aaa540fc2f70a23a9"
+              "sha256": "70787b2305fc0c19785c43d5e57d2215b005b7d78de6ea82ef3f7fc223f6b423"
             },
             "skills": {
-              "file": "formref-skills-v0.50.2.zip",
-              "url": "https://dl.formai.studio/formref/0.50.2/formref-skills-v0.50.2.zip",
-              "bytes": 34461,
-              "sha256": "64a7b2c3a085c7b201073ec60afd3fef12641812dfa4d7350696dc5a1aff7786"
+              "file": "formref-skills-v0.51.0.zip",
+              "url": "https://dl.formai.studio/formref/0.51.0/formref-skills-v0.51.0.zip",
+              "bytes": 34994,
+              "sha256": "7f5aec08c78c29d975764cc530f519466c1c03724359e93c9b905c1c964170a7"
             }
           },
           "history": [
+            {
+              "version": "0.50.2",
+              "published": "2026-12-24T09:14:13Z",
+              "notes": "A small fix release: right-click behaves like a desktop app's.\n\nFixed\n- Right-clicking the window no longer opens the browser's menu (Back, Refresh, Save as, Print). Text fields and the terminal keep Cut, Copy and Paste, and FormRef's own right-click menus work as before.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formref-0.50.2-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formref/0.50.2/formref-0.50.2-android-arm64.apk",
+                  "bytes": 64604094,
+                  "sha256": "4662830240e6121ee08fec771af40595b604185ce28aa0b13fa45936ad7f8063",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formref-0.50.2-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formref/0.50.2/formref-0.50.2-linux-x64.AppImage",
+                  "bytes": 193047032,
+                  "sha256": "5b8db84030e3fd85572eda3fc8c7f26be4dfad94fb9edc59f8f4172ec0cf20d8",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formref-0.50.2-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formref/0.50.2/formref-0.50.2-linux-x64.deb",
+                  "bytes": 103939864,
+                  "sha256": "e2185330c9f0eccc655fc33b9ce726ba4e27364d5318bf99a1df6754019fb099",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formref-0.50.2-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formref/0.50.2/formref-0.50.2-linux-x64.rpm",
+                  "bytes": 103948611,
+                  "sha256": "d49789efca65a8dcbbe43e91dd1b3a56b3ca563a8cd1eb48a4a89cf10ca27206",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formref-0.50.2-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formref/0.50.2/formref-0.50.2-macos-arm64.dmg",
+                  "bytes": 84229970,
+                  "sha256": "3d108debb0a479ca9ba3a5dce102b5de9f4b4fd2ef1088454b5217e63fac4369",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formref-0.50.2-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formref/0.50.2/formref-0.50.2-macos-x64.dmg",
+                  "bytes": 83658342,
+                  "sha256": "0ab2745017562584ee226abb10c253bd57119385cc28356f4a0c6a9837926c4d",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formref-0.50.2-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formref/0.50.2/formref-0.50.2-windows-x64-portable.zip",
+                  "bytes": 87340687,
+                  "sha256": "a28841c2cb3b09c056d0dc33e559d417c0855219ca119e7b9e17a3809b6bc89a",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formref-0.50.2-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formref/0.50.2/formref-0.50.2-windows-x64-setup.exe",
+                  "bytes": 63861824,
+                  "sha256": "68eb6c30feadb0c8353ea785b84d10b5b559daa8e499fa7248ea2843af2cce45",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formref-0.50.2-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formref/0.50.2/formref-0.50.2-windows-x64.msi",
+                  "bytes": 86929408,
+                  "sha256": "51ef8ccf9690c6bd23b06f830160758a1df1880d9ee2d093af038a249315a0d7",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "285ac7ce7533808b98f7efb08c8834311325e706",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formref/0.50.2/form-app.json",
+                  "bytes": 1600,
+                  "sha256": "6de76e72b96d6cd1e7c7da09164dced05d965ff0ae21af0aaa540fc2f70a23a9"
+                },
+                "skills": {
+                  "file": "formref-skills-v0.50.2.zip",
+                  "url": "https://dl.formai.studio/formref/0.50.2/formref-skills-v0.50.2.zip",
+                  "bytes": 34461,
+                  "sha256": "64a7b2c3a085c7b201073ec60afd3fef12641812dfa4d7350696dc5a1aff7786"
+                }
+              }
+            },
             {
               "version": "0.50.1",
               "published": "2026-12-23T08:18:37Z",
@@ -18076,109 +18455,6 @@
                 "skills": {
                   "file": "formref-skills-v0.48.1.zip",
                   "url": "https://dl.formai.studio/formref/0.48.1/formref-skills-v0.48.1.zip",
-                  "bytes": 30320,
-                  "sha256": "3769fa65f044eb3ac0c352551c0e22bd42e07becd77f728567e08e6a4c0b47fd"
-                }
-              }
-            },
-            {
-              "version": "0.48.0",
-              "published": "2026-12-12T02:42:51Z",
-              "notes": "The Form family's suite release: Grok as a fifth agent program, one-click installs, safer starts on Windows, 26 themes, an interface size, and the Linux AppImage on Wayland and in your applications menu.\n\nNew\n- Agents: Grok (xAI's Grok Build) is the fifth agent program, beside Claude Code, Codex, Cursor and Antigravity, with a tab of its own in the terminal panel, connected to FormRef's tools.\n- Agents: a program that is not on this computer gets an Install button in the terminal panel. One click runs its maker's own installer in a new tab, with the command shown, and opens the program when it is done.\n- The terminal panel opens on Claude Code when it is installed.\n- Themes: the Form family's 26, among them FORM-DARK and an AMOLED Black that is true black on every surface. New users start on FORM-DARK with FormRef's own accent; a theme and accent you already chose stay as they were. Text on the accent colour turns black or white, whichever reads better.\n- Interface size: 75, 90, 100, 110, 125 or 150%, or any size from 50 to 200%, with Zoom In, Zoom Out and Actual Size in the View menu.\n- Linux AppImage: FormRef adds itself to your applications menu, with its icon, the first time it starts. A notice says so with a Remove button, and a setting turns it off at any time.\n\nChanged\n- Agent panel turns send the message to Claude Code and Codex on standard input, and Claude Code's connection settings go only in a private file.\n\nFixed\n- Linux AppImage: FormRef no longer crashes at start on Wayland desktops. It now uses the system's Wayland libraries when there are some; FORMREF_BUNDLED_WAYLAND=1 keeps its own copies.\n- Windows: Claude Code starts even when the command interpreter would refuse its words, such as a path with a space or a first prompt with &, % or quotes. Its settings and instructions go in private files, and a first prompt that cannot be passed is typed into the tab once it is ready.\n- Chat sends your message to Claude Code on standard input, never on the command line, so quotes, % and line breaks arrive as written.\n- Windows: the terminal tab starts your shell even when COMSPEC is quoted or names a missing file.\n- Windows: the installer stops a running FormRef engine before it replaces or removes files, so an update no longer stops with a file-in-use error.\n- The message shown when an upload is over the size limit is translated in every language.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formref-0.48.0-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formref/0.48.0/formref-0.48.0-linux-x64.AppImage",
-                  "bytes": 194611704,
-                  "sha256": "40747f654760af1daaf886abd54ac37e093bbd0be3b27d048a7350416b9ba1d7",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formref-0.48.0-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formref/0.48.0/formref-0.48.0-linux-x64.deb",
-                  "bytes": 105539232,
-                  "sha256": "b36e9103fe9f1307a5585bcecb0f86e551f840c41521ea524416793184ed44e0",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formref-0.48.0-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formref/0.48.0/formref-0.48.0-linux-x64.rpm",
-                  "bytes": 105547878,
-                  "sha256": "e6e7b9c9ca8234bdafb5a85467d9a71084cf374949722656949862762788513c",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formref-0.48.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formref/0.48.0/formref-0.48.0-macos-arm64.dmg",
-                  "bytes": 85454434,
-                  "sha256": "d83f3a1663798d9fd3c077094b96b1ee8079b644eed743833384914ae1a9aa10",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formref-0.48.0-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formref/0.48.0/formref-0.48.0-macos-x64.dmg",
-                  "bytes": 84583760,
-                  "sha256": "d92cad46a091a1bc06578d0de657a5f77ddb270266b4602c41b36f25f8cfc3e2",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formref-0.48.0-windows-x64-portable.zip",
-                  "url": "https://dl.formai.studio/formref/0.48.0/formref-0.48.0-windows-x64-portable.zip",
-                  "bytes": 87937610,
-                  "sha256": "8cc214a9862f650a67b3d2142b7ab3138f37d23e3e642a9e8c2b7a6951649eb7",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formref-0.48.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formref/0.48.0/formref-0.48.0-windows-x64-setup.exe",
-                  "bytes": 83692496,
-                  "sha256": "42ffe63c5e4aba28427ac7c434806cd66fdc86c7fc50734be7891f3bbb768027",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formref-0.48.0-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formref/0.48.0/formref-0.48.0-windows-x64.msi",
-                  "bytes": 88301568,
-                  "sha256": "a0d77e83159f445829f9dc126b63efbc8335ede7245ded1861c0b18ef7c89af9",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "ddc7e456d19c3748fe2422b38845afb50f902376",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formref/0.48.0/form-app.json",
-                  "bytes": 1399,
-                  "sha256": "25294e6dc4327881ca89546316de3f3151d545077c29f01adc936568b5e1f281"
-                },
-                "skills": {
-                  "file": "formref-skills-v0.48.0.zip",
-                  "url": "https://dl.formai.studio/formref/0.48.0/formref-skills-v0.48.0.zip",
                   "bytes": 30320,
                   "sha256": "3769fa65f044eb3ac0c352551c0e22bd42e07becd77f728567e08e6a4c0b47fd"
                 }
@@ -21153,118 +21429,231 @@
       },
       "channels": {
         "stable": {
-          "version": "0.30.1",
-          "published": "2026-12-24T09:13:59Z",
-          "notes": "A small fix release.\n\nFixed\n- Right-clicking the window no longer opens the browser's menu (Back, Refresh, Save as, Print). Text fields and the terminal keep Cut, Copy and Paste, and Substrate's own right-click menus work as before. The pages of a PDF preview keep the built-in PDF viewer's menu.",
+          "version": "0.31.0",
+          "published": "2026-12-26T06:08:10Z",
+          "notes": "Substrate starts on Android again, and files can be saved out of the app there.\n\nNew\n- Android: File, Save a Copy puts a file where you choose, with Android's own save sheet. A tab's menu and the file tree have it too, and from the tree it also takes a folder or the whole workspace.\n- Android: when Substrate cannot start, the screen says why, the text can be selected, and Try again starts it anew.\n- Android: the two example plugins, the two example skills and the graph examples that were missing from the app.\n\nChanged\n- Android: a finger catches panel edges, graph nodes and Studio's ports from a little beside them, and buttons and fields are larger.\n- Android: the folder picker opens in Projects, one tap opens a folder, and the app's private paths are no longer shown.\n- Android: a regular expression search that could run for ever is refused with a reason, and such a search skips lines over 2000 characters.\n- Android: the usage statistics that Google's web view can send are turned off.\n\nFixed\n- Android: Substrate did not start and showed \"No module named 'keyring'\". A check now starts the engine with only Android's packages before each build.\n- Android: the theme, language, panel sizes and other window settings are kept between starts.\n- Android: Export harness did nothing; it now ends in Android's save sheet, and the notice names the file as you saved it.\n- Android: menus and lists stay open when the on-screen keyboard appears, and the field you type in stays in view. A file opened from another app opens in the editor instead of being refused.\n- Android: a regular expression search and Clone Repo no longer end in an engine error; Clone Repo says that it needs a desktop computer.\n- Cogentics: a channel whose connection had gone silent connects again and shows what it missed, in the right order, and a late answer no longer shows up in another channel.\n\nKnown issues\n- The Android changes were checked on a computer that imitates Android, not on a phone or tablet.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formsubstrate-0.30.1-android-arm64.apk",
-              "url": "https://dl.formai.studio/formsubstrate/0.30.1/formsubstrate-0.30.1-android-arm64.apk",
-              "bytes": 38651224,
-              "sha256": "a87a7ca55ff7cdc00473a7b8b07f19ba16c3ba62f62cabcda781f97c468158b5",
+              "file": "formsubstrate-0.31.0-android-arm64.apk",
+              "url": "https://dl.formai.studio/formsubstrate/0.31.0/formsubstrate-0.31.0-android-arm64.apk",
+              "bytes": 38687596,
+              "sha256": "1a8bf923e7d79787cf986539eb29568b6c3d75ccc7476a932b7a8c0e6498768d",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formsubstrate-0.30.1-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formsubstrate/0.30.1/formsubstrate-0.30.1-linux-x64.AppImage",
-              "bytes": 135481848,
-              "sha256": "1094659a51d786a9c1b67a1356e2f8ea0124c9a69e96b5c12bb4c1bd2715acf0",
+              "file": "formsubstrate-0.31.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formsubstrate/0.31.0/formsubstrate-0.31.0-linux-x64.AppImage",
+              "bytes": 135502328,
+              "sha256": "fe9c6be704cd1fab7cb174ab573a999fbe489361de3a217e80c3ebb54afcb8b2",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formsubstrate-0.30.1-linux-x64.deb",
-              "url": "https://dl.formai.studio/formsubstrate/0.30.1/formsubstrate-0.30.1-linux-x64.deb",
-              "bytes": 62881698,
-              "sha256": "67915900388b1151b62a2f9d4038c4310abbcb87394c2d58fcb2f86ac19bd959",
+              "file": "formsubstrate-0.31.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formsubstrate/0.31.0/formsubstrate-0.31.0-linux-x64.deb",
+              "bytes": 62900506,
+              "sha256": "9abbbc16fadace43cfc7299c5197e4e961761d7c92314f60fedc4be2f1edd6e1",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formsubstrate-0.30.1-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formsubstrate/0.30.1/formsubstrate-0.30.1-linux-x64.rpm",
-              "bytes": 147123685,
-              "sha256": "328137657c666a932f1ceabe477d42ffc3379a7eaf3c808fe144d06cef017925",
+              "file": "formsubstrate-0.31.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formsubstrate/0.31.0/formsubstrate-0.31.0-linux-x64.rpm",
+              "bytes": 147184065,
+              "sha256": "581e826d439e78c2325c92cb3a76859cb3be45a9f238efb5b2a3020c6d906c3f",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formsubstrate-0.30.1-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formsubstrate/0.30.1/formsubstrate-0.30.1-macos-arm64.dmg",
-              "bytes": 49937654,
-              "sha256": "944429877a253594a13cefcf0cd8cf4491be535bf4cfe2914164f6de89742713",
+              "file": "formsubstrate-0.31.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formsubstrate/0.31.0/formsubstrate-0.31.0-macos-arm64.dmg",
+              "bytes": 50943584,
+              "sha256": "23e3dd8a88576a670f0badddd429f0ddd6684f33ec6eede07b02364b41372962",
               "minimum_os": "macOS 11"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formsubstrate-0.30.1-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formsubstrate/0.30.1/formsubstrate-0.30.1-macos-x64.dmg",
-              "bytes": 51946450,
-              "sha256": "ff531454a2b436ac2b222fae56998fbb5d27beedbf5202cbfaee65249903e5e4",
+              "file": "formsubstrate-0.31.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formsubstrate/0.31.0/formsubstrate-0.31.0-macos-x64.dmg",
+              "bytes": 51917594,
+              "sha256": "099acc25dfab6fc3269be456b1ba96690ae6f9612ac6db181c116ebb6d3c1934",
               "minimum_os": "macOS 11"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formsubstrate-0.30.1-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formsubstrate/0.30.1/formsubstrate-0.30.1-windows-x64-portable.zip",
-              "bytes": 33240101,
-              "sha256": "790ff981060780db83db95ec3250974eb9b378f3b30daff9e2d5f45f342e84da",
+              "file": "formsubstrate-0.31.0-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formsubstrate/0.31.0/formsubstrate-0.31.0-windows-x64-portable.zip",
+              "bytes": 33248381,
+              "sha256": "08a6118baefd8356cf47e7d835bd45113acc633b5b2a451653c513c512c78476",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formsubstrate-0.30.1-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formsubstrate/0.30.1/formsubstrate-0.30.1-windows-x64-setup.exe",
-              "bytes": 25756488,
-              "sha256": "2b67281ed99ada02b983e657adc9fe8da99cb0a2b22f5d2d864bd7a87cefa35d",
+              "file": "formsubstrate-0.31.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formsubstrate/0.31.0/formsubstrate-0.31.0-windows-x64-setup.exe",
+              "bytes": 25774544,
+              "sha256": "6caea9862747000ef9dbb76aad3eac296cf48f96b96ca8d85a7e161fa18939d0",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formsubstrate-0.30.1-windows-x64.msi",
-              "url": "https://dl.formai.studio/formsubstrate/0.30.1/formsubstrate-0.30.1-windows-x64.msi",
+              "file": "formsubstrate-0.31.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/formsubstrate/0.31.0/formsubstrate-0.31.0-windows-x64.msi",
               "bytes": 33419264,
-              "sha256": "4a63718098c36bd9aad700873ff189617e5cfae34ebd5ff970f83e13002a6ab9",
+              "sha256": "c437b26af3fd8c431d85992ff770b49096cedbe2e6f76a52ebefec855b4ca345",
               "minimum_os": ""
             }
           ],
-          "commit": "1810dc6020147c7bb216f6867501b95afd60c656",
+          "commit": "53da638c9c137d5fd5ceae62aecc57f61252581e",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formsubstrate/0.30.1/form-app.json",
+              "url": "https://dl.formai.studio/formsubstrate/0.31.0/form-app.json",
               "bytes": 2581,
-              "sha256": "77f7b0c57c1cfc9b95e2cebaea7caff4b48a583b11b0fe8439cd031299fbf90d"
+              "sha256": "2a910a77106abc0c0e6eff6305b5683074e24777414a7c28c431d181e44f0c95"
             },
             "skills": {
-              "file": "formsubstrate-skills-v0.30.1.zip",
-              "url": "https://dl.formai.studio/formsubstrate/0.30.1/formsubstrate-skills-v0.30.1.zip",
-              "bytes": 68511,
-              "sha256": "dd5bf5e69fe107790483136f70d71979f8f49e9d9b1834055f1af0e2083bbc81"
+              "file": "formsubstrate-skills-v0.31.0.zip",
+              "url": "https://dl.formai.studio/formsubstrate/0.31.0/formsubstrate-skills-v0.31.0.zip",
+              "bytes": 69118,
+              "sha256": "0da3beae17559a81793bcc97684a5778310e2d7fffda1bfc469a9ed02e7eaaef"
             }
           },
           "history": [
+            {
+              "version": "0.30.1",
+              "published": "2026-12-24T09:13:59Z",
+              "notes": "A small fix release.\n\nFixed\n- Right-clicking the window no longer opens the browser's menu (Back, Refresh, Save as, Print). Text fields and the terminal keep Cut, Copy and Paste, and Substrate's own right-click menus work as before. The pages of a PDF preview keep the built-in PDF viewer's menu.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formsubstrate-0.30.1-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formsubstrate/0.30.1/formsubstrate-0.30.1-android-arm64.apk",
+                  "bytes": 38651224,
+                  "sha256": "a87a7ca55ff7cdc00473a7b8b07f19ba16c3ba62f62cabcda781f97c468158b5",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formsubstrate-0.30.1-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formsubstrate/0.30.1/formsubstrate-0.30.1-linux-x64.AppImage",
+                  "bytes": 135481848,
+                  "sha256": "1094659a51d786a9c1b67a1356e2f8ea0124c9a69e96b5c12bb4c1bd2715acf0",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formsubstrate-0.30.1-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formsubstrate/0.30.1/formsubstrate-0.30.1-linux-x64.deb",
+                  "bytes": 62881698,
+                  "sha256": "67915900388b1151b62a2f9d4038c4310abbcb87394c2d58fcb2f86ac19bd959",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formsubstrate-0.30.1-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formsubstrate/0.30.1/formsubstrate-0.30.1-linux-x64.rpm",
+                  "bytes": 147123685,
+                  "sha256": "328137657c666a932f1ceabe477d42ffc3379a7eaf3c808fe144d06cef017925",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formsubstrate-0.30.1-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formsubstrate/0.30.1/formsubstrate-0.30.1-macos-arm64.dmg",
+                  "bytes": 49937654,
+                  "sha256": "944429877a253594a13cefcf0cd8cf4491be535bf4cfe2914164f6de89742713",
+                  "minimum_os": "macOS 11"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formsubstrate-0.30.1-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formsubstrate/0.30.1/formsubstrate-0.30.1-macos-x64.dmg",
+                  "bytes": 51946450,
+                  "sha256": "ff531454a2b436ac2b222fae56998fbb5d27beedbf5202cbfaee65249903e5e4",
+                  "minimum_os": "macOS 11"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formsubstrate-0.30.1-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formsubstrate/0.30.1/formsubstrate-0.30.1-windows-x64-portable.zip",
+                  "bytes": 33240101,
+                  "sha256": "790ff981060780db83db95ec3250974eb9b378f3b30daff9e2d5f45f342e84da",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formsubstrate-0.30.1-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formsubstrate/0.30.1/formsubstrate-0.30.1-windows-x64-setup.exe",
+                  "bytes": 25756488,
+                  "sha256": "2b67281ed99ada02b983e657adc9fe8da99cb0a2b22f5d2d864bd7a87cefa35d",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formsubstrate-0.30.1-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formsubstrate/0.30.1/formsubstrate-0.30.1-windows-x64.msi",
+                  "bytes": 33419264,
+                  "sha256": "4a63718098c36bd9aad700873ff189617e5cfae34ebd5ff970f83e13002a6ab9",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "1810dc6020147c7bb216f6867501b95afd60c656",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formsubstrate/0.30.1/form-app.json",
+                  "bytes": 2581,
+                  "sha256": "77f7b0c57c1cfc9b95e2cebaea7caff4b48a583b11b0fe8439cd031299fbf90d"
+                },
+                "skills": {
+                  "file": "formsubstrate-skills-v0.30.1.zip",
+                  "url": "https://dl.formai.studio/formsubstrate/0.30.1/formsubstrate-skills-v0.30.1.zip",
+                  "bytes": 68511,
+                  "sha256": "dd5bf5e69fe107790483136f70d71979f8f49e9d9b1834055f1af0e2083bbc81"
+                }
+              }
+            },
             {
               "version": "0.30.0",
               "published": "2026-12-23T06:20:08Z",
@@ -21589,109 +21978,6 @@
                 "skills": {
                   "file": "formsubstrate-skills-v0.28.0.zip",
                   "url": "https://dl.formai.studio/formsubstrate/0.28.0/formsubstrate-skills-v0.28.0.zip",
-                  "bytes": 65970,
-                  "sha256": "0725e3b2e0b31ddd236f1fc0b0f9a2360a5452689426db8421b49293ced29980"
-                }
-              }
-            },
-            {
-              "version": "0.27.1",
-              "published": "2026-12-13T03:21:02Z",
-              "notes": "Preferences in every language, and headless sessions that end at once.\n\nFixed\n- Preferences showed most of its labels, and the choices in its lists, in English in every language. They are now translated.\n- A headless session whose agent program ended within milliseconds of starting could stay in Working for good, with its prompt file left behind. It now ends as Done or Failed, and the prompt file is removed.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formsubstrate-0.27.1-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formsubstrate/0.27.1/formsubstrate-0.27.1-linux-x64.AppImage",
-                  "bytes": 135457272,
-                  "sha256": "5a02284450903a11f68a0823034b463b7e1efced6d626609400a4cf686b43f14",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formsubstrate-0.27.1-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formsubstrate/0.27.1/formsubstrate-0.27.1-linux-x64.deb",
-                  "bytes": 62832474,
-                  "sha256": "ec52736104828dd611e6793f12c88dc1455a11a31bbb612ca5dad5c70239c668",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formsubstrate-0.27.1-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formsubstrate/0.27.1/formsubstrate-0.27.1-linux-x64.rpm",
-                  "bytes": 147141441,
-                  "sha256": "8f2c837ab37e1a3d1dd7a9e02ccaf34358342917caf19ef0fb805bc17a979966",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formsubstrate-0.27.1-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formsubstrate/0.27.1/formsubstrate-0.27.1-macos-arm64.dmg",
-                  "bytes": 46107746,
-                  "sha256": "2fa1819bea3fad58d6b83115c51b98f63e7f536a94e8fff5a00e6462ba81c59a",
-                  "minimum_os": "macOS 11"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formsubstrate-0.27.1-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formsubstrate/0.27.1/formsubstrate-0.27.1-macos-x64.dmg",
-                  "bytes": 46493105,
-                  "sha256": "0c0b813b472d75d0117e1b5f05a3d6042b1f5c3ccf7f8bc565c9d987d23b6bdd",
-                  "minimum_os": "macOS 11"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formsubstrate-0.27.1-windows-x64-portable.zip",
-                  "url": "https://dl.formai.studio/formsubstrate/0.27.1/formsubstrate-0.27.1-windows-x64-portable.zip",
-                  "bytes": 2313450,
-                  "sha256": "30da4b8a6434f107763ea48064c1010920afc2d03f974daf7ec703f197e644c9",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formsubstrate-0.27.1-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formsubstrate/0.27.1/formsubstrate-0.27.1-windows-x64-setup.exe",
-                  "bytes": 22618880,
-                  "sha256": "af478845ea589b36656de0381108ce50f59605f4446115fcd8375c9446dc11fa",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formsubstrate-0.27.1-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formsubstrate/0.27.1/formsubstrate-0.27.1-windows-x64.msi",
-                  "bytes": 29245440,
-                  "sha256": "44b28fef59403e5ef3a78fdae634783bdc3bfa3059c29608999a2f0fc5af4f93",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "0739a4247b9dd6b5238a8cc03e0cae0100ebdba2",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formsubstrate/0.27.1/form-app.json",
-                  "bytes": 2500,
-                  "sha256": "070a741cec1ba06c512d68555679adaa50718b5754ab17f63dd36c0509252c65"
-                },
-                "skills": {
-                  "file": "formsubstrate-skills-v0.27.1.zip",
-                  "url": "https://dl.formai.studio/formsubstrate/0.27.1/formsubstrate-skills-v0.27.1.zip",
                   "bytes": 65970,
                   "sha256": "0725e3b2e0b31ddd236f1fc0b0f9a2360a5452689426db8421b49293ced29980"
                 }
