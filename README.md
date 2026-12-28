@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img alt="version v0.38.1" src="https://img.shields.io/badge/version-v0.38.1-eef0f4?style=flat-square">
+  <img alt="version v0.38.2" src="https://img.shields.io/badge/version-v0.38.2-eef0f4?style=flat-square">
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-watch_%C2%B7_release-2088FF?style=flat-square&logo=githubactions&logoColor=white">
   <img alt="Python 3.11+" src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="Builds for macOS, Windows and Linux" src="https://img.shields.io/badge/builds-macOS_%C2%B7_Windows_%C2%B7_Linux-2f7bf5?style=flat-square">
@@ -82,12 +82,12 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h4>43 registered apps, all enabled</h4>
+      <h4>49 registered apps, 48 enabled</h4>
       One <code>apps/&lt;app&gt;.json</code> each: version source · checks · platforms · toolchain · build commands · extra jobs · assets · update files · catalogue entry
     </td>
     <td width="33%" valign="top">
-      <h4>7 workflows</h4>
-      tick · watch · release · desktop-release · binaries · self-check · windows signing check
+      <h4>8 workflows</h4>
+      tick · watch · release · desktop-release · binaries · adaptor · self-check · windows signing check
     </td>
     <td width="33%" valign="top">
       <h4>Platforms</h4>
@@ -98,7 +98,7 @@
 
 ## Under the hood
 
-- **Language:** 25 Python scripts on the standard library; `cryptography` only signs the catalogue.
+- **Language:** 28 Python scripts on the standard library; `cryptography` only signs the catalogue.
 - **Windows portable:** each Windows release of a Tauri app also ships `<app>-<version>-windows-<chip>-portable.zip`, the program, its sidecars and its resources in one folder laid out as the installer lays them out, made by `scripts/portable.py`. On for every app unless its entry says `"portable": {"windows": false}` or it releases a zip of its own; an app it cannot be made for, or whose zip comes out well under its installer's size, gets a warning, not a failed release.
 - **Linux menu entry:** every Linux build opens its staged deb and AppImage with `scripts/linux_desktop.py` and fails when the applications-menu entry or the icon it names is missing; a missing category or window class only warns.
 - **Linux Flatpak:** each Linux release also ships `<app>-<version>-linux-<chip>.flatpak`, made from the release's deb on Flathub's GNOME runtime by `scripts/flatpak.py`; the catalogue lists it under `packages`, which FormPortal 0.78.0 and later install.
@@ -109,7 +109,7 @@
 - **Publishing:** the download store, update feeds, catalogue signature and yanks run in a private companion pipeline.
 - **Worker programs:** `binaries.yml`, started by hand, builds FormCAD's kernel and mesher workers on four runners, signs and notarizes them with the same values as the apps, and can open a draft release in `nodemode-dev/formai-binaries`, where the app downloads them from.
 - **Family spec proposals:** `adaptor.yml` runs every 12 hours at minute 48 (00:48 and 12:48 UTC) and by hand, runs formadaptor's generators for its targets without a secret, and opens a pull request with the release credential in each target that has a change.
-- **Tested:** 533 tests in 23 files (registry, versions, watch, triggers, tauri config, signing, notary key, app repository releases, GitHub binaries, workflow guards).
+- **Tested:** 550 tests in 23 files (registry, versions, watch, triggers, tauri config, signing, notary key, app repository releases, GitHub binaries, workflow guards).
 
 ## Where releases come from
 
@@ -148,10 +148,10 @@ If a release run fails for a runner reason, use **Re-run failed jobs** in Action
 
 If a run is green but its draft lacks an optional file, usually the Android APK, the run's summary and a warning name the failed job. Before you publish the draft, press the re-run icon on that one job, or run `gh run rerun --job <job id> --repo nodemode-dev/formcompiler`: only that job and the ones after it run again, and the draft gets the file ([`docs/REGISTRY.md`](docs/REGISTRY.md#extras)).
 
-Secrets (`FORMCOMPILER_APP_TOKEN`, `APPLE_*`, `AZURE_*`, `TAURI_SIGNING_PRIVATE_KEY`, `FORMPIPE_DISPATCH_TOKEN`, `FORMAI_ANDROID_*`) are all optional; without them macOS builds are signed ad hoc, Windows builds are unsigned and Android APKs are signed with the debug key. The Android release key is four repository secrets: `FORMAI_ANDROID_KEYSTORE` (the `.jks` file as base64), `FORMAI_ANDROID_KEYSTORE_PASSWORD`, `FORMAI_ANDROID_KEY_ALIAS` and `FORMAI_ANDROID_KEY_PASSWORD`; every Android extra signs with it, so every Form APK installs over the one before. The Apple certificate and notary key belong in the `signing` environment ([`docs/ACCOUNTS.md`](docs/ACCOUNTS.md)).
+Secrets (`FORMCOMPILER_APP_TOKEN`, `APPLE_*`, `AZURE_*`, `TAURI_SIGNING_PRIVATE_KEY`, `FORMPIPE_DISPATCH_TOKEN`, `FORMAI_ANDROID_*`) are all optional; without them macOS builds are signed ad hoc and Android APKs are signed with the debug key, and a Windows build of an app whose entry says `certificate` stops. The Android release key is four repository secrets: `FORMAI_ANDROID_KEYSTORE` (the `.jks` file as base64), `FORMAI_ANDROID_KEYSTORE_PASSWORD`, `FORMAI_ANDROID_KEY_ALIAS` and `FORMAI_ANDROID_KEY_PASSWORD`; every Android extra signs with it, so every Form APK installs over the one before. The Apple certificate and notary key belong in the `signing` environment ([`docs/ACCOUNTS.md`](docs/ACCOUNTS.md)).
 
 > [!IMPORTANT]
-> **Status:** in use. It builds every enabled app in `apps/`; the catalogue lists each app once its release is published. See [`CHANGELOG.md`](CHANGELOG.md).
+> **Status:** in use. It builds every enabled app in `apps/`; the catalogue lists a release once it is published, and can list an app that has none yet. See [`CHANGELOG.md`](CHANGELOG.md).
 
 **Contributing:** branch from `main`, keep changes to the registry and scripts here, and leave app code to the app repositories. Packaging and releases live in FormCompiler. See [`AGENTS.md`](AGENTS.md).
 
@@ -161,7 +161,7 @@ Secrets (`FORMCOMPILER_APP_TOKEN`, `APPLE_*`, `AZURE_*`, `TAURI_SIGNING_PRIVATE_
 |---|---|
 | `apps/` | One registry file per app |
 | `scripts/` | The Python scripts the workflows run |
-| `.github/workflows/` | tick, watch, release, desktop-release, binaries, self-check, windows signing check |
+| `.github/workflows/` | tick, watch, release, desktop-release, binaries, adaptor, self-check, windows signing check |
 | `docs/`, `tests/` | Registry contract and accounts notes; the pytest suite |
 | `releases.json`, `yanked.json` | The catalogue and the versions left out of it |
 

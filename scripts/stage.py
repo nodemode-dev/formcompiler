@@ -1,6 +1,7 @@
 import argparse
 import glob
 import json
+import os
 import re
 import shutil
 import sys
@@ -113,6 +114,8 @@ def main():
     for name in sorted(staged):
         print(f"staged {name}  <-  {staged[name]}")
     print(f"updater: {manifest['update']['file'] if manifest['update'] else 'none (no .sig beside an updater bundle)'}")
+    if not manifest["update"] and os.environ.get("UPDATER_TAURI") == "true":
+        print(f"::warning::{args.app} uses the updater, but {args.platform} has no signed updater file: installed copies there are not offered this version")
 
 
 if __name__ == "__main__":

@@ -80,6 +80,8 @@ Reach them through issues and pull requests.
 
 Only a maintainer pushes to `main`. Everyone else forks the repository and opens a pull request into `main`. A pull request merges when both checks pass on an up-to-date branch and a maintainer has approved it after its last push. Changes to the workflows, the registry, the scripts and the yank list also need the owner's review (`.github/CODEOWNERS`).
 
+So that GitHub credits the work to you, read the organization's [contributing page](https://github.com/nodemode-dev/.github/blob/main/CONTRIBUTING.md) before you commit.
+
 ## Releases
 
 FormCompiler releases the Form apps; a change here takes effect once it is on `main`,

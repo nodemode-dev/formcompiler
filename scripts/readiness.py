@@ -1,11 +1,13 @@
 import contextlib
 import io
+import os
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import github_api as gh
 import versions
+from path_filter import ignores_all, push_filter
 from plan import SEMVER, parse_version
 
 READY, SKIP, WAIT, REFUSE = "ready", "skip", "wait", "refuse"
@@ -30,6 +32,42 @@ def ref_version(ref):
         if found:
             return found.group(1), kind
     return "", ""
+
+
+def named_by_a_run(app, version, existing):
+    repo = os.environ.get("GITHUB_REPOSITORY", "nodemode-dev/formcompiler")
+    refs = {existing, f"compile_v{version}", f"v{version}"}
+    try:
+        for run in gh.release_runs(repo):
+            words = run.get("display_title", "").split()
+            if len(words) < 3 or words[0] != app or words[-2] != "at" or words[-1] not in refs:
+                continue
+            if words[-1] == existing and words[1:-2] not in ([], [version]):
+                continue
+            if run.get("status") == "completed" and gh.gate_passed(repo, run):
+                return True
+    except (gh.ApiError, OSError, ValueError):
+        return False
+    return False
+
+
+def earlier_result(repo, sha, workflow, limit=30):
+    at = sha
+    try:
+        for _ in range(limit):
+            rule = push_filter(gh.file_at(repo, f".github/workflows/{workflow}", at))
+            if not rule:
+                break
+            names, parent = gh.commit_changes(repo, at)
+            if not ignores_all(rule, names):
+                break
+            at = parent
+            state = gh.checks_state(repo, at, [workflow])[workflow]
+            if state != "missing":
+                return state, at
+    except (gh.ApiError, OSError, ValueError, KeyError):
+        pass
+    return "missing", sha
 
 
 def evaluate(entry, ref, sha, all_releases, active_titles, check_runs=True, built=frozenset()):
@@ -65,7 +103,7 @@ def evaluate(entry, ref, sha, all_releases, active_titles, check_runs=True, buil
         existing = gh.tag_target(entry["repository"], tag)
     except gh.ApiError as error:
         return REFUSE, f"could not read the tag {tag} in {entry['repository']}: {error}", version
-    if existing and existing != sha and gh.run_title(app, version, existing) not in built:
+    if existing and existing != sha and gh.run_title(app, version, existing) not in built and not named_by_a_run(app, version, existing):
         return REFUSE, f"the tag {tag} already exists in {entry['repository']} at {existing[:9]}, not at {sha[:9]}, and formcompiler did not make it; a release at this tag would be made at that commit, so move or delete the tag, or bump the version", version
     try:
         actual = version_at(entry, sha)
@@ -76,10 +114,17 @@ def evaluate(entry, ref, sha, all_releases, active_titles, check_runs=True, buil
     if not check_runs:
         return READY, "checks not required for this run", version
     states = gh.checks_state(entry["repository"], sha, entry["checks"])
+    carried = []
+    for name, state in states.items():
+        if state == "missing":
+            states[name], at = earlier_result(entry["repository"], sha, name)
+            if at != sha:
+                carried.append(f"{name} ran at {at[:9]}; later commits changed only files it ignores")
     failed = [f"{name} {state}" for name, state in states.items() if state not in ("success", "pending", "missing")]
+    note = "".join(f" ({line})" for line in carried)
     if failed:
-        return REFUSE, f"checks did not pass at {sha[:9]}: {', '.join(failed)}", version
+        return REFUSE, f"checks did not pass at {sha[:9]}: {', '.join(failed)}{note}", version
     waiting = [f"{name} {state}" for name, state in states.items() if state in ("pending", "missing")]
     if waiting:
-        return WAIT, f"checks not finished at {sha[:9]}: {', '.join(waiting)}", version
-    return READY, f"checks passed at {sha[:9]} ({', '.join(states)})", version
+        return WAIT, f"checks not finished at {sha[:9]}: {', '.join(waiting)}{note}", version
+    return READY, f"checks passed at {sha[:9]} ({', '.join(states)}){note}", version

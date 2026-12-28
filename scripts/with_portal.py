@@ -14,7 +14,7 @@ from catalog import classify
 from registry import PORTAL_ID, load
 
 SUFFIX = "-with-FormPortal.zip"
-DEFAULT_CATALOG = "https://github.com/nodemode-dev/formcompiler/releases/download/catalog/apps.json"
+DEFAULT_CATALOG = "https://dl.formai.studio/catalog/apps.json"
 PREFER = {"windows": ("nsis", "msi"), "macos": ("dmg",), "linux": ("appimage", "deb", "rpm")}
 README = """{title} {version} with FormPortal
 
@@ -106,7 +106,7 @@ def main():
     for app_path in sorted(p for p in folder.iterdir() if p.is_file()):
         if app_path.name.endswith(SUFFIX):
             continue
-        targets = [t for t in classify(app_path.name) if t[0] in PREFER]
+        targets = [t for t in classify(app_path.name) if t[0] in PREFER and t[2] in PREFER[t[0]]]
         chosen = {}
         for platform, arch, kind in targets:
             portal = pick(artifacts, platform, arch, kind)

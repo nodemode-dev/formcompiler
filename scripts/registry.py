@@ -321,6 +321,14 @@ def artifacts(entry):
     return "\n".join(globs)
 
 
+def linux_packages(entry):
+    named = entry["toolchain"].get("linux_packages", "")
+    own = named.split()
+    if own and (entry.get("windows_start_check") == "off" or any("webkit2gtk" in name for name in own)):
+        return named
+    return " ".join(dict.fromkeys(DEFAULT_LINUX_PACKAGES.split() + own))
+
+
 def config(entry):
     tool, build = entry["toolchain"], entry["build"]
     return {
@@ -357,7 +365,7 @@ def config(entry):
         "rust_targets": tool.get("rust_targets", ""),
         "rust_cache": "\n".join(tool.get("rust_cache", [])) or "src-tauri",
         "go": tool.get("go", ""),
-        "linux_packages": tool.get("linux_packages", "") or DEFAULT_LINUX_PACKAGES,
+        "linux_packages": linux_packages(entry),
         "windows_msvc": bool(tool.get("windows_msvc", False)),
         "pip_cache_macos": bool(tool.get("pip_cache_macos", False)),
         "build_cache_paths": "\n".join(tool.get("build_cache", {}).get("paths", [])),
