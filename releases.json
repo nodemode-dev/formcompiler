@@ -1,7 +1,7 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2026-12-28T04:01:51Z",
+  "generated": "2026-12-28T09:42:42Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
@@ -3028,118 +3028,231 @@
       },
       "channels": {
         "stable": {
-          "version": "0.99.0",
-          "published": "2026-12-28T01:32:59Z",
-          "notes": "This release carries 0.92.0 to 0.98.0 as well, which were never published on their own. Guided, a new helper that finds the tool for what you say in your own words, large IFC models that open quickly to the last element, prices in other currencies, and many repairs. Five fixes change results made with earlier versions; check those first: machining programs (floor stock, and setups from the side or below), column splices, roofs drawn from walls, and bids and PDF removals.\n\nNew\n- Guided (Preferences, Guided, the Help menu or the start page; off until you turn it on): say in whole sentences what you want, such as \"make the hole 8 instead of 5\" or \"how many metres of skirting board\", and it lists the tools that fit, each with a line that says what it does, in every language of the window. A wish with several steps gets a tool for each.\n- Guided's Use it starts the tool, Show me where rings it in the window, and the card says what to click next while the tool runs. New to CAD explains the tool under the pointer; I know CAD shows the name to type and the keys. The card stands beside the drawing and never covers it.\n- Prices in another currency are converted: when a price list or a job holds more than one currency, a window asks which currency everything becomes and what each other currency is worth. Every converted price keeps its first amount, currency, rate and source.\n- FormCAD goes online for exchange rates only after you agree. It pulls one small file from the European Central Bank and sends nothing of your work; the bank sees your internet address. When a contract names a rate, type that one.\n- Fillet, chamfer, hole, shell, draft and sketch work on a body made by BOX, a copy or an import, and edges for a fillet or chamfer are picked one after another without a key held down.\n- Building checks find walls, columns, beams, slabs, rooms and objects that stand in each other, and openings that overlap.\n- Walls around take two typed sides such as 6000,4000, and wall corners can be typed as places.\n\nChanged\n- FormCAD installs and offers BIM worker 0.9.0-4, 3D kernel 8.0.1-4 and mesher 6.2.2608-3. Install them from the message in the window.\n- The whole of a large IFC model opens quickly, not only its first part: nine models of 5 to 49 MB that took 3 to 109 seconds now take 1 to 6. Solids with thousands of edges on one face are made in seconds.\n- \"Model origin\" in machining is now called \"Part top, minimum corner\", which is what it was.\n- LISP is refused to agents and to Python macros, and the answer names what to use instead. For people nothing changes.\n- Agents find the right tool sooner: the first tool list arrives at once, an agent that asks for the edge at a point gets that edge, and one that looks at the window hears which command runs and what it asks for.\n\nFixed\n- Machining: adaptive clearing cut the floor too deep when the stock to leave on floors was larger than on walls. Make such programs again before you cut.\n- Machining: the work zero of a setup from the side or from below is where its name says. Programs of such setups change; make them again and check the zero before you cut.\n- Steel: column splices stand above the floor when beams or braces meet there, and a beam at a column joint gets one connection instead of two. Check column splices with braces or beams at the same floor.\n- Buildings: a roof made from walls lies on top of the walls, also with walls of different heights, a slope and an overhang; one made by an agent or a lesson started at floor level.\n- Takeoff: the workbook works out the right bid for a wall measured by its length and priced by its area, where Excel gave another figure than FormCAD. Check bids that went out as a workbook.\n- PDF review: Remove for good also finds names behind labels such as \"Client:\", short names, words drawn as fill patterns, and names in links, layer names, page labels and form fields, and says where one can still be read. Check PDF files from which names were removed.\n...",
+          "version": "1.4.0",
+          "published": "2026-12-28T09:17:26Z",
+          "notes": "FormCAD 1.0. This release carries 1.0.0 to 1.3.0 as well, which were never published on their own. Roofs that stay on their walls, drawings in a turned coordinate system, a Guided helper that forgives slips, safer machining, and many repairs. Four fixes change results made with earlier versions; check those first: adaptive clearing with stock on floors, a Shell with no face removed, bid items with a waste, and texts coloured inside.\n\nNew\n- Curtain walls: one panel can be solid, open or thicker than the others, under Panels in Picked element. Solid panels have a colour of their own, and IFC files carry them there and back.\n- The steel check names braces that run through a beam, a column or the plates of a joint they do not belong to, and the building check finds walls, columns and beams that stand partly in each other and the same object twice at one place.\n- L, Last, P, Previous and a handle name the object wherever a command asks for one, such as DIMRADIUS, OFFSET and PEDIT.\n- Guided forgives slips of typing, understands wishes to change something that is there, takes whole sentences in every language of the window, and knows Remove for good, Go to Sheet, Zoom and Volume. The arrow keys go through its list.\n- Points of a length or an area that Escape took away come back with Bring them back or Ctrl+Y.\n- Cut, Shell and the other features that need a body work on a lone block beside the tree, and Shell stands on the part's bar.\n- Walls around takes 6000x4000 and 6000;4000, and a corner can be typed as @5000<90.\n- The mesher and the BIM worker show the size of their download, can be stopped while they load, and can be removed. A project that a newer FormCAD saved says so when it opens.\n- An agent can ask for the conversion of a price list into another currency.\n\nChanged\n- A roof from walls lies on the walls under its eaves, walls under a gable may stand higher, and a roof stays on its walls when its slope or the walls change. When the walls under the eaves differ, a message names the lowest one.\n- Multileaders, centre marks and level texts follow a turned coordinate system and keep it in DXF files.\n- Yen, won and other currencies without a small coin are written without decimals in the window, the letter, the summary and CSV files, and a dollar sign asks which dollar it is.\n- An agent gets the session key to FormCAD only, not to another program on the same port, and LISP is closed to agents at every prompt too. For people nothing changes.\n\nFixed\n- Machining: adaptive clearing with stock on floors could cut deeper than its stepdown on the way down. Make such programs again with this version before you cut.\n- A Shell with no face to remove gave the room inside instead of the wall round it. A shell that stays closed now keeps its wall; open such parts and look at their weight again.\n- Takeoff: an item with a waste had no price from the price list, so the bid was too low. Check bids with such items.\n- Colours inside a text are the ones other programs show. Texts coloured inside with an earlier FormCAD show red and blue exchanged once; choose the colour again.\n- In a turned coordinate system, ROTATE by points or a reference turns by the right angle, and hatch angles, leader texts, tables and quick dimensions follow the axes.\n- An overhang measured from the middle or inner face of the walls leaves no wall in the roof.\n- Remove for good finds names written with spaces between the letters, broken over two lines or set letter by letter, the report looks through every sheet, layer, link, field and note, and sheet numbers stay in the bookmarks.\n- In a shared review, new words win over a later change of the status, and a markup somebody changed is not deleted by a person who did not see the change.\n- An IFC file that stops before its end, or whose length unit is written inside another record, is kept as it is and not written over, and FormCAD's own backup copy is never written over itself.\n...",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formCAD-0.99.0-android-arm64.apk",
-              "url": "https://dl.formai.studio/formCAD/0.99.0/formCAD-0.99.0-android-arm64.apk",
-              "bytes": 79531372,
-              "sha256": "47dd7f17eb5cedefe7122e6e8e2e421058b74530ac80ffa16c1472e419cb3de0",
+              "file": "formCAD-1.4.0-android-arm64.apk",
+              "url": "https://dl.formai.studio/formCAD/1.4.0/formCAD-1.4.0-android-arm64.apk",
+              "bytes": 79635128,
+              "sha256": "cfa794d3fd3647df94adafb7120f1f8d1cae9e6030dd90bcf94a991a02fe6339",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formCAD-0.99.0-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formCAD/0.99.0/formCAD-0.99.0-linux-x64.AppImage",
-              "bytes": 244140536,
-              "sha256": "769327ff2814bb06fe7bdacd97d85fe70711e693254746fa92e70a3ebb542f34",
+              "file": "formCAD-1.4.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formCAD/1.4.0/formCAD-1.4.0-linux-x64.AppImage",
+              "bytes": 244398584,
+              "sha256": "17d0d60ab598a8f022dfdffec21796eabe2c5a45e3d96dc85cffc881f8c43d3f",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formCAD-0.99.0-linux-x64.deb",
-              "url": "https://dl.formai.studio/formCAD/0.99.0/formCAD-0.99.0-linux-x64.deb",
-              "bytes": 178653254,
-              "sha256": "e383e30adf6b5baeccae33bbc8305ea8b60ceb032d152cea18c903400237e8d8",
+              "file": "formCAD-1.4.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formCAD/1.4.0/formCAD-1.4.0-linux-x64.deb",
+              "bytes": 178956698,
+              "sha256": "efdd955b1b7319131e1adf115790fac21d61822174bfe8599bb836eb79a4cec9",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formCAD-0.99.0-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formCAD/0.99.0/formCAD-0.99.0-linux-x64.rpm",
-              "bytes": 423908333,
-              "sha256": "0b1351aaaef395176af19c127a5e3ee681569e7781ea1758af7bbd256004506a",
+              "file": "formCAD-1.4.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formCAD/1.4.0/formCAD-1.4.0-linux-x64.rpm",
+              "bytes": 424431309,
+              "sha256": "99f9bfded01928a91358cd0515dfc30d2784b723e07228dce3f5d1eeb263f277",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formCAD-0.99.0-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formCAD/0.99.0/formCAD-0.99.0-macos-arm64.dmg",
-              "bytes": 125691159,
-              "sha256": "9f7e3fe3e455e002162779b545650c5ea36fdb12008c63982cee642ae1fea8f4",
+              "file": "formCAD-1.4.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formCAD/1.4.0/formCAD-1.4.0-macos-arm64.dmg",
+              "bytes": 126007845,
+              "sha256": "570190ab82dbac2403b97e5e7db4b03d264fe065b4cb20b516a2ab20c6838a2f",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formCAD-0.99.0-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formCAD/0.99.0/formCAD-0.99.0-macos-x64.dmg",
-              "bytes": 121329847,
-              "sha256": "1badbb49cb83602f37db262123e4fbe3dd2e060ff08a7ab7a07aa00c95ab03e3",
+              "file": "formCAD-1.4.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formCAD/1.4.0/formCAD-1.4.0-macos-x64.dmg",
+              "bytes": 121666012,
+              "sha256": "1698c6a722b0a9e13e4b5985272bf94dcf78416110daba9513f126afad37c654",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formCAD-0.99.0-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formCAD/0.99.0/formCAD-0.99.0-windows-x64-portable.zip",
-              "bytes": 144974504,
-              "sha256": "bc747e948c41760ef30bdcf6592b31e23f4420cc5b5bd77fe5426b7236ef9002",
+              "file": "formCAD-1.4.0-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formCAD/1.4.0/formCAD-1.4.0-windows-x64-portable.zip",
+              "bytes": 145275125,
+              "sha256": "d5fc5a5eb4d25ef223190441f3e838d31d2ada480cfae442b2a06c8b49e8e7cf",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formCAD-0.99.0-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formCAD/0.99.0/formCAD-0.99.0-windows-x64-setup.exe",
-              "bytes": 109381128,
-              "sha256": "a6577f76beb34028e2f183323aec631b52a602b7b3a08f692062e88478b1a4da",
+              "file": "formCAD-1.4.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formCAD/1.4.0/formCAD-1.4.0-windows-x64-setup.exe",
+              "bytes": 109645880,
+              "sha256": "1c4a5c7bccecc6d526931608633665457700c8ed61fbd32d3d2b0bc02502d594",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formCAD-0.99.0-windows-x64.msi",
-              "url": "https://dl.formai.studio/formCAD/0.99.0/formCAD-0.99.0-windows-x64.msi",
-              "bytes": 144506880,
-              "sha256": "04973bd3ee77621ab2bd4b8a73c6279ab52c2dbc6cb09253ac25f9bf42b102b3",
+              "file": "formCAD-1.4.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/formCAD/1.4.0/formCAD-1.4.0-windows-x64.msi",
+              "bytes": 144818176,
+              "sha256": "92567c36d425526563b70c9c78055b96beae5da53363f3ad477e767ffca97576",
               "minimum_os": ""
             }
           ],
-          "commit": "171b54c8bf22b0fb6858261a57001307f1255de1",
+          "commit": "deeaa12c4faf9df627153a256a59cf25bff23935",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formCAD/0.99.0/form-app.json",
-              "bytes": 2300,
-              "sha256": "6237fb22265a83a05b33a90c2a0863b6032494c51724894c09f796ee9d3c1127"
+              "url": "https://dl.formai.studio/formCAD/1.4.0/form-app.json",
+              "bytes": 2297,
+              "sha256": "4f2464454649bb8ffa8718eb2bafb627fc001c8809114d9b5717da4402fee4b8"
             },
             "skills": {
-              "file": "formCAD-skills-v0.99.0.zip",
-              "url": "https://dl.formai.studio/formCAD/0.99.0/formCAD-skills-v0.99.0.zip",
-              "bytes": 75611,
-              "sha256": "940069a05592bf0ec8b26720d56c026fd5224bcd8acfd4dfa5d428857e5c5417"
+              "file": "formCAD-skills-v1.4.0.zip",
+              "url": "https://dl.formai.studio/formCAD/1.4.0/formCAD-skills-v1.4.0.zip",
+              "bytes": 75608,
+              "sha256": "48d7a3a5c9ac38ff03e2c38095d848c0a703f2cd0a7b4ce0d20f789c53e84d84"
             }
           },
           "history": [
+            {
+              "version": "0.99.0",
+              "published": "2026-12-28T01:32:59Z",
+              "notes": "This release carries 0.92.0 to 0.98.0 as well, which were never published on their own. Guided, a new helper that finds the tool for what you say in your own words, large IFC models that open quickly to the last element, prices in other currencies, and many repairs. Five fixes change results made with earlier versions; check those first: machining programs (floor stock, and setups from the side or below), column splices, roofs drawn from walls, and bids and PDF removals.\n\nNew\n- Guided (Preferences, Guided, the Help menu or the start page; off until you turn it on): say in whole sentences what you want, such as \"make the hole 8 instead of 5\" or \"how many metres of skirting board\", and it lists the tools that fit, each with a line that says what it does, in every language of the window. A wish with several steps gets a tool for each.\n- Guided's Use it starts the tool, Show me where rings it in the window, and the card says what to click next while the tool runs. New to CAD explains the tool under the pointer; I know CAD shows the name to type and the keys. The card stands beside the drawing and never covers it.\n- Prices in another currency are converted: when a price list or a job holds more than one currency, a window asks which currency everything becomes and what each other currency is worth. Every converted price keeps its first amount, currency, rate and source.\n- FormCAD goes online for exchange rates only after you agree. It pulls one small file from the European Central Bank and sends nothing of your work; the bank sees your internet address. When a contract names a rate, type that one.\n- Fillet, chamfer, hole, shell, draft and sketch work on a body made by BOX, a copy or an import, and edges for a fillet or chamfer are picked one after another without a key held down.\n- Building checks find walls, columns, beams, slabs, rooms and objects that stand in each other, and openings that overlap.\n- Walls around take two typed sides such as 6000,4000, and wall corners can be typed as places.\n\nChanged\n- FormCAD installs and offers BIM worker 0.9.0-4, 3D kernel 8.0.1-4 and mesher 6.2.2608-3. Install them from the message in the window.\n- The whole of a large IFC model opens quickly, not only its first part: nine models of 5 to 49 MB that took 3 to 109 seconds now take 1 to 6. Solids with thousands of edges on one face are made in seconds.\n- \"Model origin\" in machining is now called \"Part top, minimum corner\", which is what it was.\n- LISP is refused to agents and to Python macros, and the answer names what to use instead. For people nothing changes.\n- Agents find the right tool sooner: the first tool list arrives at once, an agent that asks for the edge at a point gets that edge, and one that looks at the window hears which command runs and what it asks for.\n\nFixed\n- Machining: adaptive clearing cut the floor too deep when the stock to leave on floors was larger than on walls. Make such programs again before you cut.\n- Machining: the work zero of a setup from the side or from below is where its name says. Programs of such setups change; make them again and check the zero before you cut.\n- Steel: column splices stand above the floor when beams or braces meet there, and a beam at a column joint gets one connection instead of two. Check column splices with braces or beams at the same floor.\n- Buildings: a roof made from walls lies on top of the walls, also with walls of different heights, a slope and an overhang; one made by an agent or a lesson started at floor level.\n- Takeoff: the workbook works out the right bid for a wall measured by its length and priced by its area, where Excel gave another figure than FormCAD. Check bids that went out as a workbook.\n- PDF review: Remove for good also finds names behind labels such as \"Client:\", short names, words drawn as fill patterns, and names in links, layer names, page labels and form fields, and says where one can still be read. Check PDF files from which names were removed.\n...",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formCAD-0.99.0-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formCAD/0.99.0/formCAD-0.99.0-android-arm64.apk",
+                  "bytes": 79531372,
+                  "sha256": "47dd7f17eb5cedefe7122e6e8e2e421058b74530ac80ffa16c1472e419cb3de0",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formCAD-0.99.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formCAD/0.99.0/formCAD-0.99.0-linux-x64.AppImage",
+                  "bytes": 244140536,
+                  "sha256": "769327ff2814bb06fe7bdacd97d85fe70711e693254746fa92e70a3ebb542f34",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formCAD-0.99.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formCAD/0.99.0/formCAD-0.99.0-linux-x64.deb",
+                  "bytes": 178653254,
+                  "sha256": "e383e30adf6b5baeccae33bbc8305ea8b60ceb032d152cea18c903400237e8d8",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formCAD-0.99.0-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formCAD/0.99.0/formCAD-0.99.0-linux-x64.rpm",
+                  "bytes": 423908333,
+                  "sha256": "0b1351aaaef395176af19c127a5e3ee681569e7781ea1758af7bbd256004506a",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formCAD-0.99.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formCAD/0.99.0/formCAD-0.99.0-macos-arm64.dmg",
+                  "bytes": 125691159,
+                  "sha256": "9f7e3fe3e455e002162779b545650c5ea36fdb12008c63982cee642ae1fea8f4",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formCAD-0.99.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formCAD/0.99.0/formCAD-0.99.0-macos-x64.dmg",
+                  "bytes": 121329847,
+                  "sha256": "1badbb49cb83602f37db262123e4fbe3dd2e060ff08a7ab7a07aa00c95ab03e3",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formCAD-0.99.0-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formCAD/0.99.0/formCAD-0.99.0-windows-x64-portable.zip",
+                  "bytes": 144974504,
+                  "sha256": "bc747e948c41760ef30bdcf6592b31e23f4420cc5b5bd77fe5426b7236ef9002",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formCAD-0.99.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formCAD/0.99.0/formCAD-0.99.0-windows-x64-setup.exe",
+                  "bytes": 109381128,
+                  "sha256": "a6577f76beb34028e2f183323aec631b52a602b7b3a08f692062e88478b1a4da",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formCAD-0.99.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formCAD/0.99.0/formCAD-0.99.0-windows-x64.msi",
+                  "bytes": 144506880,
+                  "sha256": "04973bd3ee77621ab2bd4b8a73c6279ab52c2dbc6cb09253ac25f9bf42b102b3",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "171b54c8bf22b0fb6858261a57001307f1255de1",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formCAD/0.99.0/form-app.json",
+                  "bytes": 2300,
+                  "sha256": "6237fb22265a83a05b33a90c2a0863b6032494c51724894c09f796ee9d3c1127"
+                },
+                "skills": {
+                  "file": "formCAD-skills-v0.99.0.zip",
+                  "url": "https://dl.formai.studio/formCAD/0.99.0/formCAD-skills-v0.99.0.zip",
+                  "bytes": 75611,
+                  "sha256": "940069a05592bf0ec8b26720d56c026fd5224bcd8acfd4dfa5d428857e5c5417"
+                }
+              }
+            },
             {
               "version": "0.91.3",
               "published": "2026-12-28T00:45:45Z",
@@ -3476,119 +3589,6 @@
                   "url": "https://dl.formai.studio/formCAD/0.85.1/formCAD-skills-v0.85.1.zip",
                   "bytes": 71453,
                   "sha256": "6638eb2e2171c53a741e20fafe5a7f544a82e7bbb42446b2769fff9cd6984f97"
-                }
-              }
-            },
-            {
-              "version": "0.84.1",
-              "published": "2026-12-24T09:14:02Z",
-              "notes": "This release carries 0.69.0 to 0.84.0 as well, which were never published on their own. FormCAD opens files from SolidWorks, Revit, Parasolid, ACIS, SketchUp, JT and Grasshopper, lets several people work in one document, models by push and pull, adds roads, parcels and survey, buildings with named types and services, takeoff and review, sheet sets, and a much faster DWG. The interface is in 29 languages.\n\nNew\n- Files from other programs: SolidWorks parts, assemblies and drawings, Parasolid and ACIS solids, SketchUp 6 to 21, Revit projects and families, JT 8 to 10 and Grasshopper definitions open. Simple SolidWorks parts (extrusions, cuts, revolves, holes, chamfers and patterns) open with their feature list ready to edit; 19 of 31 sample parts do, and the rest open as finished solids with notes on why.\n- Revit projects open as BIM projects, with walls, doors, windows, floors, roofs, columns, beams, storeys, grids, rooms, views and schedules as editable elements where the shape agrees within 3 mm.\n- Work together: several people in one drawing, part or project on your own server, with names, pointers and selections, held edits, Undo of only your own changes, work that waits when the network drops, and a history with authors where any version can be named, compared or restored.\n- Model by dragging: push and pull any flat face, drag a round face's radius or an edge into a fillet or chamfer, draw on a face or the ground, freehand strokes that become lines and arcs, several bodies in one part, and groups and components whose copies follow an edit.\n- Assemblies: make a mate by dragging one face onto another, exploded steps by dragging or suggested, flexible sub-assemblies, mirrored components and parts that follow a neighbour's holes. Lofts through closed rings, face fillets, full rounds and variable fillets.\n- Buildings: named types for walls, slabs, roofs, doors, windows, stairs and more; doors in curved walls, hipped roofs, dormers, rooms, linked models, dimensions and notes placed on sheets, and Make Building from Bodies. A whole storey can be copied to several storeys at once.\n- Services and energy: ducts and pipes that join by themselves with bends and branches, flows and pressure, routing round the structure, a clash check, electrical panels, circuits, load schedules and voltage drop, and heat loss for each room.\n- Site and civil: roads drawn in the view with profiles, junctions, ground cut and fill, parcels and lots, parking layouts, plan and profile sheets, storm water, detention ponds, water supply, survey points with traverse adjustment, 191 map grids, GeoJSON, shapefiles, GeoTIFF, and LAZ and E57 point clouds.\n- Price and review: price a job from a PDF with clicks that snap to its lines, see what a new issue changes in quantity and cost, search boxed symbols on a sheet, read text on scanned and plotted sheets offline, and review plan sets together. Send a review opens a filled-in GitHub issue in your browser; FormCAD sends nothing itself.\n- Steel and concrete: strength checks for every connection type, bars the concrete design asks for placed in one step, bar drawings, BS 8666 shape codes and your own size tables from CSV or Excel.\n- Sheet sets: collect, order and number layouts from many drawings, publish them to one PDF with an index and bookmarks, and package them with every linked file. A PDF page can be imported as real lines, arcs and text, and attached PDFs can be snapped to.\n- Materials and pictures on single faces, in the 3D view, assemblies, renders and GLB, OBJ and 3MF.\n- Outside agents ask before they act: Decline, Allow once, Allow until FormCAD closes or Always allow. Writing files is asked apart, one folder at a time, and Preferences, Agents lists and takes back every permission.\n- Named tools in every workspace, two guided first sessions on Home, six ways to orbit, pan and zoom, arrow keys in the 3D view and 3D mouse support.\n...",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "android",
-                  "arch": "arm64",
-                  "kind": "apk",
-                  "file": "formCAD-0.84.1-android-arm64.apk",
-                  "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-android-arm64.apk",
-                  "bytes": 74843224,
-                  "sha256": "9498e5078f9b0d365dfa4b0bcdb83a11297b6522719358071478ea5b901b83e7",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formCAD-0.84.1-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-linux-x64.AppImage",
-                  "bytes": 235854328,
-                  "sha256": "5bbce52d18607c5650a925b3908432d35896d779ca6a7d8796bb81207175b211",
-                  "minimum_os": "glibc 2.35"
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formCAD-0.84.1-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-linux-x64.deb",
-                  "bytes": 191527368,
-                  "sha256": "2a8babefb4eb70a9a485357887d57c4b411cf0c9130a5043790988c03d08011e",
-                  "minimum_os": "glibc 2.35"
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formCAD-0.84.1-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-linux-x64.rpm",
-                  "bytes": 476395729,
-                  "sha256": "5dc45eaab45ad505a8184d747a88856a25438f68056df7439890804e7226385f",
-                  "minimum_os": "glibc 2.35"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formCAD-0.84.1-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-macos-arm64.dmg",
-                  "bytes": 116759009,
-                  "sha256": "3ff9635b1f3fe490c7aa4b25c28b565f021883517efe12ed17d40d97cc68168d",
-                  "minimum_os": "macOS 14"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formCAD-0.84.1-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-macos-x64.dmg",
-                  "bytes": 112384749,
-                  "sha256": "08cdaf4ddd2358aafd3c1efb0596056c2c4ad189651ee55f484cf29ced0e6661",
-                  "minimum_os": "macOS 14"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formCAD-0.84.1-windows-x64-portable.zip",
-                  "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-windows-x64-portable.zip",
-                  "bytes": 136191110,
-                  "sha256": "40d2a84cdf63815e2828f034cd93c5916a2541f414d3fd691ccda72f13d58cbe",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formCAD-0.84.1-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-windows-x64-setup.exe",
-                  "bytes": 101648320,
-                  "sha256": "4406bbe5bd73f288edb03a1b0d30817b93f874f22ba9fe4abedb5db48145e134",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formCAD-0.84.1-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-0.84.1-windows-x64.msi",
-                  "bytes": 135757824,
-                  "sha256": "a0d52404247995545548e905eba7711299c4c78a9aa08930ed1730acbee42f29",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "b8a817d637b3c8cf3267640be8e9a30dc294ecd1",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formCAD/0.84.1/form-app.json",
-                  "bytes": 2247,
-                  "sha256": "d8589000ae2feecaf018eb05aec4d678e1dd9dfd2c1988c470bb3431877de640"
-                },
-                "skills": {
-                  "file": "formCAD-skills-v0.84.1.zip",
-                  "url": "https://dl.formai.studio/formCAD/0.84.1/formCAD-skills-v0.84.1.zip",
-                  "bytes": 71453,
-                  "sha256": "22188d83941c74aabdf6b2a78a0962397c16e1f3934f4aab7e4c83a63b46ea22"
                 }
               }
             }
@@ -16445,118 +16445,231 @@
       },
       "channels": {
         "stable": {
-          "version": "2.16.1",
-          "published": "2026-12-28T00:45:48Z",
-          "notes": "A small fix release: FormPromo starts on Android.\n\nFixed\n- Android: FormPromo did not start and showed \"library libjpeg_chaquopy.so not found\". The app now carries every library its pictures, fonts and film timing need, and a build that lacks one is stopped before it is released.",
+          "version": "2.17.0",
+          "published": "2026-12-28T09:17:25Z",
+          "notes": "FormPromo opens on Android, and a start that goes wrong has a way back.\n\nNew\n- Android: when the window does not open, or the engine stops while you work, FormPromo says what happened and has a Try again button. Saved kits and templates are kept.\n\nFixed\n- Android: FormPromo opened on \"This window has no session with the engine\" and went no further. The window now receives its key and opens.\n- Android: in the Template editor on a tablet, the player's position slider was too short to drag; it now has the full width.\n- Android: the choices for aspect and wave, the template tags and the side panel's button are at least 36 pixels, large enough for a finger.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formpromo-2.16.1-android-arm64.apk",
-              "url": "https://dl.formai.studio/formpromo/2.16.1/formpromo-2.16.1-android-arm64.apk",
-              "bytes": 59282553,
-              "sha256": "3b4d3633e3e97de2e7e2017c742279f1f4df74e53070393458dd58654ecd2927",
+              "file": "formpromo-2.17.0-android-arm64.apk",
+              "url": "https://dl.formai.studio/formpromo/2.17.0/formpromo-2.17.0-android-arm64.apk",
+              "bytes": 59285201,
+              "sha256": "6c9e279640534410fef17df332c0d271c3a91a995b2c6586e51f02cf3576e7a8",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formpromo-2.16.1-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formpromo/2.16.1/formpromo-2.16.1-linux-x64.AppImage",
-              "bytes": 235346424,
-              "sha256": "bb748173d38a9c58ae2a5252a30ce4d32ab9220f810f8bee83fa3d1974764f36",
+              "file": "formpromo-2.17.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formpromo/2.17.0/formpromo-2.17.0-linux-x64.AppImage",
+              "bytes": 235350520,
+              "sha256": "1c2051be8b9fe259d25cb556994698a8f718554bae24c43213367f0d186e15ee",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formpromo-2.16.1-linux-x64.deb",
-              "url": "https://dl.formai.studio/formpromo/2.16.1/formpromo-2.16.1-linux-x64.deb",
-              "bytes": 146340994,
-              "sha256": "d4bf78101b57213dfa3aabacaea23c0dfdbf36b8c2b85578365c2796280dc7e4",
+              "file": "formpromo-2.17.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formpromo/2.17.0/formpromo-2.17.0-linux-x64.deb",
+              "bytes": 146341942,
+              "sha256": "73521da4614f489de2876f80a6070a00c2a5c21cfd73040342309b78552ec627",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formpromo-2.16.1-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formpromo/2.16.1/formpromo-2.16.1-linux-x64.rpm",
-              "bytes": 146346359,
-              "sha256": "4921f8ec8f8496fd4841d5f679222b5c08e30ae34e1173acfcde736fc736f760",
+              "file": "formpromo-2.17.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formpromo/2.17.0/formpromo-2.17.0-linux-x64.rpm",
+              "bytes": 146348340,
+              "sha256": "d7bad0bbff1c277bf500d070540fe6d685187a48b698c63f673cc23182d5be19",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formpromo-2.16.1-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formpromo/2.16.1/formpromo-2.16.1-macos-arm64.dmg",
-              "bytes": 111321968,
-              "sha256": "c5935d5068786f8d8dfaf109a6da8fe169e63d69c3e3bc34f107d8acce69e9a9",
+              "file": "formpromo-2.17.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formpromo/2.17.0/formpromo-2.17.0-macos-arm64.dmg",
+              "bytes": 111321989,
+              "sha256": "c1a9430cd02ade6e8f32a77dd2f8782184b266185bb78a1d36d29849b356e1ce",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formpromo-2.16.1-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formpromo/2.16.1/formpromo-2.16.1-macos-x64.dmg",
-              "bytes": 117604256,
-              "sha256": "9966b818eafb4ab15b268c721d3c9709b9f886de8d930d44785219d1a7a56d90",
+              "file": "formpromo-2.17.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formpromo/2.17.0/formpromo-2.17.0-macos-x64.dmg",
+              "bytes": 117596861,
+              "sha256": "e1390f576829a422468e59e0df540b2d4d685efc9817f076accc2f38072ae5f3",
               "minimum_os": "macOS 12"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formpromo-2.16.1-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formpromo/2.16.1/formpromo-2.16.1-windows-x64-portable.zip",
-              "bytes": 112825000,
-              "sha256": "d8492a19bc844a557615d7081d2fccf89b5e28d833fd7861e770723a5be7ed46",
+              "file": "formpromo-2.17.0-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formpromo/2.17.0/formpromo-2.17.0-windows-x64-portable.zip",
+              "bytes": 112826212,
+              "sha256": "1f6023f5da929c79255662d265707da52798804b5c402b577c625565ed87e043",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formpromo-2.16.1-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formpromo/2.16.1/formpromo-2.16.1-windows-x64-setup.exe",
-              "bytes": 84260784,
-              "sha256": "25e6703e08c9f3cecc9ddffd0a5e52744bed3f68ccee9deda6538b830cdb0589",
+              "file": "formpromo-2.17.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formpromo/2.17.0/formpromo-2.17.0-windows-x64-setup.exe",
+              "bytes": 84256920,
+              "sha256": "f0f22c7275972ba8fb7f91c05626b04274b0177d4cca6be33ee9f2ad0408af42",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formpromo-2.16.1-windows-x64.msi",
-              "url": "https://dl.formai.studio/formpromo/2.16.1/formpromo-2.16.1-windows-x64.msi",
-              "bytes": 110977024,
-              "sha256": "59b2674509d2d5a9738150f8f82fe2cd766a05d52e4e90b15c39674de08475df",
+              "file": "formpromo-2.17.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/formpromo/2.17.0/formpromo-2.17.0-windows-x64.msi",
+              "bytes": 110960640,
+              "sha256": "f9e7071ff85a987f931ef63cf7e2c609115feecb4b02a835932c8bf1d0336253",
               "minimum_os": ""
             }
           ],
-          "commit": "559824a4a6e8a0b21c6fb14bcfa46a3b489d307f",
+          "commit": "76ff5ca211930df8d73efa27a4b76c405140c4aa",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formpromo/2.16.1/form-app.json",
+              "url": "https://dl.formai.studio/formpromo/2.17.0/form-app.json",
               "bytes": 5643,
-              "sha256": "f09f656262087c8eda249378482048e8f63ec8b7243662c1453ca2eeead18a6b"
+              "sha256": "7789f804ef581debba1bc3080bedde3f19998cf534a6ff4a07301d5a95a82221"
             },
             "skills": {
-              "file": "formpromo-skills-v2.16.1.zip",
-              "url": "https://dl.formai.studio/formpromo/2.16.1/formpromo-skills-v2.16.1.zip",
+              "file": "formpromo-skills-v2.17.0.zip",
+              "url": "https://dl.formai.studio/formpromo/2.17.0/formpromo-skills-v2.17.0.zip",
               "bytes": 16634840,
               "sha256": "549bcd2a229a103d7161c620adce03d4f974ab67b783b14dfd2a9c0f5416e6a3"
             }
           },
           "history": [
+            {
+              "version": "2.16.1",
+              "published": "2026-12-28T00:45:48Z",
+              "notes": "A small fix release: FormPromo starts on Android.\n\nFixed\n- Android: FormPromo did not start and showed \"library libjpeg_chaquopy.so not found\". The app now carries every library its pictures, fonts and film timing need, and a build that lacks one is stopped before it is released.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formpromo-2.16.1-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formpromo/2.16.1/formpromo-2.16.1-android-arm64.apk",
+                  "bytes": 59282553,
+                  "sha256": "3b4d3633e3e97de2e7e2017c742279f1f4df74e53070393458dd58654ecd2927",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formpromo-2.16.1-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formpromo/2.16.1/formpromo-2.16.1-linux-x64.AppImage",
+                  "bytes": 235346424,
+                  "sha256": "bb748173d38a9c58ae2a5252a30ce4d32ab9220f810f8bee83fa3d1974764f36",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formpromo-2.16.1-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formpromo/2.16.1/formpromo-2.16.1-linux-x64.deb",
+                  "bytes": 146340994,
+                  "sha256": "d4bf78101b57213dfa3aabacaea23c0dfdbf36b8c2b85578365c2796280dc7e4",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formpromo-2.16.1-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formpromo/2.16.1/formpromo-2.16.1-linux-x64.rpm",
+                  "bytes": 146346359,
+                  "sha256": "4921f8ec8f8496fd4841d5f679222b5c08e30ae34e1173acfcde736fc736f760",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formpromo-2.16.1-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formpromo/2.16.1/formpromo-2.16.1-macos-arm64.dmg",
+                  "bytes": 111321968,
+                  "sha256": "c5935d5068786f8d8dfaf109a6da8fe169e63d69c3e3bc34f107d8acce69e9a9",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formpromo-2.16.1-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formpromo/2.16.1/formpromo-2.16.1-macos-x64.dmg",
+                  "bytes": 117604256,
+                  "sha256": "9966b818eafb4ab15b268c721d3c9709b9f886de8d930d44785219d1a7a56d90",
+                  "minimum_os": "macOS 12"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formpromo-2.16.1-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formpromo/2.16.1/formpromo-2.16.1-windows-x64-portable.zip",
+                  "bytes": 112825000,
+                  "sha256": "d8492a19bc844a557615d7081d2fccf89b5e28d833fd7861e770723a5be7ed46",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formpromo-2.16.1-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formpromo/2.16.1/formpromo-2.16.1-windows-x64-setup.exe",
+                  "bytes": 84260784,
+                  "sha256": "25e6703e08c9f3cecc9ddffd0a5e52744bed3f68ccee9deda6538b830cdb0589",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formpromo-2.16.1-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formpromo/2.16.1/formpromo-2.16.1-windows-x64.msi",
+                  "bytes": 110977024,
+                  "sha256": "59b2674509d2d5a9738150f8f82fe2cd766a05d52e4e90b15c39674de08475df",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "559824a4a6e8a0b21c6fb14bcfa46a3b489d307f",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formpromo/2.16.1/form-app.json",
+                  "bytes": 5643,
+                  "sha256": "f09f656262087c8eda249378482048e8f63ec8b7243662c1453ca2eeead18a6b"
+                },
+                "skills": {
+                  "file": "formpromo-skills-v2.16.1.zip",
+                  "url": "https://dl.formai.studio/formpromo/2.16.1/formpromo-skills-v2.16.1.zip",
+                  "bytes": 16634840,
+                  "sha256": "549bcd2a229a103d7161c620adce03d4f974ab67b783b14dfd2a9c0f5416e6a3"
+                }
+              }
+            },
             {
               "version": "2.16.0",
               "published": "2026-12-26T06:08:08Z",
@@ -16893,109 +17006,6 @@
                   "url": "https://dl.formai.studio/formpromo/2.14.1/formpromo-skills-v2.14.1.zip",
                   "bytes": 16634311,
                   "sha256": "1c00268522e992af015c77edafb06e3477f7bf781dd0bb2906fe66e447c2c21a"
-                }
-              }
-            },
-            {
-              "version": "2.13.0",
-              "published": "2026-12-13T03:21:28Z",
-              "notes": "Grok Build gets FormPromo everywhere, from the Agents page or one command.\n\nNew\n- ./formpromo agents install and the Install button on the Agents page set up Grok Build too, so Grok started anywhere on the computer has FormPromo's MCP server and skill.\n- The Agents page has a Grok row with the same Installed, MCP and Skill chips, What will change and Install as the other four, and ./formpromo agents status lists Grok.\n- ./formpromo agents uninstall takes FormPromo's MCP server out of Claude Code, Codex, Cursor, Antigravity and Grok again, or out of the ones you name, with --dry-run to see first.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formpromo-2.13.0-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formpromo/2.13.0/formpromo-2.13.0-linux-x64.AppImage",
-                  "bytes": 230005240,
-                  "sha256": "24eb6e04e808363fc47b66bc54d2bc9c9ce4ee6629fd9436597e635f5cb4b750",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formpromo-2.13.0-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formpromo/2.13.0/formpromo-2.13.0-linux-x64.deb",
-                  "bytes": 140999428,
-                  "sha256": "32d7e18bd1c9ee877529e1af79e2d79db685b74f1c347f5badfdba7261932f37",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formpromo-2.13.0-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formpromo/2.13.0/formpromo-2.13.0-linux-x64.rpm",
-                  "bytes": 141004052,
-                  "sha256": "6081e98e8caea18e9b3c9ffc13c1f6974c78bda91218b6d59e4d1fcc51617699",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formpromo-2.13.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formpromo/2.13.0/formpromo-2.13.0-macos-arm64.dmg",
-                  "bytes": 106880379,
-                  "sha256": "18624741261c0c0ee1c072c2094b58144163d15f256557f1aadf57a7864ad6b0",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formpromo-2.13.0-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formpromo/2.13.0/formpromo-2.13.0-macos-x64.dmg",
-                  "bytes": 112875448,
-                  "sha256": "42ac44df45f46627c0621c140f8182d83d704ef5af8cfdbc7d5c38ecf051bb34",
-                  "minimum_os": "macOS 12"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formpromo-2.13.0-windows-x64-portable.zip",
-                  "url": "https://dl.formai.studio/formpromo/2.13.0/formpromo-2.13.0-windows-x64-portable.zip",
-                  "bytes": 107079483,
-                  "sha256": "62fe2d8d022fd4d26866ac7b590c42ab6cc79dec74f1fd672d0a792a283fce03",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formpromo-2.13.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formpromo/2.13.0/formpromo-2.13.0-windows-x64-setup.exe",
-                  "bytes": 105193576,
-                  "sha256": "1978e5453c4ba0be6c8cfdb0468ca6e7417b89550f5615acb8843185c2b4dfb3",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formpromo-2.13.0-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formpromo/2.13.0/formpromo-2.13.0-windows-x64.msi",
-                  "bytes": 107458560,
-                  "sha256": "db103ddcb6161ed590d222456f208c82e79b097ea7cc588dff83d24662b96102",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "97f2ca9fcd7f73fad88a0e552ce6ecc1935111fe",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formpromo/2.13.0/form-app.json",
-                  "bytes": 5568,
-                  "sha256": "ca0ef2875ceb08d4891d89818573b59d36a729a34890bb45f16f9759d27c1054"
-                },
-                "skills": {
-                  "file": "formpromo-skills-v2.13.0.zip",
-                  "url": "https://dl.formai.studio/formpromo/2.13.0/formpromo-skills-v2.13.0.zip",
-                  "bytes": 16631338,
-                  "sha256": "e930e716574131a8ea39730d24c5ed011c133fee1429c0fd8227fd0bae158e91"
                 }
               }
             }
