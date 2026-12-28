@@ -1,7 +1,7 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2026-12-28T01:54:08Z",
+  "generated": "2026-12-28T04:01:51Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
@@ -2436,118 +2436,231 @@
       },
       "channels": {
         "stable": {
-          "version": "0.36.0",
-          "published": "2026-12-25T06:38:28Z",
-          "notes": "This release carries 0.30.0 to 0.35.0 as well, which were never published on their own. FormBlocks gets four workspaces (Build, Scene, Animate and Manual), real lights and cameras, chained animations with camera paths, a manual workspace that opens in FormDesign, panels and buttons you arrange yourself, a first build guide, and much better Android tablets and phones (issues 42, 43 and 45).\n\nNew\n- Workspaces: Build, Scene, Animate and Manual, switched in the top bar or with Ctrl+1 to Ctrl+4 (Cmd on a Mac). The camera, the selection and every scroll position stay as they are.\n- Scene: ready-made lighting in one click (Three point, Soft studio, Window, Sunset, Night, Stage and more), bulbs, spots and suns you drag and aim, and cameras with a lens, a tilt, a frame and a blurred background. Pictures, renders and videos can be taken through a camera (issue 45).\n- Animate: chain animation types on a timeline, from a library of 26 with a moving preview, make types of your own in plain words, and save presets. A camera track flies along paths you set by adding points, and Build It for Me makes a whole animation in one click. Save Video writes WebM, MP4 or numbered pictures (issue 45).\n- Manual: the finished manual page by page as soon as you open it. Move and size anything on a page, add magnified detail callouts and notes with arrows, pick any view, and Save as My Style.\n- FormDesign: FormBlocks finds the installed FormDesign, makes the PDF with it and opens the manual there as an editable document. A document you have edited is never overwritten.\n- Panels you arrange: drag a panel to move it, put panels in tabs or let one float, shrink a column to icons, and make panels of your own with buttons for any command, favourite parts, colours and a note. Saved workspaces keep it all under a name and move to another computer in a file.\n- Your tool rail: Select, Move, Turn, Join, Paint, Stamp, Pick Colour, Hide and Build Tools beside the view, with the tools, order and side you choose, and 213 new icons drawn as one set.\n- A bar for what is selected at the top of the view (Colour, Turn, Tip, Up, Down, Duplicate, Join, Hide, Group, Delete), and Arrange View Buttons to drag the view cube, the bar, the stick and the touch keys where they suit your hands.\n- First Build Guide: five short steps from an empty grid to a model that builds itself. What Can I Do Here (F1) and Keys and Gestures (?) help where you are, and one Share menu holds pictures, videos, manuals, 3D files, parts lists and FormShot.\n- Nine touch keys, a stick speed and handle size you set, and Up and Down by the grid step, a plate, 10 LDU or a brick (issue 43).\n- A user manual by task, every text in all 29 translations again, and agent skill packs for workspaces, light, cameras, animations, manuals and panels.\n- iPhone and iPad: an app you build yourself with a Mac, Xcode and your own Apple Account, from the repository, as docs/ios/BUILD.md explains.\n\nChanged\n- Play Build's animations are redone, with Hold and Length settings, and the finished model stays on screen at the end at any speed (issue 45).\n- Saved views are called cameras now, and animations and camera paths are saved in the model with undo. Other LDraw programs ignore them.\n- The menus start with what is used most, the status bar holds one Building Rules menu with a sentence for each rule, and on narrow windows the side panels are drawers.\n- An outside agent program can write pictures, videos and manuals only as new files in folders you allowed.\n- After every export and save, FormBlocks says the name of the file and where it is, and on Android exports with several files go into one folder you choose (issue 42).\n\nFixed\n- Lights of a model were kept in its file but never drawn; they now light the view, pictures, videos and renders, with shadows (issue 45).\n...",
+          "version": "0.39.0",
+          "published": "2026-12-28T03:43:28Z",
+          "notes": "This release carries 0.37.0 and 0.38.0 as well, which were never published on their own. Parts can glow and be frozen, a Pivot Tool moves the point a part turns around, and the wheel, pinches and taps that issue 47 found wrong in 0.36.0 work again.\n\nNew\n- Glow: any part can shine in its own colour, 0 to 100, with a slider in Details or Glow On or Off in the Edit and right-click menus. The view shows a soft halo, Render Image lets the glow light the parts and the ground around, and the library's glow in the dark colours shine by themselves.\n- Freeze Selection (U): frozen parts keep their place in an icy colour, other parts still stand on them and join them, and every way of selecting goes past them. Unfreeze All is Shift+U or the button at the top right of the view; one part is unfrozen from its right-click menu or the snowflake in the model tree.\n- A project file keeps which parts are frozen, and undo takes a freeze back.\n- Pivot Tool (N): moves the point a part turns around and nothing else. Click a stud or any point on a part, or drag the dot or one of its arrows; a sign says where the pivot is and has Reset Pivot.\n- Android: Full Screen in the View menu hides Android's status bar and navigation bar, with a switch for each in Preferences, Appearance.\n- Preferences, Touch and handles: two fingers on a trackpad turn the view or zoom, for a mouse that is taken for a trackpad.\n- Agents get part.freeze, part.unfreeze and part.frozen, and the new words are in every language.\n\nChanged\n- Android: the app says so when Android System WebView is older than 113, instead of opening a window that may be drawn wrong.\n\nFixed\n- The mouse wheel zooms at every display scale; at 125% or 150%, and with a wheel that turns freely, it turned the view.\n- Android: after a pinch that ran over Android's bars or a panel the window works on; it stayed in the pinch until the app was started again.\n- Android: a tap lands where the finger is at every interface size; below or above 100% it was off.\n- A click beside every part with the Turn Tool no longer fixes the pivot at the part's own middle, and Reset Pivot on a pivot that was never moved names the tool that moves it instead of giving an error.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formblocks-0.36.0-android-arm64.apk",
-              "url": "https://dl.formai.studio/formblocks/0.36.0/formblocks-0.36.0-android-arm64.apk",
-              "bytes": 50548716,
-              "sha256": "14a54b84ae52b1ea18dc6e3e2b6c6815b09adad773e43d3181d11d9320321168",
+              "file": "formblocks-0.39.0-android-arm64.apk",
+              "url": "https://dl.formai.studio/formblocks/0.39.0/formblocks-0.39.0-android-arm64.apk",
+              "bytes": 50597756,
+              "sha256": "ca74fe95183b39bfe2f471d4c893e3b20e079d552cfec1e9bdc484b8bb9557d5",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formblocks-0.36.0-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formblocks/0.36.0/formblocks-0.36.0-linux-x64.AppImage",
-              "bytes": 147220984,
-              "sha256": "39d3e18efe8650a5af560b25b5e5191ee3da7c700f787958242eb687c4402a55",
+              "file": "formblocks-0.39.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formblocks/0.39.0/formblocks-0.39.0-linux-x64.AppImage",
+              "bytes": 147401208,
+              "sha256": "4e28d9b084d7d52e0c45e133ebda279b910667ef95601f88bc6b8eac8fd6bbad",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formblocks-0.36.0-linux-x64.deb",
-              "url": "https://dl.formai.studio/formblocks/0.36.0/formblocks-0.36.0-linux-x64.deb",
-              "bytes": 75321044,
-              "sha256": "824cc31fa9ea52d5652e10a0967615311530510e40540c69612433c9b406e3f6",
+              "file": "formblocks-0.39.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formblocks/0.39.0/formblocks-0.39.0-linux-x64.deb",
+              "bytes": 75505216,
+              "sha256": "c5247fa141cfa1eddd4e6077d942df6f22d07e2ea68cfad32f26d2ce887d5dc4",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formblocks-0.36.0-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formblocks/0.36.0/formblocks-0.36.0-linux-x64.rpm",
-              "bytes": 189618169,
-              "sha256": "df5eb5f1a1e3c1e1e39c20574dca80f2b4a2b953fb2e34453dae219e09de4818",
+              "file": "formblocks-0.39.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formblocks/0.39.0/formblocks-0.39.0-linux-x64.rpm",
+              "bytes": 189986549,
+              "sha256": "3ac0f7409db967925d26d1fbf0cdd5208f8c73a610208809a3a20e1d8e9979bf",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formblocks-0.36.0-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formblocks/0.36.0/formblocks-0.36.0-macos-arm64.dmg",
-              "bytes": 44973033,
-              "sha256": "91de4499ef13b57a134ef2209c1c55f7efc8d640a3e33e38b447db66874683d0",
+              "file": "formblocks-0.39.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formblocks/0.39.0/formblocks-0.39.0-macos-arm64.dmg",
+              "bytes": 45106067,
+              "sha256": "481cce45afc3b3544281a2b8c3b4ecf01bd64602fcb5efb583a3a0387d06e976",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formblocks-0.36.0-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formblocks/0.36.0/formblocks-0.36.0-macos-x64.dmg",
-              "bytes": 44917885,
-              "sha256": "8305a4398b5c5a6741c57c6e145e6754830f0cedab1f4f511474ba991140c912",
+              "file": "formblocks-0.39.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formblocks/0.39.0/formblocks-0.39.0-macos-x64.dmg",
+              "bytes": 45096229,
+              "sha256": "7fbfdee58d440394930b9f42a4ae0d78cc287ef529e5afe85952a5124d7abf2d",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formblocks-0.36.0-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formblocks/0.36.0/formblocks-0.36.0-windows-x64-portable.zip",
-              "bytes": 48992112,
-              "sha256": "13334667af56c9c3027aea071c883af1bcb954163b803bdbbe8245724e1b182b",
+              "file": "formblocks-0.39.0-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formblocks/0.39.0/formblocks-0.39.0-windows-x64-portable.zip",
+              "bytes": 49171016,
+              "sha256": "40c7a70fbf72a63f6bd3f60f2fe85346685d36e0091b37a22fdec0968a474c78",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formblocks-0.36.0-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formblocks/0.36.0/formblocks-0.36.0-windows-x64-setup.exe",
-              "bytes": 37653976,
-              "sha256": "96486974b6013cd2483024743c1b623e4e285ccec894378d466d6a40053e44bf",
+              "file": "formblocks-0.39.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formblocks/0.39.0/formblocks-0.39.0-windows-x64-setup.exe",
+              "bytes": 37771240,
+              "sha256": "091b33b5e8995c3d8e43d7fe7926e8ea256043ebd5eb5e446df3219d84279399",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formblocks-0.36.0-windows-x64.msi",
-              "url": "https://dl.formai.studio/formblocks/0.36.0/formblocks-0.36.0-windows-x64.msi",
-              "bytes": 49238016,
-              "sha256": "5c90b5a128383caa16e1c251ea25da14c7fd5030403cad057770fa045fd687e2",
+              "file": "formblocks-0.39.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/formblocks/0.39.0/formblocks-0.39.0-windows-x64.msi",
+              "bytes": 49405952,
+              "sha256": "d69e701e6a3c162d887e0f7c322bb4201fda60a993e201245a81feadbcc6e55e",
               "minimum_os": ""
             }
           ],
-          "commit": "2c1f395f4c0462b3e84fb19f9fecd34ba60dfba4",
+          "commit": "e2de0e8159d302ed36271a14e95bcf51da1de55b",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formblocks/0.36.0/form-app.json",
+              "url": "https://dl.formai.studio/formblocks/0.39.0/form-app.json",
               "bytes": 3964,
-              "sha256": "57a3ea0cefa64bd74041e3cb834a4e8a81110715a9a7a8829bcc0b308c6f2afa"
+              "sha256": "40c42434d2cb195e67e46e3d0bed1b5337ee4f311bd909fc1a99e74cf39ed7a5"
             },
             "skills": {
-              "file": "formblocks-skills-v0.36.0.zip",
-              "url": "https://dl.formai.studio/formblocks/0.36.0/formblocks-skills-v0.36.0.zip",
-              "bytes": 262907,
-              "sha256": "cb0300c8e650a9c67d173c1686fcd4dbe6064b344ea79b57785c6a3c085689ad"
+              "file": "formblocks-skills-v0.39.0.zip",
+              "url": "https://dl.formai.studio/formblocks/0.39.0/formblocks-skills-v0.39.0.zip",
+              "bytes": 264066,
+              "sha256": "66bd96e551429c95d243d1bef5820fe1051b495e07d6352edc96c625140e1b33"
             }
           },
           "history": [
+            {
+              "version": "0.36.0",
+              "published": "2026-12-25T06:38:28Z",
+              "notes": "This release carries 0.30.0 to 0.35.0 as well, which were never published on their own. FormBlocks gets four workspaces (Build, Scene, Animate and Manual), real lights and cameras, chained animations with camera paths, a manual workspace that opens in FormDesign, panels and buttons you arrange yourself, a first build guide, and much better Android tablets and phones (issues 42, 43 and 45).\n\nNew\n- Workspaces: Build, Scene, Animate and Manual, switched in the top bar or with Ctrl+1 to Ctrl+4 (Cmd on a Mac). The camera, the selection and every scroll position stay as they are.\n- Scene: ready-made lighting in one click (Three point, Soft studio, Window, Sunset, Night, Stage and more), bulbs, spots and suns you drag and aim, and cameras with a lens, a tilt, a frame and a blurred background. Pictures, renders and videos can be taken through a camera (issue 45).\n- Animate: chain animation types on a timeline, from a library of 26 with a moving preview, make types of your own in plain words, and save presets. A camera track flies along paths you set by adding points, and Build It for Me makes a whole animation in one click. Save Video writes WebM, MP4 or numbered pictures (issue 45).\n- Manual: the finished manual page by page as soon as you open it. Move and size anything on a page, add magnified detail callouts and notes with arrows, pick any view, and Save as My Style.\n- FormDesign: FormBlocks finds the installed FormDesign, makes the PDF with it and opens the manual there as an editable document. A document you have edited is never overwritten.\n- Panels you arrange: drag a panel to move it, put panels in tabs or let one float, shrink a column to icons, and make panels of your own with buttons for any command, favourite parts, colours and a note. Saved workspaces keep it all under a name and move to another computer in a file.\n- Your tool rail: Select, Move, Turn, Join, Paint, Stamp, Pick Colour, Hide and Build Tools beside the view, with the tools, order and side you choose, and 213 new icons drawn as one set.\n- A bar for what is selected at the top of the view (Colour, Turn, Tip, Up, Down, Duplicate, Join, Hide, Group, Delete), and Arrange View Buttons to drag the view cube, the bar, the stick and the touch keys where they suit your hands.\n- First Build Guide: five short steps from an empty grid to a model that builds itself. What Can I Do Here (F1) and Keys and Gestures (?) help where you are, and one Share menu holds pictures, videos, manuals, 3D files, parts lists and FormShot.\n- Nine touch keys, a stick speed and handle size you set, and Up and Down by the grid step, a plate, 10 LDU or a brick (issue 43).\n- A user manual by task, every text in all 29 translations again, and agent skill packs for workspaces, light, cameras, animations, manuals and panels.\n- iPhone and iPad: an app you build yourself with a Mac, Xcode and your own Apple Account, from the repository, as docs/ios/BUILD.md explains.\n\nChanged\n- Play Build's animations are redone, with Hold and Length settings, and the finished model stays on screen at the end at any speed (issue 45).\n- Saved views are called cameras now, and animations and camera paths are saved in the model with undo. Other LDraw programs ignore them.\n- The menus start with what is used most, the status bar holds one Building Rules menu with a sentence for each rule, and on narrow windows the side panels are drawers.\n- An outside agent program can write pictures, videos and manuals only as new files in folders you allowed.\n- After every export and save, FormBlocks says the name of the file and where it is, and on Android exports with several files go into one folder you choose (issue 42).\n\nFixed\n- Lights of a model were kept in its file but never drawn; they now light the view, pictures, videos and renders, with shadows (issue 45).\n...",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formblocks-0.36.0-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formblocks/0.36.0/formblocks-0.36.0-android-arm64.apk",
+                  "bytes": 50548716,
+                  "sha256": "14a54b84ae52b1ea18dc6e3e2b6c6815b09adad773e43d3181d11d9320321168",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formblocks-0.36.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formblocks/0.36.0/formblocks-0.36.0-linux-x64.AppImage",
+                  "bytes": 147220984,
+                  "sha256": "39d3e18efe8650a5af560b25b5e5191ee3da7c700f787958242eb687c4402a55",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formblocks-0.36.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formblocks/0.36.0/formblocks-0.36.0-linux-x64.deb",
+                  "bytes": 75321044,
+                  "sha256": "824cc31fa9ea52d5652e10a0967615311530510e40540c69612433c9b406e3f6",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formblocks-0.36.0-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formblocks/0.36.0/formblocks-0.36.0-linux-x64.rpm",
+                  "bytes": 189618169,
+                  "sha256": "df5eb5f1a1e3c1e1e39c20574dca80f2b4a2b953fb2e34453dae219e09de4818",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formblocks-0.36.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formblocks/0.36.0/formblocks-0.36.0-macos-arm64.dmg",
+                  "bytes": 44973033,
+                  "sha256": "91de4499ef13b57a134ef2209c1c55f7efc8d640a3e33e38b447db66874683d0",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formblocks-0.36.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formblocks/0.36.0/formblocks-0.36.0-macos-x64.dmg",
+                  "bytes": 44917885,
+                  "sha256": "8305a4398b5c5a6741c57c6e145e6754830f0cedab1f4f511474ba991140c912",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formblocks-0.36.0-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formblocks/0.36.0/formblocks-0.36.0-windows-x64-portable.zip",
+                  "bytes": 48992112,
+                  "sha256": "13334667af56c9c3027aea071c883af1bcb954163b803bdbbe8245724e1b182b",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formblocks-0.36.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formblocks/0.36.0/formblocks-0.36.0-windows-x64-setup.exe",
+                  "bytes": 37653976,
+                  "sha256": "96486974b6013cd2483024743c1b623e4e285ccec894378d466d6a40053e44bf",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formblocks-0.36.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formblocks/0.36.0/formblocks-0.36.0-windows-x64.msi",
+                  "bytes": 49238016,
+                  "sha256": "5c90b5a128383caa16e1c251ea25da14c7fd5030403cad057770fa045fd687e2",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "2c1f395f4c0462b3e84fb19f9fecd34ba60dfba4",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formblocks/0.36.0/form-app.json",
+                  "bytes": 3964,
+                  "sha256": "57a3ea0cefa64bd74041e3cb834a4e8a81110715a9a7a8829bcc0b308c6f2afa"
+                },
+                "skills": {
+                  "file": "formblocks-skills-v0.36.0.zip",
+                  "url": "https://dl.formai.studio/formblocks/0.36.0/formblocks-skills-v0.36.0.zip",
+                  "bytes": 262907,
+                  "sha256": "cb0300c8e650a9c67d173c1686fcd4dbe6064b344ea79b57785c6a3c085689ad"
+                }
+              }
+            },
             {
               "version": "0.29.1",
               "published": "2026-12-24T09:14:10Z",
@@ -2884,109 +2997,6 @@
                   "url": "https://dl.formai.studio/formblocks/0.26.0/formblocks-skills-v0.26.0.zip",
                   "bytes": 216710,
                   "sha256": "288d36e88695271ea006b1f650dc69eaa60d935df3fc219bb0060e18ce74315e"
-                }
-              }
-            },
-            {
-              "version": "0.24.0",
-              "published": "2026-12-15T01:18:58Z",
-              "notes": "Building manuals that look like printed instructions, manual styles of your own, and the editing fixes of issue 31.\n\nNew\n- Manual pictures (issue 30): flat by default, the parts a step adds outlined in red, and parts that go in from the side or below pulled out along their joins with a red arrow.\n- Instruction, a 14th manual style and the new default: white landscape pages, a large step number and a light blue parts box.\n- Customise in Make Building Manual: start from any style, change its colours, page, steps a page, callouts and pictures, and Save Style. From FormDesign starts a style from a FormDesign Brand or template.\n- Kept pivots (issue 31): a pivot you set stays with the part through selections, moves, turns, undo, saving and copies. Reset Pivot (Shift+J) forgets it.\n- Absolute or Relative axes (Shift+M), a Floor switch so the ground never lifts or stops a turn, a Grid switch, and a Free grid step.\n- Mirror Copy copies mirrored across the part's pivot, swapping Left parts for their Right counterparts.\n- In the Steps tab, drop a part on another's row or use Alt with the arrows to reorder it; Play Build and manuals follow this order.\n\nFixed\n- Outlines of the newest copies of a part no longer disappear until the file is reopened.\n- Parts snap onto groups again.\n- Choosing a colour for a group changes the parts inside it, and says how many other uses changed.\n- With the overlap check off, the ground no longer stops ball and hinge turns.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formblocks-0.24.0-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formblocks/0.24.0/formblocks-0.24.0-linux-x64.AppImage",
-                  "bytes": 133609976,
-                  "sha256": "81caca01da3669cc1be78b61552b483d3563f4937c4096ffdb9f958bd5268ccd",
-                  "minimum_os": "glibc 2.35"
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formblocks-0.24.0-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formblocks/0.24.0/formblocks-0.24.0-linux-x64.deb",
-                  "bytes": 60748228,
-                  "sha256": "7b240dc64f6314bc57c2268190757b3fdba248989b82dd7b4eb6968234680243",
-                  "minimum_os": "glibc 2.35"
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formblocks-0.24.0-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formblocks/0.24.0/formblocks-0.24.0-linux-x64.rpm",
-                  "bytes": 154244541,
-                  "sha256": "91131db92061c676fd7951ff12b20240ef5a42f00f4f6151a836283df5406118",
-                  "minimum_os": "glibc 2.35"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formblocks-0.24.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formblocks/0.24.0/formblocks-0.24.0-macos-arm64.dmg",
-                  "bytes": 31591062,
-                  "sha256": "ba945ce974fed26317051bb3c1ea7af5fbef5f634ce1877cda4ff7312bdfb04c",
-                  "minimum_os": "macOS 14"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formblocks-0.24.0-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formblocks/0.24.0/formblocks-0.24.0-macos-x64.dmg",
-                  "bytes": 33349680,
-                  "sha256": "7b1a6602e0a3b994dcbe5fafe03a660bfb4046b2e637ebdfb0e76e887f095a6f",
-                  "minimum_os": "macOS 14"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formblocks-0.24.0-windows-x64-portable.zip",
-                  "url": "https://dl.formai.studio/formblocks/0.24.0/formblocks-0.24.0-windows-x64-portable.zip",
-                  "bytes": 35264636,
-                  "sha256": "2856df958a84a0e99ae4670b80012f4e0b3b530451dbd21b1ac30acb37621722",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formblocks-0.24.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formblocks/0.24.0/formblocks-0.24.0-windows-x64-setup.exe",
-                  "bytes": 27521176,
-                  "sha256": "ea6924f4bbf13d89fc806249e7194e675d8604f069bf9e5e9c77f7487e795cde",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formblocks-0.24.0-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formblocks/0.24.0/formblocks-0.24.0-windows-x64.msi",
-                  "bytes": 35483648,
-                  "sha256": "02e54a8ceb547b49aa4531f5cd5deecc6133e7758cfbbb8a32ca41c516ded020",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "a90aaa0b1c7a11fa67073cca68817cd0efe3c429",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formblocks/0.24.0/form-app.json",
-                  "bytes": 3907,
-                  "sha256": "286f0755269c2f9759899c39869205567e750f78df041c0aea058189a2548971"
-                },
-                "skills": {
-                  "file": "formblocks-skills-v0.24.0.zip",
-                  "url": "https://dl.formai.studio/formblocks/0.24.0/formblocks-skills-v0.24.0.zip",
-                  "bytes": 210318,
-                  "sha256": "c3d5c5db3d99f65b6eadc96c589b3e5895a7f6eb6cf7b112ff7f28dc3b46a3f2"
                 }
               }
             }
