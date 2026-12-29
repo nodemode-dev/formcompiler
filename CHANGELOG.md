@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.38.3 · 2026-12-29
+
+- FormLingo builds the FFmpeg libraries it needs from source, and its release attaches FFmpeg's source archive, as FormAT's does. No release has run this yet.
+
 ## v0.38.2 · 2026-12-25
 
 - Linux: the Flatpak step installs `elfutils` and leaves debug information in the files, which should bring the bundle back to Linux releases. No release has confirmed it yet.

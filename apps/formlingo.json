@@ -17,8 +17,9 @@
     "rust_targets": "",
     "rust_cache": ["src-tauri"],
     "go": "",
-    "linux_packages": "",
-    "windows_msvc": true
+    "linux_packages": "nasm pkg-config",
+    "windows_msvc": true,
+    "build_cache": {"paths": ["backend/.lgpl-ffmpeg"], "key_files": ["setup/build_lgpl_av", "setup/build_lgpl_av.bat", "setup/build_lgpl_ffmpeg_msys2"]}
   },
   "build": {
     "mode": "contract",
@@ -32,7 +33,7 @@
     "windows": "",
     "tauri_config": ""
   },
-  "setup": {"macos": "", "linux": "", "windows": ""},
+  "setup": {"macos": "HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK=1 brew install nasm pkg-config", "linux": "", "windows": ""},
   "post_build": {"macos": "", "linux": "", "windows": ""},
   "artifacts": [],
   "extras": [
@@ -52,7 +53,7 @@
       "artifacts": ["release-dist/*.apk"]
     }
   ],
-  "assets": "",
+  "assets": "APP=app\n[ -d \"$APP/setup\" ] || APP=.\n\"$APP/setup/ffmpeg_source\" \"$DIST\"",
   "notes": "",
   "updater": {
     "tauri": false,
@@ -83,5 +84,5 @@
       "linux": "glibc 2.35"
     }
   },
-  "notes_for_owner": "Made from FormAnything's template. Windows runs ./formlingo in Git Bash; if that fails on its first run, set windows_shell to cmd (formlingo.bat passes --config on). install_args --lite installs everything, as the app has no optional part. The bundle needs the app's icons in src-tauri/icons. minimum_os repeats FormCAD's, built by the same pipeline."
+  "notes_for_owner": "Made from FormAnything's template. Windows runs ./formlingo in Git Bash; if that fails on its first run, set windows_shell to cmd (formlingo.bat passes --config on). install_args --lite installs everything, as the app has no optional part. install-desktop builds FFmpeg and PyAV from source (setup/build_lgpl_av), as FormAT's does, and the release attaches FFmpeg's source archive (setup/ffmpeg_source). The bundle needs the app's icons in src-tauri/icons. minimum_os repeats FormCAD's, built by the same pipeline."
 }

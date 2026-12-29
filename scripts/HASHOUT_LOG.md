@@ -2,7 +2,8 @@
 
 Living log of all comment content, explainers, rationale, TODOs and removed code for the pipeline (the scripts, the workflows and the caller template). The source files stay comment-free per dev-rules `sub-skills/hashout-log/SUB-SKILL.md`; everything they would have said lives here, indexed. Read this first, then edit code surgically.
 
-Current build version: v0.38.2
+Current build version: v0.38.3
+Last updated: 2026-12-29 · v0.38.3: FormLingo's recipe builds FFmpeg from source and attaches its source archive. FormLingo 0.17.1's `install-desktop` runs `setup/build_lgpl_av`, which needs nasm and pkg-config on macOS and Linux; the three fields (`setup.macos`, `linux_packages`, `assets`) and `build_cache` are FormAT's. Merge this before FormLingo is released
 Last updated: 2026-12-25 · v0.38.2: fixes to the gate, the Flatpak bundle, the update feed after a yank, release notes and who gets the updater key (#gate-fixes)
 Last updated: 2026-12-24 · v0.38.1: an optional extra tries again after a download fault, and a release without its file says how to build only that part (#extra-retry)
 Last updated: 2026-12-24 · v0.38.0: the APK of a release is run on an emulated Android device, as a report (#android-check)

@@ -8,7 +8,7 @@ from registry import config, validate
 
 DESKTOP = (REPO / ".github" / "workflows" / "desktop-release.yml").read_text(encoding="utf-8")
 RELEASE = (REPO / ".github" / "workflows" / "release.yml").read_text(encoding="utf-8")
-LGPL_APPS = {"formcut", "format"}
+LGPL_APPS = {"formcut", "format", "formlingo"}
 FFMPEG = "backend/.lgpl-ffmpeg"
 
 
