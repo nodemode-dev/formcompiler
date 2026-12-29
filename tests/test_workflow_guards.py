@@ -94,3 +94,11 @@ def test_no_windows_step_reads_a_variable_msvc_also_sets():
     stage = text.split("      - name: Stage\n", 1)[1].split("\n      - ", 1)[0]
     assert not re.search(r"(?m)^\s+PLATFORM:", stage), "MSVC's environment sets Platform, and Windows merges PLATFORM into it, so bash reads an empty $PLATFORM"
     assert "$PLATFORM" not in stage
+
+
+def test_the_adaptors_target_is_resolved_once_and_only_its_last_job_holds_the_credential():
+    text = (WORKFLOWS / "adaptor.yml").read_text(encoding="utf-8")
+    all_jobs = jobs(text)
+    assert 'propose.py matrix --target "$TARGET"' in all_jobs["targets"] and "TARGET: ${{ inputs.target }}" in all_jobs["targets"]
+    assert text.count("inputs.target") == 1, "the matrix already holds only what was asked for; readme names several rows"
+    assert [n for n, job in all_jobs.items() if "environment: release" in job or "secrets." in job] == ["propose"]

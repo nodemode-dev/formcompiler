@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       target:
-        description: "One target name from formadaptor's targets.json; empty for every enabled target"
+        description: "One target of formadaptor's targets.json, or readme for the next app READMEs, or readme-<app> for one; empty for everything"
         type: string
         default: ""
 
@@ -28,9 +28,14 @@ jobs:
           ref: main
           path: adaptor
           persist-credentials: false
-      - name: The enabled targets
+      - name: The enabled targets, and the next app READMEs without their scores
         id: list
-        run: echo "matrix=$(python3 -I adaptor/scripts/propose.py matrix)" >> "$GITHUB_OUTPUT"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TARGET: ${{ inputs.target }}
+        run: |
+          matrix="$(python3 -I adaptor/scripts/propose.py matrix --target "$TARGET")"
+          echo "matrix=$matrix" >> "$GITHUB_OUTPUT"
 
   plan:
     needs: targets
@@ -43,20 +48,17 @@ jobs:
         include: ${{ fromJSON(needs.targets.outputs.matrix) }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        if: inputs.target == '' || inputs.target == matrix.name
         with:
           repository: nodemode-dev/formadaptor
           ref: main
           path: adaptor
           persist-credentials: false
       - name: The family spec
-        if: inputs.target == '' || inputs.target == matrix.name
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 -I adaptor/scripts/spec.py fetch --out "$RUNNER_TEMP/family.json" --previous-out "$RUNNER_TEMP/previous.json"
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         id: target
-        if: inputs.target == '' || inputs.target == matrix.name
         continue-on-error: true
         with:
           repository: ${{ matrix.repository }}
@@ -65,7 +67,6 @@ jobs:
           persist-credentials: false
       - name: Is the target reachable
         id: reach
-        if: inputs.target == '' || inputs.target == matrix.name
         env:
           CHECKOUT_OUTCOME: ${{ steps.target.outcome }}
           TARGET: ${{ matrix.name }}
@@ -78,19 +79,19 @@ jobs:
             echo "ok=false" >> "$GITHUB_OUTPUT"
           fi
       - name: The apps at their released tags, where the target's generator reads them
-        if: (inputs.target == '' || inputs.target == matrix.name) && steps.reach.outputs.ok == 'true'
+        if: steps.reach.outputs.ok == 'true'
         env:
           TARGET: ${{ matrix.name }}
         run: python3 -I adaptor/scripts/propose.py checkouts --target "$TARGET" --checkout target --family "$RUNNER_TEMP/family.json"
       - name: Run the target's generator and plan the difference
         id: plan
-        if: (inputs.target == '' || inputs.target == matrix.name) && steps.reach.outputs.ok == 'true'
+        if: steps.reach.outputs.ok == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           TARGET: ${{ matrix.name }}
         run: python3 -I adaptor/scripts/propose.py plan --target "$TARGET" --checkout target --family "$RUNNER_TEMP/family.json" --previous "$RUNNER_TEMP/previous.json" --out "$RUNNER_TEMP/plan"
       - name: Keep the plan for the propose job
-        if: (inputs.target == '' || inputs.target == matrix.name) && steps.plan.outputs.changed == 'true'
+        if: steps.plan.outputs.changed == 'true'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: plan-${{ matrix.name }}
