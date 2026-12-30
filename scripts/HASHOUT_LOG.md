@@ -76,6 +76,19 @@ formadaptor's `main` must have `matrix --target` first, or this step stops at "u
 
 Run on 2026-12-29: the `run:` texts of this file, read from the YAML, with bash, against local copies of the 47 repositories and a local stand-in for GitHub's API and formai.tools; six runs, 47 pull requests, a seventh run found all 47 in step. Not run: the `uses:` actions, the credential steps and the generator targets.
 
+### apps/formbench.json · FormBench as it is at 0.15.0 {#formbench-0-15}
+- refers-to: apps/formbench.json; tests/test_app_repo_releases.py :: test_the_manifest_names_its_release
+- kind: fix
+- logged: v0.39.0 · 2026-12-29
+
+The entry was written for FormRanker 0.7.0 and never built. The identifier is the one in the app's `tauri.conf.json`, which the Flatpak id and FormPortal's search for an installed copy both use; `kind` and `summary` are FormPortal's product row, as docs/REGISTRY.md asks. `skills` and `mcp_launch` are new: the frozen engine answers `formbench-engine run mcp`, the family's form, and `mcp` and `--mcp` as well. `mcp_contract` stays out until a release has shown it on macOS and Windows too; until then a server that does not answer is a warning.
+
+`build.mode` stays `commands`. `formbench.bat` has no `install` or `install-desktop`, so contract mode would open two command windows on Windows and build nothing. `linux_packages` and `artifacts` are empty for the defaults, which add patchelf; nothing in the app links OpenSSL.
+
+`minimum_os` is macOS 14, though the app's own config says 12: the app pins cryptography 50.0.2, whose Intel wheel is the one in `deps-macos-x64.json`, built for macOS 14. cbor2, which webauthn needs, has no Intel Mac wheel in any version webauthn accepts, so pip builds it there with the runner's Rust; that build was run on Linux only.
+
+Run on 2026-12-29, on Ubuntu 24.04 with Python 3.13, from a copy of the app at f4e8c71: `run_build.py` with this entry's Linux command made the deb and the AppImage; `mcp_smoke.py` got 64 tools from the engine in the deb, as many as `agents/manifest.json` names, with each of the three forms; `run mcp --check` printed its line; `stage.py`, `linux_desktop.py`, `agents.py build` and `check` and `notes.py` passed; the packaged app started under Xvfb, its engine answered and ended with it. `portable.py` laid out the zip from placeholder programs, with the app one commit pair earlier, at b182fbe. Not run: macOS, Windows, signing, the Flatpak and GitHub. The test above now makes a skill folder, because the entry names one.
+
 ### release.yml, docs/REGISTRY.md, README.md · an optional extra tries again, and a missing file says how to get it {#extra-retry}
 - refers-to: .github/workflows/release.yml :: jobs.extras Run, jobs.optional-files (new) · docs/REGISTRY.md :: extras · README.md :: Quick Start
 - kind: fix (the owner, 2026-12-24: FormMorpheus's Android build failed and, being optional, there was no way to re-run only that step)

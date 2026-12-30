@@ -502,6 +502,9 @@ def test_the_publish_job_attests_sha256sums_before_the_draft():
 
 
 def test_the_manifest_names_its_release(tmp_path):
+    skill = tmp_path / ".claude" / "skills" / "formbench-test"
+    skill.mkdir(parents=True)
+    (skill / "SKILL.md").write_text("---\nname: formbench-test\ndescription: Run a benchmark.\n---\n", encoding="utf-8")
     out = script("agents.py", "build", "--app", "formbench", "--app-dir", str(tmp_path), "--dist", str(tmp_path / "dist"), "--version", "0.9.8", "--commit", SHA)
     assert out.returncode == 0, out.stdout + out.stderr
     manifest = json.loads((tmp_path / "dist" / "form-app.json").read_text(encoding="utf-8"))
