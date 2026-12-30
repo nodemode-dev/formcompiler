@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.39.0 · 2026-12-29
+
+- The `adaptor` workflow also adds a FormBench section, with a picture of the app's current scores, to each app's README. It opens one pull request per app, eight apps a run, once the website serves the pictures.
+- Start it by hand with `readme` as the target for the next eight READMEs, or `readme-<app>` for one app. A run for one target starts only that target's jobs.
+- A target name that does not exist now fails the run. Before, the run was green and did nothing.
+- FormBench can be released: its entry still described the old FormRanker. It now has FormBench's own identifier, its agent skill and the program that starts its MCP server.
+- The README sections need formadaptor 0.7.0 on its `main` first.
+- The 553 tests pass.
+
 ## v0.38.3 · 2026-12-29
 
 - FormLingo builds the FFmpeg libraries it needs from source, and its release attaches FFmpeg's source archive, as FormAT's does. No release has run this yet.
