@@ -32,7 +32,25 @@
   "setup": {"macos": "", "linux": "", "windows": ""},
   "post_build": {"macos": "", "linux": "", "windows": ""},
   "artifacts": [],
-  "extras": [],
+  "extras": [
+    {
+      "name": "android",
+      "runner": "ubuntu-24.04",
+      "experimental": true,
+      "node": "22",
+      "python": "3.13",
+      "java": "17",
+      "go": "",
+      "android": true,
+      "rust_targets": "aarch64-linux-android",
+      "rust": true,
+      "linux_packages": "",
+      "run": "setup/build_android \"$FORMCOMPILER_VERSION\"",
+      "artifacts": [
+        "release-dist/*.apk"
+      ]
+    }
+  ],
   "assets": "",
   "notes": "",
   "updater": {"tauri": false, "tag_json": false, "files": []},
@@ -49,9 +67,9 @@
     "summary": "Where each FormAI app's parity grades, test sessions, feedback and rankings are kept, on your own machine.",
     "identifier": "ai.nodemode.formbench",
     "licence": "Apache-2.0",
-    "state": "prelaunch",
+    "state": "live",
     "project_extensions": [],
     "minimum_os": {"macos": "macOS 14", "windows": "", "linux": "glibc 2.35"}
   },
-  "notes_for_owner": "FormBench's first release, from 0.15.0: push main, then a compile_v0.15.0 branch at the same commit once ci.yml has passed. build_app and build_app.bat install the app, freeze the engine with PyInstaller on Python 3.13 and bundle it as formbench-engine, which also serves MCP. Keep the build in commands mode: formbench.bat has no install command. minimum_os says macOS 14 because the Intel cryptography wheel formcompiler keeps is built for it. The Linux build has run outside GitHub; the macOS and Windows builds have not, so install and open both before you publish the draft. The state is prelaunch: set it to live here when FormBench is launched."
+  "notes_for_owner": "FormBench is released from 0.15.0. Its Android build is in the repository from 0.16.0: merge that before a release with this entry, or the android job fails and the release goes out without an APK. build_app and build_app.bat install the app, freeze the engine with PyInstaller on Python 3.13 and bundle it as formbench-engine, which also serves MCP. Keep the build in commands mode: formbench.bat has no install command. minimum_os says macOS 14 because the Intel cryptography wheel formcompiler keeps is built for it. The android extra stays experimental until its APK has built and opened on a device."
 }

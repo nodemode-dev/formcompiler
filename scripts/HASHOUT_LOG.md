@@ -2,7 +2,8 @@
 
 Living log of all comment content, explainers, rationale, TODOs and removed code for the pipeline (the scripts, the workflows and the caller template). The source files stay comment-free per dev-rules `sub-skills/hashout-log/SUB-SKILL.md`; everything they would have said lives here, indexed. Read this first, then edit code surgically.
 
-Current build version: v0.39.0
+Current build version: v0.39.1
+Last updated: 2026-12-30 · v0.39.1 changes only the registry: FormBench gets an experimental android extra that runs its own setup/build_android from formbench 0.16.0, and its state is live (#formbench-android)
 Last updated: 2026-12-29 · v0.39.0: adaptor.yml also proposes the FormBench section of the apps' READMEs, and its target input is resolved in the first job (#adaptor-readmes); FormBench's entry describes FormBench 0.15.0 (#formbench-0-15)
 Last updated: 2026-12-29 · v0.38.3: FormLingo's recipe builds FFmpeg from source and attaches its source archive. FormLingo 0.17.1's `install-desktop` runs `setup/build_lgpl_av`, which needs nasm and pkg-config on macOS and Linux; the three fields (`setup.macos`, `linux_packages`, `assets`) and `build_cache` are FormAT's. Merge this before FormLingo is released
 Last updated: 2026-12-29 · v0.38.3: the Gradle mirror no longer leaves out `com.google.android:annotations`, which only Maven Central holds (#gradle-maven-mirror)
@@ -75,6 +76,17 @@ The input used to be compared in every step of `plan` (`inputs.target == '' || i
 formadaptor's `main` must have `matrix --target` first, or this step stops at "unrecognized arguments". The other order is safe: formadaptor without the argument behaves as before.
 
 Run on 2026-12-29: the `run:` texts of this file, read from the YAML, with bash, against local copies of the 47 repositories and a local stand-in for GitHub's API and formai.tools; six runs, 47 pull requests, a seventh run found all 47 in step. Not run: the `uses:` actions, the credential steps and the generator targets.
+
+### apps/formbench.json · FormBench's Android build, and its state {#formbench-android}
+- refers-to: apps/formbench.json
+- kind: feature
+- logged: v0.39.1 · 2026-12-30
+
+v0.35.0 gave every Form app but FormBench and FormSlot an android extra, because FormBench had no Android project. It has one from 0.16.0, after FormCel's: Chaquopy with Python 3.13, pydantic-core built with maturin by `setup/android_wheels.py`, no wasm target. The row is FormCel's without that target. A release of an older FormBench has no `setup/build_android`, so the job would fail and, being experimental, be left out.
+
+`state` was `prelaunch` until the owner said FormBench is released (2026-12-30).
+
+Not run: the job itself. The Android SDK's licence was not accepted outside GitHub, so no APK was built; the Kotlin was compiled against AOSP's classes, and the engine's Android start was run on Linux with a stand-in for the phone. formai-binaries' android-emulation-engine has no profile for FormBench yet, so `android check` skips it.
 
 ### apps/formbench.json · FormBench as it is at 0.15.0 {#formbench-0-15}
 - refers-to: apps/formbench.json; tests/test_app_repo_releases.py :: test_the_manifest_names_its_release

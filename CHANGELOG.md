@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.39.1 · 2026-12-30
+
+- FormBench's releases get an Android build from its 0.16.0, optional like the other apps'. No release has run it yet.
+- The catalogue lists FormBench as released.
+- The 553 tests pass.
+
 ## v0.39.0 · 2026-12-29
 
 - The `adaptor` workflow also adds a FormBench section, with a picture of the app's current scores, to each app's README. It opens one pull request per app, eight apps a run, once the website serves the pictures.
