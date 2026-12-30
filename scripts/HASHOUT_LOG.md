@@ -2,8 +2,8 @@
 
 Living log of all comment content, explainers, rationale, TODOs and removed code for the pipeline (the scripts, the workflows and the caller template). The source files stay comment-free per dev-rules `sub-skills/hashout-log/SUB-SKILL.md`; everything they would have said lives here, indexed. Read this first, then edit code surgically.
 
-Current build version: v0.38.3
-Last updated: 2026-12-29 · after v0.38.3: adaptor.yml also proposes the FormBench section of the apps' READMEs, and its target input is resolved in the first job (#adaptor-readmes)
+Current build version: v0.39.0
+Last updated: 2026-12-29 · v0.39.0: adaptor.yml also proposes the FormBench section of the apps' READMEs, and its target input is resolved in the first job (#adaptor-readmes); FormBench's entry describes FormBench 0.15.0 (#formbench-0-15)
 Last updated: 2026-12-29 · v0.38.3: FormLingo's recipe builds FFmpeg from source and attaches its source archive. FormLingo 0.17.1's `install-desktop` runs `setup/build_lgpl_av`, which needs nasm and pkg-config on macOS and Linux; the three fields (`setup.macos`, `linux_packages`, `assets`) and `build_cache` are FormAT's. Merge this before FormLingo is released
 Last updated: 2026-12-29 · v0.38.3: the Gradle mirror no longer leaves out `com.google.android:annotations`, which only Maven Central holds (#gradle-maven-mirror)
 Last updated: 2026-12-25 · v0.38.2: fixes to the gate, the Flatpak bundle, the update feed after a yank, release notes and who gets the updater key (#gate-fixes)
@@ -64,7 +64,7 @@ Last updated: 2026-11-16 · every app signs with developer-id while Apple refuse
 ### adaptor.yml · the apps' READMEs, and the target input in one place {#adaptor-readmes}
 - refers-to: .github/workflows/adaptor.yml :: on.workflow_dispatch.inputs.target, jobs.targets (list), jobs.plan; docs/ACCOUNTS.md :: The adaptor workflow and formadaptor's targets; formadaptor scripts/propose.py :: chosen, next_readmes
 - kind: feature
-- logged: after v0.38.3 · 2026-12-29
+- logged: v0.39.0 · 2026-12-29
 
 formadaptor now also writes the FormBench section of the 47 app READMEs. Which apps are next is known only after a look at GitHub and formai.tools, so `propose.py matrix` decides it and gets the run's read-only `GH_TOKEN`; the plan, changed and propose jobs take the rows as they take any target's.
 
@@ -87,7 +87,7 @@ The entry was written for FormRanker 0.7.0 and never built. The identifier is th
 
 `minimum_os` is macOS 14, though the app's own config says 12: the app pins cryptography 50.0.2, whose Intel wheel is the one in `deps-macos-x64.json`, built for macOS 14. cbor2, which webauthn needs, has no Intel Mac wheel in any version webauthn accepts, so pip builds it there with the runner's Rust; that build was run on Linux only.
 
-Run on 2026-12-29, on Ubuntu 24.04 with Python 3.13, from a copy of the app at f4e8c71: `run_build.py` with this entry's Linux command made the deb and the AppImage; `mcp_smoke.py` got 64 tools from the engine in the deb, as many as `agents/manifest.json` names, with each of the three forms; `run mcp --check` printed its line; `stage.py`, `linux_desktop.py`, `agents.py build` and `check` and `notes.py` passed; the packaged app started under Xvfb, its engine answered and ended with it. `portable.py` laid out the zip from placeholder programs, with the app one commit pair earlier, at b182fbe. Not run: macOS, Windows, signing, the Flatpak and GitHub. The test above now makes a skill folder, because the entry names one.
+Run on 2026-12-29, on Ubuntu 24.04 with Python 3.13, from a copy of the app at f4e8c71: `run_build.py` with this entry's Linux command made the deb and the AppImage; `mcp_smoke.py` got 64 tools from the engine in the deb, as many as `agents/manifest.json` names, with each of the three forms; `run mcp --check` printed its line; `stage.py`, `linux_desktop.py`, `agents.py build` and `check` and `notes.py` passed; the packaged app started under Xvfb, its engine answered and ended with it. `portable.py` laid out the zip from placeholder programs, with the app at b182fbe. Not run: macOS, Windows, signing, the Flatpak and GitHub. The test above now makes a skill folder, because the entry names one.
 
 ### release.yml, docs/REGISTRY.md, README.md · an optional extra tries again, and a missing file says how to get it {#extra-retry}
 - refers-to: .github/workflows/release.yml :: jobs.extras Run, jobs.optional-files (new) · docs/REGISTRY.md :: extras · README.md :: Quick Start
