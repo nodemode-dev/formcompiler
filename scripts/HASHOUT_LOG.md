@@ -2,7 +2,8 @@
 
 Living log of all comment content, explainers, rationale, TODOs and removed code for the pipeline (the scripts, the workflows and the caller template). The source files stay comment-free per dev-rules `sub-skills/hashout-log/SUB-SKILL.md`; everything they would have said lives here, indexed. Read this first, then edit code surgically.
 
-Current build version: v0.39.1
+Current build version: v0.39.2
+Last updated: 2026-12-30 · v0.39.2 changes only the registry: FormCAD uses Tauri's updater from its 1.5.0 (#formcad-updater)
 Last updated: 2026-12-30 · v0.39.1 changes only the registry: FormBench gets an experimental android extra that runs its own setup/build_android from formbench 0.16.0, and its state is live (#formbench-android)
 Last updated: 2026-12-29 · v0.39.0: adaptor.yml also proposes the FormBench section of the apps' READMEs, and its target input is resolved in the first job (#adaptor-readmes); FormBench's entry describes FormBench 0.15.0 (#formbench-0-15)
 Last updated: 2026-12-29 · v0.38.3: FormLingo's recipe builds FFmpeg from source and attaches its source archive. FormLingo 0.17.1's `install-desktop` runs `setup/build_lgpl_av`, which needs nasm and pkg-config on macOS and Linux; the three fields (`setup.macos`, `linux_packages`, `assets`) and `build_cache` are FormAT's. Merge this before FormLingo is released
@@ -76,6 +77,16 @@ The input used to be compared in every step of `plan` (`inputs.target == '' || i
 formadaptor's `main` must have `matrix --target` first, or this step stops at "unrecognized arguments". The other order is safe: formadaptor without the argument behaves as before.
 
 Run on 2026-12-29: the `run:` texts of this file, read from the YAML, with bash, against local copies of the 47 repositories and a local stand-in for GitHub's API and formai.tools; six runs, 47 pull requests, a seventh run found all 47 in step. Not run: the `uses:` actions, the credential steps and the generator targets.
+
+### apps/formCAD.json · FormCAD's updater {#formcad-updater}
+
+- refers-to: apps/formCAD.json :: `updater.tauri` · scripts/tauri_config.py :: `updater_endpoint` · formCAD src-tauri/src/updates.rs
+- kind: registry (formCAD issue #75: installed copies never heard of a new version)
+- logged: v0.39.2 · 2026-12-30
+
+FormCAD 1.5.0 has Tauri's updater plugin, with an empty `pubkey` and the endpoint `https://dl.formai.studio/formCAD/updates/latest.json`, which is what `updater_endpoint` makes from the base and the app's name. With `updater.tauri` true its builds get the key, the signed update files and `latest.json`. An app built while this was false offers its download page instead of Update, so this has to be on `main` before 1.5.0 is built. No earlier FormCAD has the plugin, and none of them reads the feed.
+
+Seen: `registry.py check` and the tests. Not seen: a release run with the updater files.
 
 ### apps/formbench.json · FormBench's Android build, and its state {#formbench-android}
 - refers-to: apps/formbench.json

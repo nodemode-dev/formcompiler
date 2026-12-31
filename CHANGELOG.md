@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.39.2 · 2026-12-30
+
+- FormCAD can update itself from its 1.5.0: its builds get the updater key, signed update files and `latest.json` in the download store (nodemode-dev/formCAD#75). Have this on `main` before FormCAD 1.5.0 is built. No release has run it yet.
+- The 553 tests pass.
+
 ## v0.39.1 · 2026-12-30
 
 - FormBench's releases get an Android build from its 0.16.0, optional like the other apps'. No release has run it yet.
