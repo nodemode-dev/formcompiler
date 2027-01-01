@@ -1,7 +1,7 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2027-01-01T00:37:06Z",
+  "generated": "2027-01-01T04:45:54Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
@@ -2595,89 +2595,89 @@
       },
       "channels": {
         "stable": {
-          "version": "0.17.0",
-          "published": "2027-01-01T00:19:36Z",
-          "notes": "Link your GitHub account if you want your benchmarks marked as confirmed, and FormBench gets a start screen like the other Form apps.\n\nNew\n- Link your GitHub account, if you want to, in Your settings, GitHub. A benchmark you submit while it is linked is marked as coming from an account GitHub confirmed, for the reviewers and, once it is verified, on formai.tools. FormBench asks GitHub for no permissions, and only your GitHub name and account number are kept.\n- Testing and submitting work without a linked account, as before, and a reviewer still has to verify every benchmark.\n- A start screen, as in the other Form apps: a small card with FormBench's icon while it starts, and then the window with its first page in it. FormBench for Android has one too.\n\nChanged\n- The search field stands on the left of the top bar.\n- Your settings no longer have the Sign-in page, which belonged to the website and did nothing in the app.\n\nFixed\n- When FormBench cannot start, the message stands in a window you can move and close.",
+          "version": "0.17.1",
+          "published": "2027-01-01T04:27:25Z",
+          "notes": "A small release that explains what GitHub shows while you link your account.\n\nChanged\n- While you link GitHub, FormBench says what GitHub will show: a place in Iowa, which is the formai.tools server and not you, and the name nodemode-dev on the button. Only authorize it if you pressed Link GitHub yourself.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formbench-0.17.0-android-arm64.apk",
-              "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-android-arm64.apk",
-              "bytes": 45060292,
-              "sha256": "75359be48dfac895773133d4106dbf50798042d1758569f2c9709f093b466efa",
+              "file": "formbench-0.17.1-android-arm64.apk",
+              "url": "https://dl.formai.studio/formbench/0.17.1/formbench-0.17.1-android-arm64.apk",
+              "bytes": 45059540,
+              "sha256": "3bc9fefcf7ef08ba5058d8eb52b9e2b955627fb046cf10f93eca0d6d20864d20",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formbench-0.17.0-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-linux-x64.AppImage",
-              "bytes": 145996280,
-              "sha256": "a880b5503c74aa39a6720f86f35f64b41a5dcfd6e5ef48d489e0aaf55aa361bd",
+              "file": "formbench-0.17.1-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formbench/0.17.1/formbench-0.17.1-linux-x64.AppImage",
+              "bytes": 145988088,
+              "sha256": "f781e317e8fdf597e6c2a70b49122f195b3172df589f2e75771637f1e335fd99",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formbench-0.17.0-linux-x64.deb",
-              "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-linux-x64.deb",
-              "bytes": 68404234,
-              "sha256": "aedcff7573df3bbf165ffdfb638107e9e52dba0b2f759517cdcd3159d705d182",
+              "file": "formbench-0.17.1-linux-x64.deb",
+              "url": "https://dl.formai.studio/formbench/0.17.1/formbench-0.17.1-linux-x64.deb",
+              "bytes": 68402220,
+              "sha256": "b442b636bfdd9b40b6d045363f128eb31789b0ac227bb02c600ce1facb364c3e",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formbench-0.17.0-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-macos-arm64.dmg",
-              "bytes": 44073122,
-              "sha256": "4fb15608237929237025c777632f037ec75ceb0f2a65216ad0fac106a0faafee",
+              "file": "formbench-0.17.1-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formbench/0.17.1/formbench-0.17.1-macos-arm64.dmg",
+              "bytes": 44071690,
+              "sha256": "6437ea3afda6d04c5b41d98c499c696c3f275508fd03a91c4a2494071ee3c8f3",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formbench-0.17.0-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-macos-x64.dmg",
-              "bytes": 45027961,
-              "sha256": "06594db27f1f3abde8e75c6a2625a8a30a1a18dcd7afd6328ab46b0306aa5ca9",
+              "file": "formbench-0.17.1-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formbench/0.17.1/formbench-0.17.1-macos-x64.dmg",
+              "bytes": 45030705,
+              "sha256": "18509a0d4c26873cb04c7d0b51d42563221de733b0768fedf506b2dd90e687ae",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formbench-0.17.0-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-windows-x64-portable.zip",
-              "bytes": 43286622,
-              "sha256": "36db98befd55bbfc0226a0089d9571206a629c501b56fb6d673d3defc2b785f9",
+              "file": "formbench-0.17.1-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formbench/0.17.1/formbench-0.17.1-windows-x64-portable.zip",
+              "bytes": 43285936,
+              "sha256": "c77f1df677b3014265a209ce2bd0bda54244125291f63df80867919a4a4e413d",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formbench-0.17.0-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-windows-x64-setup.exe",
-              "bytes": 39398368,
-              "sha256": "d1690d9b3ae06dd72711c410b645586628d00fb7a93899a3ca0add13d8bf43af",
+              "file": "formbench-0.17.1-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formbench/0.17.1/formbench-0.17.1-windows-x64-setup.exe",
+              "bytes": 39393400,
+              "sha256": "ae7a1e1d38dc12d0aee31a357f0044454570d4f4d70f012932fd4ac5be050d82",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formbench-0.17.0-windows-x64.msi",
-              "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-windows-x64.msi",
+              "file": "formbench-0.17.1-windows-x64.msi",
+              "url": "https://dl.formai.studio/formbench/0.17.1/formbench-0.17.1-windows-x64.msi",
               "bytes": 43704320,
-              "sha256": "70c8e20c8a92c0e704755a54a0ef2142f0dae44649c80d59247582281bf3e4e0",
+              "sha256": "d5c635bf6b4ab22ccc70cb6360005c4ebf956bca3d30cba2b6e360f0f19e32d0",
               "minimum_os": ""
             }
           ],
@@ -2686,29 +2686,144 @@
               "platform": "linux",
               "arch": "x86_64",
               "kind": "flatpak",
-              "file": "formbench-0.17.0-linux-x64.flatpak",
-              "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-linux-x64.flatpak",
-              "bytes": 63054672,
-              "sha256": "9fa4bf9bff996a4f5e011bb763ba830d7c65471c6495727ac6c18cf55a0bc248",
+              "file": "formbench-0.17.1-linux-x64.flatpak",
+              "url": "https://dl.formai.studio/formbench/0.17.1/formbench-0.17.1-linux-x64.flatpak",
+              "bytes": 63629776,
+              "sha256": "888feefa6ec02e3b919b351b25662208ee816abc15985bd284dea07d8619cab5",
               "minimum_os": "glibc 2.35"
             }
           ],
-          "commit": "7819c0be3145731b2a6ddc3edc473cf3338fbb15",
+          "commit": "80c96ff0b037fa55911b2cde9e92ae4b168764b9",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formbench/0.17.0/form-app.json",
+              "url": "https://dl.formai.studio/formbench/0.17.1/form-app.json",
               "bytes": 1235,
-              "sha256": "99147cc39ddccb5c4b20539bbf275625a4d22d5c82d09af71faa5e41cd074647"
+              "sha256": "56da12d4d0f0b3646b036eb1fe10bbd93f7b115ed660ae1827ddbfbcd6687e68"
             },
             "skills": {
-              "file": "formbench-skills-v0.17.0.zip",
-              "url": "https://dl.formai.studio/formbench/0.17.0/formbench-skills-v0.17.0.zip",
+              "file": "formbench-skills-v0.17.1.zip",
+              "url": "https://dl.formai.studio/formbench/0.17.1/formbench-skills-v0.17.1.zip",
               "bytes": 2461,
               "sha256": "5b3a0f0ec4b90eaebe7ba4891d87ed75416eeeea72608e1da2b3cca7d5dd7476"
             }
           },
           "history": [
+            {
+              "version": "0.17.0",
+              "published": "2027-01-01T00:19:36Z",
+              "notes": "Link your GitHub account if you want your benchmarks marked as confirmed, and FormBench gets a start screen like the other Form apps.\n\nNew\n- Link your GitHub account, if you want to, in Your settings, GitHub. A benchmark you submit while it is linked is marked as coming from an account GitHub confirmed, for the reviewers and, once it is verified, on formai.tools. FormBench asks GitHub for no permissions, and only your GitHub name and account number are kept.\n- Testing and submitting work without a linked account, as before, and a reviewer still has to verify every benchmark.\n- A start screen, as in the other Form apps: a small card with FormBench's icon while it starts, and then the window with its first page in it. FormBench for Android has one too.\n\nChanged\n- The search field stands on the left of the top bar.\n- Your settings no longer have the Sign-in page, which belonged to the website and did nothing in the app.\n\nFixed\n- When FormBench cannot start, the message stands in a window you can move and close.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formbench-0.17.0-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-android-arm64.apk",
+                  "bytes": 45060292,
+                  "sha256": "75359be48dfac895773133d4106dbf50798042d1758569f2c9709f093b466efa",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formbench-0.17.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-linux-x64.AppImage",
+                  "bytes": 145996280,
+                  "sha256": "a880b5503c74aa39a6720f86f35f64b41a5dcfd6e5ef48d489e0aaf55aa361bd",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formbench-0.17.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-linux-x64.deb",
+                  "bytes": 68404234,
+                  "sha256": "aedcff7573df3bbf165ffdfb638107e9e52dba0b2f759517cdcd3159d705d182",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formbench-0.17.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-macos-arm64.dmg",
+                  "bytes": 44073122,
+                  "sha256": "4fb15608237929237025c777632f037ec75ceb0f2a65216ad0fac106a0faafee",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formbench-0.17.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-macos-x64.dmg",
+                  "bytes": 45027961,
+                  "sha256": "06594db27f1f3abde8e75c6a2625a8a30a1a18dcd7afd6328ab46b0306aa5ca9",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formbench-0.17.0-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-windows-x64-portable.zip",
+                  "bytes": 43286622,
+                  "sha256": "36db98befd55bbfc0226a0089d9571206a629c501b56fb6d673d3defc2b785f9",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formbench-0.17.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-windows-x64-setup.exe",
+                  "bytes": 39398368,
+                  "sha256": "d1690d9b3ae06dd72711c410b645586628d00fb7a93899a3ca0add13d8bf43af",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formbench-0.17.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-windows-x64.msi",
+                  "bytes": 43704320,
+                  "sha256": "70c8e20c8a92c0e704755a54a0ef2142f0dae44649c80d59247582281bf3e4e0",
+                  "minimum_os": ""
+                }
+              ],
+              "packages": [
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "flatpak",
+                  "file": "formbench-0.17.0-linux-x64.flatpak",
+                  "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-linux-x64.flatpak",
+                  "bytes": 63054672,
+                  "sha256": "9fa4bf9bff996a4f5e011bb763ba830d7c65471c6495727ac6c18cf55a0bc248",
+                  "minimum_os": "glibc 2.35"
+                }
+              ],
+              "commit": "7819c0be3145731b2a6ddc3edc473cf3338fbb15",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formbench/0.17.0/form-app.json",
+                  "bytes": 1235,
+                  "sha256": "99147cc39ddccb5c4b20539bbf275625a4d22d5c82d09af71faa5e41cd074647"
+                },
+                "skills": {
+                  "file": "formbench-skills-v0.17.0.zip",
+                  "url": "https://dl.formai.studio/formbench/0.17.0/formbench-skills-v0.17.0.zip",
+                  "bytes": 2461,
+                  "sha256": "5b3a0f0ec4b90eaebe7ba4891d87ed75416eeeea72608e1da2b3cca7d5dd7476"
+                }
+              }
+            },
             {
               "version": "0.16.0",
               "published": "2026-12-31T03:53:23Z",
@@ -15092,99 +15207,99 @@
       },
       "channels": {
         "stable": {
-          "version": "1.15.1",
-          "published": "2026-12-31T23:51:44Z",
-          "notes": "Warp and Distort keep outlines clean too, as Mesh does since 1.15.0.\n\nImproved\n- Warp and Distort bend the paths themselves in a Vector drawing or a shape, and the lines are drawn along them. No more lumpy corners, and no outline that is thick on one side and thin on the other.\n- Warp, Distort and Mesh on a group do the same for every Vector drawing and shape in it, also in groups inside the group. A group that also holds a photo, a painted drawing or text still bends as one picture.\n- The Warp's lines on the Stage are drawn as smooth curves.\n- A Vector drawing with a Warp or Distort plays about seven times faster.\n\nFixed\n- The empty part of a Warp's or Distort's box no longer cuts a white area out of other shapes of the same drawing or group where a node was pulled over them, for pictures as well.",
+          "version": "1.16.0",
+          "published": "2027-01-01T04:27:24Z",
+          "notes": "Colors under the lines in a Flipbook, a Playhead to scrub the frame strip, and panels that float while you paint.\n\nNew\n- Colors under the lines: in a Flipbook, Add Reference Fill Track in the menu of the track with your lines makes an empty track below it with the same frames. Fills on it stop at the lines above and run on beneath them, so no gap shows.\n- Add Reference Fill Layer does the same with the layers of one drawing, and Reference for Fills sets or ends it for tracks and layers you already have. A group of layers can be the reference too.\n- Duplicate without Drawings in a Flipbook track's menu makes an empty track with the same number of frames, each as long as before.\n- A Playhead to drag on the Flipbook strip: its handle scrubs the frames in view, inside held frames too, and the other tracks follow frame by frame. Click a number on the ruler to go there.\n- Split Content with Drawing and Split Content without Drawing cut a held frame at the Playhead. They are two buttons beside Next drawing, where Add frame now is as well, and two rows in a held frame's menu.\n- Brushes and Drawing Layers float as the Color panel does: drag them off by the grip, and they stay open while you paint. Double-click the grip to dock them.\n\nChanged\n- Adding or duplicating a Flipbook's last frame opens the new one, and undoing a split goes back to the frame at the Playhead.\n- A click on a track's name on the strip opens that track, and a track you drag to another place stays the open one.\n\nFixed\n- In Arabic the frame strip runs from left to right, as the Timeline does. It started out of view before.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formmorpheus-1.15.1-android-arm64.apk",
-              "url": "https://dl.formai.studio/formmorpheus/1.15.1/formmorpheus-1.15.1-android-arm64.apk",
-              "bytes": 87377404,
-              "sha256": "95d4b57b50e311386b1b854249327c98f7655a5a5cb84565581d43292da8d677",
+              "file": "formmorpheus-1.16.0-android-arm64.apk",
+              "url": "https://dl.formai.studio/formmorpheus/1.16.0/formmorpheus-1.16.0-android-arm64.apk",
+              "bytes": 87443000,
+              "sha256": "921fcd0ef92a7dc68e1a4e8145a26433d00756902b536a573e8387c2eaf6abf2",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formmorpheus-1.15.1-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formmorpheus/1.15.1/formmorpheus-1.15.1-linux-x64.AppImage",
-              "bytes": 237107704,
-              "sha256": "9a3e9a01a07a5a31206395956a24e46b5b37146cc08cc7a6e11581de94a3b541",
+              "file": "formmorpheus-1.16.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formmorpheus/1.16.0/formmorpheus-1.16.0-linux-x64.AppImage",
+              "bytes": 237218296,
+              "sha256": "b4e0030b3baa2beb74076f777bc60c177d2d729ede09e4516b4775b17b8b10a0",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formmorpheus-1.15.1-linux-x64.deb",
-              "url": "https://dl.formai.studio/formmorpheus/1.15.1/formmorpheus-1.15.1-linux-x64.deb",
-              "bytes": 148713146,
-              "sha256": "e610f4317f38d71cae1f3799cd9734b9f07c3d305343789e61c26651808ab38f",
+              "file": "formmorpheus-1.16.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formmorpheus/1.16.0/formmorpheus-1.16.0-linux-x64.deb",
+              "bytes": 148824542,
+              "sha256": "3cf728733973d97718343a52f5d0435fb3f1d207006558a7b2b1f2dfe5d23ad1",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "rpm",
-              "file": "formmorpheus-1.15.1-linux-x64.rpm",
-              "url": "https://dl.formai.studio/formmorpheus/1.15.1/formmorpheus-1.15.1-linux-x64.rpm",
-              "bytes": 157861409,
-              "sha256": "c3492f0120f5ea52a6403d90819d9450675634d9b21957fd657fe1c600d25471",
+              "file": "formmorpheus-1.16.0-linux-x64.rpm",
+              "url": "https://dl.formai.studio/formmorpheus/1.16.0/formmorpheus-1.16.0-linux-x64.rpm",
+              "bytes": 157977569,
+              "sha256": "51f91feba331d462b86452c62c4c2e95057a65f3f54dfafadce361488cb5ad2f",
               "minimum_os": ""
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formmorpheus-1.15.1-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formmorpheus/1.15.1/formmorpheus-1.15.1-macos-arm64.dmg",
-              "bytes": 130564560,
-              "sha256": "e569ac50341393d207f8006476162f428ac263c098292626e8275d1711e37d3b",
+              "file": "formmorpheus-1.16.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formmorpheus/1.16.0/formmorpheus-1.16.0-macos-arm64.dmg",
+              "bytes": 130697293,
+              "sha256": "38d7b67b05e272ad7ff90d38cb335c35096a86c7cafc80b09d988c58c96040bb",
               "minimum_os": "macOS 13"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formmorpheus-1.15.1-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formmorpheus/1.15.1/formmorpheus-1.15.1-macos-x64.dmg",
-              "bytes": 132327662,
-              "sha256": "fc3fa3accb1526dcf9b9b9180a5ba756db04975904786f2f3782a6ab9cab948e",
+              "file": "formmorpheus-1.16.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formmorpheus/1.16.0/formmorpheus-1.16.0-macos-x64.dmg",
+              "bytes": 132502382,
+              "sha256": "b64594ed367d2fb8012b76bee4dee786e5f831914eb33ff8e1f4ba4108918b42",
               "minimum_os": "macOS 13"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formmorpheus-1.15.1-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formmorpheus/1.15.1/formmorpheus-1.15.1-windows-x64-portable.zip",
-              "bytes": 130771223,
-              "sha256": "7dd7abf033cf3a3fe8b19d3591e729c3962fef5dd88a3a0ff58f2f663f38b642",
+              "file": "formmorpheus-1.16.0-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formmorpheus/1.16.0/formmorpheus-1.16.0-windows-x64-portable.zip",
+              "bytes": 130887165,
+              "sha256": "01e25d2532213bc03f2b0b20d8ecb41b1f9903e28a04c99497358ea99e77452b",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formmorpheus-1.15.1-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formmorpheus/1.15.1/formmorpheus-1.15.1-windows-x64-setup.exe",
-              "bytes": 119812376,
-              "sha256": "f50357b9110e7554d35dc86f1b98cab8f89150ddaa1a08e6718d08adbb9afc0b",
+              "file": "formmorpheus-1.16.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formmorpheus/1.16.0/formmorpheus-1.16.0-windows-x64-setup.exe",
+              "bytes": 119899392,
+              "sha256": "c694b4827e8a897f80e4c3f33c1a380b79aaf25286880bbe81ff7508c06128d3",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formmorpheus-1.15.1-windows-x64.msi",
-              "url": "https://dl.formai.studio/formmorpheus/1.15.1/formmorpheus-1.15.1-windows-x64.msi",
-              "bytes": 131514368,
-              "sha256": "bf9919fe783488ea04d1213348f94773729f19b674106beb40508be09d75f80d",
+              "file": "formmorpheus-1.16.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/formmorpheus/1.16.0/formmorpheus-1.16.0-windows-x64.msi",
+              "bytes": 131608576,
+              "sha256": "b7057cee6660f8b57876fc3611c71d06eff43a9162086d4b66ea29255f9f5f35",
               "minimum_os": ""
             }
           ],
@@ -15193,29 +15308,154 @@
               "platform": "linux",
               "arch": "x86_64",
               "kind": "flatpak",
-              "file": "formmorpheus-1.15.1-linux-x64.flatpak",
-              "url": "https://dl.formai.studio/formmorpheus/1.15.1/formmorpheus-1.15.1-linux-x64.flatpak",
-              "bytes": 146906000,
-              "sha256": "2d0cdb30bf352fd9bcbf14773bdab03e1be6c146cfe9117e750c55fa88fcf81d",
+              "file": "formmorpheus-1.16.0-linux-x64.flatpak",
+              "url": "https://dl.formai.studio/formmorpheus/1.16.0/formmorpheus-1.16.0-linux-x64.flatpak",
+              "bytes": 147007624,
+              "sha256": "9babe296c4b37a3b8274389d46b480d45a089289d79b4a23101fdf75fbb67b27",
               "minimum_os": ""
             }
           ],
-          "commit": "0b4e31f6259e3607f17a66c48a702b8048a79738",
+          "commit": "ef5828844871a46f1f7dc92837aed7cfd3fc184f",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formmorpheus/1.15.1/form-app.json",
+              "url": "https://dl.formai.studio/formmorpheus/1.16.0/form-app.json",
               "bytes": 1801,
-              "sha256": "7bfe1b4b148152300571e7e69167cbadfad5562c560ba42a1b52639f0545477e"
+              "sha256": "292ca46f549d39b9174b08d4e7d46e0f121d84feec2573c0f3f7c2c9f2569582"
             },
             "skills": {
-              "file": "formmorpheus-skills-v1.15.1.zip",
-              "url": "https://dl.formai.studio/formmorpheus/1.15.1/formmorpheus-skills-v1.15.1.zip",
+              "file": "formmorpheus-skills-v1.16.0.zip",
+              "url": "https://dl.formai.studio/formmorpheus/1.16.0/formmorpheus-skills-v1.16.0.zip",
               "bytes": 28534,
               "sha256": "cdc5ae42c77d709fb1e3dceec8f885969cbf8b53061b54fa3ba28e2f7eb968da"
             }
           },
           "history": [
+            {
+              "version": "1.15.1",
+              "published": "2026-12-31T23:51:44Z",
+              "notes": "Warp and Distort keep outlines clean too, as Mesh does since 1.15.0.\n\nImproved\n- Warp and Distort bend the paths themselves in a Vector drawing or a shape, and the lines are drawn along them. No more lumpy corners, and no outline that is thick on one side and thin on the other.\n- Warp, Distort and Mesh on a group do the same for every Vector drawing and shape in it, also in groups inside the group. A group that also holds a photo, a painted drawing or text still bends as one picture.\n- The Warp's lines on the Stage are drawn as smooth curves.\n- A Vector drawing with a Warp or Distort plays about seven times faster.\n\nFixed\n- The empty part of a Warp's or Distort's box no longer cuts a white area out of other shapes of the same drawing or group where a node was pulled over them, for pictures as well.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formmorpheus-1.15.1-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formmorpheus/1.15.1/formmorpheus-1.15.1-android-arm64.apk",
+                  "bytes": 87377404,
+                  "sha256": "95d4b57b50e311386b1b854249327c98f7655a5a5cb84565581d43292da8d677",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formmorpheus-1.15.1-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formmorpheus/1.15.1/formmorpheus-1.15.1-linux-x64.AppImage",
+                  "bytes": 237107704,
+                  "sha256": "9a3e9a01a07a5a31206395956a24e46b5b37146cc08cc7a6e11581de94a3b541",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formmorpheus-1.15.1-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formmorpheus/1.15.1/formmorpheus-1.15.1-linux-x64.deb",
+                  "bytes": 148713146,
+                  "sha256": "e610f4317f38d71cae1f3799cd9734b9f07c3d305343789e61c26651808ab38f",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "rpm",
+                  "file": "formmorpheus-1.15.1-linux-x64.rpm",
+                  "url": "https://dl.formai.studio/formmorpheus/1.15.1/formmorpheus-1.15.1-linux-x64.rpm",
+                  "bytes": 157861409,
+                  "sha256": "c3492f0120f5ea52a6403d90819d9450675634d9b21957fd657fe1c600d25471",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formmorpheus-1.15.1-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formmorpheus/1.15.1/formmorpheus-1.15.1-macos-arm64.dmg",
+                  "bytes": 130564560,
+                  "sha256": "e569ac50341393d207f8006476162f428ac263c098292626e8275d1711e37d3b",
+                  "minimum_os": "macOS 13"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formmorpheus-1.15.1-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formmorpheus/1.15.1/formmorpheus-1.15.1-macos-x64.dmg",
+                  "bytes": 132327662,
+                  "sha256": "fc3fa3accb1526dcf9b9b9180a5ba756db04975904786f2f3782a6ab9cab948e",
+                  "minimum_os": "macOS 13"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formmorpheus-1.15.1-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formmorpheus/1.15.1/formmorpheus-1.15.1-windows-x64-portable.zip",
+                  "bytes": 130771223,
+                  "sha256": "7dd7abf033cf3a3fe8b19d3591e729c3962fef5dd88a3a0ff58f2f663f38b642",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formmorpheus-1.15.1-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formmorpheus/1.15.1/formmorpheus-1.15.1-windows-x64-setup.exe",
+                  "bytes": 119812376,
+                  "sha256": "f50357b9110e7554d35dc86f1b98cab8f89150ddaa1a08e6718d08adbb9afc0b",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formmorpheus-1.15.1-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formmorpheus/1.15.1/formmorpheus-1.15.1-windows-x64.msi",
+                  "bytes": 131514368,
+                  "sha256": "bf9919fe783488ea04d1213348f94773729f19b674106beb40508be09d75f80d",
+                  "minimum_os": ""
+                }
+              ],
+              "packages": [
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "flatpak",
+                  "file": "formmorpheus-1.15.1-linux-x64.flatpak",
+                  "url": "https://dl.formai.studio/formmorpheus/1.15.1/formmorpheus-1.15.1-linux-x64.flatpak",
+                  "bytes": 146906000,
+                  "sha256": "2d0cdb30bf352fd9bcbf14773bdab03e1be6c146cfe9117e750c55fa88fcf81d",
+                  "minimum_os": ""
+                }
+              ],
+              "commit": "0b4e31f6259e3607f17a66c48a702b8048a79738",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formmorpheus/1.15.1/form-app.json",
+                  "bytes": 1801,
+                  "sha256": "7bfe1b4b148152300571e7e69167cbadfad5562c560ba42a1b52639f0545477e"
+                },
+                "skills": {
+                  "file": "formmorpheus-skills-v1.15.1.zip",
+                  "url": "https://dl.formai.studio/formmorpheus/1.15.1/formmorpheus-skills-v1.15.1.zip",
+                  "bytes": 28534,
+                  "sha256": "cdc5ae42c77d709fb1e3dceec8f885969cbf8b53061b54fa3ba28e2f7eb968da"
+                }
+              }
+            },
             {
               "version": "1.15.0",
               "published": "2026-12-30T21:05:55Z",
@@ -15588,119 +15828,6 @@
                   "url": "https://dl.formai.studio/formmorpheus/1.12.0/formmorpheus-skills-v1.12.0.zip",
                   "bytes": 28534,
                   "sha256": "cdc5ae42c77d709fb1e3dceec8f885969cbf8b53061b54fa3ba28e2f7eb968da"
-                }
-              }
-            },
-            {
-              "version": "1.9.0",
-              "published": "2026-12-28T01:33:00Z",
-              "notes": "This release carries 1.8.0 as well, which was never published on its own. Mesh, a new effect that bends anything with a net of points, binding set bone by bone, and handles in the Vector Studio that are easier to take.\n\nNew\n- Mesh, a new effect beside Warp and Distort: lay a net of points over a drawing, a picture, a video, a text, a shape or a whole group and bend it by pulling the points. The drawing itself is never changed.\n- Auto-Trace draws the Mesh's outline from what is not transparent, with Detail, Concavity, Uniform, Alpha and Padding to set, or click it yourself with New Contour to cut a part out of a picture.\n- Add points and edges inside the Mesh and let Generate fill in the rest; the net can change later without losing the motion.\n- Every Mesh point moves, turns and grows, alone or with others, with keys of its own on the Timeline, in Channels and in the Graph, and Perform records a drag. On a rigged block the Mesh's points ride on the bones.\n- Binding is set bone by bone: under each bone are the drawings, layers or shapes it moves, each with a tick, and the way it holds them (Weights, By Point, Mesh or Rigid). Every bone keeps its own settings.\n- One drawing can go with several bones, each in its own way, such as an arm that blends at the elbow under a hand that stays in one piece. The number beside a row says how many other bones hold it.\n- All Bones sets the way of every bone that has none of its own, and Reset Binding gives a bone what it runs through again.\n- Handles in the Vector Studio: with points picked, Handles in the option bar has Straight, Mirrored, Detached and Asymmetric, and a double-click switches between Straight and Mirrored.\n\nChanged\n- The bone options are in the tabs they belong to: Keeps Its Own Angle, Turn Limits, Stretch, Squash, Turns With, Reaches For and Springs are in Pose, and Skin mesh is in Binding.\n- Points and handles in the Vector Studio are larger, larger still on a touch screen; a press takes the nearest one, a handle no longer jumps to the pointer, and bending a curve no longer breaks its smooth ends.\n- Skeletons you have bend exactly as they did until you change something in Binding.\n\nFixed\n- Large pictures bend whole: Warp, Distort and Bones cut a picture larger than the movie's frame at the size of the frame.\n- Fewer stray pixels at the edges of a bent picture where the graphics card is not used.\n- In Chinese, Rig and Binding had the same name.",
-              "origin": "store",
-              "artifacts": [
-                {
-                  "platform": "android",
-                  "arch": "arm64",
-                  "kind": "apk",
-                  "file": "formmorpheus-1.9.0-android-arm64.apk",
-                  "url": "https://dl.formai.studio/formmorpheus/1.9.0/formmorpheus-1.9.0-android-arm64.apk",
-                  "bytes": 87017288,
-                  "sha256": "2bab178817e1310ceb62bd5e2a31c183d8af00ec1087a0215cf878f7da83d95a",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "appimage",
-                  "file": "formmorpheus-1.9.0-linux-x64.AppImage",
-                  "url": "https://dl.formai.studio/formmorpheus/1.9.0/formmorpheus-1.9.0-linux-x64.AppImage",
-                  "bytes": 236415480,
-                  "sha256": "59a85fe38b64408040d0284fd25bf2f80853d70f7ae69e7ddf2f93f8cd88c5e6",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "deb",
-                  "file": "formmorpheus-1.9.0-linux-x64.deb",
-                  "url": "https://dl.formai.studio/formmorpheus/1.9.0/formmorpheus-1.9.0-linux-x64.deb",
-                  "bytes": 148023170,
-                  "sha256": "a2d80ca35a751403bc93172730bf37c1ff042f02a518ebe11cf53b2408ad7d12",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "linux",
-                  "arch": "x86_64",
-                  "kind": "rpm",
-                  "file": "formmorpheus-1.9.0-linux-x64.rpm",
-                  "url": "https://dl.formai.studio/formmorpheus/1.9.0/formmorpheus-1.9.0-linux-x64.rpm",
-                  "bytes": 157156897,
-                  "sha256": "be954b290e67c5a0f74965112768e84a88614c5687370bb9f84591ff9cace818",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "macos",
-                  "arch": "arm64",
-                  "kind": "dmg",
-                  "file": "formmorpheus-1.9.0-macos-arm64.dmg",
-                  "url": "https://dl.formai.studio/formmorpheus/1.9.0/formmorpheus-1.9.0-macos-arm64.dmg",
-                  "bytes": 129852683,
-                  "sha256": "9d35bd6344b8f91f97c93b12d7b80c207efd1d3cfb5b59e544d7e0bb0f1cd262",
-                  "minimum_os": "macOS 13"
-                },
-                {
-                  "platform": "macos",
-                  "arch": "x86_64",
-                  "kind": "dmg",
-                  "file": "formmorpheus-1.9.0-macos-x64.dmg",
-                  "url": "https://dl.formai.studio/formmorpheus/1.9.0/formmorpheus-1.9.0-macos-x64.dmg",
-                  "bytes": 131624957,
-                  "sha256": "98403cb611d8167501305ed5eb84558e8044ecca2c63ae92f7b1425dbb78a176",
-                  "minimum_os": "macOS 13"
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "zip",
-                  "file": "formmorpheus-1.9.0-windows-x64-portable.zip",
-                  "url": "https://dl.formai.studio/formmorpheus/1.9.0/formmorpheus-1.9.0-windows-x64-portable.zip",
-                  "bytes": 130067415,
-                  "sha256": "4634dade9b51ff0d23da35869af512752ce850edebeb11e7652f218c6d9c34c9",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "nsis",
-                  "file": "formmorpheus-1.9.0-windows-x64-setup.exe",
-                  "url": "https://dl.formai.studio/formmorpheus/1.9.0/formmorpheus-1.9.0-windows-x64-setup.exe",
-                  "bytes": 119147264,
-                  "sha256": "3746a2acf83594189bc93d5067ff182b66073fc9cefb02387c9dc41058f9d6e8",
-                  "minimum_os": ""
-                },
-                {
-                  "platform": "windows",
-                  "arch": "x86_64",
-                  "kind": "msi",
-                  "file": "formmorpheus-1.9.0-windows-x64.msi",
-                  "url": "https://dl.formai.studio/formmorpheus/1.9.0/formmorpheus-1.9.0-windows-x64.msi",
-                  "bytes": 130756608,
-                  "sha256": "81d0fb5a9bcd8b0d36e93b2fc8b18dce9d967a4f7925ee3bab8a140c49e605cc",
-                  "minimum_os": ""
-                }
-              ],
-              "commit": "f946a85747e5db2bf42649b952d77c31bb5961d1",
-              "agents": {
-                "manifest": {
-                  "file": "form-app.json",
-                  "url": "https://dl.formai.studio/formmorpheus/1.9.0/form-app.json",
-                  "bytes": 1798,
-                  "sha256": "b9993101661facaafadcbfb0a5039a4cf6d6882d4a64af2608056ab7da54e243"
-                },
-                "skills": {
-                  "file": "formmorpheus-skills-v1.9.0.zip",
-                  "url": "https://dl.formai.studio/formmorpheus/1.9.0/formmorpheus-skills-v1.9.0.zip",
-                  "bytes": 28454,
-                  "sha256": "92bde0b5fce8e3466a25c2f4e484874accfe8693284f8bfd5e0cf3a08a0e65c9"
                 }
               }
             }
