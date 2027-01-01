@@ -1,7 +1,7 @@
 {
   "format": "formai-catalog",
   "format_version": 1,
-  "generated": "2027-01-01T00:12:43Z",
+  "generated": "2027-01-01T00:37:06Z",
   "origin": "https://github.com/nodemode-dev/formcompiler",
   "products": [
     {
@@ -2595,89 +2595,89 @@
       },
       "channels": {
         "stable": {
-          "version": "0.16.0",
-          "published": "2026-12-31T03:53:23Z",
-          "notes": "This release carries 0.15.1 as well, which was never published on its own. FormBench comes to Android, the agent dock works like the other Form apps', and reviewing is only for reviewers.\n\nNew\n- FormBench for Android (Android 14 or newer, 64-bit Arm): the same window and grades on tablets, Samsung DeX, Chromebooks and phones. Start opens the Form app you test beside FormBench, and you record what you saw in FormBench. The agent dock and reviewing stay on the desktop.\n- The agent dock works like the other Form apps': three buttons in the top bar open Claude Code, a chat with Claude and a terminal. The chat answers in the dock, asks before it runs or changes something, and can go on as Claude Code in a terminal.\n- More agents holds Codex, OpenCode, Grok Build, Cursor, Antigravity and Ollama, and installs a missing one with its maker's own line.\n\nChanged\n- Everyone starts as a tester. Moderation and Admin appear only once formai.tools has accepted a reviewer's key, in Preferences, Account. A copy that had them loses them at its first start and keeps all its sessions, notes and settings. Sending a benchmark, saving it as a file and looking for new grades work for everyone, as before.\n- The licences are in the About window, with what leaves this computer, and no longer in your settings.\n- FormBench remembers the theme, the folded sidebar, and the agent dock with its place and size between starts.\n- The sidebar reaches the top of the window, and its links at the bottom are FormPortal's.\n\nFixed\n- Links open in your own browser. In the desktop app a link to a site opened nothing, or opened inside FormBench.\n- About and Choose Theme in the menus open their own page of the Preferences.\n- In a narrow window the last links of the sidebar are no longer cut off.",
+          "version": "0.17.0",
+          "published": "2027-01-01T00:19:36Z",
+          "notes": "Link your GitHub account if you want your benchmarks marked as confirmed, and FormBench gets a start screen like the other Form apps.\n\nNew\n- Link your GitHub account, if you want to, in Your settings, GitHub. A benchmark you submit while it is linked is marked as coming from an account GitHub confirmed, for the reviewers and, once it is verified, on formai.tools. FormBench asks GitHub for no permissions, and only your GitHub name and account number are kept.\n- Testing and submitting work without a linked account, as before, and a reviewer still has to verify every benchmark.\n- A start screen, as in the other Form apps: a small card with FormBench's icon while it starts, and then the window with its first page in it. FormBench for Android has one too.\n\nChanged\n- The search field stands on the left of the top bar.\n- Your settings no longer have the Sign-in page, which belonged to the website and did nothing in the app.\n\nFixed\n- When FormBench cannot start, the message stands in a window you can move and close.",
           "origin": "store",
           "artifacts": [
             {
               "platform": "android",
               "arch": "arm64",
               "kind": "apk",
-              "file": "formbench-0.16.0-android-arm64.apk",
-              "url": "https://dl.formai.studio/formbench/0.16.0/formbench-0.16.0-android-arm64.apk",
-              "bytes": 45059760,
-              "sha256": "fd4e8197b44b5e9b22c5ca3c5a5bac93ebc10b74e5ac2c0100d9c40379a27308",
+              "file": "formbench-0.17.0-android-arm64.apk",
+              "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-android-arm64.apk",
+              "bytes": 45060292,
+              "sha256": "75359be48dfac895773133d4106dbf50798042d1758569f2c9709f093b466efa",
               "minimum_os": ""
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "appimage",
-              "file": "formbench-0.16.0-linux-x64.AppImage",
-              "url": "https://dl.formai.studio/formbench/0.16.0/formbench-0.16.0-linux-x64.AppImage",
-              "bytes": 145402360,
-              "sha256": "908f4dc0e1dd79a598804ad411564a73765563472991ff398a8a0cf20f73e21f",
+              "file": "formbench-0.17.0-linux-x64.AppImage",
+              "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-linux-x64.AppImage",
+              "bytes": 145996280,
+              "sha256": "a880b5503c74aa39a6720f86f35f64b41a5dcfd6e5ef48d489e0aaf55aa361bd",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "linux",
               "arch": "x86_64",
               "kind": "deb",
-              "file": "formbench-0.16.0-linux-x64.deb",
-              "url": "https://dl.formai.studio/formbench/0.16.0/formbench-0.16.0-linux-x64.deb",
-              "bytes": 67691250,
-              "sha256": "16a413d56af0b4e3aca03ab0beb84c131c391854df067ae8b9b598957ca5bcab",
+              "file": "formbench-0.17.0-linux-x64.deb",
+              "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-linux-x64.deb",
+              "bytes": 68404234,
+              "sha256": "aedcff7573df3bbf165ffdfb638107e9e52dba0b2f759517cdcd3159d705d182",
               "minimum_os": "glibc 2.35"
             },
             {
               "platform": "macos",
               "arch": "arm64",
               "kind": "dmg",
-              "file": "formbench-0.16.0-macos-arm64.dmg",
-              "url": "https://dl.formai.studio/formbench/0.16.0/formbench-0.16.0-macos-arm64.dmg",
-              "bytes": 43495135,
-              "sha256": "b1783bc7435f4d2e7639375968fefa7c8691852473fea36e8970d3bf2bc122ca",
+              "file": "formbench-0.17.0-macos-arm64.dmg",
+              "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-macos-arm64.dmg",
+              "bytes": 44073122,
+              "sha256": "4fb15608237929237025c777632f037ec75ceb0f2a65216ad0fac106a0faafee",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "macos",
               "arch": "x86_64",
               "kind": "dmg",
-              "file": "formbench-0.16.0-macos-x64.dmg",
-              "url": "https://dl.formai.studio/formbench/0.16.0/formbench-0.16.0-macos-x64.dmg",
-              "bytes": 44394804,
-              "sha256": "c67f98a0466e17bd03859fee533e0b862d0cf7faeb962326d57fa39c469dad3a",
+              "file": "formbench-0.17.0-macos-x64.dmg",
+              "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-macos-x64.dmg",
+              "bytes": 45027961,
+              "sha256": "06594db27f1f3abde8e75c6a2625a8a30a1a18dcd7afd6328ab46b0306aa5ca9",
               "minimum_os": "macOS 14"
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "zip",
-              "file": "formbench-0.16.0-windows-x64-portable.zip",
-              "url": "https://dl.formai.studio/formbench/0.16.0/formbench-0.16.0-windows-x64-portable.zip",
-              "bytes": 42676670,
-              "sha256": "f276d00d32f47f27a11378a29ff547abf6c5114a812f421babe7c617bc37ba79",
+              "file": "formbench-0.17.0-windows-x64-portable.zip",
+              "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-windows-x64-portable.zip",
+              "bytes": 43286622,
+              "sha256": "36db98befd55bbfc0226a0089d9571206a629c501b56fb6d673d3defc2b785f9",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "nsis",
-              "file": "formbench-0.16.0-windows-x64-setup.exe",
-              "url": "https://dl.formai.studio/formbench/0.16.0/formbench-0.16.0-windows-x64-setup.exe",
-              "bytes": 38994328,
-              "sha256": "94a24a4cf552631965fcaa984c8df3fe3616a62a90713362da44cdb4ccd1f7c4",
+              "file": "formbench-0.17.0-windows-x64-setup.exe",
+              "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-windows-x64-setup.exe",
+              "bytes": 39398368,
+              "sha256": "d1690d9b3ae06dd72711c410b645586628d00fb7a93899a3ca0add13d8bf43af",
               "minimum_os": ""
             },
             {
               "platform": "windows",
               "arch": "x86_64",
               "kind": "msi",
-              "file": "formbench-0.16.0-windows-x64.msi",
-              "url": "https://dl.formai.studio/formbench/0.16.0/formbench-0.16.0-windows-x64.msi",
-              "bytes": 43094016,
-              "sha256": "365f81951188a56929a873e43efd8898727ace39487e696fae1d7b75f52d4e85",
+              "file": "formbench-0.17.0-windows-x64.msi",
+              "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-windows-x64.msi",
+              "bytes": 43704320,
+              "sha256": "70c8e20c8a92c0e704755a54a0ef2142f0dae44649c80d59247582281bf3e4e0",
               "minimum_os": ""
             }
           ],
@@ -2686,29 +2686,144 @@
               "platform": "linux",
               "arch": "x86_64",
               "kind": "flatpak",
-              "file": "formbench-0.16.0-linux-x64.flatpak",
-              "url": "https://dl.formai.studio/formbench/0.16.0/formbench-0.16.0-linux-x64.flatpak",
-              "bytes": 62461736,
-              "sha256": "7686c33d27e12963e63919be8528e2e7104798f99060dddfc360cdcad2f5ad74",
+              "file": "formbench-0.17.0-linux-x64.flatpak",
+              "url": "https://dl.formai.studio/formbench/0.17.0/formbench-0.17.0-linux-x64.flatpak",
+              "bytes": 63054672,
+              "sha256": "9fa4bf9bff996a4f5e011bb763ba830d7c65471c6495727ac6c18cf55a0bc248",
               "minimum_os": "glibc 2.35"
             }
           ],
-          "commit": "c74b28635a1efc4467c6e0c30b835ed605dd46c8",
+          "commit": "7819c0be3145731b2a6ddc3edc473cf3338fbb15",
           "agents": {
             "manifest": {
               "file": "form-app.json",
-              "url": "https://dl.formai.studio/formbench/0.16.0/form-app.json",
+              "url": "https://dl.formai.studio/formbench/0.17.0/form-app.json",
               "bytes": 1235,
-              "sha256": "d50d88ca0a2a40402d8713c6d3ac6a2d67b7a8585f1fa8f4d5420d13dd04e022"
+              "sha256": "99147cc39ddccb5c4b20539bbf275625a4d22d5c82d09af71faa5e41cd074647"
             },
             "skills": {
-              "file": "formbench-skills-v0.16.0.zip",
-              "url": "https://dl.formai.studio/formbench/0.16.0/formbench-skills-v0.16.0.zip",
+              "file": "formbench-skills-v0.17.0.zip",
+              "url": "https://dl.formai.studio/formbench/0.17.0/formbench-skills-v0.17.0.zip",
               "bytes": 2461,
               "sha256": "5b3a0f0ec4b90eaebe7ba4891d87ed75416eeeea72608e1da2b3cca7d5dd7476"
             }
           },
           "history": [
+            {
+              "version": "0.16.0",
+              "published": "2026-12-31T03:53:23Z",
+              "notes": "This release carries 0.15.1 as well, which was never published on its own. FormBench comes to Android, the agent dock works like the other Form apps', and reviewing is only for reviewers.\n\nNew\n- FormBench for Android (Android 14 or newer, 64-bit Arm): the same window and grades on tablets, Samsung DeX, Chromebooks and phones. Start opens the Form app you test beside FormBench, and you record what you saw in FormBench. The agent dock and reviewing stay on the desktop.\n- The agent dock works like the other Form apps': three buttons in the top bar open Claude Code, a chat with Claude and a terminal. The chat answers in the dock, asks before it runs or changes something, and can go on as Claude Code in a terminal.\n- More agents holds Codex, OpenCode, Grok Build, Cursor, Antigravity and Ollama, and installs a missing one with its maker's own line.\n\nChanged\n- Everyone starts as a tester. Moderation and Admin appear only once formai.tools has accepted a reviewer's key, in Preferences, Account. A copy that had them loses them at its first start and keeps all its sessions, notes and settings. Sending a benchmark, saving it as a file and looking for new grades work for everyone, as before.\n- The licences are in the About window, with what leaves this computer, and no longer in your settings.\n- FormBench remembers the theme, the folded sidebar, and the agent dock with its place and size between starts.\n- The sidebar reaches the top of the window, and its links at the bottom are FormPortal's.\n\nFixed\n- Links open in your own browser. In the desktop app a link to a site opened nothing, or opened inside FormBench.\n- About and Choose Theme in the menus open their own page of the Preferences.\n- In a narrow window the last links of the sidebar are no longer cut off.",
+              "origin": "store",
+              "artifacts": [
+                {
+                  "platform": "android",
+                  "arch": "arm64",
+                  "kind": "apk",
+                  "file": "formbench-0.16.0-android-arm64.apk",
+                  "url": "https://dl.formai.studio/formbench/0.16.0/formbench-0.16.0-android-arm64.apk",
+                  "bytes": 45059760,
+                  "sha256": "fd4e8197b44b5e9b22c5ca3c5a5bac93ebc10b74e5ac2c0100d9c40379a27308",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "appimage",
+                  "file": "formbench-0.16.0-linux-x64.AppImage",
+                  "url": "https://dl.formai.studio/formbench/0.16.0/formbench-0.16.0-linux-x64.AppImage",
+                  "bytes": 145402360,
+                  "sha256": "908f4dc0e1dd79a598804ad411564a73765563472991ff398a8a0cf20f73e21f",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "deb",
+                  "file": "formbench-0.16.0-linux-x64.deb",
+                  "url": "https://dl.formai.studio/formbench/0.16.0/formbench-0.16.0-linux-x64.deb",
+                  "bytes": 67691250,
+                  "sha256": "16a413d56af0b4e3aca03ab0beb84c131c391854df067ae8b9b598957ca5bcab",
+                  "minimum_os": "glibc 2.35"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "arm64",
+                  "kind": "dmg",
+                  "file": "formbench-0.16.0-macos-arm64.dmg",
+                  "url": "https://dl.formai.studio/formbench/0.16.0/formbench-0.16.0-macos-arm64.dmg",
+                  "bytes": 43495135,
+                  "sha256": "b1783bc7435f4d2e7639375968fefa7c8691852473fea36e8970d3bf2bc122ca",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "macos",
+                  "arch": "x86_64",
+                  "kind": "dmg",
+                  "file": "formbench-0.16.0-macos-x64.dmg",
+                  "url": "https://dl.formai.studio/formbench/0.16.0/formbench-0.16.0-macos-x64.dmg",
+                  "bytes": 44394804,
+                  "sha256": "c67f98a0466e17bd03859fee533e0b862d0cf7faeb962326d57fa39c469dad3a",
+                  "minimum_os": "macOS 14"
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "zip",
+                  "file": "formbench-0.16.0-windows-x64-portable.zip",
+                  "url": "https://dl.formai.studio/formbench/0.16.0/formbench-0.16.0-windows-x64-portable.zip",
+                  "bytes": 42676670,
+                  "sha256": "f276d00d32f47f27a11378a29ff547abf6c5114a812f421babe7c617bc37ba79",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "nsis",
+                  "file": "formbench-0.16.0-windows-x64-setup.exe",
+                  "url": "https://dl.formai.studio/formbench/0.16.0/formbench-0.16.0-windows-x64-setup.exe",
+                  "bytes": 38994328,
+                  "sha256": "94a24a4cf552631965fcaa984c8df3fe3616a62a90713362da44cdb4ccd1f7c4",
+                  "minimum_os": ""
+                },
+                {
+                  "platform": "windows",
+                  "arch": "x86_64",
+                  "kind": "msi",
+                  "file": "formbench-0.16.0-windows-x64.msi",
+                  "url": "https://dl.formai.studio/formbench/0.16.0/formbench-0.16.0-windows-x64.msi",
+                  "bytes": 43094016,
+                  "sha256": "365f81951188a56929a873e43efd8898727ace39487e696fae1d7b75f52d4e85",
+                  "minimum_os": ""
+                }
+              ],
+              "packages": [
+                {
+                  "platform": "linux",
+                  "arch": "x86_64",
+                  "kind": "flatpak",
+                  "file": "formbench-0.16.0-linux-x64.flatpak",
+                  "url": "https://dl.formai.studio/formbench/0.16.0/formbench-0.16.0-linux-x64.flatpak",
+                  "bytes": 62461736,
+                  "sha256": "7686c33d27e12963e63919be8528e2e7104798f99060dddfc360cdcad2f5ad74",
+                  "minimum_os": "glibc 2.35"
+                }
+              ],
+              "commit": "c74b28635a1efc4467c6e0c30b835ed605dd46c8",
+              "agents": {
+                "manifest": {
+                  "file": "form-app.json",
+                  "url": "https://dl.formai.studio/formbench/0.16.0/form-app.json",
+                  "bytes": 1235,
+                  "sha256": "d50d88ca0a2a40402d8713c6d3ac6a2d67b7a8585f1fa8f4d5420d13dd04e022"
+                },
+                "skills": {
+                  "file": "formbench-skills-v0.16.0.zip",
+                  "url": "https://dl.formai.studio/formbench/0.16.0/formbench-skills-v0.16.0.zip",
+                  "bytes": 2461,
+                  "sha256": "5b3a0f0ec4b90eaebe7ba4891d87ed75416eeeea72608e1da2b3cca7d5dd7476"
+                }
+              }
+            },
             {
               "version": "0.15.0",
               "published": "2026-12-30T21:05:58Z",
